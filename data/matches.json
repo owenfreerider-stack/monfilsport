@@ -1,1 +1,164 @@
-{"zsc":{"last":{"comp":"National League","date":"2026-11-29","home":true,"opp":"Ajoie","result":"V","score":"4-3"},"next":{"comp":"National League","date":"2026-12-05T19:45:00+01:00","home":true,"opp":"SCL Tigers"}},"lhc":{"last":{"comp":"National League","date":"2026-12-02","opp":"Langnau","result":"V","score":"2-1"},"next":{"comp":"National League","date":"2026-12-04T19:45:00+01:00","home":false,"opp":"Kloten","tv":"MySports"}},"stuttgart":{"last":{"comp":"Coupe d'Allemagne","date":"2026-12-01","home":true,"opp":"Dynamo Dresde","result":"V","score":"2-1"},"next":{"comp":"Bundesliga","date":"2026-12-06T17:30:00+01:00","home":false,"opp":"Elversberg"}},"palace":{"last":{"comp":"Premier League","date":"2026-12-02","home":false,"opp":"Chelsea","result":"D","score":"1-2"},"next":{"comp":"Premier League","date":"2026-12-05T16:00:00+01:00","home":false,"opp":"Aston Villa"}},"spurs":{"last":{"comp":"Premier League","date":"2026-12-03","home":true,"opp":"Fulham","result":"N","score":"1-1"},"next":{"comp":"Premier League","date":"2026-12-06T17:30:00+01:00","home":true,"opp":"Arsenal","tv":"Canal+ Foot"}},"benfica":{"last":{"comp":"Liga Portugal","date":"2026-11-30","home":true,"opp":"Famalicão","result":"V","score":"4-0"},"next":{"comp":"Liga Portugal","date":"2026-12-05T16:30:00+01:00","home":false,"opp":"Nacional"}},"bayern":{"last":{"comp":"Coupe d'Allemagne","date":"2026-12-01","home":true,"opp":"Hertha","result":"V","score":"6-1"},"next":{"comp":"Bundesliga","date":"2026-12-04T20:30:00+01:00","home":true,"opp":"Paderborn","tv":"beIN SPORTS 3"}},"ski":{"last":{"label":"Géant H · Copper Mountain","winner":"Lucas Pinheiro Braathen"},"races":[{"date":"2026-12-04","label":"Descente · Beaver Creek","who":"Hommes"},{"date":"2026-12-05","label":"Super-G · Beaver Creek","who":"Hommes"},{"date":"2026-12-06","label":"Géant · Beaver Creek","who":"Hommes"},{"date":"2026-12-12","label":"Géant · Val d'Isère","who":"Hommes"},{"date":"2026-12-13","label":"Slalom · Val d'Isère","who":"Hommes"},{"date":"2026-12-11","label":"Descente · Beaver Creek","who":"Femmes"},{"date":"2026-12-12","label":"Descente · Beaver Creek","who":"Femmes"},{"date":"2026-12-13","label":"Super-G · Beaver Creek","who":"Femmes"}]}}
+{
+ "zsc": {
+  "last": {
+   "comp": "National League",
+   "date": "2026-11-29",
+   "home": true,
+   "opp": "Ajoie",
+   "result": "V",
+   "score": "4-3"
+  },
+  "next": {
+   "comp": "National League",
+   "date": "2026-12-05T19:45:00+01:00",
+   "home": true,
+   "opp": "SCL Tigers"
+  }
+ },
+ "lhc": {
+  "last": {
+   "date": "2026-12-02",
+   "opp": "SCL Tigers",
+   "home": true,
+   "score": "2-1",
+   "result": "V",
+   "comp": "National League"
+  },
+  "next": {
+   "date": "2026-12-04T18:45:00Z",
+   "opp": "EHC Kloten",
+   "home": false,
+   "comp": "National League"
+  }
+ },
+ "stuttgart": {
+  "last": {
+   "comp": "Coupe d'Allemagne",
+   "date": "2026-12-01",
+   "home": true,
+   "opp": "Dynamo Dresde",
+   "result": "V",
+   "score": "2-1"
+  },
+  "next": {
+   "comp": "Bundesliga",
+   "date": "2026-12-06T17:30:00+01:00",
+   "home": false,
+   "opp": "Elversberg"
+  }
+ },
+ "palace": {
+  "last": {
+   "comp": "Premier League",
+   "date": "2026-12-02",
+   "home": false,
+   "opp": "Chelsea",
+   "result": "D",
+   "score": "1-2"
+  },
+  "next": {
+   "comp": "Premier League",
+   "date": "2026-12-05T16:00:00+01:00",
+   "home": false,
+   "opp": "Aston Villa"
+  }
+ },
+ "spurs": {
+  "last": {
+   "date": "2026-12-03",
+   "opp": "Fulham",
+   "home": true,
+   "score": "1-1",
+   "result": "N",
+   "comp": "Premier League"
+  },
+  "next": {
+   "date": "2026-12-06T16:30:00Z",
+   "opp": "Arsenal",
+   "home": true,
+   "comp": "Premier League",
+   "tv": "Canal+ Foot"
+  }
+ },
+ "benfica": {
+  "last": {
+   "date": "2026-11-30",
+   "opp": "Famalicao",
+   "home": true,
+   "score": "4-0",
+   "result": "V",
+   "comp": "Liga Portugal"
+  },
+  "next": {
+   "date": "2026-12-05T15:30:00Z",
+   "opp": "Nacional de Madeira",
+   "home": false,
+   "comp": "Liga Portugal"
+  }
+ },
+ "bayern": {
+  "last": {
+   "date": "2026-12-01",
+   "opp": "Hertha",
+   "home": true,
+   "score": "6-1",
+   "result": "V",
+   "comp": "DFB-Pokal"
+  },
+  "next": {
+   "date": "2026-12-04T19:30:00Z",
+   "opp": "Paderborn",
+   "home": true,
+   "comp": "Bundesliga",
+   "tv": "beIN SPORTS 3"
+  }
+ },
+ "ski": {
+  "last": {
+   "label": "Géant H · Copper Mountain",
+   "winner": "Lucas Pinheiro Braathen"
+  },
+  "races": [
+   {
+    "date": "2026-12-04",
+    "label": "Descente · Beaver Creek",
+    "who": "Hommes"
+   },
+   {
+    "date": "2026-12-05",
+    "label": "Super-G · Beaver Creek",
+    "who": "Hommes"
+   },
+   {
+    "date": "2026-12-06",
+    "label": "Géant · Beaver Creek",
+    "who": "Hommes"
+   },
+   {
+    "date": "2026-12-12",
+    "label": "Géant · Val d'Isère",
+    "who": "Hommes"
+   },
+   {
+    "date": "2026-12-13",
+    "label": "Slalom · Val d'Isère",
+    "who": "Hommes"
+   },
+   {
+    "date": "2026-12-11",
+    "label": "Descente · Beaver Creek",
+    "who": "Femmes"
+   },
+   {
+    "date": "2026-12-12",
+    "label": "Descente · Beaver Creek",
+    "who": "Femmes"
+   },
+   {
+    "date": "2026-12-13",
+    "label": "Super-G · Beaver Creek",
+    "who": "Femmes"
+   }
+  ]
+ }
+}
