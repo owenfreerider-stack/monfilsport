@@ -245,44 +245,71 @@ GENERIC = set(norm(w) for w in """national league ligue nationale hockey footbal
  mercato video direct transfert rumeur info exclu breaking lions fc hc club""".split())
 
 def entities(title, team_words):
-    ws = re.findall(r"[A-Za-zÀ-ÿ][\w'’\-]*", title)
-    out = set()
+    """Noms propres du titre : un seul mot-cle par nom (ex. 'Roberto De Zerbi' -> 'zerbi')."""
+    ws = re.findall(r"[A-Za-zÀ-ÿ][\w'’\-]*|[^\sA-Za-zÀ-ÿ]+", title)
+    out, run = set(), []
+    def flush():
+        good = [p for w in run for p in [norm(x) for x in re.split(r"['’\-]", w)]
+                if len(p) >= 3 and p not in GENERIC and p not in team_words and p not in STOP]
+        if good:
+            out.add(ALIAS.get(good[-1], good[-1]))
+        run.clear()
     for i, w in enumerate(ws):
-        if i == 0 and not w.isupper() and not (len(ws) > 1 and ws[1][:1].isupper()):
+        cap = w[:1].isupper() and w[:1].isalpha()
+        if i == 0 and cap and not w.isupper() and not (len(ws) > 1 and ws[1][:1].isupper()):
             continue  # 1er mot : majuscule de phrase, sauf prenom + nom
-        if w[:1].isupper() and len(w) >= 3:
-            for part in re.split(r"['’\-]", w):
-                n = norm(part)
-                if len(n) >= 3 and n not in GENERIC and n not in team_words and n not in STOP:
-                    out.add(n)
+        if cap or (run and norm(w) in ("de", "van", "von", "da", "dos", "del", "di", "le")):
+            run.append(w)
+        else:
+            flush()
+    flush()
     return out
 
 WEAK = set("""contre face avant apres match matchs saison pour par plus est sont aux sur ses son sa nul leur qui que
  pas tout tous apres lors fait faire veut doit peut entre sans sous vers chez deja encore comme mais aussi tres
- joueur joueurs equipe club coach entraineur annonce selon nouvelle nouveau premier premiere dernier derniere
+ cet cette ces hiver ete soir demain hier aujourd joueur joueurs equipe club coach entraineur annonce selon nouvelle nouveau premier premiere dernier derniere
  victory against after before season player players team says could would with from into over will has have""".split())
 
+# memes clubs/pays ecrits autrement (surnoms, allemand, anglais)
+ALIAS = {"ajoulots": "ajoie", "jurassiens": "ajoie", "zug": "zoug", "zougois": "zoug", "bern": "berne", "bernois": "berne",
+         "biel": "bienne", "biennois": "bienne", "gotteron": "fribourg", "fribourgeois": "fribourg", "genf": "geneve",
+         "servette": "geneve", "genevois": "geneve", "grenats": "geneve", "emmentalois": "langnau", "tigers": "langnau",
+         "luganesi": "lugano", "bianconeri": "lugano", "leventins": "ambri", "piotta": "ambri", "grisons": "davos",
+         "lakers": "rapperswil", "saint": "st", "lausannois": "lausanne", "vaudois": "lausanne", "zurich": "zsc",
+         "zurichois": "zsc", "munchen": "munich", "muenchen": "munich", "spurs": "tottenham", "aguias": "benfica"}
+
 def same_story(a, b, team_words):
+    if title_key(a["title"]) == title_key(b["title"]):
+        return True
     ta, tb = a["_tk"] - team_words - WEAK, b["_tk"] - team_words - WEAK
     if min(len(ta), len(tb)) < 2:
         return False
+    short = min(len(ta), len(tb)) < 3
     common = ta & tb
     sim = len(common) / max(1, min(len(ta), len(tb)))
     ent = a["_en"] & b["_en"]
-    return sim >= 0.5 or len(ent) >= 2 or (len(ent) >= 1 and len(common) >= 3)
+    return (sim >= 0.5 and not short) or len(ent) >= 2 or (len(ent) >= 1 and len(common) >= 3)
+
+def matches_group(n, host, w):
+    return any(same_story(n, m, w) for m in [host] + host.get("_mem", []))
 
 def cluster(news, teams):
     """Fusionne les news d'un meme club qui racontent la meme chose (48 h d'ecart max)."""
-    tw = {t["id"]: {norm(w) for w in re.findall(r"\w+", " ".join([t["name"]] + t.get("kw", [])))} for t in teams}
+    tw = {t["id"]: {norm(w) for w in re.findall(r"\w+", " ".join([t["name"]] + t.get("cluster_ignore", t.get("kw", []))))} for t in teams}
     dedupe = {t["id"]: t.get("dedupe_with", []) for t in teams}
     def ts(n):
         try:
             return datetime.fromisoformat(n["date"].replace("Z", "+00:00")).timestamp()
         except Exception:
             return 0
+    al = lambda ws: {ALIAS.get(w, w) for w in ws}
     for n in news:
-        n["_tk"] = tokens(n["title"])
-        n["_en"] = entities(n["title"], tw.get(n["team"], set()))
+        if n.get("cv") != 2:
+            n.pop("more", None)
+        n["cv"] = 2
+    for n in news:
+        n["_tk"] = al(tokens(n["title"]))
+        n["_en"] = al(entities(n["title"], tw.get(n["team"], set())))
         n["_ts"] = ts(n)
     skiers = load("skiers.json", [])
     skier_kw = [norm(x.get("search") or x.get("name", "")) for x in skiers if x.get("search") or x.get("name")]
@@ -296,12 +323,13 @@ def cluster(news, teams):
                for o in dedupe.get(n["team"], []) for h in heads.get(o, [])):
             dropped += 1
             continue
-        host = next((h for h in heads.get(n["team"], []) if abs(n["_ts"] - h["_ts"]) < 172800 and same_story(n, h, w)), None)
+        host = next((h for h in heads.get(n["team"], []) if abs(n["_ts"] - h["_ts"]) < 172800 and matches_group(n, h, w)), None)
         if host is None:
             heads.setdefault(n["team"], []).append(n)
             out.append(n)
             continue
         fused += 1
+        host.setdefault("_mem", []).append({"title": n["title"], "_tk": n["_tk"], "_en": n["_en"]})
         more = host.setdefault("more", [])
         for m in [n] + n.get("more", []):
             if m.get("source") and m.get("source") in [host.get("source")] + [x.get("source") for x in more]:
@@ -312,7 +340,7 @@ def cluster(news, teams):
         if not host.get("summary") and n.get("summary"):
             host["summary"] = n["summary"]
     for n in news:
-        for k in ("_tk", "_en", "_ts"):
+        for k in ("_tk", "_en", "_ts", "_mem"):
             n.pop(k, None)
         if "more" in n:
             n["more"].sort(key=lambda m: m.get("dup", 0))
@@ -331,7 +359,7 @@ def translate(text):
     return out.strip(), src
 
 def translate_news(news, limit=250):
-    done = 0
+    done = errors = 0
     for d in news:
         if d.get("tr") or done >= limit:
             continue
@@ -342,7 +370,11 @@ def translate_news(news, limit=250):
             t, src = translate(d["title"])
         except Exception as e:
             print(f"  ! traduction: {e}", file=sys.stderr)
-            break
+            errors += 1
+            if errors >= 6:
+                break
+            time.sleep(3)
+            continue
         d["tr"] = 1
         done += 1
         ok = src and not src.startswith("fr") and (d.get("lang") != "fr" or src[:2] in ("en", "de", "pt", "es", "it", "nl"))
@@ -540,7 +572,7 @@ def main():
     teams = load("teams.json", [])
     if os.environ.get("ONLY") != "matches":
         news = translate_news(update_news(teams, load("news.json", [])))
-        save("news.json", enrich(cluster(news, teams)))
+        save("news.json", enrich(translate_news(cluster(news, teams))))
     if os.environ.get("ONLY") != "news":
         ids = load("tsdb_ids.json", {})
         save("matches.json", update_matches(teams, load("matches.json", {}), ids))

@@ -311,6 +311,13 @@
   "dedupe_with": [
    "lhc",
    "zsc"
+  ],
+  "cluster_ignore": [
+   "national league",
+   "ligue nationale",
+   "hockey",
+   "suisse",
+   "nl"
   ]
  },
  {
