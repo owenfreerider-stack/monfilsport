@@ -97,6 +97,14 @@ input:focus{outline:2px solid var(--acc);outline-offset:1px}
 .sh-body .nosum{color:var(--soft);font-size:16px;font-style:italic}
 .sh-body .orig{color:var(--soft);font-size:14px;border-left:3px solid var(--line);padding-left:10px;margin:14px 0 0}
 .sh-body .meta{font-size:14px}
+.also{margin:16px 0 0;padding:12px 14px;border-radius:12px;background:var(--card);border:1px solid var(--line)}
+.also h4{margin:0 0 6px;font-size:14px;color:var(--soft);font-weight:600}
+.also a{display:flex;gap:10px;align-items:baseline;padding:8px 0;border-top:1px solid var(--line);text-decoration:none;font-size:15px;line-height:1.35}
+.also a:first-of-type{border-top:0}
+.also a b{flex:none;font-weight:600}
+.also a span{color:var(--soft)}
+.tag.nsrc{background:var(--chip);border-color:var(--chip);color:var(--ink)}
+.hl{display:block;font-size:14px;line-height:1.35;padding-top:5px;border-top:1px solid rgba(255,255,255,.2);margin-top:5px;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
 .sh-foot{border-top:1px solid var(--line);padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));display:grid;gap:10px;background:var(--bg)}
 .sh-go{display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;border-radius:14px;background:var(--acc);color:var(--accInk);font-weight:700;font-size:17px;text-decoration:none}
 .sh-nav{display:grid;grid-template-columns:1fr 1fr;gap:10px}
@@ -222,12 +230,13 @@ function nextLine(m){const n=m&&m.next;if(!n||!n.opp||!upcoming(n.date))return''
 function skiLines(m){let h='';const rs=(m&&Array.isArray(m.races)?m.races:[]).filter(r=>upcoming(r.date)).sort((a,b)=>String(a.date).localeCompare(String(b.date)));
  for(const who of ['Hommes','Femmes']){const r=rs.find(x=>x.who===who);if(r){const d=toD(r.date);h+=`<span class="ln"><i>${who}</i><span>${d?esc(shortDay(d)):''} · ${esc(r.label)}${r.tv?`<br>📺 ${esc(r.tv)}`:''}</span></span>`}}
  if(m&&m.last&&m.last.label)h+=`<span class="ln"><i>Dernier</i><span>${esc(m.last.label)} : ${esc(m.last.winner||'')}</span></span>`;return h}
+function heads(id){return items.filter(i=>i.team===id).sort((a,b)=>String(b.date).localeCompare(String(a.date))).slice(0,2).map(i=>`<span class="hl">${esc(i.title)}</span>`).join('')}
 function bubble(n){return n?`<span class="n">${n>99?'99+':n}</span>`:''}
 function renderClubs(){
- const main=teams.filter(t=>!t.group).map(t=>{const n=unread(t.id);const ski=t.sport==='ski';
-  return `<button class="club${ski?' wide':''}" style="--c:${col(t.col)};--c2:${col(t.col2||t.col)}" data-t="${esc(t.id)}" aria-pressed="${team===t.id}">${ICON[t.animal]||ICON[t.sport]||ICON.star}
+ const main=teams.filter(t=>!t.group).map(t=>{const n=unread(t.id);const ski=t.sport==='ski';const wide=ski||t.wide;
+  return `<button class="club${wide?' wide':''}" style="--c:${col(t.col)};--c2:${col(t.col2||t.col)}" data-t="${esc(t.id)}" aria-pressed="${team===t.id}">${ICON[t.animal]||ICON[t.sport]||ICON.star}
   <span class="crest${(t.ab||'').length>3?' sm':''}">${esc(t.ab||t.name.slice(0,3).toUpperCase())}${bubble(n)}</span>
-  <span><span class="nm">${esc(t.name)}</span><span class="sub">${n?`${n} nouvelle${n>1?'s':''} news`:'À jour'}${t.league?' · '+esc(t.league):''}</span>${ski?skiLines(matches[t.id]):lastLine(matches[t.id])+nextLine(matches[t.id])}</span></button>`});
+  <span><span class="nm">${esc(t.name)}</span><span class="sub">${n?`${n} nouvelle${n>1?'s':''} news`:'À jour'}${t.league?' · '+esc(t.league):''}</span>${ski?skiLines(matches[t.id]):matches[t.id]?lastLine(matches[t.id])+nextLine(matches[t.id]):heads(t.id)}</span></button>`});
  const gs=[...new Set(teams.filter(t=>t.group).map(t=>t.group))].map(g=>{const mem=teams.filter(t=>t.group===g);const n=mem.reduce((s,t)=>s+unread(t.id),0);const key='g:'+g;
   return `<button class="club wide" style="--c:#2b3640" data-t="${esc(key)}" aria-pressed="${team===key}">${ICON.star}<span class="crest">+${mem.length}${bubble(n)}</span>
   <span><span class="nm">${esc(g)}</span><span class="sub">${n?`${n} nouvelle${n>1?'s':''} news`:'À jour'}</span>${mem.map(t=>{const m=matches[t.id]||{};const nx=m.next&&m.next.opp&&upcoming(m.next.date)?m.next:null;const d=nx&&toD(nx.date);const u=unread(t.id);
@@ -250,7 +259,7 @@ function renderCats(){
 }
 function renderFeed(){
  const nq=norm(q);
- const list=items.filter(i=>known(i)&&inSel(i)&&(cat==='all'||i.cat===cat)&&(!nq||norm(i.title+' '+(i.orig||'')+' '+(i.summary||'')+' '+i.source).includes(nq))).sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+ const list=items.filter(i=>known(i)&&inSel(i)&&(cat==='all'||i.cat===cat)&&(!nq||norm(i.title+' '+(i.orig||'')+' '+(i.summary||'')+' '+i.source+' '+moreOf(i).map(m=>m.title+' '+m.source).join(' ')).includes(nq))).sort((a,b)=>String(b.date).localeCompare(String(a.date)));
  $('morebtn').hidden=list.length<=shown;
  if(!list.length){lastList=[];$('feed').innerHTML=`<p class="empty">${q?'Aucune news ne correspond à cette recherche.':items.length?'Aucune news pour ce filtre.':'Les premières news arrivent à la prochaine mise à jour.'}</p>`;return}
  lastList=list;
@@ -266,12 +275,14 @@ function renderFeed(){
 }
 function metaHTML(i,t,d){const site=/^[a-z0-9.-]+\.[a-z]{2,}$/i.test(i.site||'')?i.site:'';
  return `${site?`<img src="https://www.google.com/s2/favicons?domain=${esc(site)}&sz=32" alt="" loading="lazy">`:''}<span class="src">${esc(i.source||'')}</span><span>${hasTime(i.date)?esc(ago(d)):''}</span>
-   <span class="tag team">${esc(t.name)}</span>${i.cat&&i.cat!=='club'?`<span class="tag ${esc(i.cat)}">${esc(CATNAME[i.cat]||i.cat)}</span>`:''}${i.cat==='transfert'?(i.rumeur===false?'<span class="tag transfert">Officiel</span>':'<span class="tag rum">Rumeur</span>'):''}${i.orig?`<span class="tag tr" title="${esc(i.orig)}">traduit ${LNG[String(i.from).slice(0,2)]?(LNG[String(i.from).slice(0,2)].startsWith('l')?'de ':'')+LNG[String(i.from).slice(0,2)]:''}</span>`:''}`}
+   <span class="tag team">${esc(t.name)}</span>${i.cat&&i.cat!=='club'?`<span class="tag ${esc(i.cat)}">${esc(CATNAME[i.cat]||i.cat)}</span>`:''}${i.cat==='transfert'?(i.rumeur===false?'<span class="tag transfert">Officiel</span>':'<span class="tag rum">Rumeur</span>'):''}${nMore(i)?`<span class="tag nsrc">+${nMore(i)} source${nMore(i)>1?'s':''}</span>`:''}${i.orig?`<span class="tag tr" title="${esc(i.orig)}">traduit ${LNG[String(i.from).slice(0,2)]?(LNG[String(i.from).slice(0,2)].startsWith('l')?'de ':'')+LNG[String(i.from).slice(0,2)]:''}</span>`:''}`}
 let lastList=[],curId=null;
+const moreOf=i=>(Array.isArray(i.more)?i.more:[]).filter(m=>safeUrl(m.link)||safeUrl(m.url));
+const nMore=i=>moreOf(i).length;
 function openNews(id,push=true){const i=items.find(x=>x.id===id);if(!i)return;const t=tOf(i.team)||{name:'',col:'#555'};const d=toD(i.date)||new Date();curId=id;
  const lng=LNG[String(i.from||'').slice(0,2)];
  $('shCard').style.setProperty('--c',col(t.col));
- $('shBody').innerHTML=`<div class="stripe"></div><div class="meta">${metaHTML(i,t,d)}</div><h2>${esc(i.title)}</h2>${i.summary?`<p class="sum">${esc(i.summary)}</p>`:`<p class="nosum">Le journal ne donne pas de résumé pour cet article : ouvrez-le pour tout lire.</p>`}<p class="meta"><span>${esc(dayLabel(d))}${hasTime(i.date)?' à '+hm(d):''}</span></p>${i.orig?`<p class="orig">Titre original${lng?' ('+(lng.replace(/^(l'|du |de la )/,''))+')':''} : ${esc(i.orig)}</p>`:''}`;
+ $('shBody').innerHTML=`<div class="stripe"></div><div class="meta">${metaHTML(i,t,d)}</div><h2>${esc(i.title)}</h2>${i.summary?`<p class="sum">${esc(i.summary)}</p>`:`<p class="nosum">Le journal ne donne pas de résumé pour cet article : ouvrez-le pour tout lire.</p>`}<p class="meta"><span>${esc(dayLabel(d))}${hasTime(i.date)?' à '+hm(d):''}</span></p>${nMore(i)?`<div class="also"><h4>La même info ailleurs</h4>${moreOf(i).map(m=>`<a href="${esc(safeUrl(m.link)||safeUrl(m.url))}" target="_blank" rel="noopener"><b>${esc(m.source||'Article')} ↗</b><span>${esc(m.title||'')}</span></a>`).join('')}</div>`:''}${i.orig?`<p class="orig">Titre original${lng?' ('+(lng.replace(/^(l'|du |de la )/,''))+')':''} : ${esc(i.orig)}</p>`:''}`;
  const u=safeUrl(i.link)||safeUrl(i.url);const go=$('shGo');if(u){go.href=u;go.hidden=false;go.textContent=`Lire l'article sur ${i.source||'le site'} ↗`}else go.hidden=true;
  const k=lastList.findIndex(x=>x.id===id);$('shPrev').disabled=k<=0;$('shNext').disabled=k<0||k>=lastList.length-1;
  $('shBody').scrollTop=0;

@@ -160,18 +160,34 @@ def update_news(teams, old):
     skiers = load("skiers.json", [])
     skier_kw = [norm(x.get("search") or x.get("name", "")) for x in skiers if x.get("search") or x.get("name")]
     by_id = {n["id"]: n for n in old if n.get("id")}
-    seen = [(n["team"], tokens(n["title"])) for n in old]
+    merged = {m["id"] for n in old for m in n.get("more", []) if m.get("id")}
+    # re-verifie les anciennes news avec les regles actuelles (ex. infos hors sujet deja enregistrees)
+    tmap = {t["id"]: t for t in teams}
+    for nid, n in list(by_id.items()):
+        t = tmap.get(n["team"])
+        if not t:
+            del by_id[nid]
+            continue
+        if t.get("sport") == "ski":
+            continue
+        nt = norm(n.get("orig") or n["title"]) + " " + norm(n["title"])
+        src = norm(n.get("source", "") + " " + n.get("site", ""))
+        kws = [norm(x) for x in t.get("kw", [])] or [norm(t["name"])]
+        own = [norm(x) for x in t.get("own", [])]
+        excl = [norm(x) for x in t.get("exclude", []) + NOISE]
+        if any(x in nt for x in excl) or not (has_kw(nt, kws) or (own and any(o in src for o in own))):
+            del by_id[nid]
     added = 0
     for t in teams:
         base = {"foot": ["volley", "basket", "handball", "futsal", "hockey"], "hockey": ["football", "basket", "unihockey"],
                 "ski": ["ski de fond", "biathlon", "saut a ski", "snowboard", "freestyle", "langlauf", "skicross"]}.get(t.get("sport"), [])
         excl = [norm(x) for x in base + t.get("exclude", []) + NOISE]
         kws = [norm(x) for x in t.get("kw", [])] or [norm(t["name"])]
+        own = [norm(x) for x in t.get("own", [])]
         if t.get("sport") == "ski":
             kws += skier_kw
         for q in t.get("queries", []):
             url, lang = feed_url(q)
-            strict = t.get("sport") == "ski" or '"' not in q
             try:
                 items = parse_feed(get(url))
             except Exception as e:
@@ -187,16 +203,13 @@ def update_news(teams, old):
                     continue
                 if any(x in nt for x in excl) or any(b in src for b in BAD_SOURCES):
                     continue
-                if strict and not has_kw(nt, kws):
-                    continue
+                if not has_kw(nt, kws) and not (own and any(o in src for o in own)):
+                    continue  # le titre doit parler du club (sauf site officiel du club)
                 cat, rumeur = classify(title)
                 if t.get("sport") == "ski" and cat == "club" and not has_kw(nt, skier_kw):
                     continue  # ski : seulement coulisses, resultats et skieurs suivis
-                tk = tokens(title)
-                if any(similar(tk, o) for tm, o in seen if tm == t["id"]):
-                    continue
                 nid = t["id"] + "-" + hashlib.sha1(title_key(title).encode()).hexdigest()[:10]
-                if nid in by_id:
+                if nid in by_id or nid in merged:
                     continue
                 doc = {"id": nid, "team": t["id"], "title": title, "source": it["source"], "site": it["site"],
                        "url": it["url"], "date": it["dt"].astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -204,19 +217,107 @@ def update_news(teams, old):
                 if cat == "transfert":
                     doc["rumeur"] = bool(rumeur)
                 by_id[nid] = doc
-                seen.append((t["id"], tk))
                 added += 1
             time.sleep(1)
-    cut = cutoff.strftime("%Y-%m-%d")
-    kept = []
-    for t in teams:
-        cap = MAX_SKI if t.get("sport") == "ski" else MAX_GROUP if t.get("group") else MAX_MAIN
-        mine = [n for n in by_id.values() if n["team"] == t["id"] and n.get("date", "") >= cut]
-        mine.sort(key=lambda n: score(n, skier_kw), reverse=True)
-        kept += mine[:cap]
-    kept.sort(key=lambda n: n["date"], reverse=True)
+    kept = cap_news(teams, list(by_id.values()), factor=3)
     print(f"news: +{added}, total {len(kept)}")
     return kept
+
+def team_cap(t):
+    return MAX_SKI if t.get("sport") == "ski" else MAX_GROUP if t.get("group") else MAX_MAIN
+
+def cap_news(teams, news, factor=1):
+    skiers = load("skiers.json", [])
+    skier_kw = [norm(x.get("search") or x.get("name", "")) for x in skiers if x.get("search") or x.get("name")]
+    cut = (datetime.now(timezone.utc) - timedelta(days=KEEP_DAYS)).strftime("%Y-%m-%d")
+    kept = []
+    for t in teams:
+        mine = [n for n in news if n["team"] == t["id"] and n.get("date", "") >= cut]
+        mine.sort(key=lambda n: score(n, skier_kw) + 0.4 * len(n.get("more", [])), reverse=True)
+        kept += mine[:team_cap(t) * factor]
+    kept.sort(key=lambda n: n["date"], reverse=True)
+    return kept
+
+# ---------- regrouper la meme info venant de plusieurs journaux ----------
+GENERIC = set(norm(w) for w in """national league ligue nationale hockey football foot ski coupe monde champions league
+ premier bundesliga liga portugal europa conference janvier fevrier mars avril mai juin juillet aout septembre octobre
+ novembre decembre lundi mardi mercredi jeudi vendredi samedi dimanche les des une nos son ses leur suisse officiel
+ mercato video direct transfert rumeur info exclu breaking lions fc hc club""".split())
+
+def entities(title, team_words):
+    ws = re.findall(r"[A-Za-zÀ-ÿ][\w'’\-]*", title)
+    out = set()
+    for i, w in enumerate(ws):
+        if i == 0 and not w.isupper() and not (len(ws) > 1 and ws[1][:1].isupper()):
+            continue  # 1er mot : majuscule de phrase, sauf prenom + nom
+        if w[:1].isupper() and len(w) >= 3:
+            for part in re.split(r"['’\-]", w):
+                n = norm(part)
+                if len(n) >= 3 and n not in GENERIC and n not in team_words and n not in STOP:
+                    out.add(n)
+    return out
+
+WEAK = set("""contre face avant apres match matchs saison pour par plus est sont aux sur ses son sa nul leur qui que
+ pas tout tous apres lors fait faire veut doit peut entre sans sous vers chez deja encore comme mais aussi tres
+ joueur joueurs equipe club coach entraineur annonce selon nouvelle nouveau premier premiere dernier derniere
+ victory against after before season player players team says could would with from into over will has have""".split())
+
+def same_story(a, b, team_words):
+    ta, tb = a["_tk"] - team_words - WEAK, b["_tk"] - team_words - WEAK
+    if min(len(ta), len(tb)) < 2:
+        return False
+    common = ta & tb
+    sim = len(common) / max(1, min(len(ta), len(tb)))
+    ent = a["_en"] & b["_en"]
+    return sim >= 0.5 or len(ent) >= 2 or (len(ent) >= 1 and len(common) >= 3)
+
+def cluster(news, teams):
+    """Fusionne les news d'un meme club qui racontent la meme chose (48 h d'ecart max)."""
+    tw = {t["id"]: {norm(w) for w in re.findall(r"\w+", " ".join([t["name"]] + t.get("kw", [])))} for t in teams}
+    dedupe = {t["id"]: t.get("dedupe_with", []) for t in teams}
+    def ts(n):
+        try:
+            return datetime.fromisoformat(n["date"].replace("Z", "+00:00")).timestamp()
+        except Exception:
+            return 0
+    for n in news:
+        n["_tk"] = tokens(n["title"])
+        n["_en"] = entities(n["title"], tw.get(n["team"], set()))
+        n["_ts"] = ts(n)
+    skiers = load("skiers.json", [])
+    skier_kw = [norm(x.get("search") or x.get("name", "")) for x in skiers if x.get("search") or x.get("name")]
+    later = {t for t, d in dedupe.items() if d}
+    order = sorted(news, key=lambda n: (n["team"] not in later, bool(n.get("summary")), score(n, skier_kw)), reverse=True)
+    heads, out, fused, dropped = {}, [], 0, 0
+    for n in order:
+        w = tw.get(n["team"], set())
+        # deja dans la carte d'un club suivi -> pas besoin dans la carte generale
+        if any(same_story(n, h, w | tw.get(o, set())) and abs(n["_ts"] - h["_ts"]) < 172800
+               for o in dedupe.get(n["team"], []) for h in heads.get(o, [])):
+            dropped += 1
+            continue
+        host = next((h for h in heads.get(n["team"], []) if abs(n["_ts"] - h["_ts"]) < 172800 and same_story(n, h, w)), None)
+        if host is None:
+            heads.setdefault(n["team"], []).append(n)
+            out.append(n)
+            continue
+        fused += 1
+        more = host.setdefault("more", [])
+        for m in [n] + n.get("more", []):
+            if m.get("source") and m.get("source") in [host.get("source")] + [x.get("source") for x in more]:
+                if m is n:
+                    more.append({"id": n["id"], "dup": 1})
+                continue
+            more.append({k: m[k] for k in ("id", "title", "source", "site", "url", "link", "date") if m.get(k)})
+        if not host.get("summary") and n.get("summary"):
+            host["summary"] = n["summary"]
+    for n in news:
+        for k in ("_tk", "_en", "_ts"):
+            n.pop(k, None)
+        if "more" in n:
+            n["more"].sort(key=lambda m: m.get("dup", 0))
+    print(f"regroupement: {fused} doublons fusionnes, {dropped} deja dans un club suivi")
+    return cap_news(teams, out)
 
 # ---------- traduction en francais ----------
 FR_HINT = re.compile(r"\b(le|la|les|des|du|une|est|pour|avec|dans|sur|apres|contre|qui|pas)\b")
@@ -244,7 +345,8 @@ def translate_news(news, limit=250):
             break
         d["tr"] = 1
         done += 1
-        if src and not src.startswith("fr") and t and t.lower() != d["title"].lower():
+        ok = src and not src.startswith("fr") and (d.get("lang") != "fr" or src[:2] in ("en", "de", "pt", "es", "it", "nl"))
+        if ok and t and t.lower() != d["title"].lower():
             d["orig"], d["from"], d["title"] = d["title"], src, clean_title(t)
             if d.get("cat") == "club":
                 c, r = classify(d["title"])
@@ -308,6 +410,7 @@ def teaser(page_url):
     if not cands:
         return ""
     t = max(cands, key=len)
+    t = re.sub(r"\s*[|–]\s*[^|–.]{3,80}$", "", t).strip()  # enleve " | Nom du site, slogan"
     if len(t) > 700:
         cut = t[:700]
         t = cut[: max(cut.rfind(". "), cut.rfind("! "), cut.rfind("? "), 400) + 1].strip() + " …"
@@ -436,7 +539,8 @@ def save(name, obj):
 def main():
     teams = load("teams.json", [])
     if os.environ.get("ONLY") != "matches":
-        save("news.json", enrich(translate_news(update_news(teams, load("news.json", [])))))
+        news = translate_news(update_news(teams, load("news.json", [])))
+        save("news.json", enrich(cluster(news, teams)))
     if os.environ.get("ONLY") != "news":
         ids = load("tsdb_ids.json", {})
         save("matches.json", update_matches(teams, load("matches.json", {}), ids))
