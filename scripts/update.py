@@ -15,8 +15,7 @@ from email.utils import parsedate_to_datetime
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
-KEEP_DAYS = 21
-MAX_PER_TEAM = 60
+KEEP_DAYS = 10
 UA = "Mozilla/5.0 (compatible; MonFilSport/1.0)"
 TSDB_KEY = os.environ.get("TSDB_KEY", "123")
 LANGS = {"fr": ("fr", "CH", "CH:fr"), "de": ("de", "CH", "CH:de"),
@@ -32,22 +31,40 @@ def get(url, timeout=25):
         return r.read()
 
 # ---------- classement des news ----------
-KW_TRANSFER = ["mercato", "transfert", "transfer", "recrue", "signe ", "signature", "prolong", "piste", "cible",
-               "offre", "interet", "interesse", "convoite", "vise ", "pret ", "depart", "rumeur", "wechsel",
-               "geruch", "vertrag", "verlang", "interesse an", "transferencia", "contratacao", "reforco",
-               "renova", "bid", "linked", "target", "loan", "signing", "move for", "deal", "agreement", "accord"]
-KW_OFFICIAL = ["officiel", "official", "oficial", "offiziell", "here we go", "confirme", "confirmed", "est arrive", "s'engage"]
-KW_INJURY = ["blesse", "blessure", "forfait", "indisponible", "absent", "touche", "operation", "operé", "rechute",
-             "verletz", "ausfall", "faellt aus", "fallt aus", "lesao", "lesionado", "injury", "injured", "ruled out",
-             "sidelined", "hamstring", "muscle", "cheville", "genou", "ischio"]
-KW_MATCH = ["victoire", "defaite", "match nul", "s'impose", "battu", "bat ", "score", "but de", "doublé", "triplé",
-            "remporte", "chute", "renverse", "compo", "derby", "sieg", "niederlage", "remis", "vitoria", "derrota",
-            "empate", "win over", "beat ", "draw", "defeat", "vs", "face a", "contre", "journee", "spieltag", "jornada"]
-
-KW_GOSSIP = ["changement de ski", "change de ski", "marque de ski", "nouveaux skis", "equipementier", "materiel",
-             "technicien", "serviceman", "servicemann", "skiwechsel", "materialwechsel", "trainerwechsel", "polemique",
-             "clash", "tension", "dispute", "critique", "coup de gueule", "retraite", "comeback", "sponsor", "head ",
-             "rossignol", "atomic", "fischer", "van deer", "salomon", "kastle", "kaestle", "stockli", "voelkl", "volkl"]
+MAX_MAIN, MAX_GROUP, MAX_SKI = 20, 8, 14
+KW_TRANSFER = ["mercato", "transfert", "recrue", "signe ", "signature", "prolong", "piste", "cible", "viseur",
+               "offre", "interet", "interesse", "convoite", "courtise", "vise ", "pret ", "depart", "rumeur", "wechsel",
+               "geruch", "vertrag", "transferencia", "contratacao", "reforco", "renova", "transfer", "bid ", "linked",
+               "target", "loan", "signing", "move for", "agreement", "accord", "clause"]
+KW_OFFICIAL = ["officiel", "official", "oficial", "offiziell", "here we go", "confirme", "confirmed", "s'engage"]
+KW_INJURY = ["blesse", "blessure", "forfait", "indisponible", "operation", "rechute", "verletz", "ausfall",
+             "lesao", "lesionado", "injury", "injured", "ruled out", "sidelined", "ischio", "ligament", "fracture"]
+KW_MATCH = ["victoire", "defaite", "match nul", "s'impose", "battu", "bat ", "remporte", "renverse", "derby",
+            "sieg", "niederlage", "vitoria", "derrota", "empate", "win over", "beat ", "defeat", "podium", "gagne",
+            "triomphe", "domine", "wins ", "won ", "1er", "premiere victoire"]
+KW_GOSSIP = ["changement de ski", "change de ski", "marque de ski", "nouveaux skis", "nouvelle marque", "equipementier",
+             "materiel", "technicien", "serviceman", "servicemann", "skiwechsel", "materialwechsel", "trainerwechsel",
+             "polemique", "clash", "coup de gueule", "tacle", "retraite", "comeback", "sponsor", "head ", "rossignol",
+             "atomic", "fischer", "van deer", "salomon", "kastle", "stockli", "voelkl", "volkl", "dynastar", "nordica",
+             "en froid", "reglement de comptes", "brouille", "sanction", "suspendu", "amende"]
+NOISE = ["pronostic", "prono ", "cotes", "paris sportif", "betting", "odds", "tips", "billet", "ticket", "streaming",
+         "en direct", "live :", "live:", "direct :", "minute par minute", "heure et chaine", "chaine tv", "quelle chaine",
+         "tv channel", "how to watch", "where to watch", "live stream", "u17", "u18", "u19", "u20", "u21", "u23",
+         "youth league", "juniors", "espoirs", "feminin", "women", "frauen", "wsl", "quiz", "fantasy", "fpl ",
+         "ea fc", "replay", "highlights", "compos probables", "compo probable", "predicted lineup", "predicted xi",
+         "probable lineup", "voraussichtliche aufstellung", "ticker", "liveblog", "noten", "player ratings",
+         "notes des joueurs", "les notes", "resume et buts", "video :", "en images", "photos :", "horaire", "programme tv"]
+BAD_SOURCES = ["facebook", "youtube", "instagram", "tiktok", "twitter", "reddit", "pinterest", "sportskeeda",
+               "newsnow", "dailymotion", "bettingexpert", "oddschecker", "flashscore", "sofascore", "livescore"]
+TRUSTED = ["equipe", "rmc", "eurosport", "footmercato", "foot mercato", "le parisien", "20 minutes", "24 heures", "blick",
+           "le matin", "rts.ch", "rts sport", "watson", "le temps", "la region", "planete hockey", "kicker", "sport bild", "bild",
+           "abendzeitung", "tz.de", "merkur", "sky", "sport1", "suddeutsche", "sueddeutsche", "fcbinside", "spox",
+           "bbc", "guardian", "football.london", "evening standard", "athletic", "independent", "telegraph",
+           "a bola", "record", "o jogo", "maisfutebol", "expresso", "srf", "nzz", "tages-anzeiger", "ski-nordique",
+           "skiracing", "fis-ski", "ski chrono", "orf.at", "krone", "stuttgarter", "nrk", "vg.no", "dagbladet", "maxifoot",
+           "madeinfoot", "but!", "le10sport", "onze mondial", "so foot", "tribuna"]
+FOREIGN = re.compile(r"[Ѐ-ӿ֐-ۿ฀-๿぀-ヿ一-鿿가-힯]")
+STOP = set("le la les de des du un une et a au aux en pour sur dans avec par the of to in and for on at is der die das und von mit o a os as do da em".split())
 
 def classify(title):
     t = norm(title)
@@ -61,13 +78,30 @@ def classify(title):
         return "match", None
     return "club", None
 
+def clean_title(t):
+    t = re.sub(r"\s+", " ", t).strip()
+    t = re.sub(r"^(video|vid[ée]o|direct|live|exclu|officiel|info|breaking|urgent)\s*[:\-–|.]\s*", "", t, flags=re.I)
+    t = re.sub(r"\s*[|•]\s*[^|•]{2,40}$", "", t)
+    t = re.sub(r"[\U0001F300-\U0001FAFF☀-➿]+", "", t).strip(" -–:|")
+    if len(t) > 150:
+        t = t[:147].rsplit(" ", 1)[0] + "…"
+    return t[:1].upper() + t[1:] if t else t
+
+def tokens(t):
+    return {w for w in re.findall(r"[a-z0-9]+", norm(t)) if len(w) > 2 and w not in STOP}
+
+def similar(a, b):
+    if not a or not b:
+        return False
+    return len(a & b) / max(1, min(len(a), len(b))) >= 0.6
+
 def feed_url(query):
     lang = "fr"
     m = re.match(r"^([a-z]{2}):(.*)$", query)
     if m and m.group(1) in LANGS:
         lang, query = m.group(1), m.group(2)
     hl, gl, ceid = LANGS[lang]
-    q = urllib.parse.quote(query + " when:7d")
+    q = urllib.parse.quote(query + " when:4d")
     return f"https://news.google.com/rss/search?q={q}&hl={hl}&gl={gl}&ceid={ceid}", lang
 
 def parse_feed(xml_bytes):
@@ -78,6 +112,9 @@ def parse_feed(xml_bytes):
         link = (it.findtext("link") or "").strip()
         src_el = it.find("source")
         source = (src_el.text or "").strip() if src_el is not None and src_el.text else ""
+        site = ""
+        if src_el is not None and src_el.get("url"):
+            site = urllib.parse.urlparse(src_el.get("url")).netloc.replace("www.", "")
         if source and title.endswith(" - " + source):
             title = title[: -len(" - " + source)].strip()
         elif not source and " - " in title:
@@ -89,26 +126,48 @@ def parse_feed(xml_bytes):
         except Exception:
             continue
         if title and link.startswith("https://"):
-            out.append({"title": title, "url": link, "source": source, "dt": dt})
+            out.append({"title": title, "url": link, "source": source, "site": site, "dt": dt})
     return out
 
 def title_key(t):
     return re.sub(r"[^a-z0-9]+", " ", norm(t)).strip()[:80]
 
+def has_kw(text, kws):
+    return any(re.search(r"(?<![a-z0-9])" + re.escape(k) + r"(?![a-z0-9])", text) for k in kws if k)
+
+def score(n, skier_kw):
+    s = {"coulisses": 3.5, "transfert": 2.6, "blessure": 2.2, "match": 1.8, "club": 1.0}.get(n["cat"], 1)
+    src = norm(n.get("source", "") + " " + n.get("site", ""))
+    if any(k in src for k in TRUSTED):
+        s += 2
+    if n.get("lang") == "fr":
+        s += 0.6
+    if n["team"] == "ski" and has_kw(norm(n["title"]), skier_kw):
+        s += 1.5
+    try:
+        age = (datetime.now(timezone.utc) - datetime.fromisoformat(n["date"].replace("Z", "+00:00"))).total_seconds() / 3600
+    except Exception:
+        age = 48
+    return s - age / 18
+
 def update_news(teams, old):
     now = datetime.now(timezone.utc)
     cutoff = now - timedelta(days=KEEP_DAYS)
+    skiers = load("skiers.json", [])
+    skier_kw = [norm(x.get("search") or x.get("name", "")) for x in skiers if x.get("search") or x.get("name")]
     by_id = {n["id"]: n for n in old if n.get("id")}
-    seen_titles = {title_key(n["title"]) for n in old}
+    seen = [(n["team"], tokens(n["title"])) for n in old]
     added = 0
     for t in teams:
-        base = {"foot": ["basket", "volley", "handball", "futsal", "femin", "women", "frauen", "wsl", "esport"],
-                "hockey": ["football", "basket", "unihockey", "frauen", "women", "femin", "u20", "juniors"]}.get(t.get("sport"), [])
-        excl = [norm(x) for x in base + t.get("exclude", [])]
+        base = {"foot": ["volley", "basket", "handball", "futsal", "hockey"], "hockey": ["football", "basket", "unihockey"],
+                "ski": ["ski de fond", "biathlon", "saut a ski", "snowboard", "freestyle", "langlauf", "skicross"]}.get(t.get("sport"), [])
+        excl = [norm(x) for x in base + t.get("exclude", []) + NOISE]
         kws = [norm(x) for x in t.get("kw", [])] or [norm(t["name"])]
+        if t.get("sport") == "ski":
+            kws += skier_kw
         for q in t.get("queries", []):
             url, lang = feed_url(q)
-            strict = '"' not in q  # requete entre guillemets = deja precise
+            strict = t.get("sport") == "ski" or '"' not in q
             try:
                 items = parse_feed(get(url))
             except Exception as e:
@@ -117,32 +176,41 @@ def update_news(teams, old):
             for it in items:
                 if it["dt"] < cutoff:
                     continue
-                nt = norm(it["title"])
-                if any(x in nt for x in excl) or (strict and not any(k in nt for k in kws)):
+                title = clean_title(it["title"])
+                nt = norm(title)
+                src = norm(it["source"] + " " + it["site"])
+                if len(title) < 25 or FOREIGN.search(title) or FOREIGN.search(it["source"]):
                     continue
-                key = title_key(it["title"])
-                if not key or key in seen_titles:
+                if any(x in nt for x in excl) or any(b in src for b in BAD_SOURCES):
                     continue
-                nid = t["id"] + "-" + hashlib.sha1(key.encode()).hexdigest()[:10]
+                if strict and not has_kw(nt, kws):
+                    continue
+                cat, rumeur = classify(title)
+                if t.get("sport") == "ski" and cat == "club" and not has_kw(nt, skier_kw):
+                    continue  # ski : seulement coulisses, resultats et skieurs suivis
+                tk = tokens(title)
+                if any(similar(tk, o) for tm, o in seen if tm == t["id"]):
+                    continue
+                nid = t["id"] + "-" + hashlib.sha1(title_key(title).encode()).hexdigest()[:10]
                 if nid in by_id:
                     continue
-                cat, rumeur = classify(it["title"])
-                doc = {"id": nid, "team": t["id"], "title": it["title"], "source": it["source"], "url": it["url"],
-                       "date": it["dt"].astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+                doc = {"id": nid, "team": t["id"], "title": title, "source": it["source"], "site": it["site"],
+                       "url": it["url"], "date": it["dt"].astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
                        "added": int(time.time() * 1000), "cat": cat, "lang": lang}
                 if cat == "transfert":
                     doc["rumeur"] = bool(rumeur)
                 by_id[nid] = doc
-                seen_titles.add(key)
+                seen.append((t["id"], tk))
                 added += 1
             time.sleep(1)
-    news = [n for n in by_id.values() if n.get("date", "") >= cutoff.strftime("%Y-%m-%d")]
-    news.sort(key=lambda n: n["date"], reverse=True)
-    per, kept = {}, []
-    for n in news:
-        per[n["team"]] = per.get(n["team"], 0) + 1
-        if per[n["team"]] <= MAX_PER_TEAM:
-            kept.append(n)
+    cut = cutoff.strftime("%Y-%m-%d")
+    kept = []
+    for t in teams:
+        cap = MAX_SKI if t.get("sport") == "ski" else MAX_GROUP if t.get("group") else MAX_MAIN
+        mine = [n for n in by_id.values() if n["team"] == t["id"] and n.get("date", "") >= cut]
+        mine.sort(key=lambda n: score(n, skier_kw), reverse=True)
+        kept += mine[:cap]
+    kept.sort(key=lambda n: n["date"], reverse=True)
     print(f"news: +{added}, total {len(kept)}")
     return kept
 

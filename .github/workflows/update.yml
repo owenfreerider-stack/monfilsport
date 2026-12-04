@@ -2,8 +2,8 @@ name: Mise a jour des news
 
 on:
   schedule:
-    # Toutes les 2 heures de 6h a minuit (heure suisse en hiver). GitHub compte en heure UTC.
-    - cron: "0 5,7,9,11,13,15,17,19,21,23 * * *"
+    # Toutes les heures de 6h a minuit (heure suisse en hiver). GitHub compte en heure UTC.
+    - cron: "7 5-23 * * *"
   workflow_dispatch: {}
 
 permissions:
