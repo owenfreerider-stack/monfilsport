@@ -86,6 +86,7 @@ input:focus{outline:2px solid var(--acc);outline-offset:1px}
 .tag.coulisses{color:#c2187a;border-color:#c2187a}
 .tag.blessure{color:#c2410c;border-color:#c2410c}
 .tag.rum{border-style:dashed}
+.tag.tr{border:0;padding:0;color:var(--soft);font-weight:500;font-style:italic}
 .item h3{margin:0;font-size:17px;line-height:1.35;font-weight:600}
 .item.new h3::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 2px var(--acc);margin-right:8px;vertical-align:2px}
 .item p{margin:4px 0 0;color:var(--soft);font-size:15px}
@@ -165,6 +166,7 @@ const ICON={
  rooster:'<svg viewBox="0 0 100 100" aria-hidden="true"><g fill="#fff"><path d="M30 60q0-20 20-20l12-10q4-12 12-10l6-4-2 8 8 4-10 4q-4 14-6 24-4 18-24 20-14 0-16-16z"/><path d="M31 58Q8 50 14 24q6 22 20 26z"/><path d="M32 66Q4 70 8 42q8 20 26 18z"/><circle cx="69" cy="17" r="4"/><circle cx="74" cy="14" r="4"/><circle cx="79" cy="17" r="3.5"/><circle cx="80" cy="34" r="3"/></g><path d="M48 76l-2 16m12-18l2 18" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="74" cy="25" r="2" fill="var(--c)"/></svg>'
 };
 const PAGE=30;
+const LNG={de:"l'allemand",en:"l'anglais",pt:'du portugais',es:"l'espagnol",it:"l'italien",no:'du norvégien',nb:'du norvégien',nl:'du néerlandais',sv:'du suédois',da:'du danois',fi:'du finnois',sl:'du slovène',hr:'du croate',pl:'du polonais',cs:'du tchèque',tr:'du turc',sq:"l'albanais"};
 let teams=[],items=[],matches={},skiers=[],team=null,cat='all',q='',shown=PAGE,read={};
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -219,7 +221,7 @@ function renderCats(){
 }
 function renderFeed(){
  const nq=norm(q);
- const list=items.filter(i=>known(i)&&inSel(i)&&(cat==='all'||i.cat===cat)&&(!nq||norm(i.title+' '+(i.summary||'')+' '+i.source).includes(nq))).sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+ const list=items.filter(i=>known(i)&&inSel(i)&&(cat==='all'||i.cat===cat)&&(!nq||norm(i.title+' '+(i.orig||'')+' '+(i.summary||'')+' '+i.source).includes(nq))).sort((a,b)=>String(b.date).localeCompare(String(a.date)));
  $('morebtn').hidden=list.length<=shown;
  if(!list.length){$('feed').innerHTML=`<p class="empty">${q?'Aucune news ne correspond à cette recherche.':items.length?'Aucune news pour ce filtre.':'Les premières news arrivent à la prochaine mise à jour.'}</p>`;return}
  let html='',cur='';
@@ -228,7 +230,7 @@ function renderFeed(){
   const u=safeUrl(i.url);const site=/^[a-z0-9.-]+\.[a-z]{2,}$/i.test(i.site||'')?i.site:'';
   html+=`<li class="item${isNew(i)?' new':''}" style="--c:${col(t.col)}" data-id="${esc(i.id)}"><a class="lk" ${u?`href="${esc(u)}" target="_blank" rel="noopener"`:''}>
    <div class="meta">${site?`<img src="https://www.google.com/s2/favicons?domain=${esc(site)}&sz=32" alt="" loading="lazy">`:''}<span class="src">${esc(i.source||'')}</span><span>${hasTime(i.date)?esc(ago(d)):''}</span>
-   <span class="tag team">${esc(t.name)}</span>${i.cat&&i.cat!=='club'?`<span class="tag ${esc(i.cat)}">${esc(CATNAME[i.cat]||i.cat)}</span>`:''}${i.cat==='transfert'?(i.rumeur===false?'<span class="tag transfert">Officiel</span>':'<span class="tag rum">Rumeur</span>'):''}</div>
+   <span class="tag team">${esc(t.name)}</span>${i.cat&&i.cat!=='club'?`<span class="tag ${esc(i.cat)}">${esc(CATNAME[i.cat]||i.cat)}</span>`:''}${i.cat==='transfert'?(i.rumeur===false?'<span class="tag transfert">Officiel</span>':'<span class="tag rum">Rumeur</span>'):''}${i.orig?`<span class="tag tr" title="${esc(i.orig)}">traduit ${LNG[String(i.from).slice(0,2)]?(LNG[String(i.from).slice(0,2)].startsWith('l')?'de ':'')+LNG[String(i.from).slice(0,2)]:''}</span>`:''}</div>
    <h3>${esc(i.title)}</h3>${i.summary?`<p>${esc(i.summary)}</p>`:''}</a></li>`}
  $('feed').innerHTML=html+'</ul>';
 }
@@ -239,7 +241,7 @@ function renderSkiers(){
  $('sktabs').innerHTML=[['all','Tous'],['H','Hommes'],['F','Femmes']].map(([k,l])=>`<button class="chip" data-sx="${k}" aria-pressed="${skSex===k}">${l}</button>`).join('');
  const ski=items.filter(i=>i.team==='ski');
  const list=skiers.filter(s=>skSex==='all'||s.sexe===skSex).sort((x,y)=>(x.order??99)-(y.order??99));
- $('skgrid').innerHTML=list.map(s=>{const re=wordRe(s.search||s.name);const n=ski.filter(i=>isNew(i)&&re.test(norm(i.title))).length;
+ $('skgrid').innerHTML=list.map(s=>{const re=wordRe(s.search||s.name);const n=ski.filter(i=>isNew(i)&&re.test(norm(i.title+' '+(i.orig||'')))).length;
   return `<button class="sk${s.wide?' wide':''}" data-q="${esc(s.search||s.name)}">${n?`<span class="cn cnt">${n}</span>`:''}<span class="t2"><b class="n2">${esc(s.name)}</b><span class="badges"><span class="nat ${esc(s.nat)}">${esc(s.nat)}</span></span></span>${s.brand?`<span class="brand">Skis <b>${esc(s.brand)}</b></span>`:''}${(s.facts||[]).length?`<ul>${s.facts.slice(0,s.wide?8:3).map(f=>`<li>${esc(f)}</li>`).join('')}</ul>`:''}${(s.gossip||[]).length?`<h5>Coulisses</h5><ul>${s.gossip.map(f=>`<li>${esc(f)}</li>`).join('')}</ul>`:''}</button>`}).join('');
 }
 function renderSrcs(){$('srcs').innerHTML=teams.map(t=>`<div class="srcbox"><h4><span class="dot" style="background:${col(t.col)}"></span>${esc(t.name)}</h4>${(t.sources||[]).filter(([n,u])=>safeUrl(u)).map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join('')}</div>`).join('')}

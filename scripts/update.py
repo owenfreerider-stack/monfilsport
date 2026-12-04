@@ -47,7 +47,7 @@ KW_GOSSIP = ["changement de ski", "change de ski", "marque de ski", "nouveaux sk
              "polemique", "clash", "coup de gueule", "tacle", "retraite", "comeback", "sponsor", "head ", "rossignol",
              "atomic", "fischer", "van deer", "salomon", "kastle", "stockli", "voelkl", "volkl", "dynastar", "nordica",
              "en froid", "reglement de comptes", "brouille", "sanction", "suspendu", "amende"]
-NOISE = ["pronostic", "prono ", "cotes", "paris sportif", "betting", "odds", "tips", "billet", "ticket", "streaming",
+NOISE = ["pronostic", "prognostico", "vorhersage", "prediction", "tipp ", "palpite", "prono ", "cotes", "paris sportif", "betting", "odds", "tips", "billet", "ticket", "streaming",
          "en direct", "live :", "live:", "direct :", "minute par minute", "heure et chaine", "chaine tv", "quelle chaine",
          "tv channel", "how to watch", "where to watch", "live stream", "u17", "u18", "u19", "u20", "u21", "u23",
          "youth league", "juniors", "espoirs", "feminin", "women", "frauen", "wsl", "quiz", "fantasy", "fpl ",
@@ -214,6 +214,43 @@ def update_news(teams, old):
     print(f"news: +{added}, total {len(kept)}")
     return kept
 
+# ---------- traduction en francais ----------
+FR_HINT = re.compile(r"\b(le|la|les|des|du|une|est|pour|avec|dans|sur|apres|contre|qui|pas)\b")
+
+def translate(text):
+    url = ("https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=fr&dt=t&q="
+           + urllib.parse.quote(text))
+    data = json.loads(get(url, timeout=15).decode("utf-8"))
+    out = "".join(seg[0] for seg in (data[0] or []) if seg and seg[0])
+    src = data[2] if len(data) > 2 and isinstance(data[2], str) else ""
+    return out.strip(), src
+
+def translate_news(news, limit=250):
+    done = 0
+    for d in news:
+        if d.get("tr") or done >= limit:
+            continue
+        if d.get("lang", "fr") == "fr" and len(FR_HINT.findall(norm(d["title"]))) >= 2:
+            d["tr"] = 1
+            continue
+        try:
+            t, src = translate(d["title"])
+        except Exception as e:
+            print(f"  ! traduction: {e}", file=sys.stderr)
+            break
+        d["tr"] = 1
+        done += 1
+        if src and not src.startswith("fr") and t and t.lower() != d["title"].lower():
+            d["orig"], d["from"], d["title"] = d["title"], src, clean_title(t)
+            if d.get("cat") == "club":
+                c, r = classify(d["title"])
+                d["cat"] = c
+                if c == "transfert":
+                    d["rumeur"] = bool(r)
+        time.sleep(0.3)
+    print(f"traductions: {done}")
+    return news
+
 # ---------- matchs (TheSportsDB) ----------
 def tsdb(path, **params):
     url = f"https://www.thesportsdb.com/api/v1/json/{TSDB_KEY}/{path}?" + urllib.parse.urlencode(params)
@@ -305,7 +342,7 @@ def save(name, obj):
 def main():
     teams = load("teams.json", [])
     if os.environ.get("ONLY") != "matches":
-        save("news.json", update_news(teams, load("news.json", [])))
+        save("news.json", translate_news(update_news(teams, load("news.json", []))))
     if os.environ.get("ONLY") != "news":
         ids = load("tsdb_ids.json", {})
         save("matches.json", update_matches(teams, load("matches.json", {}), ids))
