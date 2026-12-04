@@ -10,6 +10,8 @@ uniquement la bibliotheque standard de Python 3.
 import json, os, re, sys, time, unicodedata, hashlib
 import urllib.request, urllib.parse
 import xml.etree.ElementTree as ET
+import html as htmlmod
+from html.parser import HTMLParser
 from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
 
@@ -25,10 +27,12 @@ def norm(s):
     s = unicodedata.normalize("NFD", (s or "").lower())
     return "".join(c for c in s if unicodedata.category(c) != "Mn")
 
-def get(url, timeout=25):
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
+def get(url, timeout=25, data=None, headers=None, limit=None):
+    h = {"User-Agent": UA, "Accept-Language": "fr,en;q=0.8", "Cookie": "CONSENT=YES+cb"}
+    h.update(headers or {})
+    req = urllib.request.Request(url, data=data, headers=h)
     with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read()
+        return r.read(limit) if limit else r.read()
 
 # ---------- classement des news ----------
 MAX_MAIN, MAX_GROUP, MAX_SKI = 20, 8, 14
@@ -251,6 +255,96 @@ def translate_news(news, limit=250):
     print(f"traductions: {done}")
     return news
 
+# ---------- resume de chaque news ----------
+def gnews_real_url(url):
+    """Retrouve l'adresse du journal derriere un lien Google News."""
+    p = urllib.parse.urlparse(url)
+    parts = p.path.split("/")
+    if p.netloc != "news.google.com" or len(parts) < 3 or parts[-2] not in ("articles", "read"):
+        return url
+    art = parts[-1]
+    page = get(f"https://news.google.com/articles/{art}", timeout=15).decode("utf-8", "replace")
+    sg = re.search(r'data-n-a-sg="([^"]+)"', page)
+    ts = re.search(r'data-n-a-ts="([^"]+)"', page)
+    if not sg or not ts:
+        return url
+    inner = ('["garturlreq",[["X","X",["X","X"],null,null,1,1,"US:en",null,1,null,null,null,null,null,0,1],'
+             '"X","X",1,[1,1,1],1,1,null,0,0,null,0],"%s",%s,"%s"]' % (art, ts.group(1), sg.group(1)))
+    body = "f.req=" + urllib.parse.quote(json.dumps([[["Fbv4je", inner]]]))
+    resp = get("https://news.google.com/_/DotsSplashUi/data/batchexecute", timeout=15, data=body.encode(),
+               headers={"Content-Type": "application/x-www-form-urlencoded;charset=UTF-8"}).decode("utf-8", "replace")
+    parsed = json.loads(resp.split("\n\n")[1])[:-2]
+    real = json.loads(parsed[0][2])[1]
+    return real if isinstance(real, str) and real.startswith("http") else url
+
+class MetaParser(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.meta = {}
+    def handle_starttag(self, tag, attrs):
+        if tag != "meta":
+            return
+        a = {k.lower(): (v or "") for k, v in attrs}
+        key = (a.get("property") or a.get("name") or "").lower()
+        if key in ("og:description", "twitter:description", "description") and a.get("content"):
+            self.meta.setdefault(key, a["content"])
+
+def teaser(page_url):
+    raw = get(page_url, timeout=15, limit=1_500_000)
+    m = re.search(rb'charset=["\']?([A-Za-z0-9_-]+)', raw[:4000])
+    enc = m.group(1).decode() if m else "utf-8"
+    try:
+        txt = raw.decode(enc, "replace")
+    except LookupError:
+        txt = raw.decode("utf-8", "replace")
+    head = txt.split("</head>", 1)[0]
+    mp = MetaParser()
+    try:
+        mp.feed(head)
+    except Exception:
+        pass
+    cands = [htmlmod.unescape(v).strip() for v in mp.meta.values()]
+    cands = [re.sub(r"\s+", " ", c) for c in cands if len(c) > 40]
+    if not cands:
+        return ""
+    t = max(cands, key=len)
+    if len(t) > 700:
+        cut = t[:700]
+        t = cut[: max(cut.rfind(". "), cut.rfind("! "), cut.rfind("? "), 400) + 1].strip() + " …"
+    return t
+
+def enrich(news, limit=70):
+    done = 0
+    for d in news:
+        if d.get("enr", 0) >= 2 or done >= limit:
+            continue
+        d["enr"] = d.get("enr", 0) + 1
+        done += 1
+        try:
+            real = gnews_real_url(d["url"])
+            if real != d["url"]:
+                d["link"] = real
+                if not d.get("site"):
+                    d["site"] = urllib.parse.urlparse(real).netloc.replace("www.", "")
+            if "news.google.com" in (d.get("link") or d["url"]):
+                continue
+            s = teaser(d.get("link") or d["url"])
+            if s and title_key(s)[:60] != title_key(d.get("orig") or d["title"])[:60]:
+                if not (len(FR_HINT.findall(norm(s))) >= 3):
+                    try:
+                        tr, src = translate(s)
+                        if tr and src and not src.startswith("fr"):
+                            s = tr
+                    except Exception:
+                        pass
+                d["summary"] = s
+                d["enr"] = 2
+        except Exception as e:
+            print(f"  ! resume {d['id']}: {e}", file=sys.stderr)
+        time.sleep(0.8)
+    print(f"resumes: {done} essais, {sum(1 for d in news if d.get('summary'))} avec resume")
+    return news
+
 # ---------- matchs (TheSportsDB) ----------
 def tsdb(path, **params):
     url = f"https://www.thesportsdb.com/api/v1/json/{TSDB_KEY}/{path}?" + urllib.parse.urlencode(params)
@@ -342,7 +436,7 @@ def save(name, obj):
 def main():
     teams = load("teams.json", [])
     if os.environ.get("ONLY") != "matches":
-        save("news.json", translate_news(update_news(teams, load("news.json", []))))
+        save("news.json", enrich(translate_news(update_news(teams, load("news.json", [])))))
     if os.environ.get("ONLY") != "news":
         ids = load("tsdb_ids.json", {})
         save("matches.json", update_matches(teams, load("matches.json", {}), ids))

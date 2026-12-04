@@ -75,7 +75,35 @@ input:focus{outline:2px solid var(--acc);outline-offset:1px}
 .feed{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .item{background:var(--card);border:1px solid var(--line);border-radius:12px;display:grid;grid-template-columns:4px minmax(0,1fr);overflow:hidden}
 .item::before{content:"";background:var(--c)}
-.item a.lk{display:block;padding:12px 14px;text-decoration:none}
+.item .lk{all:unset;display:block;padding:12px 14px;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.item .lk:active{background:color-mix(in srgb,var(--acc) 8%,transparent)}
+.item .lk:focus-visible{outline:2px solid var(--acc);outline-offset:-2px}
+.item p.ex{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.fband{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--card);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:12px;padding:10px 14px;margin-top:14px;font-weight:600}
+.fband button{all:unset;cursor:pointer;color:var(--acc);font-weight:600;white-space:nowrap}
+/* fiche news */
+.sheet{position:fixed;inset:0;z-index:50;display:flex;align-items:flex-end;justify-content:center}
+.sh-back{position:absolute;inset:0;background:rgba(0,0,0,.5);animation:fade .2s}
+.sh-card{position:relative;width:min(720px,100%);max-height:92dvh;background:var(--bg);border-radius:22px 22px 0 0;display:flex;flex-direction:column;overflow:hidden;box-shadow:0 -10px 40px rgba(0,0,0,.3);animation:up .25s ease-out}
+@keyframes up{from{transform:translateY(40px);opacity:.6}to{transform:none;opacity:1}}
+@keyframes fade{from{opacity:0}}
+.sh-bar{display:flex;justify-content:center;align-items:center;padding:10px 12px 4px;position:relative;touch-action:none}
+.sh-bar::before{content:"";width:44px;height:5px;border-radius:9px;background:var(--line)}
+.sh-x{all:unset;cursor:pointer;position:absolute;right:10px;top:6px;width:40px;height:40px;display:grid;place-items:center;border-radius:50%;background:var(--card);border:1px solid var(--line);font-size:18px}
+.sh-body{overflow:auto;padding:6px 20px 18px;-webkit-overflow-scrolling:touch}
+.sh-body .stripe{height:5px;border-radius:5px;background:var(--c);margin:6px 0 14px;width:64px}
+.sh-body h2{font:800 clamp(25px,6.4vw,34px)/1.12 "Barlow Condensed",sans-serif;margin:10px 0 14px;letter-spacing:-.005em}
+.sh-body .sum{font-size:18px;line-height:1.6;margin:0 0 14px}
+.sh-body .nosum{color:var(--soft);font-size:16px;font-style:italic}
+.sh-body .orig{color:var(--soft);font-size:14px;border-left:3px solid var(--line);padding-left:10px;margin:14px 0 0}
+.sh-body .meta{font-size:14px}
+.sh-foot{border-top:1px solid var(--line);padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));display:grid;gap:10px;background:var(--bg)}
+.sh-go{display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;border-radius:14px;background:var(--acc);color:var(--accInk);font-weight:700;font-size:17px;text-decoration:none}
+.sh-nav{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.sh-nav button{all:unset;cursor:pointer;text-align:center;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);font-weight:600}
+.sh-nav button[disabled]{opacity:.35;cursor:default}
+@media(min-width:760px){.sheet{align-items:center}.sh-card{border-radius:22px;max-height:86vh}}
+@media(prefers-reduced-motion:reduce){.sh-card,.sh-back{animation:none}}
 .item.new{border-color:color-mix(in srgb,var(--acc) 45%,var(--line))}
 .meta{display:flex;flex-wrap:wrap;align-items:center;gap:6px 8px;font-size:13px;color:var(--soft);margin-bottom:4px}
 .meta img{width:16px;height:16px;border-radius:3px;flex:none}
@@ -133,7 +161,7 @@ input:focus{outline:2px solid var(--acc);outline-offset:1px}
   </div>
   <div class="agenda" id="agenda" aria-label="Prochains matchs et courses"></div>
   <div class="clubs" id="clubs"></div>
-  <div class="tools">
+  <div class="tools" id="tools">
     <div class="chips" id="cats"></div>
     <div class="srch"><input id="q" type="search" placeholder="Chercher un joueur, un skieur…" aria-label="Chercher dans les news"><button class="btn" id="allread" hidden>Tout lu</button></div>
   </div>
@@ -152,6 +180,7 @@ input:focus{outline:2px solid var(--acc);outline-offset:1px}
   <p class="note">Mis à jour automatiquement toutes les heures, de 6h à minuit. Chaque news renvoie à l'article du journal.</p>
 </div></div>
 
+<div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-label="Détail de la news"><div class="sh-back" data-close></div><article class="sh-card" id="shCard"><div class="sh-bar" id="shBar"><button class="sh-x" data-close aria-label="Fermer">✕</button></div><div class="sh-body" id="shBody"></div><div class="sh-foot"><a class="sh-go" id="shGo" target="_blank" rel="noopener"></a><div class="sh-nav"><button id="shPrev">‹ Précédente</button><button id="shNext">Suivante ›</button></div></div></article></div>
 <script>
 {
 const CATS=[['all','Tout'],['transfert','Transferts'],['match','Matchs'],['blessure','Blessures'],['coulisses','Coulisses'],['club','Club']];
@@ -223,17 +252,43 @@ function renderFeed(){
  const nq=norm(q);
  const list=items.filter(i=>known(i)&&inSel(i)&&(cat==='all'||i.cat===cat)&&(!nq||norm(i.title+' '+(i.orig||'')+' '+(i.summary||'')+' '+i.source).includes(nq))).sort((a,b)=>String(b.date).localeCompare(String(a.date)));
  $('morebtn').hidden=list.length<=shown;
- if(!list.length){$('feed').innerHTML=`<p class="empty">${q?'Aucune news ne correspond à cette recherche.':items.length?'Aucune news pour ce filtre.':'Les premières news arrivent à la prochaine mise à jour.'}</p>`;return}
+ if(!list.length){lastList=[];$('feed').innerHTML=`<p class="empty">${q?'Aucune news ne correspond à cette recherche.':items.length?'Aucune news pour ce filtre.':'Les premières news arrivent à la prochaine mise à jour.'}</p>`;return}
+ lastList=list;
+ const tm=team&&(team.startsWith('g:')?{name:team.slice(2),col:'#2b3640'}:tOf(team));
+ const banner=tm?`<div class="fband" style="--c:${col(tm.col)}"><span>Les news de ${esc(tm.name)}</span><button id="clrTeam">Tout voir</button></div>`:'';
  let html='',cur='';
  for(const i of list.slice(0,shown)){const t=tOf(i.team);const d=toD(i.date)||new Date();const lab=dayLabel(d);
   if(lab!==cur){if(cur)html+='</ul>';html+=`<h3 class="day">${esc(lab)}</h3><ul class="feed">`;cur=lab}
-  const u=safeUrl(i.url);const site=/^[a-z0-9.-]+\.[a-z]{2,}$/i.test(i.site||'')?i.site:'';
-  html+=`<li class="item${isNew(i)?' new':''}" style="--c:${col(t.col)}" data-id="${esc(i.id)}"><a class="lk" ${u?`href="${esc(u)}" target="_blank" rel="noopener"`:''}>
-   <div class="meta">${site?`<img src="https://www.google.com/s2/favicons?domain=${esc(site)}&sz=32" alt="" loading="lazy">`:''}<span class="src">${esc(i.source||'')}</span><span>${hasTime(i.date)?esc(ago(d)):''}</span>
-   <span class="tag team">${esc(t.name)}</span>${i.cat&&i.cat!=='club'?`<span class="tag ${esc(i.cat)}">${esc(CATNAME[i.cat]||i.cat)}</span>`:''}${i.cat==='transfert'?(i.rumeur===false?'<span class="tag transfert">Officiel</span>':'<span class="tag rum">Rumeur</span>'):''}${i.orig?`<span class="tag tr" title="${esc(i.orig)}">traduit ${LNG[String(i.from).slice(0,2)]?(LNG[String(i.from).slice(0,2)].startsWith('l')?'de ':'')+LNG[String(i.from).slice(0,2)]:''}</span>`:''}</div>
-   <h3>${esc(i.title)}</h3>${i.summary?`<p>${esc(i.summary)}</p>`:''}</a></li>`}
- $('feed').innerHTML=html+'</ul>';
+  html+=`<li class="item${isNew(i)?' new':''}" style="--c:${col(t.col)}" data-id="${esc(i.id)}"><button class="lk" data-open="${esc(i.id)}">
+   <div class="meta">${metaHTML(i,t,d)}</div>
+   <h3>${esc(i.title)}</h3>${i.summary?`<p class="ex">${esc(i.summary)}</p>`:''}</button></li>`}
+ $('feed').innerHTML=banner+html+'</ul>';
 }
+function metaHTML(i,t,d){const site=/^[a-z0-9.-]+\.[a-z]{2,}$/i.test(i.site||'')?i.site:'';
+ return `${site?`<img src="https://www.google.com/s2/favicons?domain=${esc(site)}&sz=32" alt="" loading="lazy">`:''}<span class="src">${esc(i.source||'')}</span><span>${hasTime(i.date)?esc(ago(d)):''}</span>
+   <span class="tag team">${esc(t.name)}</span>${i.cat&&i.cat!=='club'?`<span class="tag ${esc(i.cat)}">${esc(CATNAME[i.cat]||i.cat)}</span>`:''}${i.cat==='transfert'?(i.rumeur===false?'<span class="tag transfert">Officiel</span>':'<span class="tag rum">Rumeur</span>'):''}${i.orig?`<span class="tag tr" title="${esc(i.orig)}">traduit ${LNG[String(i.from).slice(0,2)]?(LNG[String(i.from).slice(0,2)].startsWith('l')?'de ':'')+LNG[String(i.from).slice(0,2)]:''}</span>`:''}`}
+let lastList=[],curId=null;
+function openNews(id,push=true){const i=items.find(x=>x.id===id);if(!i)return;const t=tOf(i.team)||{name:'',col:'#555'};const d=toD(i.date)||new Date();curId=id;
+ const lng=LNG[String(i.from||'').slice(0,2)];
+ $('shCard').style.setProperty('--c',col(t.col));
+ $('shBody').innerHTML=`<div class="stripe"></div><div class="meta">${metaHTML(i,t,d)}</div><h2>${esc(i.title)}</h2>${i.summary?`<p class="sum">${esc(i.summary)}</p>`:`<p class="nosum">Le journal ne donne pas de résumé pour cet article : ouvrez-le pour tout lire.</p>`}<p class="meta"><span>${esc(dayLabel(d))}${hasTime(i.date)?' à '+hm(d):''}</span></p>${i.orig?`<p class="orig">Titre original${lng?' ('+(lng.replace(/^(l'|du |de la )/,''))+')':''} : ${esc(i.orig)}</p>`:''}`;
+ const u=safeUrl(i.link)||safeUrl(i.url);const go=$('shGo');if(u){go.href=u;go.hidden=false;go.textContent=`Lire l'article sur ${i.source||'le site'} ↗`}else go.hidden=true;
+ const k=lastList.findIndex(x=>x.id===id);$('shPrev').disabled=k<=0;$('shNext').disabled=k<0||k>=lastList.length-1;
+ $('shBody').scrollTop=0;
+ if($('sheet').hidden){$('sheet').hidden=false;document.documentElement.style.overflow='hidden';if(push){try{history.pushState({sheet:1},'','#news')}catch(e){}}}
+ if(isNew(i)){read[id]=Date.now();saveRead();setTimeout(()=>{renderClubs();renderCats();const li=document.querySelector(`.item[data-id="${CSS.escape(id)}"]`);if(li)li.classList.remove('new')},30)}
+}
+function hideSheet(){$('sheet').hidden=true;document.documentElement.style.overflow='';curId=null}
+function closeSheet(){if(history.state&&history.state.sheet){history.back()}else hideSheet()}
+window.addEventListener('popstate',()=>{if(!$('sheet').hidden)hideSheet()});
+$('sheet').addEventListener('click',e=>{if(e.target.closest('[data-close]'))closeSheet()});
+document.addEventListener('keydown',e=>{if($('sheet').hidden)return;if(e.key==='Escape')closeSheet();if(e.key==='ArrowRight')$('shNext').click();if(e.key==='ArrowLeft')$('shPrev').click()});
+$('shPrev').addEventListener('click',()=>{const k=lastList.findIndex(x=>x.id===curId);if(k>0)openNews(lastList[k-1].id,false)});
+$('shNext').addEventListener('click',()=>{const k=lastList.findIndex(x=>x.id===curId);if(k>=0&&k<lastList.length-1)openNews(lastList[k+1].id,false)});
+{let y0=null;const bar=$('shBar'),card=$('shCard');
+ bar.addEventListener('touchstart',e=>{y0=e.touches[0].clientY},{passive:true});
+ bar.addEventListener('touchmove',e=>{if(y0==null)return;const dy=Math.max(0,e.touches[0].clientY-y0);card.style.transform=`translateY(${dy}px)`},{passive:true});
+ bar.addEventListener('touchend',e=>{const dy=y0==null?0:e.changedTouches[0].clientY-y0;y0=null;card.style.transform='';if(dy>90)closeSheet()});}
 let skSex='all';
 const wordRe=k=>new RegExp('(^|[^a-z0-9])'+norm(k).replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+'([^a-z0-9]|$)');
 function renderSkiers(){
@@ -249,9 +304,10 @@ function all(){renderAgenda();renderClubs();renderCats();renderFeed();renderSkie
 function saveRead(){const keep={};for(const i of items)if(read[i.id])keep[i.id]=read[i.id];read=keep;try{localStorage.setItem('fs-read',JSON.stringify(read))}catch(e){}}
 try{const r=JSON.parse(localStorage.getItem('fs-read')||'{}');if(r&&typeof r==='object')read=r}catch(e){}
 $('today').textContent=wd(new Date(),{weekday:'long',day:'numeric',month:'long'});
-$('clubs').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(!b)return;team=team===b.dataset.t?null:b.dataset.t;shown=PAGE;all()});
+const toFeed=()=>{const el=$('tools');const y=el.getBoundingClientRect().top+window.scrollY-8;window.scrollTo({top:y,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})};
+$('clubs').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(!b)return;team=team===b.dataset.t?null:b.dataset.t;cat='all';shown=PAGE;all();if(team)toFeed()});
 $('cats').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;cat=b.dataset.c;shown=PAGE;all()});
-$('feed').addEventListener('click',e=>{const li=e.target.closest('.item.new');if(!li)return;read[li.dataset.id]=Date.now();saveRead();setTimeout(all,50)});
+$('feed').addEventListener('click',e=>{if(e.target.closest('#clrTeam')){team=null;shown=PAGE;all();return}const b=e.target.closest('[data-open]');if(b)openNews(b.dataset.open)});
 $('q').addEventListener('input',e=>{q=e.target.value;shown=PAGE;renderFeed()});
 $('morebtn').addEventListener('click',()=>{shown+=PAGE;renderFeed()});
 $('allread').addEventListener('click',()=>{const now=Date.now();items.forEach(i=>{if(known(i)&&isNew(i)&&inSel(i))read[i.id]=now});saveRead();all()});
