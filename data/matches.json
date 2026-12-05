@@ -23,6 +23,12 @@
    "score": "2-1",
    "result": "V",
    "comp": "National League"
+  },
+  "next": {
+   "date": "2026-12-05T18:45:00Z",
+   "opp": "Zug",
+   "home": true,
+   "comp": "National League"
   }
  },
  "stuttgart": {
@@ -92,12 +98,18 @@
  },
  "bayern": {
   "last": {
-   "date": "2026-12-01",
-   "opp": "Hertha",
+   "date": "2026-12-04",
+   "opp": "Paderborn",
    "home": true,
-   "score": "6-1",
+   "score": "1-0",
    "result": "V",
-   "comp": "DFB-Pokal"
+   "comp": "Bundesliga"
+  },
+  "next": {
+   "date": "2026-12-08T20:00:00Z",
+   "opp": "Slavia Prague",
+   "home": true,
+   "comp": "Ligue des champions"
   }
  },
  "ski": {
