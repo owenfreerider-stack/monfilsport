@@ -410,10 +410,24 @@ def cluster(news, teams):
 # ---------- traduction en francais ----------
 FR_HINT = re.compile(r"\b(le|la|les|des|du|une|est|pour|avec|dans|sur|apres|contre|qui|pas)\b")
 
+TR = {"blocked": False, "last": 0.0}
+
 def translate(text):
+    if TR["blocked"]:
+        raise RuntimeError("traduction en pause (limite Google)")
+    wait = 0.6 - (time.time() - TR["last"])
+    if wait > 0:
+        time.sleep(wait)
+    TR["last"] = time.time()
     url = ("https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=fr&dt=t&q="
            + urllib.parse.quote(text))
-    data = json.loads(get(url, timeout=15).decode("utf-8"))
+    try:
+        data = json.loads(get(url, timeout=15).decode("utf-8"))
+    except urllib.error.HTTPError as e:
+        if e.code == 429:
+            TR["blocked"] = True
+            print("  ! Google Traduction limite les requetes : pause jusqu'au prochain passage", file=sys.stderr)
+        raise
     out = "".join(seg[0] for seg in (data[0] or []) if seg and seg[0])
     src = data[2] if len(data) > 2 and isinstance(data[2], str) else ""
     return out.strip(), src
@@ -426,6 +440,8 @@ def to_french(text, tries=3):
     if not text or looks_french(text):
         return text
     for k in range(tries):
+        if TR["blocked"]:
+            return None
         try:
             tr, src = translate(text)
             if src and src.startswith("fr"):
@@ -444,7 +460,7 @@ def translate_news(news, limit=250):
             d["title"] = d.pop("orig")
             d.pop("from", None)
     for d in news:
-        if time_left() < 4 * 60:
+        if time_left() < 4 * 60 or TR["blocked"]:
             break
         if d.get("tr") or done >= limit:
             continue
@@ -663,10 +679,14 @@ def enrich(news, limit=70):
     for d in news:
         if fixed >= 25 or time_left() < 7 * 60:
             break
-        raw = d.get("sum_raw") or (d.get("summary") if d.get("summary") and not looks_french(d["summary"]) else None)
+        raw = d.get("sum_raw") or (d.get("summary") if d.get("summary") and not d.get("fr_ok") and not looks_french(d["summary"]) else None)
+        if raw and TR["blocked"]:
+            break
         if raw:
             fixed += 1
             fr = to_french(raw)
+            if fr == raw:
+                d["fr_ok"] = 1  # deja en francais (ex. compositions d'equipes)
             if fr:
                 d["summary"] = fr
                 d.pop("sum_raw", None)
