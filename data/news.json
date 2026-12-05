@@ -1,5 +1,49 @@
 [
  {
+  "id": "benfica-24bd68bdf6",
+  "team": "benfica",
+  "title": "Nacional-Benfica, en direct",
+  "source": "Record",
+  "site": "record.pt",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNenBzSUFKZWJoYjZSa1RBNjh3OTdRRzJEblJuXzdhVm1rVEhIWjd3M1BIazlELVFSOFRsRGhVakdvTWcwbzlFU2tYWWpZbU5QZS1OWVNvN09welJhdnZmRzMtN0lNZkE4TE8xTzFILS03RHZXQlloWU5QZl85OGtnR3JrZEkzRC1paFV5V2pRMmd2cEZkMjgwYlNvMS1MeURvNUpRc1V4RWRQd9IBqgFBVV95cUxNenBzSUFKZWJoYjZSa1RBNjh3OTdRRzJEblJuXzdhVm1rVEhIWjd3M1BIazlELVFSOFRsRGhVakdvTWcwbzlFU2tYWWpZbU5QZS1OWVNvN09welJhdnZmRzMtN0lNZkE4TE8xTzFILS03RHZXQlloWU5QZl85OGtnR3JrZEkzRC1paFV5V2pRMmd2cEZkMjgwYlNvMS1MeURvNUpRc1V4RWRQdw?oc=5",
+  "date": "2026-12-05T14:03:54Z",
+  "added": 1796479988462,
+  "cat": "club",
+  "lang": "pt",
+  "tr": 1,
+  "orig": "Nacional-Benfica, em direto",
+  "from": "pt-PT",
+  "cv": 2,
+  "enr": 2,
+  "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/amp/20261205-112028-nacional-benfica-em-direto",
+  "summary": "Suivez tous les incidents du match du 13ème tour de la Ligue Betclic"
+ },
+ {
+  "id": "nl-2d61611430",
+  "team": "nl",
+  "title": "Ligue nationale de hockey sur glace : le champion sur glace Zaugg sur la forme des Tigres du SCL après la défaite contre le SC Berne",
+  "source": "sport.ch",
+  "site": "sport.ch",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNYkg2X1ZzV0xiTmRObFFkdU05a0F0VjYxTHRuakJucUYtZDAxMGxhU0JLdEhadnN5WGw4SEowb3h5U09fei1WcU1PQk1NNGVRLWhWLTFNdEItQmhBSXpHemR2cERaX2Jqak1fUDRqMlo0MHQ2MmdxZ1dCTkRWS3d3ekRuWUN3YjQ?oc=5",
+  "date": "2026-12-05T14:00:07Z",
+  "added": 1796479997013,
+  "cat": "match",
+  "lang": "de",
+  "tr": 1,
+  "orig": "Eishockey National League: Eismeister Zaugg über die Form der SCL Tigers nach der Niederlage gegen den SC Bern",
+  "from": "de",
+  "cv": 2,
+  "more": [
+   {
+    "id": "nl-a4da7a353c",
+    "dup": 1
+   }
+  ],
+  "enr": 2,
+  "link": "https://sport.ch/scl-tigers/1678625/langnau--leiden-im-schatten-des-neuen-ruhmes",
+  "summary": "Sports et actualités en direct - retrouvez tous les résultats, tous les tableaux, les dernières actualités et tous les moments forts du sport dans le téléscripteur en direct"
+ },
+ {
   "id": "nl-d66b1756eb",
   "team": "nl",
   "title": "Le CP Berne a retrouvé le sourire grâce à son nouvel entraîneur",
@@ -369,6 +413,22 @@
     "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQMkhqRlY2cEhoN1hQZVlHS2d2a1NtVm92QUxKUXZFRTBfaEhPeXJQX0pWejdFMkxjRVdaQXUzNkNRTHM4Q2ZudlExdEtvZHRaLTJUTGxlSjJUOFZkU19jNmR5OHBYU3FUeVpNb0dVRzNKSHhaQW9KWGNvRDRhR1R3blN6ZlJDN2wyQjg5VzgwTmpTWld4Nk9ET3lGSzh3d254cWJNUmN5REc1Z21IT3VQdjA4bC01Nzh6ZnBGMjVnOXd4STQwVXN5U1Z4LTdMX0NNQUVCQXd0aDhSWlhXUFdYM0JIQkFMejJGWHl4OFRVVEFLN0dxY3FKYlhmSUdMZWdwcnlWb3ZqT08zNlNiSS1rRzRjMGpwT1NPdnlNbVNIb2JJdEFzdHVWQUQzbHcxTnM3ZmljSWdpUlZvTTBuQ2tzRVhLQ0s?oc=5",
     "link": "https://www.lequipe.fr/Football/Actualites/La-pensee-emue-de-sven-ulreich-pour-son-fils-de-6-ans-decede-apres-sa-grande-performance-avec-le-bayern-munich-j-avais-un-deuxieme-homme-avec-moi-dans-les-buts-aujourd-hui/1748602",
     "date": "2026-12-05T08:27:03Z"
+   },
+   {
+    "id": "bayern-58d206eb5d",
+    "title": "Bayern Munich - Vincent Kompany félicite Sven Ulreich, troisième gardien salvateur",
+    "source": "MadeInFoot",
+    "site": "madeinfoot.ouest-france.fr",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSXVjLVlMS2hzT1BqWEY1ZUpORHMybzlYWHZ3QTl1RE9XQ0ZqaE1BdW5objhja29rMTVQcXI3czRpR2Zfa0dnSzRlT1hScDNha1BXcFRuYWU5ZnhQb214WFAzYXZIS2hNeFVLdl9aZTJwUXJZR05QX2dnZ2IxdExYZkhtNUdTcUxIS0l2MjZfNTJNU3ZjTG1haFdOLW1VWlJVM0xSSFNWNHp3RjhXT0tOcXZ4YnI1YW15SUV1cFcyaHlvNXBUcXB2OTkwR2I2LXRxbnd2Z21URQ?oc=5",
+    "date": "2026-12-05T07:35:00Z"
+   },
+   {
+    "id": "bayern-f87c443e60",
+    "title": "Au moins 60 millions d’euros : le Bayern Munich aurait dans le viseur un compatriote de Vincent Kompany",
+    "source": "Goal.com",
+    "site": "goal.com",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQbVlRM1MtSl9lRWVOWXhfSlBkb3VxaWVXSm1vYUoxWjFiZGFGSGtvMlBiRUtXU3NmR2x6a01pLUJYSkZydTFCdzBPa0kzUjc0WUctZmJ4SFQ0YW44VkNjZ2dGQ1d2U3Nvcy1zSXpUU3FlQ3FsLUNiMGNXcnkwNVRvSzRYVW05NjNzck5VZkdCSnZNU3ZMNDlQSnpRVHJHRkg3c2d2NktUMnVLc0RFNWxKVG5SelR3QXd2bTRPa3NXWHhMeTc2S3NfQkN1aERmbXZSZXJYc3czbHRGWDQ2MGZ2SHNCekc?oc=5",
+    "date": "2026-12-04T17:24:25Z"
    }
   ],
   "enr": 2,
@@ -508,7 +568,25 @@
   "rumeur": true,
   "cv": 2,
   "enr": 2,
-  "link": "https://t.co/nvjzPxSPnR"
+  "link": "https://t.co/nvjzPxSPnR",
+  "more": [
+   {
+    "id": "spurs-24156d3837",
+    "title": "Samu Aghehowa à Chelsea ou aux Spurs : TEAMtalk dit que les deux ravivent l'intérêt",
+    "source": "The False 9",
+    "site": "thefalse9.com",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ3dIcVpzSWFUdUs2dkFqTmVoYXhfaTJpbmd2R3pseDYxOHlpQzJxNzVKTW1CVFB1eU5NRENjWHh5bHBWY21WSGNnQm0xQlZEUFdsYjZYTkwwczJWVG1xMEx2SGdfd2FZSlViSnNVYXVjaXh0T3FEeUxlT2dwbi0xVGJsWGthR2JWdkFfU2dpOTYwdXVRcmNMVnlXYmJXRTQ?oc=5",
+    "date": "2026-12-04T07:22:35Z"
+   },
+   {
+    "id": "spurs-ee1ea4fe55",
+    "title": "Chelsea et Tottenham se disputent Samu Omorodion",
+    "source": "AfricaFoot",
+    "site": "africafoot.com",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE12V0JRdjFyRllnMVhMczVHZE1XTEhJeldDNF9HeEZUaElva2d3MzY5elczeWQtVUlsSC1wZmhxVjBYelFINktOTGNqVENPT1VQT1JXY3NORFN5dlNqSHIzZHJSdjJGUEtrRFZkU1ZYNjFpSHFVSWFOelp5Y2E?oc=5",
+    "date": "2026-12-03T20:24:55Z"
+   }
+  ]
  },
  {
   "id": "spurs-7a8212831a",
@@ -693,7 +771,7 @@
   "lang": "fr",
   "tr": 1,
   "cv": 2,
-  "enr": 1,
+  "enr": 2,
   "link": "https://www.eurosport.fr/football/liga-portugaise/2022-2023/live-sl-benfica-cs-maritimo_mtc1367543/live-stats.shtml"
  },
  {
@@ -1134,47 +1212,6 @@
    },
    {
     "id": "ski-16d055899f",
-    "dup": 1
-   }
-  ]
- },
- {
-  "id": "nl-8be4e13234",
-  "team": "nl",
-  "title": "Hockey sur glace | Ligue nationale : les débuts de Jokinen tournent mal",
-  "source": "sport.ch",
-  "site": "sport.ch",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONnhORGpWUFlxUUluVGVBMTVEQUgzN3d5VURqZXJXU1lxU0VSTDZ4NzNJSWFIUmJSRHp3alhiV1Z1Vk9iejRqcEw0bHo5VExlMmwxQTA3TktmMUdGNTFpTXlFVEhueE5MdVZCRHdkam9UbzE1a3IyWnI4QjJTUXhYdlJ4X1c4V3hTUFV6VWdOS3M1ajhNa3E5VnRpX1pxZzVNVHQwNQ?oc=5",
-  "date": "2026-12-04T21:28:40Z",
-  "added": 1796420362401,
-  "cat": "club",
-  "lang": "de",
-  "tr": 1,
-  "orig": "Eishockey | National League: Jokinens Debüt geht schief",
-  "from": "de",
-  "enr": 2,
-  "link": "https://sport.ch/nla/1678474/jokinens-debuet-geht-schief-und-gleich-vier-teams-mussten-berzeit-leisten",
-  "summary": "Sports et actualités en direct - retrouvez tous les résultats, tous les tableaux, les dernières actualités et tous les moments forts du sport dans le téléscripteur en direct",
-  "cv": 2,
-  "more": [
-   {
-    "id": "nl-76b4e0e7ab",
-    "title": "Hockey sur glace. National League: Olli Jokinen défait pour ses débuts avec Bienne",
-    "source": "La Liberté",
-    "site": "laliberte.ch",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNWJpWjN0TnA0NTVKOHZSRkFIZGNiT0hxTUNkOWprM1pNMW1rYUV5ZW9YYldqcXEzSmlkRHdhcWpudGZFeld4UUo5RU1VNXVmTnBoUGZMSWE5Nm53ekt3TzZpdnRiNXpTcVZVX0VCbXIzRUY4bzFXczhpdTNVbTFMZkhIYXZGRlhoUEM2ZzRUS1I1dWwzRlRHcVhCVVozZFUyOWNSV1Y2R3FIM3F0NEx2UlJwSmV6TWdOYnV3T0puSnY1R3ZfOWFHdg?oc=5",
-    "date": "2026-12-04T21:40:36Z"
-   },
-   {
-    "id": "nl-4b68aff25b",
-    "title": "National League: Olli Jokinen défait pour ses débuts avec Bienne",
-    "source": "Rhône FM",
-    "site": "rhonefm.ch",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRzE3c01EWkV5TlNoNVlpeHl3Z3ZIUHNGWkxVck12Nk1Jbmx2OWotbV9kWm5uUVY1RVVNZktwY1p4aXFpemdhMHg2LV9JbW9XZVdTQi1TQVNtNWJzTkgyUTR0cWVmdWliOUFZd3ZGOFk3czdwWmxpTFdNa2N6T1p4bTFxdFZOVUQwRW80TGhmdjBLWFk2SHFSNWIwNTJRellXckQw?oc=5",
-    "date": "2026-12-04T21:30:44Z"
-   },
-   {
-    "id": "nl-35ec571791",
     "dup": 1
    }
   ]
@@ -1832,31 +1869,6 @@
   "link": "https://www.eurosport.fr/ski-alpin/beaver-creek/2026/beaver-creek-un-depart-canon-une-frayeur-et-une-descente-abregee-mais-cyprien-sarrazin-est-bien-de-retour_vid60109453/video.shtml"
  },
  {
-  "id": "benfica-79cd8e51c2",
-  "team": "benfica",
-  "title": "La Ligue réagit à la position de Benfica: «L'annonce précoce des pertes va à l'encontre du sentiment du marché»",
-  "source": "Record",
-  "site": "record.pt",
-  "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOeWtWempFN0tKUEllS2kwVHI3TFh4YTZYRGNlLUFRQ0VNR2QwSkRRUFp5Mjc3bzg2Y05ubjBIUXVGelhXejRTdHJ3UmtoZFFtZW16SHRrWTVEcmhiZkdOZWNULWZqeFVSVmxrVTNYdWNIYWVaVGlxVnpfMV8wemZNWE8tMEF3TTBCMlRVRkZmRG9oOE51ZVZiZ21OS2ZYYlotYTllYXhlOGhHTkRFc3c4U0pfWm92VzVybldkSDdiOW1HYnEydnFXMk0zN3g4REl3aHBITWlBSnZDblBZT0VvcVowcldKcW1YVkM0SUlUWVZ2ZThuYURUYXVvb2FOMk40V3MxadIB9wFBVV95cUxPWjRVVG1OdmFCNmtLb1E3OF9PYkd1dFY5ekNqVWswRkRFbzZFa0xqeFhVSk9Fb0Qzc1F0T3F5aUoxbFdISUFPS2pzQUM4c3AxUXQ5U0RxY0JMY25Yem1oMkxrVkV4V1ItRGFodHZ3Vmo4ZnRIV1lQaEttSVJJbkM3LWthZ25BUFhRR1BRRWZ1cmFwZTNHZGUxYno5ZW15WXNIUEF0VlRaODU5TmNpSGZaV3NHQXBmQ3ZxN2RhTGh5RVRkaUdJWkF3d1hnQjRPbDVvY0NRRkhfbmJYMmRhWHU0TVRDUGgyMXdWZTQ4YzZSWDhxZkhldVk4?oc=5",
-  "date": "2026-12-04T18:54:49Z",
-  "added": 1796415161941,
-  "cat": "club",
-  "lang": "pt",
-  "tr": 1,
-  "orig": "Liga reage à posição do Benfica: «Anúncio antecipado de perdas vai em contradição com o sentimento do mercado»",
-  "from": "pt-PT",
-  "enr": 2,
-  "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/detalhe/liga-responde-ao-benfica-anuncio-antecipado-de-perdas-vai-em-contradicao-com-o-sentimento-do-mercado?Golfe",
-  "summary": "Organ rappelle les déclarations de Rui Costa, qui soulignait que les rouges perdraient, avec la centralisation, \"entre 15 et 20 millions par an\"",
-  "cv": 2,
-  "more": [
-   {
-    "id": "benfica-63ba29eb88",
-    "dup": 1
-   }
-  ]
- },
- {
   "id": "benfica-86260a504c",
   "team": "benfica",
   "title": "La réponse ferme de la Ligue à Benfica sur la centralisation",
@@ -2117,12 +2129,12 @@
  {
   "id": "spurs-5259b7245b",
   "team": "spurs",
-  "title": "Actualités, rumeurs et potins sur les transferts de Tottenham : mises à jour en direct et dernières informations sur les transactions, les…",
+  "title": "Actualités, rumeurs et potins sur les transferts de Tottenham : mises à jour en direct et dernières offres, signatures, prêts et contrats",
   "source": "Sky Sports",
   "site": "skysports.com",
   "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPWVp3WUhtRmhYc2JBU3ZFTjB6bzlqWTYwcEE1T2tCeVIySGtjTzljdTNVQ3pjSkdqbXY2b1lsT0tNWEk5cW9NRmNfS1RRVy11cFJxT082dEFDdld3X1QxQmhENXJMMzAxOEIyQ3hsSzhtLWNhWXVqa1lWazZKYThqT2J6bHFuQVRhdTk0a1ByaFhOMEZUYjlPVmRHX1BYdDE0WUpGVXNXcTFyRmcwNGJpc0tZVFV0VVQ5OG1QR090bktnRUp1TzZZT3FST0hpX3k5eGVIYkFFbHFsVEtXcXc3b2ZOWVJ5ZzdRQW9QT0pCRQ?oc=5",
   "date": "2026-12-04T18:01:56Z",
-  "added": 1796475816883,
+  "added": 1796479984080,
   "cat": "transfert",
   "lang": "en",
   "rumeur": true,
@@ -2328,6 +2340,26 @@
   ]
  },
  {
+  "id": "benfica-ef5d9b79de",
+  "team": "benfica",
+  "title": "EN DIRECT : suivez le départ de Benfica pour Madère",
+  "source": "A Bola",
+  "site": "abola.pt",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeXRuZVM3Q0tTVjBYR0FUN2RjWFF0b1ljRWltWkZmcjdFelJMNVFHMHBxY3FBMlRoVEF6eEdQcUkwcm9paWVSQnRBWDN4T1U5Y1NfYWtVYUlBNFJjT1ZqcVpadVNUN3EwYU50NkVCV0V2cWwyMTFzZDlneXJTbWROWm5FWkZldlVjUUNFN0NWeEdZNVNoN2lfTldJS0hCVGRfNnBrcFRmbDA?oc=5",
+  "date": "2026-12-04T16:35:00Z",
+  "added": 1796479988463,
+  "cat": "transfert",
+  "lang": "pt",
+  "tr": 1,
+  "orig": "EM DIRETO: acompanhe a partida do Benfica para a Madeira",
+  "from": "pt-PT",
+  "rumeur": true,
+  "cv": 2,
+  "enr": 2,
+  "link": "https://www.abola.pt/noticias/em-direto-acompanhe-a-partida-do-benfica-para-a-madeira-2026120415270271146",
+  "summary": "Nous sommes à l'aéroport de Lisbonne, où les Aigles se préparent à se rendre à Funchal, où ils affronteront demain le Nacional Continuer la lecture."
+ },
+ {
   "id": "benfica-b7ff9963d8",
   "team": "benfica",
   "title": "Live Benfica - Tondela 8èmes de finale de Coupe du Portugal 2026/2027 17/12",
@@ -2494,22 +2526,6 @@
   "link": "https://www.swisshabs.ch/fr/article/jesper-froden-prolonge-son-contrat-avec-les-zsc-lions-jusqu-en-2029",
   "summary": "Les ZSC Lions ont annoncé la prolongation du contrat de leur attaquant suédois Jesper Frödén pour deux saisons supplémentaires, soit jusqu'au terme de…",
   "cv": 2
- },
- {
-  "id": "benfica-ee2dc90b44",
-  "team": "benfica",
-  "title": "SL Benfica - CS Marítimo Compositions : Liga Portugaise Football",
-  "source": "Eurosport",
-  "site": "eurosport.fr",
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMWxtYThlbzBaU25uZjE4bHhERjBlUF9saFlVUkJIT1M5V2RUMVJOT3VJV2hCTTBzd0lSb0NESHFhOWltWlJTdDA0aHF3SVlXZWV4VC0tS1ZJbk1meU1pMURieWgxU2d4QklyTHNoV3B6VkpqRnI5WHZDQUthVl9WZzF5VEJ5MVFlTHgxUFNPMVFxX0NiVV9uczB2Z2I3TERrRndkanlpZUszdzZyNkRXSG5LbjhKeFE?oc=5",
-  "date": "2026-12-04T13:57:21Z",
-  "added": 1796428613259,
-  "cat": "club",
-  "lang": "fr",
-  "tr": 1,
-  "cv": 2,
-  "enr": 2,
-  "link": "https://www.eurosport.fr/football/liga-portugaise/2022-2023/live-sl-benfica-cs-maritimo_mtc1367543/live-lineup.shtml"
  },
  {
   "id": "nl-6ddf23844c",
