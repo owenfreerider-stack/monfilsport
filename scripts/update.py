@@ -8,7 +8,7 @@ uniquement la bibliotheque standard de Python 3.
 - Matchs : API gratuite TheSportsDB (dernier et prochain match).
 """
 import json, os, re, sys, time, unicodedata, hashlib
-import urllib.request, urllib.parse
+import urllib.request, urllib.parse, urllib.error
 import xml.etree.ElementTree as ET
 import html as htmlmod
 from html.parser import HTMLParser
@@ -37,7 +37,9 @@ def get(url, timeout=25, data=None, headers=None, limit=None):
     h = {"User-Agent": UA, "Accept-Language": "fr,en;q=0.8", "Cookie": "CONSENT=YES+cb"}
     h.update(headers or {})
     req = urllib.request.Request(url, data=data, headers=h)
-    with urllib.request.urlopen(req, timeout=timeout) as r:
+    # avec un carnet de cookies : certains journaux redirigent en boucle sans
+    opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor())
+    with opener.open(req, timeout=timeout) as r:
         return r.read(limit) if limit else r.read()
 
 # ---------- classement des news ----------
@@ -245,12 +247,13 @@ def update_news(teams, old):
                 added += 1
             time.sleep(1)
     # titres sans le nom du club (ex. "X rejoindra Zoug la saison prochaine") : on lit l'article
-    saved, per = 0, {}
+    saved, per, saved_try = 0, {}, 0
     for doc, kws, excl in sorted(rescue, key=lambda r: r[0]["date"], reverse=True):
-        if time_left() < 9 * 60:
+        if time_left() < 9 * 60 or GN["blocked"] or saved_try >= 14:
             break
-        if per.get(doc["team"], 0) >= 6:
+        if per.get(doc["team"], 0) >= 3:
             continue
+        saved_try += 1
         per[doc["team"]] = per.get(doc["team"], 0) + 1
         checked.add(doc["id"])
         try:
@@ -260,7 +263,8 @@ def update_news(teams, old):
                 continue
             txt = teaser(real)
             ntx = norm(txt)
-            if txt and has_kw(ntx, kws) and not any(x in ntx for x in excl):
+            # le club doit etre cite des le debut de l'article (pas juste en passant)
+            if txt and has_kw(ntx[:250], kws) and not any(x in ntx for x in excl):
                 doc["link"], doc["body_ok"], doc["sum_raw"] = real, 1, txt
                 by_id[doc["id"]] = doc
                 saved += 1
@@ -471,13 +475,32 @@ def translate_news(news, limit=250):
     return news
 
 # ---------- resume de chaque news ----------
+GN = {"n": 0, "blocked": False, "last": 0.0}
+GN_MAX = 70  # Google limite le nombre de liens qu'on peut "ouvrir" par passage
+
 def gnews_real_url(url):
     """Retrouve l'adresse du journal derriere un lien Google News."""
     p = urllib.parse.urlparse(url)
     parts = p.path.split("/")
     if p.netloc != "news.google.com" or len(parts) < 3 or parts[-2] not in ("articles", "read"):
         return url
-    art = parts[-1]
+    if GN["blocked"] or GN["n"] >= GN_MAX:
+        return url  # on reessaiera au prochain passage
+    wait = 2.0 - (time.time() - GN["last"])
+    if wait > 0:
+        time.sleep(wait)
+    GN["n"] += 1
+    GN["last"] = time.time()
+    try:
+        return _gnews_decode(url, parts[-1])
+    except urllib.error.HTTPError as e:
+        if e.code == 429:
+            GN["blocked"] = True
+            print("  ! Google limite les requetes : pause jusqu'au prochain passage", file=sys.stderr)
+            return url
+        raise
+
+def _gnews_decode(url, art):
     page = get(f"https://news.google.com/articles/{art}", timeout=15).decode("utf-8", "replace")
     sg = re.search(r'data-n-a-sg="([^"]+)"', page)
     ts = re.search(r'data-n-a-ts="([^"]+)"', page)
@@ -562,7 +585,7 @@ def teaser(page_url):
     except Exception:
         pass
     cands = [htmlmod.unescape(v).strip() for v in mp.meta.values()]
-    cands = [re.sub(r"\s+", " ", c) for c in cands if len(c) > 40]
+    cands = [re.sub(r"\s+", " ", c) for c in cands if len(c) > 40 and not c.startswith("http")]
     paras = body_paras(body)
     if not cands and not paras:
         return ""
@@ -611,10 +634,13 @@ def mix_group(d, budget):
     for m in more[:4]:
         if m.get("summary") or m.get("tried") or used >= budget:
             continue
-        m["tried"] = 1
+        if GN["blocked"] or GN["n"] >= GN_MAX:
+            break
         used += 1
         try:
             real, s = summary_of(m["url"], m.get("title", ""))
+            if real != m["url"] or "news.google.com" not in m["url"]:
+                m["tried"] = 1
             if real != m["url"]:
                 m["link"] = real
             if s:
@@ -661,6 +687,8 @@ def enrich(news, limit=70):
             break
         if d.get("enr", 0) >= 2 or done >= limit:
             continue
+        if not d.get("link") and (GN["blocked"] or GN["n"] >= GN_MAX):
+            continue  # limite Google atteinte : on garde l'essai pour le prochain passage
         d["enr"] = d.get("enr", 0) + 1
         done += 1
         try:
