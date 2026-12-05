@@ -24,7 +24,7 @@ LANGS = {"fr": ("fr", "CH", "CH:fr"), "de": ("de", "CH", "CH:de"),
          "en": ("en-GB", "GB", "GB:en"), "pt": ("pt-PT", "PT", "PT:pt-150")}
 
 def norm(s):
-    s = unicodedata.normalize("NFD", (s or "").lower())
+    s = unicodedata.normalize("NFD", (s or "").lower().replace("’", "'").replace("`", "'"))
     return "".join(c for c in s if unicodedata.category(c) != "Mn")
 
 def get(url, timeout=25, data=None, headers=None, limit=None):
@@ -39,13 +39,17 @@ MAX_MAIN, MAX_GROUP, MAX_SKI = 20, 8, 14
 KW_TRANSFER = ["mercato", "transfert", "recrue", "signe ", "signature", "prolong", "piste", "cible", "viseur",
                "offre", "interet", "interesse", "convoite", "courtise", "vise ", "pret ", "depart", "rumeur", "wechsel",
                "geruch", "vertrag", "transferencia", "contratacao", "reforco", "renova", "transfer", "bid ", "linked",
-               "target", "loan", "signing", "move for", "agreement", "accord", "clause"]
+               "target", "loan", "signing", "move for", "agreement", "accord", "clause", "verpflicht", "unterschreib",
+               "holt ", "verlaesst", "rejoint", "rejoindra", "rejoindre", "saison prochaine", "nachste saison", "naechste saison",
+               "nachster saison", "naechster saison", "verlasst", "debarque", "quitte ", "engage ", "joins ", "joining", "s'engage"]
 KW_OFFICIAL = ["officiel", "official", "oficial", "offiziell", "here we go", "confirme", "confirmed", "s'engage"]
 KW_INJURY = ["blesse", "blessure", "forfait", "indisponible", "operation", "rechute", "verletz", "ausfall",
              "lesao", "lesionado", "injury", "injured", "ruled out", "sidelined", "ischio", "ligament", "fracture"]
 KW_MATCH = ["victoire", "defaite", "match nul", "s'impose", "battu", "bat ", "remporte", "renverse", "derby",
             "sieg", "niederlage", "vitoria", "derrota", "empate", "win over", "beat ", "defeat", "podium", "gagne",
-            "triomphe", "domine", "wins ", "won ", "1er", "premiere victoire"]
+            "triomphe", "domine", "wins ", "won ", "1er", "premiere victoire", "revanche", "tirs au but", "prolongation",
+            "enchaine", "serie de victoires", "a la suite", "s'incline", "chute ", "battent", "victoires", "succes",
+            "neutralisent", "accroche", "freine", "derby", "remontada", "s'imposent"]
 KW_GOSSIP = ["changement de ski", "change de ski", "marque de ski", "nouveaux skis", "nouvelle marque", "equipementier",
              "materiel", "technicien", "serviceman", "servicemann", "skiwechsel", "materialwechsel", "trainerwechsel",
              "polemique", "clash", "coup de gueule", "tacle", "retraite", "comeback", "sponsor", "head ", "rossignol",
@@ -175,9 +179,17 @@ def update_news(teams, old):
         kws = [norm(x) for x in t.get("kw", [])] or [norm(t["name"])]
         own = [norm(x) for x in t.get("own", [])]
         excl = [norm(x) for x in t.get("exclude", []) + NOISE]
-        if any(x in nt for x in excl) or not (has_kw(nt, kws) or (own and any(o in src for o in own))):
+        if any(x in nt for x in excl) or not (has_kw(nt, kws) or n.get("body_ok") or (own and any(o in src for o in own))):
             del by_id[nid]
+            continue
+        if n.get("cat") == "club":  # reclasse avec les mots-cles actuels (titre traduit + original)
+            c, r = classify(n["title"] + " " + n.get("orig", ""))
+            n["cat"] = c
+            if c == "transfert":
+                n["rumeur"] = bool(r)
     added = 0
+    checked = set(load("checked.json", []))  # news deja controlees (texte lu, hors sujet)
+    rescue = []
     for t in teams:
         base = {"foot": ["volley", "basket", "handball", "futsal", "hockey"], "hockey": ["football", "basket", "unihockey"],
                 "ski": ["ski de fond", "biathlon", "saut a ski", "snowboard", "freestyle", "langlauf", "skicross"]}.get(t.get("sport"), [])
@@ -203,24 +215,53 @@ def update_news(teams, old):
                     continue
                 if any(x in nt for x in excl) or any(b in src for b in BAD_SOURCES):
                     continue
+                body_check = False
                 if not has_kw(nt, kws) and not (own and any(o in src for o in own)):
-                    continue  # le titre doit parler du club (sauf site officiel du club)
+                    if t.get("sport") == "ski" or t.get("wide"):
+                        continue
+                    body_check = True  # le titre ne nomme pas le club : on lira l'article avant de l'accepter
                 cat, rumeur = classify(title)
                 if t.get("sport") == "ski" and cat == "club" and not has_kw(nt, skier_kw):
                     continue  # ski : seulement coulisses, resultats et skieurs suivis
                 nid = t["id"] + "-" + hashlib.sha1(title_key(title).encode()).hexdigest()[:10]
-                if nid in by_id or nid in merged:
+                if nid in by_id or nid in merged or nid in checked:
                     continue
                 doc = {"id": nid, "team": t["id"], "title": title, "source": it["source"], "site": it["site"],
                        "url": it["url"], "date": it["dt"].astimezone(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
                        "added": int(time.time() * 1000), "cat": cat, "lang": lang}
                 if cat == "transfert":
                     doc["rumeur"] = bool(rumeur)
+                if body_check:
+                    if not any(r[0]["id"] == nid for r in rescue):
+                        rescue.append((doc, kws, excl))
+                    continue
                 by_id[nid] = doc
                 added += 1
             time.sleep(1)
+    # titres sans le nom du club (ex. "X rejoindra Zoug la saison prochaine") : on lit l'article
+    saved, per = 0, {}
+    for doc, kws, excl in sorted(rescue, key=lambda r: r[0]["date"], reverse=True):
+        if per.get(doc["team"], 0) >= 12:
+            continue
+        per[doc["team"]] = per.get(doc["team"], 0) + 1
+        checked.add(doc["id"])
+        try:
+            real = gnews_real_url(doc["url"])
+            if "news.google.com" in real:
+                checked.discard(doc["id"])  # adresse pas trouvee : on reessaiera
+                continue
+            txt = teaser(real)
+            ntx = norm(txt)
+            if txt and has_kw(ntx, kws) and not any(x in ntx for x in excl):
+                doc["link"], doc["body_ok"], doc["sum_raw"] = real, 1, txt
+                by_id[doc["id"]] = doc
+                saved += 1
+        except Exception as e:
+            print(f"  ! lecture {doc['id']}: {e}", file=sys.stderr)
+        time.sleep(0.8)
+    save("checked.json", sorted(checked)[-4000:])
     kept = cap_news(teams, list(by_id.values()), factor=3)
-    print(f"news: +{added}, total {len(kept)}")
+    print(f"news: +{added}, {saved} recuperees en lisant l'article, total {len(kept)}")
     return kept
 
 def team_cap(t):
@@ -288,6 +329,10 @@ def same_story(a, b, team_words):
     common = ta & tb
     sim = len(common) / max(1, min(len(ta), len(tb)))
     ent = a["_en"] & b["_en"]
+    if ent and a.get("cat") == b.get("cat") == "match" and abs(a.get("_ts", 0) - b.get("_ts", 0)) < 30 * 3600:
+        return True  # meme adversaire, meme jour : c'est le meme match
+    if a.get("cat") == b.get("cat") == "match" and abs(a.get("_ts", 0) - b.get("_ts", 0)) < 6 * 3600 and not (a["_en"] and b["_en"] and not ent):
+        return True  # deux comptes rendus de match a moins de 6 h : le meme match
     return (sim >= 0.5 and not short) or len(ent) >= 2 or (len(ent) >= 1 and len(common) >= 3)
 
 def matches_group(n, host, w):
@@ -329,14 +374,17 @@ def cluster(news, teams):
             out.append(n)
             continue
         fused += 1
-        host.setdefault("_mem", []).append({"title": n["title"], "_tk": n["_tk"], "_en": n["_en"]})
+        host.setdefault("_mem", []).append({k: n[k] for k in ("title", "_tk", "_en", "_ts", "cat")})
         more = host.setdefault("more", [])
         for m in [n] + n.get("more", []):
             if m.get("source") and m.get("source") in [host.get("source")] + [x.get("source") for x in more]:
                 if m is n:
                     more.append({"id": n["id"], "dup": 1})
                 continue
-            more.append({k: m[k] for k in ("id", "title", "source", "site", "url", "link", "date") if m.get(k)})
+            c = {k: m[k] for k in ("id", "title", "source", "site", "url", "link", "date") if m.get(k)}
+            if m.get("summary1") or m.get("summary"):
+                c["summary"] = m.get("summary1") or m.get("summary")
+            more.append(c)
         if not host.get("summary") and n.get("summary"):
             host["summary"] = n["summary"]
     for n in news:
@@ -358,8 +406,31 @@ def translate(text):
     src = data[2] if len(data) > 2 and isinstance(data[2], str) else ""
     return out.strip(), src
 
+def looks_french(text):
+    return len(FR_HINT.findall(norm(text))) >= max(2, len(text) // 120)
+
+def to_french(text, tries=3):
+    """Traduit en francais si besoin. Renvoie None si la traduction a echoue (on ne garde pas un texte etranger)."""
+    if not text or looks_french(text):
+        return text
+    for k in range(tries):
+        try:
+            tr, src = translate(text)
+            if src and src.startswith("fr"):
+                return text
+            if tr:
+                return tr
+        except Exception as e:
+            print(f"  ! traduction resume: {e}", file=sys.stderr)
+        time.sleep(2 + 3 * k)
+    return None
+
 def translate_news(news, limit=250):
     done = errors = 0
+    for d in news:
+        if d.get("orig") and d.get("lang") == "fr" and str(d.get("from", ""))[:2] not in ("en", "de", "pt", "es", "it", "nl"):
+            d["title"] = d.pop("orig")
+            d.pop("from", None)
     for d in news:
         if d.get("tr") or done >= limit:
             continue
@@ -423,6 +494,49 @@ class MetaParser(HTMLParser):
         if key in ("og:description", "twitter:description", "description") and a.get("content"):
             self.meta.setdefault(key, a["content"])
 
+class ParaParser(HTMLParser):
+    """Premiers paragraphes du texte de l'article."""
+    SKIP = {"script", "style", "noscript", "nav", "footer", "header", "aside", "form", "figcaption", "button"}
+    def __init__(self):
+        super().__init__()
+        self.paras, self.cur, self.inp, self.skip = [], [], 0, 0
+    def handle_starttag(self, tag, attrs):
+        if tag in self.SKIP:
+            self.skip += 1
+        elif tag == "p":
+            self.inp, self.cur = 1, []
+    def handle_endtag(self, tag):
+        if tag in self.SKIP and self.skip:
+            self.skip -= 1
+        elif tag == "p" and self.inp:
+            self.inp = 0
+            t = re.sub(r"\s+", " ", htmlmod.unescape("".join(self.cur))).strip()
+            if t:
+                self.paras.append(t)
+    def handle_data(self, data):
+        if self.inp and not self.skip:
+            self.cur.append(data)
+
+BAD_PARA = ["cookie", "abonn", "newsletter", "javascript", "publicit", "inscri", "lire aussi", "a lire", "©", "copyright",
+            "werbung", "abo ", "abonnement", "subscribe", "sign up", "consent", "datenschutz", "anmelden", "registr",
+            "app ", "telecharg", "partag", "commentaire", "assinatura", "assine", "leia tambem", "mehr zum thema",
+            "lesen sie auch", "read more", "click here", "cliquez", "photo :", "foto:", "keystone", "getty"]
+
+def body_paras(html, n=2):
+    pp = ParaParser()
+    try:
+        pp.feed(html)
+    except Exception:
+        pass
+    out = []
+    for t in pp.paras:
+        nt = norm(t)
+        if 110 <= len(t) <= 700 and not any(b in nt for b in BAD_PARA) and t.count("|") < 2:
+            out.append(t)
+            if len(out) >= n:
+                break
+    return out
+
 def teaser(page_url):
     raw = get(page_url, timeout=15, limit=1_500_000)
     m = re.search(rb'charset=["\']?([A-Za-z0-9_-]+)', raw[:4000])
@@ -431,7 +545,7 @@ def teaser(page_url):
         txt = raw.decode(enc, "replace")
     except LookupError:
         txt = raw.decode("utf-8", "replace")
-    head = txt.split("</head>", 1)[0]
+    head, _, body = txt.partition("</head>")
     mp = MetaParser()
     try:
         mp.feed(head)
@@ -439,16 +553,98 @@ def teaser(page_url):
         pass
     cands = [htmlmod.unescape(v).strip() for v in mp.meta.values()]
     cands = [re.sub(r"\s+", " ", c) for c in cands if len(c) > 40]
-    if not cands:
+    paras = body_paras(body)
+    if not cands and not paras:
         return ""
-    t = max(cands, key=len)
+    t = max(cands, key=len) if cands else ""
+    # complete avec le debut de l'article quand le chapeau est court
+    if len(t) < 350 and paras:
+        t = mix_summaries([t] + paras, limit=700) if t else mix_summaries(paras, limit=700)
     t = re.sub(r"\s*[|–]\s*[^|–.]{3,80}$", "", t).strip()  # enleve " | Nom du site, slogan"
     if len(t) > 700:
         cut = t[:700]
         t = cut[: max(cut.rfind(". "), cut.rfind("! "), cut.rfind("? "), 400) + 1].strip() + " …"
     return t
 
+def summary_of(url, title):
+    """Adresse reelle + texte de presentation du journal (traduit en francais)."""
+    real = gnews_real_url(url)
+    if "news.google.com" in real:
+        return real, ""
+    s = teaser(real)
+    if not s or title_key(s)[:60] == title_key(title)[:60]:
+        return real, ""
+    return real, (to_french(s) or "")
+
+def sentences(text):
+    text = re.sub(r"\s*…$|\s*\.\.\.$", "", text.strip())
+    return [x.strip() for x in re.split(r"(?<=[.!?»])\s+(?=[A-ZÀ-Ý«\"])", text) if len(x.strip()) > 25]
+
+def mix_summaries(texts, limit=900):
+    """Assemble plusieurs resumes en un seul texte, sans repeter ce qui est deja dit."""
+    out, seen = [], []
+    for t in texts:
+        for snt in sentences(t):
+            tk = tokens(snt)
+            if not tk or any(len(tk & o) >= 3 and len(tk & o) / max(1, min(len(tk), len(o))) >= 0.55 for o in seen):
+                continue
+            if sum(len(x) + 1 for x in out) + len(snt) > limit:
+                return " ".join(out)
+            out.append(snt)
+            seen.append(tk)
+    return " ".join(out)
+
+def mix_group(d, budget):
+    """Pour une news vue dans plusieurs journaux : resume fait a partir de tous les articles."""
+    more = [m for m in d.get("more", []) if m.get("url")]
+    used = 0
+    for m in more[:4]:
+        if m.get("summary") or m.get("tried") or used >= budget:
+            continue
+        m["tried"] = 1
+        used += 1
+        try:
+            real, s = summary_of(m["url"], m.get("title", ""))
+            if real != m["url"]:
+                m["link"] = real
+            if s:
+                m["summary"] = s
+        except Exception as e:
+            print(f"  ! resume (autre source) {m.get('id')}: {e}", file=sys.stderr)
+        time.sleep(0.8)
+    parts = [x for x in [d.get("summary1") or d.get("summary")] + [m.get("summary") for m in more[:4]] if x]
+    if len(parts) >= 2:
+        d.setdefault("summary1", d.get("summary") or parts[0])
+        d["summary"] = mix_summaries(parts)
+        d["mix"] = len(parts)
+    elif parts and not d.get("summary"):
+        d["summary"] = parts[0]
+    return used
+
 def enrich(news, limit=70):
+    # 1) corrige les resumes restes dans une autre langue
+    fixed = 0
+    for d in news:
+        if fixed >= 40:
+            break
+        raw = d.get("sum_raw") or (d.get("summary") if d.get("summary") and not looks_french(d["summary"]) else None)
+        if raw:
+            fixed += 1
+            fr = to_french(raw)
+            if fr:
+                d["summary"] = fr
+                d.pop("sum_raw", None)
+                d.pop("summary1", None)
+            else:
+                d.pop("summary", None)
+                d["sum_raw"] = raw
+        for m in d.get("more", []):
+            if m.get("summary") and not looks_french(m["summary"]):
+                fr = to_french(m["summary"], tries=1)
+                if fr:
+                    m["summary"] = fr
+                else:
+                    m.pop("summary", None)
     done = 0
     for d in news:
         if d.get("enr", 0) >= 2 or done >= limit:
@@ -465,19 +661,20 @@ def enrich(news, limit=70):
                 continue
             s = teaser(d.get("link") or d["url"])
             if s and title_key(s)[:60] != title_key(d.get("orig") or d["title"])[:60]:
-                if not (len(FR_HINT.findall(norm(s))) >= 3):
-                    try:
-                        tr, src = translate(s)
-                        if tr and src and not src.startswith("fr"):
-                            s = tr
-                    except Exception:
-                        pass
-                d["summary"] = s
-                d["enr"] = 2
+                fr = to_french(s)
+                if fr:
+                    d["summary"] = fr
+                    d["enr"] = 2
+                else:
+                    d["sum_raw"] = s  # traduction ratee : on reessaiera, rien d'etranger a l'ecran
         except Exception as e:
             print(f"  ! resume {d['id']}: {e}", file=sys.stderr)
         time.sleep(0.8)
-    print(f"resumes: {done} essais, {sum(1 for d in news if d.get('summary'))} avec resume")
+    extra = 0
+    for d in news:
+        if any(m.get("url") for m in d.get("more", [])) and extra < 60:
+            extra += mix_group(d, 60 - extra)
+    print(f"resumes: {done} essais, {extra} autres sources, {sum(1 for d in news if d.get('mix'))} resumes melanges")
     return news
 
 # ---------- matchs (TheSportsDB) ----------
@@ -539,7 +736,8 @@ def update_matches(teams, old, ids):
                                  "home": home, "score": f"{a}-{b}", "result": "V" if a > b else "D" if a < b else "N",
                                  "comp": comp(e)}
             nxt = (tsdb("eventsnext.php", id=tid).get("events") or [])
-            nxt = [e for e in nxt if (ev_time(e) or datetime.max.replace(tzinfo=timezone.utc)) > datetime.now(timezone.utc) - timedelta(hours=3)]
+            dur = timedelta(minutes=165 if t["sport"] == "hockey" else 115)  # un match fini n'est plus "prochain"
+            nxt = [e for e in nxt if (ev_time(e) or datetime.max.replace(tzinfo=timezone.utc)) > datetime.now(timezone.utc) - dur]
             if nxt:
                 e = nxt[0]
                 home = side(e, tid)

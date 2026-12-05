@@ -42,6 +42,7 @@ h2{font-size:28px;margin-bottom:14px}
 .ev .vs{color:var(--soft);font-size:14px;line-height:1.3}
 .ev .tv{display:inline-block;margin-top:6px;font-size:13px;font-weight:600;background:var(--chip);border-radius:6px;padding:1px 7px}
 .ev.live .when{color:var(--acc)}
+.ev.done{opacity:.7}
 /* club cards */
 .clubs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
 .club{all:unset;cursor:pointer;border-radius:16px;padding:16px 18px 14px;color:#fff;min-height:168px;display:flex;flex-direction:column;justify-content:space-between;gap:12px;position:relative;overflow:hidden;background:linear-gradient(150deg,var(--c),color-mix(in srgb,var(--c) 58%,#000));transition:transform .15s;outline:3px solid transparent;outline-offset:3px}
@@ -94,6 +95,7 @@ input:focus{outline:2px solid var(--acc);outline-offset:1px}
 .sh-body .stripe{height:5px;border-radius:5px;background:var(--c);margin:6px 0 14px;width:64px}
 .sh-body h2{font:800 clamp(25px,6.4vw,34px)/1.12 "Barlow Condensed",sans-serif;margin:10px 0 14px;letter-spacing:-.005em}
 .sh-body .sum{font-size:18px;line-height:1.6;margin:0 0 14px}
+.sh-body .mixed{margin:0 0 6px;font-size:13px;font-weight:600;color:var(--acc)}
 .sh-body .nosum{color:var(--soft);font-size:16px;font-style:italic}
 .sh-body .orig{color:var(--soft);font-size:14px;border-left:3px solid var(--line);padding-left:10px;margin:14px 0 0}
 .sh-body .meta{font-size:14px}
@@ -214,7 +216,11 @@ const tOf=id=>teams.find(t=>t.id===id);
 const ymd=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
 const toD=s=>{if(/T\d/.test(s||'')){const d=new Date(s);return isNaN(d)?null:d}const m=/^(\d{4})-(\d{2})-(\d{2})/.exec(s||'');return m?new Date(+m[1],m[2]-1,+m[3]):null};
 const hasTime=s=>/T\d/.test(s||'');
-const upcoming=s=>hasTime(s)?toD(s)>Date.now()-2.5*36e5:String(s||'')>=ymd(new Date());
+const DUR={foot:115,hockey:165,ski:120};
+// next = a venir, live = en cours, done = termine depuis peu, gone = fini
+function phase(s,sport){if(!hasTime(s))return String(s||'')>=ymd(new Date())?'next':'gone';const k=+toD(s),now=Date.now(),d=(DUR[sport]||120)*6e4;
+ if(now<k)return 'next';if(now<k+d)return 'live';if(now<k+d+90*6e4)return 'done';return 'gone'}
+const upcoming=(s,sport)=>{const p=phase(s,sport);return p==='next'||p==='live'};
 const isNew=i=>!read[i.id]&&(Date.now()-(+i.added||0))<5*864e5;
 const known=i=>!!tOf(i.team);
 const inSel=i=>!team||(team.startsWith('g:')?(tOf(i.team)||{}).group===team.slice(2):i.team===team);
@@ -226,7 +232,7 @@ function dayLabel(d){const t=new Date();const y=new Date(t);y.setDate(t.getDate(
 function shortDay(d){const l=dayLabel(d);return /^(Aujourd|Hier|Demain)/.test(l)?l:wd(d,{weekday:'short',day:'numeric',month:'short'})}
 function ago(d){const m=Math.round((Date.now()-d)/6e4);if(m<60)return `il y a ${Math.max(1,m)} min`;if(m<360)return `il y a ${Math.round(m/60)} h`;return hm(d)}
 function lastLine(m){if(!m||!m.last||!m.last.opp)return'';return `<span class="ln"><i>Dernier</i>${m.last.result?`<b class="r ${esc(m.last.result)}">${esc(m.last.result)}</b>`:''}<span>${esc(m.last.score||'')} ${m.last.home===false?'à':'vs'} ${esc(m.last.opp)}</span></span>`}
-function nextLine(m){const n=m&&m.next;if(!n||!n.opp||!upcoming(n.date))return'';const d=toD(n.date);return `<span class="ln"><i>Prochain</i><span>${d?esc(shortDay(d))+(hasTime(n.date)?', '+hm(d):''):''} · ${n.home===false?'à':'vs'} ${esc(n.opp)}${n.tv?`<br>📺 ${esc(n.tv)}`:''}</span></span>`}
+function nextLine(m,sport){const n=m&&m.next;if(!n||!n.opp||!upcoming(n.date,sport))return'';const d=toD(n.date);return `<span class="ln"><i>Prochain</i><span>${d?esc(shortDay(d))+(hasTime(n.date)?', '+hm(d):''):''} · ${n.home===false?'à':'vs'} ${esc(n.opp)}${n.tv?`<br>📺 ${esc(n.tv)}`:''}</span></span>`}
 function skiLines(m){let h='';const rs=(m&&Array.isArray(m.races)?m.races:[]).filter(r=>upcoming(r.date)).sort((a,b)=>String(a.date).localeCompare(String(b.date)));
  for(const who of ['Hommes','Femmes']){const r=rs.find(x=>x.who===who);if(r){const d=toD(r.date);h+=`<span class="ln"><i>${who}</i><span>${d?esc(shortDay(d)):''} · ${esc(r.label)}${r.tv?`<br>📺 ${esc(r.tv)}`:''}</span></span>`}}
  if(m&&m.last&&m.last.label)h+=`<span class="ln"><i>Dernier</i><span>${esc(m.last.label)} : ${esc(m.last.winner||'')}</span></span>`;return h}
@@ -236,10 +242,10 @@ function renderClubs(){
  const main=teams.filter(t=>!t.group).map(t=>{const n=unread(t.id);const ski=t.sport==='ski';const wide=ski||t.wide;
   return `<button class="club${wide?' wide':''}" style="--c:${col(t.col)};--c2:${col(t.col2||t.col)}" data-t="${esc(t.id)}" aria-pressed="${team===t.id}">${ICON[t.animal]||ICON[t.sport]||ICON.star}
   <span class="crest${(t.ab||'').length>3?' sm':''}">${esc(t.ab||t.name.slice(0,3).toUpperCase())}${bubble(n)}</span>
-  <span><span class="nm">${esc(t.name)}</span><span class="sub">${n?`${n} nouvelle${n>1?'s':''} news`:'À jour'}${t.league?' · '+esc(t.league):''}</span>${ski?skiLines(matches[t.id]):matches[t.id]?lastLine(matches[t.id])+nextLine(matches[t.id]):heads(t.id)}</span></button>`});
+  <span><span class="nm">${esc(t.name)}</span><span class="sub">${n?`${n} nouvelle${n>1?'s':''} news`:'À jour'}${t.league?' · '+esc(t.league):''}</span>${ski?skiLines(matches[t.id]):matches[t.id]?lastLine(matches[t.id])+nextLine(matches[t.id],t.sport):heads(t.id)}</span></button>`});
  const gs=[...new Set(teams.filter(t=>t.group).map(t=>t.group))].map(g=>{const mem=teams.filter(t=>t.group===g);const n=mem.reduce((s,t)=>s+unread(t.id),0);const key='g:'+g;
   return `<button class="club wide" style="--c:#2b3640" data-t="${esc(key)}" aria-pressed="${team===key}">${ICON.star}<span class="crest">+${mem.length}${bubble(n)}</span>
-  <span><span class="nm">${esc(g)}</span><span class="sub">${n?`${n} nouvelle${n>1?'s':''} news`:'À jour'}</span>${mem.map(t=>{const m=matches[t.id]||{};const nx=m.next&&m.next.opp&&upcoming(m.next.date)?m.next:null;const d=nx&&toD(nx.date);const u=unread(t.id);
+  <span><span class="nm">${esc(g)}</span><span class="sub">${n?`${n} nouvelle${n>1?'s':''} news`:'À jour'}</span>${mem.map(t=>{const m=matches[t.id]||{};const nx=m.next&&m.next.opp&&upcoming(m.next.date,t.sport)?m.next:null;const d=nx&&toD(nx.date);const u=unread(t.id);
    return `<span class="ln"><span class="dot" style="background:${col(t.col)}"></span><span><b>${esc(t.name)}</b>${u?` <b class="r V">${u}</b>`:''}${nx?` · ${d?esc(shortDay(d))+(hasTime(nx.date)?', '+hm(d):''):''} ${nx.home===false?'à':'vs'} ${esc(nx.opp)}`:''}</span></span>`}).join('')}</span></button>`});
  $('clubs').innerHTML=main.join('')+gs.join('');
 }
@@ -247,10 +253,11 @@ function renderAgenda(){
  const ev=[];const lim=Date.now()+8*864e5;
  for(const t of teams){const m=matches[t.id];if(!m)continue;
   if(t.sport==='ski'){(m.races||[]).filter(r=>upcoming(r.date)).forEach(r=>ev.push({t,d:toD(r.date),timed:hasTime(r.date),who:`Ski · ${r.who}`,vs:r.label,tv:r.tv}))}
-  else if(m.next&&m.next.opp&&upcoming(m.next.date))ev.push({t,d:toD(m.next.date),timed:hasTime(m.next.date),who:t.name,vs:`${m.next.home===false?'à':'vs'} ${m.next.opp}${m.next.comp?' · '+m.next.comp:''}`,tv:m.next.tv})}
+  else if(m.next&&m.next.opp&&phase(m.next.date,t.sport)!=='gone'){const ph=phase(m.next.date,t.sport);const d0=toD(m.next.date);const l=m.last&&d0&&m.last.date===ymd(d0)&&m.last.opp===m.next.opp?m.last:null;
+   ev.push({t,d:d0,timed:hasTime(m.next.date),ph,res:l,who:t.name,vs:`${m.next.home===false?'à':'vs'} ${m.next.opp}${m.next.comp?' · '+m.next.comp:''}`,tv:ph==='done'?null:m.next.tv})}}
  const list=ev.filter(e=>e.d&&+e.d<lim).sort((a,b)=>a.d-b.d).slice(0,14);
  $('agenda').hidden=!list.length;
- $('agenda').innerHTML=list.map(e=>{const live=e.timed&&e.d<=Date.now();return `<div class="ev${live?' live':''}" style="--c:${col(e.t.col)}"><div class="when">${live?'En cours':esc(shortDay(e.d))}${e.timed&&!live?`<small>${hm(e.d)}</small>`:''}</div><div class="who">${esc(e.who)}</div><div class="vs">${esc(e.vs)}</div>${e.tv?`<span class="tv">📺 ${esc(e.tv)}</span>`:''}</div>`}).join('');
+ $('agenda').innerHTML=list.map(e=>{const live=e.ph==='live',done=e.ph==='done';return `<div class="ev${live?' live':''}${done?' done':''}" style="--c:${col(e.t.col)}"><div class="when">${live?'En cours':done?(e.res?`Terminé <small>${esc(e.res.score)}</small>`:'Terminé'):esc(shortDay(e.d))}${e.timed&&!live&&!done?`<small>${hm(e.d)}</small>`:''}</div><div class="who">${esc(e.who)}</div><div class="vs">${esc(e.vs)}</div>${e.tv?`<span class="tv">📺 ${esc(e.tv)}</span>`:''}</div>`}).join('');
 }
 function renderCats(){
  const pool=items.filter(i=>known(i)&&inSel(i)&&isNew(i));
@@ -282,7 +289,7 @@ const nMore=i=>moreOf(i).length;
 function openNews(id,push=true){const i=items.find(x=>x.id===id);if(!i)return;const t=tOf(i.team)||{name:'',col:'#555'};const d=toD(i.date)||new Date();curId=id;
  const lng=LNG[String(i.from||'').slice(0,2)];
  $('shCard').style.setProperty('--c',col(t.col));
- $('shBody').innerHTML=`<div class="stripe"></div><div class="meta">${metaHTML(i,t,d)}</div><h2>${esc(i.title)}</h2>${i.summary?`<p class="sum">${esc(i.summary)}</p>`:`<p class="nosum">Le journal ne donne pas de résumé pour cet article : ouvrez-le pour tout lire.</p>`}<p class="meta"><span>${esc(dayLabel(d))}${hasTime(i.date)?' à '+hm(d):''}</span></p>${nMore(i)?`<div class="also"><h4>La même info ailleurs</h4>${moreOf(i).map(m=>`<a href="${esc(safeUrl(m.link)||safeUrl(m.url))}" target="_blank" rel="noopener"><b>${esc(m.source||'Article')} ↗</b><span>${esc(m.title||'')}</span></a>`).join('')}</div>`:''}${i.orig?`<p class="orig">Titre original${lng?' ('+(lng.replace(/^(l'|du |de la )/,''))+')':''} : ${esc(i.orig)}</p>`:''}`;
+ $('shBody').innerHTML=`<div class="stripe"></div><div class="meta">${metaHTML(i,t,d)}</div><h2>${esc(i.title)}</h2>${i.summary?`${i.mix>1?`<p class="mixed">Résumé fait à partir de ${esc(i.mix)} articles</p>`:''}<p class="sum">${esc(i.summary)}</p>`:`<p class="nosum">Le journal ne donne pas de résumé pour cet article : ouvrez-le pour tout lire.</p>`}<p class="meta"><span>${esc(dayLabel(d))}${hasTime(i.date)?' à '+hm(d):''}</span></p>${nMore(i)?`<div class="also"><h4>La même info ailleurs</h4>${moreOf(i).map(m=>`<a href="${esc(safeUrl(m.link)||safeUrl(m.url))}" target="_blank" rel="noopener"><b>${esc(m.source||'Article')} ↗</b><span>${esc(m.title||'')}</span></a>`).join('')}</div>`:''}${i.orig?`<p class="orig">Titre original${lng?' ('+(lng.replace(/^(l'|du |de la )/,''))+')':''} : ${esc(i.orig)}</p>`:''}`;
  const u=safeUrl(i.link)||safeUrl(i.url);const go=$('shGo');if(u){go.href=u;go.hidden=false;go.textContent=`Lire l'article sur ${i.source||'le site'} ↗`}else go.hidden=true;
  const k=lastList.findIndex(x=>x.id===id);$('shPrev').disabled=k<=0;$('shNext').disabled=k<0||k>=lastList.length-1;
  $('shBody').scrollTop=0;

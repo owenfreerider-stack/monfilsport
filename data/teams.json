@@ -11,7 +11,11 @@
   "queries": [
    "\"Bayern Munich\"",
    "Bayern mercato",
-   "de:\"FC Bayern\" Transfer Gerücht"
+   "de:\"FC Bayern\" Transfer Gerücht",
+   "de:\"FC Bayern\" site:kicker.de",
+   "de:\"FC Bayern\" site:sportbild.bild.de OR site:bild.de",
+   "de:\"FC Bayern\" site:sport1.de OR site:tz.de OR site:abendzeitung-muenchen.de OR site:sueddeutsche.de",
+   "\"Bayern Munich\" site:lequipe.fr OR site:eurosport.fr OR site:footmercato.net OR site:rmcsport.bfmtv.com"
   ],
   "tsdb": "Bayern Munich",
   "sources": [
@@ -52,7 +56,9 @@
   "queries": [
    "Tottenham football",
    "Tottenham mercato",
-   "en:Tottenham transfer news"
+   "en:Tottenham transfer news",
+   "en:Tottenham site:bbc.co.uk OR site:theguardian.com OR site:football.london OR site:skysports.com",
+   "Tottenham site:lequipe.fr OR site:eurosport.fr OR site:footmercato.net"
   ],
   "tsdb": "Tottenham Hotspur",
   "sources": [
@@ -90,7 +96,9 @@
   "queries": [
    "Benfica football",
    "Benfica mercato",
-   "pt:Benfica futebol"
+   "pt:Benfica futebol",
+   "pt:Benfica site:abola.pt OR site:record.pt OR site:ojogo.pt OR site:maisfutebol.iol.pt",
+   "Benfica site:lequipe.fr OR site:eurosport.fr OR site:footmercato.net"
   ],
   "exclude": [
    "volley",
@@ -140,7 +148,8 @@
   "animal": "lion",
   "queries": [
    "\"Lausanne HC\"",
-   "LHC hockey Lausanne"
+   "LHC hockey Lausanne",
+   "\"Lausanne HC\" site:24heures.ch OR site:rts.ch OR site:blick.ch OR site:lematin.ch"
   ],
   "tsdb": "Lausanne HC",
   "sources": [
@@ -220,7 +229,12 @@
    "\"National League\" hockey",
    "Ligue nationale hockey",
    "hockey suisse National League",
-   "de:\"National League\" Eishockey"
+   "de:\"National League\" Eishockey",
+   "\"National League\" transfert",
+   "hockey suisse transfert saison prochaine",
+   "de:\"National League\" Transfer",
+   "de:Eishockey \"nächste Saison\" wechselt OR verpflichtet OR unterschreibt",
+   "de:\"EV Zug\" OR \"SC Bern\" OR \"HC Davos\" OR \"Fribourg-Gottéron\" OR \"HC Lugano\" Eishockey"
   ],
   "kw": [
    "national league",
@@ -252,7 +266,16 @@
    "zurich",
    "zsc",
    "lausanne",
-   "lhc"
+   "lhc",
+   "zug",
+   "bern",
+   "biel",
+   "genf",
+   "fr gotteron",
+   "hc davos",
+   "ev zug",
+   "sc bern",
+   "hc lugano"
   ],
   "exclude": [
    "ahl",
@@ -392,7 +415,8 @@
   "animal": "lion",
   "group": "Autres clubs",
   "queries": [
-   "\"ZSC Lions\""
+   "\"ZSC Lions\"",
+   "de:\"ZSC Lions\" site:nzz.ch OR site:tagesanzeiger.ch OR site:blick.ch OR site:watson.ch"
   ],
   "tsdb": "ZSC Lions",
   "sources": [
@@ -444,7 +468,8 @@
   "ab": "VFB",
   "group": "Autres clubs",
   "queries": [
-   "\"VfB Stuttgart\""
+   "\"VfB Stuttgart\"",
+   "de:\"VfB Stuttgart\" site:kicker.de OR site:stuttgarter-zeitung.de OR site:stuttgarter-nachrichten.de"
   ],
   "tsdb": "VfB Stuttgart",
   "sources": [
@@ -473,7 +498,8 @@
   "animal": "eagle",
   "group": "Autres clubs",
   "queries": [
-   "\"Crystal Palace\" football"
+   "\"Crystal Palace\" football",
+   "en:\"Crystal Palace\" site:bbc.co.uk OR site:theguardian.com OR site:skysports.com"
   ],
   "tsdb": "Crystal Palace",
   "sources": [
