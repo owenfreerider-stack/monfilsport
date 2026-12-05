@@ -15,6 +15,12 @@ from html.parser import HTMLParser
 from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
 
+START = time.time()
+BUDGET = 13 * 60  # au-dela, on arrete les extras (resumes, lectures) et on enregistre
+
+def time_left():
+    return BUDGET - (time.time() - START)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DATA = os.path.join(ROOT, "data")
 KEEP_DAYS = 10
@@ -241,7 +247,9 @@ def update_news(teams, old):
     # titres sans le nom du club (ex. "X rejoindra Zoug la saison prochaine") : on lit l'article
     saved, per = 0, {}
     for doc, kws, excl in sorted(rescue, key=lambda r: r[0]["date"], reverse=True):
-        if per.get(doc["team"], 0) >= 12:
+        if time_left() < 9 * 60:
+            break
+        if per.get(doc["team"], 0) >= 6:
             continue
         per[doc["team"]] = per.get(doc["team"], 0) + 1
         checked.add(doc["id"])
@@ -422,7 +430,7 @@ def to_french(text, tries=3):
                 return tr
         except Exception as e:
             print(f"  ! traduction resume: {e}", file=sys.stderr)
-        time.sleep(2 + 3 * k)
+        time.sleep(1 + 2 * k)
     return None
 
 def translate_news(news, limit=250):
@@ -432,6 +440,8 @@ def translate_news(news, limit=250):
             d["title"] = d.pop("orig")
             d.pop("from", None)
     for d in news:
+        if time_left() < 4 * 60:
+            break
         if d.get("tr") or done >= limit:
             continue
         if d.get("lang", "fr") == "fr" and len(FR_HINT.findall(norm(d["title"]))) >= 2:
@@ -625,7 +635,7 @@ def enrich(news, limit=70):
     # 1) corrige les resumes restes dans une autre langue
     fixed = 0
     for d in news:
-        if fixed >= 40:
+        if fixed >= 25 or time_left() < 7 * 60:
             break
         raw = d.get("sum_raw") or (d.get("summary") if d.get("summary") and not looks_french(d["summary"]) else None)
         if raw:
@@ -647,6 +657,8 @@ def enrich(news, limit=70):
                     m.pop("summary", None)
     done = 0
     for d in news:
+        if time_left() < 5 * 60:
+            break
         if d.get("enr", 0) >= 2 or done >= limit:
             continue
         d["enr"] = d.get("enr", 0) + 1
@@ -672,8 +684,10 @@ def enrich(news, limit=70):
         time.sleep(0.8)
     extra = 0
     for d in news:
-        if any(m.get("url") for m in d.get("more", [])) and extra < 60:
-            extra += mix_group(d, 60 - extra)
+        if time_left() < 3 * 60:
+            break
+        if any(m.get("url") for m in d.get("more", [])) and extra < 40:
+            extra += mix_group(d, 40 - extra)
     print(f"resumes: {done} essais, {extra} autres sources, {sum(1 for d in news if d.get('mix'))} resumes melanges")
     return news
 
