@@ -366,13 +366,14 @@ function renderFeed(){
  for(const i of list.slice(0,shown)){const t=tOf(i.team);const d=toD(i.date)||new Date();const lab=dayLabel(d);
   if(lab!==cur){if(cur)html+='</ul>';html+=`<h3 class="day">${esc(lab)}</h3><ul class="feed">`;cur=lab}
   html+=`<li class="item${isNew(i)?' new':''}" style="--c:${col(t.col)}" data-id="${esc(i.id)}"><button class="lk" data-open="${esc(i.id)}">
-   <div class="meta">${metaHTML(i,t,d)}</div>
+   <div class="meta">${metaHTML(i,t,d,!team||team.startsWith('g:'))}</div>
    <h3>${esc(i.title)}</h3>${i.summary?`<p class="ex">${esc(i.summary)}</p>`:''}</button></li>`}
  $('feed').innerHTML=banner+html+'</ul>';
 }
-function metaHTML(i,t,d){const site=/^[a-z0-9.-]+\.[a-z]{2,}$/i.test(i.site||'')?i.site:'';
+const SPORTI={foot:'⚽',hockey:'🏒',ski:'⛷️'};
+function metaHTML(i,t,d,showTeam=true){const site=/^[a-z0-9.-]+\.[a-z]{2,}$/i.test(i.site||'')?i.site:'';
  return `${site?`<img src="https://www.google.com/s2/favicons?domain=${esc(site)}&sz=32" alt="" loading="lazy">`:''}<span class="src">${esc(i.source||'')}</span><span>${hasTime(i.date)?esc(ago(d)):''}</span>
-   <span class="tag team">${esc(t.name)}</span>${i.cat==='transfert'?(i.rumeur===false?'<span class="tag transfert">Transfert officiel</span>':'<span class="tag rum">Rumeur</span>'):i.cat&&i.cat!=='club'?`<span class="tag ${esc(i.cat)}">${esc(CATNAME[i.cat]||i.cat)}</span>`:''}${nMore(i)?`<span class="tag nsrc" title="${nMore(i)+1} journaux">+${nMore(i)}</span>`:''}`}
+   ${showTeam?`<span class="tag team">${SPORTI[t.sport]?SPORTI[t.sport]+' ':''}${esc(t.name)}</span>`:''}${i.cat==='transfert'?(i.rumeur===false?'<span class="tag transfert">Transfert officiel</span>':'<span class="tag rum">Rumeur</span>'):i.cat?`<span class="tag ${esc(i.cat)}">${esc(i.cat==='club'?'Actu':(CATNAME[i.cat]||i.cat))}</span>`:''}${nMore(i)?`<span class="tag nsrc" title="${nMore(i)+1} journaux">+${nMore(i)}</span>`:''}`}
 let lastList=[],curId=null;
 const moreOf=i=>(Array.isArray(i.more)?i.more:[]).filter(m=>safeUrl(m.link)||safeUrl(m.url));
 const nMore=i=>moreOf(i).length;
