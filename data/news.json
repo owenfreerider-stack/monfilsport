@@ -393,7 +393,7 @@
  {
   "id": "benfica-cd3ab92cc1",
   "team": "benfica",
-  "title": "Inquiétude à Benfica concernant la blessure de Len…",
+  "title": "Inquiétude à Benfica concernant la blessure de Lenglet",
   "source": "YSscores",
   "site": "ysscores.com",
   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRDFkRnlGY3g5WTFYYk9uUGxsWXJBRGw2Y2FvSUItQWtBdXpkblRzdEpiNXNwOGhXRWRsN20tX0RFY1VHOFk4RU53Y05lN0lPYS00MWJBV2hYcjM5b2EwaUtsb2tDMERXMF9KRmdsNVJ4RHcxUGJXT2RzWm5NcUs4UVBBcTg5emZPMHJBcUZrVUhSLVRvZGtIaEJOWXJDRVNtOGh6TUJtbVdQZw?oc=5",
@@ -477,7 +477,21 @@
    "spurs-4c656940f3"
   ],
   "sv": 4,
-  "dchk": 1
+  "dchk": 1,
+  "more": [
+   {
+    "id": "spurs-bbdb6302f1",
+    "title": "Nouvelles du transfert de Tottenham: le club pourrait faire face à un rebondissement suite à la sortie du défenseur de 25 millions de livres sterling",
+    "source": "Vital Football",
+    "site": "vitalfootball.co.uk",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZms1REtiR2xZX1l4Vzc4ZnRpZ2cxOFJka3RtNGFhdGx6U21jRXBYZ0RFVUQ4dTRkazlNVENwb2gyOVJGRUZrc2V6bkJLNncyaE5odDc1OTVOd3hzZXZrYzRXYy01cGNyS1Z5QkpRX2M0dWpQLVQyV0cxY2tlS1lBZHU1QkpfSHB6SGZEZ3ViMzlBR1htdDg4ZEI5NlNuOVdl?oc=5",
+    "date": "2026-12-05T11:01:34Z"
+   },
+   {
+    "id": "spurs-355eaadbb4",
+    "dup": 1
+   }
+  ]
  },
  {
   "id": "nl-1c51f75528",
@@ -530,6 +544,20 @@
   ],
   "sv": 4,
   "dchk": 1
+ },
+ {
+  "id": "benfica-1d8898dc18",
+  "team": "benfica",
+  "title": "BENFICA-ACADÉMICA, 0-3 (Miguel Pedro 4', Berger 32', Luís Aguiar 65')",
+  "source": "Record",
+  "site": "record.pt",
+  "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPUW5FS3Jpc0tPX3ZtZzNtWEVXS0FJVkRzbGItZjZjeWVVaDFpeDZsQWtRSnBqR0hjUUhVSzBXVXFneU5rVG5HS2YyV0hOSld4ZzhSbGNiUll3dkZpdlQ1ZGNMWnQ0MThNMmNCVFJNb2VVOTFMM0V6a2lyeVQyQnlkSnVuM2RZaGwzRHlHR0NiR1l3MnN6TW9tRUUzNm9KQ1JndTlLRDVCcW54Skc1dW8tdERoUFF6dG0wcVlnOERKcFZSMGtUaldCTk9WRFl5NllNaUttVE9wdWQ0OF9YNm5lQjNKN0hrRWN2RUVpcU5xdXZObXZLeXZmX2Rn?oc=5",
+  "date": "2026-12-06T10:06:26Z",
+  "added": 1796579201255,
+  "cat": "match",
+  "lang": "pt",
+  "tr": 1,
+  "cv": 2
  },
  {
   "id": "spurs-fc5c4c02c6",
@@ -820,18 +848,18 @@
   ]
  },
  {
-  "id": "lhc-2aaaa60ae5",
-  "team": "lhc",
-  "title": "Un derby romand aux couleurs de la Saint-Nicolas",
-  "source": "Lausanne HC",
-  "site": "lausannehc.ch",
-  "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOTBhOWtUMmk2ZEdONV9CLWVIeTFZNUJTamRGanJ6ejk4VGRSSFVGSERWbXk4SkxiemJIQkJSRjFPNGpleWVDMWNHMHRzV252WXg4TWRCT05Ic0xFU2pXNWNaTzRSNFJwOUI4NjVVbkgzbkFHcHdrcENCQ0oxSVkyWDF2N1lBNFhpZEF4WnJKTkNRcERTZGdZ?oc=5",
-  "date": "2026-12-06T08:01:15Z",
-  "added": 1796547309164,
-  "cat": "match",
+  "id": "nl-3b2db4bc59",
+  "team": "nl",
+  "title": "Miracle en Ajoie, la Saint-Martin est passée et le HCA n’est pas largué",
+  "source": "24 Heures",
+  "site": "24heures.ch",
+  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQWxzWkNxUUlyUEJZZDNVX2QzNndSY1pXbE8yVGFPUm9BS09aVDhRVmxZZkZsY29pMUpNc3VZT011cDdJeVpTd2g1bVVpODk1dzJQZUhuY1VFZkk4Q0hiYVZoLTBXTjRTR19qd19QanFKQUxGT1BUTHJULTMyQ0VDa1ZrRlRlTzNEakZhVnRzZmRHMTFSZlJ1YmFvcGFJVUk?oc=5",
+  "date": "2026-12-06T08:02:18Z",
+  "added": 1796579210927,
+  "cat": "club",
   "lang": "fr",
-  "cv": 2,
-  "tr": 1
+  "tr": 1,
+  "cv": 2
  },
  {
   "id": "spurs-93aa504bec",
@@ -1117,6 +1145,14 @@
     "site": "skysports.com",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcmhHOWw4WTdrWVpmRzFPS2hocGtWS0kwaUNtWTdlMmlZdGxVeWhBTkl6bks0dU9lc212cUhiZllIUWJ1N3NoU2lHdkVzSEFpdGtYbnVpQVpRYmRqSnM4QTBsRHJCdE5QVWo4VHp6aU1TVGtsOVVkdGhzbnhKQnJBdjRSemxXa3FvX0ZxbEpIaTBFN1ZBQVJBejdlbmdFRlFwcHJka2FGdklmSThzYUpQbA?oc=5",
     "date": "2026-12-06T14:20:27Z"
+   },
+   {
+    "id": "spurs-f83821a02c",
+    "title": "Le sublime but de Mohamed Kudus avec Tottenham dans le derby contre Arsenal en Premier League en vidéo",
+    "source": "L'Équipe",
+    "site": "lequipe.fr",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNVVA3Vm5VbC1rLWhpekZIa3BuY0NwaTF1a0ZtV1JhVlg5bEEzRVFwU1V2MWpKckhlTFJ3YkdSc29CSGpINGdpSmJmZ1p1VU9fcFpheTR3aEVZbVlOOWJVWC05Ny1VMDNIUkNZU1pEMWNKYThTM0tPYzdJLW0tYzBvTnBnQWExc1JqWGlxVXNobWFBWXBRdUdHR2E2UXNDN0NBRGoxQ0lhX0MtUnNHTlljS1hHdG9OMzFmR1pjaVpFV1BiZlpnenZCMVh1Z2JsX0tVYk50WFE3eEE1bHUzQlg0YnJ4MVB2N0hn?oc=5",
+    "date": "2026-12-06T17:42:21Z"
    }
   ],
   "dchk": 1
@@ -1209,7 +1245,8 @@
     "id": "stuttgart-653ec2962d",
     "dup": 1
    }
-  ]
+  ],
+  "dchk": 1
  },
  {
   "id": "stuttgart-a26b6f7eee",
@@ -1233,7 +1270,8 @@
   "sumsrc": [
    "stuttgart-a26b6f7eee"
   ],
-  "sv": 4
+  "sv": 4,
+  "dchk": 1
  },
  {
   "id": "nl-8a9ea9ce74",
@@ -1272,7 +1310,8 @@
   "sumsrc": [
    "nl-8a9ea9ce74"
   ],
-  "sv": 4
+  "sv": 4,
+  "dchk": 1
  },
  {
   "id": "spurs-7575188fd7",
@@ -1306,7 +1345,8 @@
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaWIxTlB1X002MENscVY1cWRUekUtbEVMNmN3SmhjbVp6THVZYmtOZ1psdTk2WmFDcHB6YXJ2aUhQcXBQX3BTSUJzQzh1YUlkdEhUZ29RZURZX01rZExlWFgtOHh4LW1wMmpuMGFTenl2cjM5WVNTNHFKZy1KVjVET3g2ZmlOVUV0TEQtelo3bHlQTXc?oc=5",
     "date": "2026-12-05T22:32:14Z"
    }
-  ]
+  ],
+  "dchk": 1
  },
  {
   "id": "nl-976646ec70",
@@ -1353,7 +1393,8 @@
   "sumsrc": [
    "nl-976646ec70"
   ],
-  "sv": 4
+  "sv": 4,
+  "dchk": 1
  },
  {
   "id": "zsc-e6770a064d",
@@ -1387,7 +1428,8 @@
   "sumsrc": [
    "zsc-e6770a064d"
   ],
-  "sv": 4
+  "sv": 4,
+  "dchk": 1
  },
  {
   "id": "nl-6aa2b83c00",
@@ -1419,7 +1461,8 @@
   "sumsrc": [
    "nl-6aa2b83c00"
   ],
-  "sv": 4
+  "sv": 4,
+  "dchk": 1
  },
  {
   "id": "lhc-f4efadb2be",
@@ -1457,7 +1500,8 @@
   "sumsrc": [
    "nl-e8c622a560"
   ],
-  "sv": 4
+  "sv": 4,
+  "dchk": 1
  },
  {
   "id": "zsc-dc47b678a9",
@@ -1481,7 +1525,8 @@
   "sumsrc": [
    "zsc-dc47b678a9"
   ],
-  "sv": 4
+  "sv": 4,
+  "dchk": 1
  },
  {
   "id": "nl-d410a1eed7",
@@ -1527,7 +1572,8 @@
   "sumsrc": [
    "nl-918c5296d4"
   ],
-  "sv": 4
+  "sv": 4,
+  "dchk": 1
  },
  {
   "id": "ski-3f02d75ce8",
@@ -1559,7 +1605,8 @@
   "sumsrc": [
    "ski-3f02d75ce8"
   ],
-  "sv": 4
+  "sv": 4,
+  "dchk": 1
  },
  {
   "id": "ski-4d56a6f36e",
@@ -1591,7 +1638,8 @@
   "sumsrc": [
    "ski-4d56a6f36e"
   ],
-  "sv": 4
+  "sv": 4,
+  "dchk": 1
  },
  {
   "id": "nl-4038bd2260",
@@ -1622,7 +1670,8 @@
     "id": "nl-b5507c8589",
     "dup": 1
    }
-  ]
+  ],
+  "dchk": 1
  },
  {
   "id": "benfica-39c74497aa",
@@ -1734,7 +1783,8 @@
   ],
   "enr": 2,
   "link": "https://www.ojogo.pt/futebol/artigo/pavlidis-e-prestianni-deram-goleada-ao-benfica-diante-do-nacional-assista-ao-resumo/18155891",
-  "summary": "Benfica a gagné ce samedi, 4-0, au Nacional, en huitièmes de finale de la I League, avec trois buts de Pavlidis et un de Prestianni, et s'est rapproché provisoirement du leader, le FC Porto, qui visite les Açoriens de Santa Clara. Rappelez-vous les meilleurs moments"
+  "summary": "Benfica a gagné ce samedi, 4-0, au Nacional, en huitièmes de finale de la I League, avec trois buts de Pavlidis et un de Prestianni, et s'est rapproché provisoirement du leader, le FC Porto, qui visite les Açoriens de Santa Clara. Rappelez-vous les meilleurs moments",
+  "dchk": 1
  },
  {
   "id": "benfica-2ed07a0f83",
@@ -1756,7 +1806,8 @@
    }
   ],
   "enr": 2,
-  "link": "https://www.eurosport.fr/football/liga-portugaise/2026-2027/cd-nacional-sl-benfica_mtc21896175/live-lineup.shtml"
+  "link": "https://www.eurosport.fr/football/liga-portugaise/2026-2027/cd-nacional-sl-benfica_mtc21896175/live-lineup.shtml",
+  "dchk": 1
  },
  {
   "id": "palace-bb6d9038f8",
@@ -2110,7 +2161,8 @@
   ],
   "enr": 2,
   "link": "https://www.swisshabs.ch/fr/article/formation-des-equipes-et-joueurs-indisponibles-pour-le-match-lausanne-hc-vs-ev-zug-2",
-  "tr": 1
+  "tr": 1,
+  "dchk": 1
  },
  {
   "id": "benfica-5d36d8d326",
@@ -2365,20 +2417,6 @@
   "enr": 2
  },
  {
-  "id": "nl-d66b1756eb",
-  "team": "nl",
-  "title": "Le CP Berne a retrouvé le sourire grâce à son nouvel entraîneur",
-  "source": "Blick",
-  "site": "blick.ch",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVklEZ19JTDFqVnFBRzlnMWxlcFRmQjhxSGxEQW5SVGtNSUFoeGx1Q2N6Z0xWMTNJNUhaNUlXZTg4cWpqajVweUdEOGVMcnVFTEhZVFgxT2xSczhMNW50ajVzOUQydjRsZC1aSFg5MlZFdzE0aTBIb2dZVEFKb3dkTFViSGFGeU9mVDB5M3FuWnNpRlZhMzNVcmdwSjltSThtYWg2NmlpUQ?oc=5",
-  "date": "2026-12-05T12:45:00Z",
-  "added": 1796575907446,
-  "cat": "club",
-  "lang": "fr",
-  "tr": 1,
-  "cv": 2
- },
- {
   "id": "zsc-caaed9053b",
   "team": "zsc",
   "title": "Le talent du ZSC Dedial dans sa première interview : « Rêve réalisé » (B+)",
@@ -2468,7 +2506,8 @@
   "sumsrc": [
    "benfica-1c6ed65aba"
   ],
-  "sv": 4
+  "sv": 4,
+  "dchk": 1
  },
  {
   "id": "ski-312c9fed3f",
@@ -2490,7 +2529,8 @@
   "sumsrc": [
    "ski-312c9fed3f"
   ],
-  "sv": 4
+  "sv": 4,
+  "dchk": 1
  },
  {
   "id": "ski-4bab7be884",
@@ -2512,7 +2552,8 @@
   "sumsrc": [
    "ski-4bab7be884"
   ],
-  "sv": 4
+  "sv": 4,
+  "dchk": 1
  },
  {
   "id": "bayern-d94eb94755",
@@ -2580,7 +2621,8 @@
   "tr": 1,
   "cv": 2,
   "enr": 2,
-  "link": "https://www.24heures.ch/franjo-von-allmen-le-skieur-se-confie-sur-son-ascension-403430365196"
+  "link": "https://www.24heures.ch/franjo-von-allmen-le-skieur-se-confie-sur-son-ascension-403430365196",
+  "dchk": 1
  },
  {
   "id": "spurs-5bf315caa8",
@@ -2755,7 +2797,8 @@
    "bayern-527a36fc70",
    "bayern-821be30bc9"
   ],
-  "sv": 4
+  "sv": 4,
+  "dchk": 1
  },
  {
   "id": "bayern-87a97da9a9",
@@ -2856,7 +2899,8 @@
   "sumsrc": [
    "bayern-87a97da9a9"
   ],
-  "sv": 4
+  "sv": 4,
+  "dchk": 1
  },
  {
   "id": "nl-b82f969f0d",
@@ -2912,7 +2956,8 @@
   "sumsrc": [
    "nl-b82f969f0d"
   ],
-  "sv": 4
+  "sv": 4,
+  "dchk": 1
  },
  {
   "id": "ski-1431360f11",
@@ -2944,7 +2989,8 @@
   "sumsrc": [
    "ski-1431360f11"
   ],
-  "sv": 4
+  "sv": 4,
+  "dchk": 1
  },
  {
   "id": "spurs-eb53a75d03",
@@ -3084,7 +3130,8 @@
   "sumsrc": [
    "bayern-1e5b6eb415"
   ],
-  "sv": 4
+  "sv": 4,
+  "dchk": 1
  },
  {
   "id": "palace-7b8821da30",
@@ -5008,6 +5055,14 @@
     "date": "2026-12-03T23:08:56Z"
    },
    {
+    "id": "spurs-81f79fdc64",
+    "title": "Premier League: Roberto De Zerbi post-match interview - Tottenham Hotspur 1-1 Fulham",
+    "source": "BBC",
+    "site": "bbc.co.uk",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9QQW1UOWF5UGdzaHFWc2lWbWJ6REtodmhfZFIwX3dVQlpkampjLWxSUkRrcjFxbEJSSE4wcXZ1ejJNNEVwYkx2ZXpLUy1vU2hiNk5VazJhdGg3T0M2ZXBySXJSTmdpS2s3?oc=5",
+    "date": "2026-12-03T22:42:04Z"
+   },
+   {
     "id": "spurs-40e7a536fd",
     "dup": 1
    },
@@ -5360,20 +5415,6 @@
   "tr": 1,
   "cv": 2,
   "enr": 2
- },
- {
-  "id": "lhc-b9af107b9c",
-  "team": "lhc",
-  "title": "En noir pour le 5 à la suite",
-  "source": "Lausanne HC",
-  "site": "lausannehc.ch",
-  "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1YUmJ0Y3p5c08wZFlVeG1YX3FfV1NXX2piaEpaMmkzNlpWMFNpV0pYTGYtRDZCWDdKX056Tnc0SC1ZRkF2NXFFUVhuQk85X2I5aEdWeFA2bXR5MVI0V2I5dE9aVjhQd0FNM2NXM1ltUUs5c2RWYzdzTFhn?oc=5",
-  "date": "2026-12-02T08:01:44Z",
-  "added": 1796541256506,
-  "cat": "match",
-  "lang": "fr",
-  "cv": 2,
-  "tr": 1
  },
  {
   "id": "lhc-9037bbcc52",
