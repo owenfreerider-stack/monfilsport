@@ -151,6 +151,18 @@ def title_key(t):
 def has_kw(text, kws):
     return any(re.search(r"(?<![a-z0-9])" + re.escape(k) + r"(?![a-z0-9])", text) for k in kws if k)
 
+NOISE_N = None
+def excluded(nt, t):
+    """Mots exclus du club (mots entiers, ex. 'volley', 'benfica b') + bruit general (pronostics...)."""
+    global NOISE_N
+    if NOISE_N is None:
+        NOISE_N = [norm(x) for x in NOISE]
+    return has_kw(nt, [norm(x).strip() for x in t.get("exclude", [])]) or any(x in nt for x in NOISE_N)
+
+OTHER_SPORTS = ["hoquei", "hoquei em patins", "basquetebol", "basket", "basketball", "voleibol", "volei", "volleyball",
+                "andebol", "handball", "futsal", "polo aquatico", "water polo", "rink hockey", "eishockey", "futebol feminino",
+                "feminino", "feminina", "women's", "frauen", "basquete", "pallavolo", "pallacanestro"]
+
 def score(n, skier_kw):
     s = {"coulisses": 3.5, "transfert": 2.6, "blessure": 2.2, "match": 1.8, "club": 1.0}.get(n["cat"], 1)
     src = norm(n.get("source", "") + " " + n.get("site", ""))
@@ -187,7 +199,7 @@ def update_news(teams, old):
         kws = [norm(x) for x in t.get("kw", [])] or [norm(t["name"])]
         own = [norm(x) for x in t.get("own", [])]
         excl = [norm(x) for x in t.get("exclude", []) + NOISE]
-        if any(x in nt for x in excl) or not (has_kw(nt, kws) or n.get("body_ok") or (own and any(o in src for o in own))):
+        if excluded(nt, t) or not (has_kw(nt, kws) or n.get("body_ok") or (own and any(o in src for o in own))):
             del by_id[nid]
             continue
         if n.get("cat") == "club":  # reclasse avec les mots-cles actuels (titre traduit + original)
@@ -221,7 +233,7 @@ def update_news(teams, old):
                 src = norm(it["source"] + " " + it["site"])
                 if len(title) < 25 or FOREIGN.search(title) or FOREIGN.search(it["source"]):
                     continue
-                if any(x in nt for x in excl) or any(b in src for b in BAD_SOURCES):
+                if excluded(nt, t) or has_kw(nt, [norm(x) for x in base]) or any(b in src for b in BAD_SOURCES):
                     continue
                 body_check = False
                 if not has_kw(nt, kws) and not (own and any(o in src for o in own)):
@@ -264,7 +276,7 @@ def update_news(teams, old):
             txt = teaser(real)
             ntx = norm(txt)
             # le club doit etre cite des le debut de l'article (pas juste en passant)
-            if txt and has_kw(ntx[:250], kws) and not any(x in ntx for x in excl):
+            if txt and has_kw(ntx[:250], kws) and not any(has_kw(ntx, [x]) for x in excl):
                 doc["link"], doc["body_ok"], doc["sum_raw"] = real, 1, txt
                 by_id[doc["id"]] = doc
                 saved += 1
@@ -673,6 +685,171 @@ def mix_group(d, budget):
         d["summary"] = parts[0]
     return used
 
+
+# ---------- vrais resumes : on lit les articles et on garde les phrases importantes ----------
+JUNK_SENT = ["cookie", "abonn", "newsletter", "javascript", "publicit", "inscri", "lire aussi", "a lire", "copyright",
+             "werbung", "subscribe", "sign up", "datenschutz", "anmelden", "telecharg", "commentaire", "assine",
+             "leia tambem", "lesen sie auch", "read more", "click here", "cliquez", "keystone", "getty", "afp/",
+             "image:", "photo:", "foto:", "video:", "live-ticker", "liveticker", "en direct", "follow us", "suivez-nous",
+             "whatsapp", "instagram", "twitter", "facebook", "tiktok", "app ", "podcast", "updated", "mis a jour"]
+
+def page_html(url):
+    raw = get(url, timeout=20, limit=1_500_000)
+    m = re.search(rb'charset=["\']?([A-Za-z0-9_-]+)', raw[:4000])
+    enc = m.group(1).decode() if m else "utf-8"
+    try:
+        return raw.decode(enc, "replace")
+    except LookupError:
+        return raw.decode("utf-8", "replace")
+
+def article_sentences(url):
+    """Les premieres phrases utiles de l'article (chapeau + debut du texte)."""
+    html = page_html(url)
+    head, _, body = html.partition("</head>")
+    mp = MetaParser()
+    try:
+        mp.feed(head)
+    except Exception:
+        pass
+    desc = [re.sub(r"\s+", " ", htmlmod.unescape(v)).strip() for v in mp.meta.values()]
+    desc = [d for d in desc if len(d) > 40 and not d.startswith("http")]
+    pp = ParaParser()
+    try:
+        pp.feed(body)
+    except Exception:
+        pass
+    blocks = ([max(desc, key=len)] if desc else []) + [t for t in pp.paras if 60 <= len(t) <= 1500 and t.count("|") < 2]
+    out, seen = [], set()
+    for b in blocks:
+        b = re.sub(r"\s*[|–]\s*[^|–.]{3,80}$", "", b)
+        for snt in (sentences(b) or [b]):
+            snt = snt.strip()
+            ns = norm(snt)
+            if not (40 <= len(snt) <= 330) or any(j in ns for j in JUNK_SENT) or snt.startswith("http"):
+                continue
+            k = title_key(snt)[:80]
+            if k in seen:
+                continue
+            seen.add(k)
+            out.append(snt)
+            if len(out) >= 14:
+                return out
+    return out
+
+def pick_sentences(groups, title, n=6, limit=820):
+    """groups = [phrases de l'article 1, phrases de l'article 2, ...] -> les phrases qui resument le mieux,
+    en evitant de repeter la meme info (chaque phrase choisie doit apporter des mots nouveaux)."""
+    from collections import Counter
+    df = Counter()
+    for g in groups:
+        for w in set(w for x in g for w in tokens(x)):
+            df[w] += 1
+    tf = Counter(w for g in groups for x in g for w in tokens(x))
+    tt = tokens(title)
+    weight = {w: tf[w] * (1 + 0.8 * (df[w] - 1)) + (3 if w in tt else 0) for w in tf}
+    cands = []
+    for si, g in enumerate(groups):
+        for pos, x in enumerate(g):
+            tk = tokens(x)
+            if len(tk) >= 4:
+                bonus = (1.35 if pos == 0 else 1.15 if pos <= 2 else 1.0) * (1.15 if re.search(r"\d+\s*[-:]\s*\d+", x) else 1.0)
+                cands.append([pos, si, x, tk, bonus])
+    chosen, covered, size = [], set(), 0
+    while cands and len(chosen) < n:
+        def gain(c):
+            new = c[3] - covered
+            return sum(weight[w] for w in new) / (len(c[3]) ** 0.7) * c[4] * (len(new) / len(c[3]))
+        best = max(cands, key=gain)
+        if gain(best) <= 0.5 or (size + len(best[2]) > limit and chosen):
+            cands.remove(best)
+            if size + len(best[2]) > limit and chosen:
+                continue
+            break
+        chosen.append(best)
+        covered |= best[3]
+        size += len(best[2]) + 1
+        cands.remove(best)
+    chosen.sort(key=lambda c: (c[0], c[1]))  # dans l'ordre de lecture
+    return [c[2] for c in chosen]
+
+def lines_to_french(lines):
+    text = "\n".join(lines)
+    if looks_french(text):
+        return lines
+    fr = to_french(text, tries=2)
+    if not fr:
+        return None
+    out = [l.strip() for l in fr.split("\n") if l.strip()]
+    return out or None
+
+def summarize(news, cache, max_groups=30, sport_of=None):
+    sport_of = sport_of or {}
+    """Pour chaque news : lit l'article (et ceux des autres journaux sur le meme sujet) et ecrit un resume de 5-6 phrases."""
+    done = fetched = 0
+    for d in news:
+        if time_left() < 4 * 60 or done >= max_groups:
+            break
+        srcs = [d] + [m for m in d.get("more", []) if m.get("url")][:4]
+        # 1) lire les articles pas encore lus
+        for m in srcs:
+            key = m.get("id") or m.get("url")
+            if key in cache or time_left() < 4 * 60:
+                continue
+            link = m.get("link")
+            if not link or "news.google.com" in link:
+                if GN["blocked"] or GN["n"] >= GN_MAX:
+                    continue
+                try:
+                    link = gnews_real_url(m["url"])
+                except Exception as e:
+                    print(f"  ! lien {key}: {e}", file=sys.stderr)
+                    link = m["url"]
+                if "news.google.com" in link:
+                    continue
+                m["link"] = link
+                if m is d and not d.get("site"):
+                    d["site"] = urllib.parse.urlparse(link).netloc.replace("www.", "")
+            try:
+                cache[key] = article_sentences(link)
+            except Exception as e:
+                cache[key] = []  # site ferme aux robots : on n'insiste pas
+                print(f"  ! lecture {key}: {e}", file=sys.stderr)
+            fetched += 1
+            time.sleep(0.5)
+        # 1b) club de foot : si l'article parle d'un autre sport (hockey, basket, volley...), on retire la news
+        if sport_of.get(d["team"]) == "foot" and cache.get(d["id"]):
+            lead = norm(" ".join(cache[d["id"]][:3]))
+            if has_kw(lead, OTHER_SPORTS):
+                d["drop"] = 1
+                print(f"  - retire (autre sport): {d['title'][:70]}", file=sys.stderr)
+                continue
+        # 2) ecrire le resume avec tout ce qui a ete lu
+        have = [m for m in srcs if cache.get(m.get("id") or m.get("url"))]
+        ids = sorted(m.get("id") or m.get("url") for m in have)
+        if not have or (d.get("sumsrc") == ids and d.get("sv") == 4):
+            continue
+        if TR["blocked"]:
+            continue
+        picked = pick_sentences([cache[m.get("id") or m.get("url")] for m in have], d.get("orig") or d["title"])
+        if len(" ".join(picked)) < 120:
+            d["sumsrc"], d["sv"] = ids, 4  # trop peu de texte : on garde ce qu'on avait
+            continue
+        fr = lines_to_french(picked)
+        if not fr:
+            continue  # traduction en pause : on reessaiera
+        d["summary"] = " ".join(fr)
+        d["mix"] = len(have)
+        d["sumsrc"], d["sv"] = ids, 4
+        for k in ("summary1", "sum_raw", "fr_ok"):
+            d.pop(k, None)
+        done += 1
+    for d in news:
+        for m in d.get("more", []):
+            for k in ("summary", "tried"):
+                m.pop(k, None)
+    print(f"resumes: {fetched} articles lus, {done} resumes ecrits, {sum(1 for d in news if d.get('sv') == 4 and d.get('summary'))} au total")
+    return news
+
 def enrich(news, limit=70):
     # 1) corrige les resumes restes dans une autre langue
     fixed = 0
@@ -832,7 +1009,12 @@ def main():
     teams = load("teams.json", [])
     if os.environ.get("ONLY") != "matches":
         news = translate_news(update_news(teams, load("news.json", [])))
-        save("news.json", enrich(translate_news(cluster(news, teams))))
+        news = translate_news(cluster(news, teams))
+        cache = load("articles.json", {})
+        news = [d for d in summarize(news, cache, sport_of={t["id"]: t["sport"] for t in teams}) if not d.get("drop")]
+        keep = {k for d in news for k in [d["id"]] + [m.get("id") or m.get("url") for m in d.get("more", [])]}
+        save("articles.json", {k: v for k, v in cache.items() if k in keep})
+        save("news.json", news)
     if os.environ.get("ONLY") != "news":
         ids = load("tsdb_ids.json", {})
         save("matches.json", update_matches(teams, load("matches.json", {}), ids))

@@ -94,9 +94,11 @@ input:focus{outline:2px solid var(--acc);outline-offset:1px}
 .sh-body{overflow:auto;padding:6px 20px 18px;-webkit-overflow-scrolling:touch}
 .sh-body .stripe{height:5px;border-radius:5px;background:var(--c);margin:6px 0 14px;width:64px}
 .sh-body h2{font:800 clamp(25px,6.4vw,34px)/1.12 "Barlow Condensed",sans-serif;margin:10px 0 14px;letter-spacing:-.005em}
-.sh-body .sum{font-size:18px;line-height:1.6;margin:0 0 14px}
+.sh-body .sum{font-size:17px;line-height:1.58;margin:0 0 14px}
+.sh-body .tag.nsrc,.sh-body .tag.tr{display:none}
 .sh-body .mixed{margin:0 0 6px;font-size:13px;font-weight:600;color:var(--acc)}
 .sh-body .nosum{color:var(--soft);font-size:16px;font-style:italic}
+.sh-body .when{color:var(--soft);font-size:14px;margin:0 0 4px}
 .sh-body .orig{color:var(--soft);font-size:14px;border-left:3px solid var(--line);padding-left:10px;margin:14px 0 0}
 .sh-body .meta{font-size:14px}
 .also{margin:16px 0 0;padding:12px 14px;border-radius:12px;background:var(--card);border:1px solid var(--line)}
@@ -289,8 +291,13 @@ const nMore=i=>moreOf(i).length;
 function openNews(id,push=true){const i=items.find(x=>x.id===id);if(!i)return;const t=tOf(i.team)||{name:'',col:'#555'};const d=toD(i.date)||new Date();curId=id;
  const lng=LNG[String(i.from||'').slice(0,2)];
  $('shCard').style.setProperty('--c',col(t.col));
- $('shBody').innerHTML=`<div class="stripe"></div><div class="meta">${metaHTML(i,t,d)}</div><h2>${esc(i.title)}</h2>${i.summary?`${i.mix>1?`<p class="mixed">Résumé fait à partir de ${esc(i.mix)} articles</p>`:''}<p class="sum">${esc(i.summary)}</p>`:`<p class="nosum">Le journal ne donne pas de résumé pour cet article : ouvrez-le pour tout lire.</p>`}<p class="meta"><span>${esc(dayLabel(d))}${hasTime(i.date)?' à '+hm(d):''}</span></p>${nMore(i)?`<div class="also"><h4>La même info ailleurs</h4>${moreOf(i).map(m=>`<a href="${esc(safeUrl(m.link)||safeUrl(m.url))}" target="_blank" rel="noopener"><b>${esc(m.source||'Article')} ↗</b><span>${esc(m.title||'')}</span></a>`).join('')}</div>`:''}${i.orig?`<p class="orig">Titre original${lng?' ('+(lng.replace(/^(l'|du |de la )/,''))+')':''} : ${esc(i.orig)}</p>`:''}`;
- const u=safeUrl(i.link)||safeUrl(i.url);const go=$('shGo');if(u){go.href=u;go.hidden=false;go.textContent=`Lire l'article sur ${i.source||'le site'} ↗`}else go.hidden=true;
+ const srcs=[{source:i.source,title:i.title,link:i.link,url:i.url}].concat(moreOf(i)).filter(m=>safeUrl(m.link)||safeUrl(m.url));
+ const nb=i.mix||1;
+ $('shBody').innerHTML=`<div class="stripe"></div><div class="meta">${metaHTML(i,t,d)}</div><h2>${esc(i.title)}</h2>
+ ${i.summary?`<p class="mixed">${nb>1?`En bref · d'après ${esc(nb)} journaux`:'En bref'}</p><p class="sum">${esc(i.summary)}</p>`:`<p class="nosum">Le résumé n'est pas encore prêt. Il arrive avec une prochaine mise à jour ; en attendant, l'article est juste en dessous.</p>`}
+ <p class="when">${esc(dayLabel(d))}${hasTime(i.date)?' à '+hm(d):''}</p>
+ ${srcs.length?`<div class="also"><h4>${srcs.length>1?`Les ${srcs.length} articles`:"L'article"}</h4>${srcs.map(m=>`<a href="${esc(safeUrl(m.link)||safeUrl(m.url))}" target="_blank" rel="noopener"><b>${esc(m.source||'Article')} ↗</b><span>${esc(m.title||'')}</span></a>`).join('')}</div>`:''}`;
+ $('shGo').hidden=true;
  const k=lastList.findIndex(x=>x.id===id);$('shPrev').disabled=k<=0;$('shNext').disabled=k<0||k>=lastList.length-1;
  $('shBody').scrollTop=0;
  if($('sheet').hidden){$('sheet').hidden=false;document.documentElement.style.overflow='hidden';if(push){try{history.pushState({sheet:1},'','#news')}catch(e){}}}
