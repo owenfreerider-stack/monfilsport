@@ -182,7 +182,8 @@ OTHER_PATHS = ["/modalidades", "/basquetebol", "/basket", "/hoquei", "/futsal", 
                "/handball", "/eishockey", "/volleyball", "/futebol-feminino", "/frauen"]
 OTHER_SPORTS = ["hoquei", "hoquei em patins", "basquetebol", "basket", "basketball", "voleibol", "volei", "volleyball",
                 "andebol", "handball", "futsal", "polo aquatico", "water polo", "rink hockey", "eishockey", "futebol feminino",
-                "feminino", "feminina", "women's", "frauen", "basquete", "pallavolo", "pallacanestro"]
+                "feminino", "feminina", "women's", "frauen", "basquete", "pallavolo", "pallacanestro", "rugby", "raguebi",
+                "rugbi", "vrac"]
 
 def score(n, skier_kw):
     s = {"coulisses": 3.5, "transfert": 2.6, "blessure": 2.2, "match": 1.8, "club": 1.0}.get(n["cat"], 1)
@@ -713,7 +714,30 @@ JUNK_SENT = ["cookie", "abonn", "newsletter", "javascript", "publicit", "inscri"
              "werbung", "subscribe", "sign up", "datenschutz", "anmelden", "telecharg", "commentaire", "assine",
              "leia tambem", "lesen sie auch", "read more", "click here", "cliquez", "keystone", "getty", "afp/",
              "image:", "photo:", "foto:", "video:", "live-ticker", "liveticker", "en direct", "follow us", "suivez-nous",
-             "whatsapp", "instagram", "twitter", "facebook", "tiktok", "app ", "podcast", "updated", "mis a jour"]
+             "whatsapp", "instagram", "twitter", "facebook", "tiktok", "app ", "podcast", "updated", "mis a jour",
+             "funcionalidade", "fonctionnalite", "autenticad", "registe-se", "registad", "fazer login", "iniciar sessao",
+             "vous devez vous connecter", "connectez-vous", "einloggen", "log in", "login", "melde dich"]
+FR_JUNK = ["fonctionnalite", "vous devez vous connecter", "connectez-vous", "inscrivez-vous", "inscrit sur le site",
+           "abonnez-vous", "cookies", "javascript"]
+PAGE = {}  # url -> {"title": titre complet, "old": True si l'article a plus de 3 semaines}
+OLD_MARK = "__old__"
+
+def page_info(head):
+    """Titre complet et date de publication lus dans l'en-tete de la page."""
+    info = {}
+    m = re.search(r'<meta[^>]+(?:property|name)=["\'](?:og:title|twitter:title)["\'][^>]*content=["\']([^"\']{10,300})', head, re.I) or \
+        re.search(r'<meta[^>]+content=["\']([^"\']{10,300})["\'][^>]*(?:property|name)=["\'](?:og:title|twitter:title)', head, re.I)
+    if m:
+        info["title"] = re.sub(r"\s+", " ", htmlmod.unescape(m.group(1))).strip()
+    dates = re.findall(r'(?:published_time|datePublished|date_published|pubdate)["\']?\s*(?:content\s*=\s*|:\s*)["\'](\d{4}-\d{2}-\d{2})', head + "", re.I)
+    dates += re.findall(r'content=["\'](\d{4}-\d{2}-\d{2})[^"\']*["\'][^>]*(?:published_time|datePublished)', head, re.I)
+    if dates:
+        try:
+            pub = datetime.strptime(dates[0], "%Y-%m-%d").replace(tzinfo=timezone.utc)  # la premiere date = celle de l'article
+            info["old"] = pub < datetime.now(timezone.utc) - timedelta(days=21)
+        except ValueError:
+            pass
+    return info
 
 def page_html(url):
     raw = get(url, timeout=20, limit=1_500_000)
@@ -728,6 +752,14 @@ def article_sentences(url):
     """Les premieres phrases utiles de l'article (chapeau + debut du texte)."""
     html = page_html(url)
     head, _, body = html.partition("</head>")
+    info = page_info(head)
+    if "old" not in info and "datePublished" in body[:300_000]:
+        info2 = page_info(body[:300_000])  # date dans le JSON-LD du corps de la page
+        if "old" in info2:
+            info["old"] = info2["old"]
+    PAGE[url] = info
+    if info.get("old"):
+        return [OLD_MARK]  # vieil article remonte par Google News : on le retire
     mp = MetaParser()
     try:
         mp.feed(head)
@@ -811,14 +843,37 @@ def lines_to_french(lines):
     out = [l.strip() for l in fr.split("\n") if l.strip()]
     return out or None
 
-def summarize(news, cache, max_groups=30, sport_of=None):
+def summarize(news, cache, max_groups=30, sport_of=None, teams_by_id=None):
     """Pour chaque news : lit l'article (et ceux des autres journaux sur le meme sujet) et ecrit un resume de 5-6 phrases."""
     sport_of = sport_of or {}
-    for d in news:  # controle rapide sans rien telecharger : adresse "modalidades", score de basket...
+    tb = teams_by_id or {}
+    for d in news:  # controle rapide sans rien telecharger : adresse "modalidades", score de basket, rugby...
+        t = tb.get(d["team"], {})
+        path = urllib.parse.urlparse(d.get("link") or "").path.lower()
+        both = norm((d.get("orig") or "") + " " + d["title"])
         if sport_of.get(d["team"]) == "foot":
-            path = urllib.parse.urlparse(d.get("link") or "").path.lower()
-            if any(w in path for w in OTHER_PATHS) or re.search(r"\ba 100\b|centaine", norm(d.get("orig") or d["title"])):
+            if any(w in path for w in OTHER_PATHS) or re.search(r"\ba 100\b|centaine", both) or has_kw(both, OTHER_SPORTS):
                 d["drop"] = 1
+        if any(w in path for w in t.get("path_exclude", [])) or has_kw(both, [norm(x) for x in t.get("body_exclude", [])]):
+            d["drop"] = 1
+        # nettoie les resumes deja faits (phrases "connectez-vous", "fonctionnalite"...)
+        if d.get("summary"):
+            ss = sentences(d["summary"]) or [d["summary"]]
+            keep = [x for x in ss if not any(j in norm(x) for j in FR_JUNK)]
+            if len(keep) < len(ss):
+                d["summary"] = " ".join(keep)
+                if len(d["summary"]) < 80:
+                    d.pop("summary", None)
+                    d.pop("sumsrc", None)
+    # relit (25 par passage) les news deja en memoire, pour la date de l'article et le titre complet
+    rechk = 0
+    for d in news:
+        if not d.get("dchk") and not d.get("drop") and d["id"] in cache and rechk < 25:
+            if d.get("link") and "news.google.com" not in d["link"]:
+                del cache[d["id"]]
+                rechk += 1
+            else:
+                d["dchk"] = 1
     done = fetched = 0
     for d in news:
         if time_left() < 4 * 60 or done >= max_groups:
@@ -850,9 +905,38 @@ def summarize(news, cache, max_groups=30, sport_of=None):
             except Exception as e:
                 cache[key] = []  # site ferme aux robots : on n'insiste pas
                 print(f"  ! lecture {key}: {e}", file=sys.stderr)
+            if m is d:
+                d["dchk"] = 1
+                full = (PAGE.get(link) or {}).get("title") or ""
+                cur = d.get("orig") or d["title"]
+                if re.search(r"(…|\.\.\.)\s*$", cur) and full and not re.search(r"(…|\.\.\.)\s*$", full):
+                    full = clean_title(full)
+                    if title_key(cur.rstrip(" .…"))[:15] == title_key(full)[:15]:  # c'est bien le meme titre, en entier
+                        fr = to_french(full, tries=1)
+                        if fr:
+                            if fr != full:
+                                d["orig"] = full
+                            d["title"] = clean_title(fr)
             fetched += 1
             time.sleep(0.5)
         # 1b) club de foot : si l'article parle d'un autre sport (hockey, basket, volley...), on retire la news
+        if cache.get(d["id"]) == [OLD_MARK]:
+            d["drop"] = 1
+            print(f"  - retire (vieil article): {d['title'][:70]}", file=sys.stderr)
+            continue
+        t = tb.get(d["team"], {})
+        if cache.get(d["id"]) and t.get("body_exclude"):
+            lead = norm(" ".join(cache[d["id"]])[:900])
+            if has_kw(lead, [norm(x) for x in t["body_exclude"]]):
+                d["drop"] = 1
+                print(f"  - retire (autre equipe du club): {d['title'][:70]}", file=sys.stderr)
+                continue
+        # site officiel du club, titre sans le nom du club : on garde seulement si l'article a pu etre lu
+        own = [norm(x) for x in t.get("own", [])]
+        if own and d["id"] in cache and not cache[d["id"]] and any(o in norm(d.get("source", "") + " " + d.get("site", "")) for o in own) \
+                and not team_match(norm((d.get("orig") or "") + " " + d["title"]), t):
+            d["drop"] = 1
+            continue
         if sport_of.get(d["team"]) == "foot" and (cache.get(d["id"]) or d.get("link")):
             lead = norm(" ".join(cache.get(d["id"]) or [])[:600])
             path = urllib.parse.urlparse(d.get("link") or "").path.lower()
@@ -862,7 +946,7 @@ def summarize(news, cache, max_groups=30, sport_of=None):
                 print(f"  - retire (autre sport): {d['title'][:70]}", file=sys.stderr)
                 continue
         # 2) ecrire le resume avec tout ce qui a ete lu
-        have = [m for m in srcs if cache.get(m.get("id") or m.get("url"))]
+        have = [m for m in srcs if cache.get(m.get("id") or m.get("url")) and cache.get(m.get("id") or m.get("url")) != [OLD_MARK]]
         ids = sorted(m.get("id") or m.get("url") for m in have)
         if not have or (d.get("sumsrc") == ids and d.get("sv") == 4):
             continue
@@ -1049,7 +1133,7 @@ def main():
         news = translate_news(update_news(teams, load("news.json", [])))
         news = translate_news(cluster(news, teams))
         cache = load("articles.json", {})
-        news = [d for d in summarize(news, cache, sport_of={t["id"]: t["sport"] for t in teams}) if not d.get("drop")]
+        news = [d for d in summarize(news, cache, sport_of={t["id"]: t["sport"] for t in teams}, teams_by_id={t["id"]: t for t in teams}) if not d.get("drop")]
         keep = {k for d in news for k in [d["id"]] + [m.get("id") or m.get("url") for m in d.get("more", [])]}
         save("articles.json", {k: v for k, v in cache.items() if k in keep})
         save("news.json", news)
