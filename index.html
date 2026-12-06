@@ -44,6 +44,10 @@ html.has-wall #wall{display:block}
 #wall svg{position:absolute;right:-18vmax;bottom:-12vmax;width:95vmax;height:95vmax;opacity:.16}
 #wall .veil{position:absolute;inset:0;background:linear-gradient(180deg,color-mix(in srgb,var(--bg) 30%,transparent) 0,color-mix(in srgb,var(--bg) 62%,transparent) 340px,color-mix(in srgb,var(--bg) 80%,transparent) 100%)}
 html.has-wall body{background:transparent}
+/* fond aux couleurs d'un club : on voit vraiment la couleur, comme sur la carte du club */
+#wall .veil.tm{background:linear-gradient(180deg,rgba(0,0,0,.05) 0,rgba(0,0,0,.18) 45%,rgba(0,0,0,.38) 100%)}
+#wall .tmicon svg{opacity:.22}
+html.wall-color h1,html.wall-color .today,html.wall-color .upd,html.wall-color .upd b,html.wall-color .day,html.wall-color .band h2,html.wall-color .note{color:#fff!important;text-shadow:0 1px 8px rgba(0,0,0,.45)!important}
 html.has-wall .day,html.has-wall .band h2,html.has-wall h1{text-shadow:0 1px 10px color-mix(in srgb,var(--bg) 90%,transparent)}
 /* reglages */
 .set{position:fixed;inset:0;z-index:60;display:flex;align-items:flex-end;justify-content:center}
@@ -402,11 +406,11 @@ function renderMk(){const w=wallGet();if(!mk)mk=w&&w.type==='logo'?{...w}:{type:
  $('mkcols').innerHTML=mkCols().map(c=>`<button data-bg="${esc(c)}" style="--sw:${esc(c)}" aria-label="Couleur ${esc(c)}" aria-pressed="${c===String(mk.bg).toLowerCase()}"></button>`).join('');
  $('mklay').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lay===mk.lay))}
 function mkSave(){if(!mk.logo){renderMk();return}if(!wallSet(mk)){$('wnote').textContent="Le logo est trop lourd pour ce téléphone, essaie une autre image.";return}applyWall();renderWalls();renderMk()}
-function applyWall(){const w=wallGet();const el=$('wall');document.documentElement.classList.toggle('has-wall',!!w);if(!w){el.innerHTML='';return}
- if(w.type==='logo'&&w.logo&&IMGOK.test(w.logo)){el.innerHTML=logoHTML(w,true);return}
+function applyWall(){const w=wallGet();const el=$('wall');const de=document.documentElement;de.classList.toggle('has-wall',!!w);de.classList.toggle('wall-color',!!w&&w.type!=='photo');if(!w){el.innerHTML='';return}
+ if(w.type==='logo'&&w.logo&&IMGOK.test(w.logo)){el.innerHTML=logoHTML(w,false)+'<div class="veil tm"></div>';return}
  if(w.type==='photo'&&w.data&&/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(w.data)){el.innerHTML=`<div class="wg" style="--wbg:url('${w.data}') center/cover no-repeat"></div><div class="veil"></div>`;return}
- const t=tOf(w.team);if(!t){document.documentElement.classList.remove('has-wall');el.innerHTML='';return}
- el.innerHTML=`<div class="wg" style="--wbg:${wallBg(t)}"></div>${ICON[t.animal]||ICON[t.sport]||ICON.star}<div class="veil"></div>`}
+ const t=tOf(w.team);if(!t){de.classList.remove('has-wall','wall-color');el.innerHTML='';return}
+ el.innerHTML=`<div class="wg" style="--wbg:${wallBg(t)}"></div><div class="tmicon">${ICON[t.animal]||ICON[t.sport]||ICON.star}</div><div class="veil tm"></div>`}
 function renderWalls(){const w=wallGet();const cur=w?(w.type==='photo'||w.type==='logo'?w.type:w.team):'none';
  $('walls').innerHTML=`<button class="wopt" data-w="none" aria-pressed="${cur==='none'}"><span class="sw" style="--sw:var(--card);color:var(--soft)">Aucun</span>Sans fond</button>`+
   teams.map(t=>`<button class="wopt" data-w="${esc(t.id)}" aria-pressed="${cur===t.id}"><span class="sw" style="--sw:${wallBg(t)}">${ICON[t.animal]||ICON[t.sport]||ICON.star}${esc(t.ab||'')}</span>${esc(t.name)}</button>`).join('')+
