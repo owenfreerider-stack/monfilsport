@@ -86,7 +86,9 @@ def classify(title):
     t = norm(title)
     if any(k in t for k in KW_GOSSIP):
         return "coulisses", None
-    if any(k in t for k in KW_TRANSFER):
+    hits = [k for k in KW_TRANSFER if k in t]
+    is_match = re.search(r"\b\d{1,2}\s*[-:]\s*\d{1,2}\b", t) or any(k in t for k in KW_MATCH)
+    if hits and not (is_match and set(hits) <= {"signe ", "offre", "depart", "accord", "interet"}):
         return "transfert", not any(k in t for k in KW_OFFICIAL)
     if any(k in t for k in KW_INJURY):
         return "blessure", None
@@ -151,6 +153,23 @@ def title_key(t):
 def has_kw(text, kws):
     return any(re.search(r"(?<![a-z0-9])" + re.escape(k) + r"(?![a-z0-9])", text) for k in kws if k)
 
+HOCKEY_CTX = ["hockey", "eishockey", "national league", "ligue nationale", "match", "matchs", "victoire", "defaite",
+              "s'impose", "s'incline", "tirs au but", "penalty", "prolongation", "derby", "gardien", "attaquant", "defenseur",
+              "entraineur", "coach", "patinoire", "glace", "lions", "play-off", "playoffs", "saison reguliere", "but", "buts",
+              "classement", "sieg", "niederlage", "spiel", "trainer", "sturmer", "verteidiger", "goalie", "torhuter", "transfer",
+              "transfert", "contrat", "prolonge", "signe", "renfort", "blessure", "blesse", "suspendu", "serie", "succes",
+              "vaudoise arena", "zsc", "lhc", "tigers", "lakers", "kloten", "ajoie", "ambri", "langnau", "hockeyeur",
+              "hockeyeurs", "hockeyeuse", "hc", "ehc", "sc", "cp", "ev"]
+
+def team_match(nt, t):
+    """Le titre parle-t-il du club ? Les mots 'faibles' (ex. 'Lausanne', la ville) doivent etre accompagnes
+    d'un mot du sport (ex. 'hockey', 'victoire', 'gardien'), sinon c'est peut-etre une autre info (manif, piscine...)."""
+    strong = [norm(x) for x in t.get("kw", [])] or [norm(t["name"])]
+    if has_kw(nt, strong):
+        return True
+    weak = [norm(x) for x in t.get("weak", [])]
+    return bool(weak) and has_kw(nt, weak) and has_kw(nt, [norm(x) for x in t.get("ctx", HOCKEY_CTX)])
+
 NOISE_N = None
 def excluded(nt, t):
     """Mots exclus du club (mots entiers, ex. 'volley', 'benfica b') + bruit general (pronostics...)."""
@@ -159,6 +178,8 @@ def excluded(nt, t):
         NOISE_N = [norm(x) for x in NOISE]
     return has_kw(nt, [norm(x).strip() for x in t.get("exclude", [])]) or any(x in nt for x in NOISE_N)
 
+OTHER_PATHS = ["/modalidades", "/basquetebol", "/basket", "/hoquei", "/futsal", "/voleibol", "/volei", "/andebol",
+               "/handball", "/eishockey", "/volleyball", "/futebol-feminino", "/frauen"]
 OTHER_SPORTS = ["hoquei", "hoquei em patins", "basquetebol", "basket", "basketball", "voleibol", "volei", "volleyball",
                 "andebol", "handball", "futsal", "polo aquatico", "water polo", "rink hockey", "eishockey", "futebol feminino",
                 "feminino", "feminina", "women's", "frauen", "basquete", "pallavolo", "pallacanestro"]
@@ -199,10 +220,11 @@ def update_news(teams, old):
         kws = [norm(x) for x in t.get("kw", [])] or [norm(t["name"])]
         own = [norm(x) for x in t.get("own", [])]
         excl = [norm(x) for x in t.get("exclude", []) + NOISE]
-        if excluded(nt, t) or not (has_kw(nt, kws) or n.get("body_ok") or (own and any(o in src for o in own))):
+        # les mots exclus se testent sur le titre d'origine (la traduction peut ajouter "espoirs", "dames"...)
+        if excluded(norm(n.get("orig") or n["title"]), t) or not (team_match(nt, t) or (n.get("body_ok") and t.get("rescue")) or (own and any(o in src for o in own))):
             del by_id[nid]
             continue
-        if n.get("cat") == "club":  # reclasse avec les mots-cles actuels (titre traduit + original)
+        if n.get("cat") != "coulisses":  # reclasse avec les mots-cles actuels (titre traduit + original)
             c, r = classify(n["title"] + " " + n.get("orig", ""))
             n["cat"] = c
             if c == "transfert":
@@ -236,8 +258,8 @@ def update_news(teams, old):
                 if excluded(nt, t) or has_kw(nt, [norm(x) for x in base]) or any(b in src for b in BAD_SOURCES):
                     continue
                 body_check = False
-                if not has_kw(nt, kws) and not (own and any(o in src for o in own)):
-                    if t.get("sport") == "ski" or t.get("wide"):
+                if not team_match(nt, t) and not (own and any(o in src for o in own)):
+                    if not t.get("rescue"):
                         continue
                     body_check = True  # le titre ne nomme pas le club : on lira l'article avant de l'accepter
                 cat, rumeur = classify(title)
@@ -276,7 +298,7 @@ def update_news(teams, old):
             txt = teaser(real)
             ntx = norm(txt)
             # le club doit etre cite des le debut de l'article (pas juste en passant)
-            if txt and has_kw(ntx[:250], kws) and not any(has_kw(ntx, [x]) for x in excl):
+            if txt and team_match(ntx[:250], tmap[doc["team"]]) and not any(has_kw(ntx, [x]) for x in excl):
                 doc["link"], doc["body_ok"], doc["sum_raw"] = real, 1, txt
                 by_id[doc["id"]] = doc
                 saved += 1
@@ -732,6 +754,8 @@ def article_sentences(url):
                 continue
             if not re.search(r"[.!?»\"”)]$", snt):
                 continue  # phrase coupee (texte tronque par le journal)
+            if snt.count(";") >= 2 or snt.count("(") >= 3 or re.search(r"spect\.|arb\.|zuschauer|schiedsrichter", ns):
+                continue  # feuille de match / compositions : pas un resume
             k = title_key(snt)[:80]
             if k in seen:
                 continue
@@ -788,12 +812,19 @@ def lines_to_french(lines):
     return out or None
 
 def summarize(news, cache, max_groups=30, sport_of=None):
-    sport_of = sport_of or {}
     """Pour chaque news : lit l'article (et ceux des autres journaux sur le meme sujet) et ecrit un resume de 5-6 phrases."""
+    sport_of = sport_of or {}
+    for d in news:  # controle rapide sans rien telecharger : adresse "modalidades", score de basket...
+        if sport_of.get(d["team"]) == "foot":
+            path = urllib.parse.urlparse(d.get("link") or "").path.lower()
+            if any(w in path for w in OTHER_PATHS) or re.search(r"\ba 100\b|centaine", norm(d.get("orig") or d["title"])):
+                d["drop"] = 1
     done = fetched = 0
     for d in news:
         if time_left() < 4 * 60 or done >= max_groups:
             break
+        if d.get("drop"):
+            continue
         srcs = [d] + [m for m in d.get("more", []) if m.get("url")][:4]
         # 1) lire les articles pas encore lus
         for m in srcs:
@@ -822,9 +853,11 @@ def summarize(news, cache, max_groups=30, sport_of=None):
             fetched += 1
             time.sleep(0.5)
         # 1b) club de foot : si l'article parle d'un autre sport (hockey, basket, volley...), on retire la news
-        if sport_of.get(d["team"]) == "foot" and cache.get(d["id"]):
-            lead = norm(" ".join(cache[d["id"]][:3]))
-            if has_kw(lead, OTHER_SPORTS):
+        if sport_of.get(d["team"]) == "foot" and (cache.get(d["id"]) or d.get("link")):
+            lead = norm(" ".join(cache.get(d["id"]) or [])[:600])
+            path = urllib.parse.urlparse(d.get("link") or "").path.lower()
+            big = [int(a) for a, b in re.findall(r"\b(\d{2,3})\s*[-:]\s*(\d{2,3})\b", lead) if int(a) >= 40 and int(b) >= 40]
+            if has_kw(lead, OTHER_SPORTS) or any(w in path for w in OTHER_PATHS) or big or re.search(r"\ba 100\b|centaine", norm(d.get("orig") or d["title"]) + " " + lead):
                 d["drop"] = 1
                 print(f"  - retire (autre sport): {d['title'][:70]}", file=sys.stderr)
                 continue

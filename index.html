@@ -55,6 +55,7 @@ h2{font-size:28px;margin-bottom:14px}
 .crest .n{position:absolute;top:-10px;right:-24px;min-width:30px;height:30px;padding:0 8px;border-radius:99px;background:var(--lime);color:#0e1512;font:800 18px/30px "Barlow Condensed",sans-serif;text-align:center;box-shadow:0 0 0 3px rgba(0,0,0,.3)}
 .nm{display:block;font:800 26px/1.05 "Barlow Condensed",sans-serif}
 .sub{display:block;font-size:13px;opacity:.85;margin-bottom:6px}
+.ln.gl{flex-wrap:nowrap!important;align-items:flex-start}.ln.gl .dot{flex:none;margin-top:6px}
 .ln{display:flex;gap:8px;align-items:baseline;font-size:14px;line-height:1.35;padding-top:5px;border-top:1px solid rgba(255,255,255,.2);margin-top:5px}
 .ln i{font-style:normal;opacity:.72;flex:none;width:58px}
 .ln .dot{width:10px;height:10px;border-radius:50%;flex:none;box-shadow:0 0 0 1.5px #fff;align-self:center}
@@ -155,7 +156,13 @@ input:focus{outline:2px solid var(--acc);outline-offset:1px}
 /* sources */
 .srcs{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:10px}
 .srcbox{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
-.srcbox h4{margin:0 0 6px;font:800 19px "Barlow Condensed",sans-serif;display:flex;align-items:center;gap:8px}
+.srcbox summary{list-style:none;cursor:pointer;font:800 19px "Barlow Condensed",sans-serif;display:flex;align-items:center;gap:8px}
+.srcbox summary::-webkit-details-marker{display:none}
+.srcbox summary::after{content:"+";margin-left:auto;color:var(--soft);font-weight:600}
+.srcbox[open] summary::after{content:"–"}
+.srcbox .sl{padding-top:6px}
+.srcbox .sl a{display:block;padding:5px 0}
+@media(max-width:600px){.srcs{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-items:start}.srcbox{padding:10px 12px}.srcbox summary{font-size:17px}.srcbox[open]{grid-column:1/-1}}
 .srcbox .dot{width:11px;height:11px;border-radius:50%}
 .srcbox a{display:block;font-size:15px;padding:3px 0;text-decoration:none}
 .srcbox a:hover{color:var(--acc)}
@@ -187,9 +194,9 @@ input:focus{outline:2px solid var(--acc);outline-offset:1px}
 </div></div>
 
 <div class="band"><div class="wrap">
-  <h2>Aller plus loin</h2>
+  <h2>Les journaux</h2>
   <div class="srcs" id="srcs"></div>
-  <p class="note">Mis à jour automatiquement toutes les heures, de 6h à minuit. Chaque news renvoie à l'article du journal.</p>
+  <p class="note">Mis à jour automatiquement toutes les heures, de 6h à minuit. Chaque news a un résumé et, en dessous, les liens vers les articles.</p>
 </div></div>
 
 <div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-label="Détail de la news"><div class="sh-back" data-close></div><article class="sh-card" id="shCard"><div class="sh-bar" id="shBar"><button class="sh-x" data-close aria-label="Fermer">✕</button></div><div class="sh-body" id="shBody"></div><div class="sh-foot"><a class="sh-go" id="shGo" target="_blank" rel="noopener"></a><div class="sh-nav"><button id="shPrev">‹ Précédente</button><button id="shNext">Suivante ›</button></div></div></article></div>
@@ -206,7 +213,7 @@ const ICON={
  eagle:'<svg viewBox="0 0 100 100" aria-hidden="true"><g fill="#fff"><path d="M46 38L22 24 2 30l14 5-11 7 15 2-9 8 18-1 10 9z"/><path d="M54 38l24-14 20 6-14 5 11 7-15 2 9 8-18-1-10 9z"/><ellipse cx="50" cy="52" rx="10" ry="20"/><circle cx="50" cy="26" r="8"/><path d="M54 24l10 3-8 5z"/><path d="M42 68l8 26 8-26z"/></g><circle cx="52" cy="24" r="1.8" fill="var(--c)"/></svg>',
  rooster:'<svg viewBox="0 0 100 100" aria-hidden="true"><g fill="#fff"><path d="M30 60q0-20 20-20l12-10q4-12 12-10l6-4-2 8 8 4-10 4q-4 14-6 24-4 18-24 20-14 0-16-16z"/><path d="M31 58Q8 50 14 24q6 22 20 26z"/><path d="M32 66Q4 70 8 42q8 20 26 18z"/><circle cx="69" cy="17" r="4"/><circle cx="74" cy="14" r="4"/><circle cx="79" cy="17" r="3.5"/><circle cx="80" cy="34" r="3"/></g><path d="M48 76l-2 16m12-18l2 18" stroke="#fff" stroke-width="3" stroke-linecap="round"/><circle cx="74" cy="25" r="2" fill="var(--c)"/></svg>'
 };
-const PAGE=30;
+const PAGE=20;
 const LNG={de:"l'allemand",en:"l'anglais",pt:'du portugais',es:"l'espagnol",it:"l'italien",no:'du norvégien',nb:'du norvégien',nl:'du néerlandais',sv:'du suédois',da:'du danois',fi:'du finnois',sl:'du slovène',hr:'du croate',pl:'du polonais',cs:'du tchèque',tr:'du turc',sq:"l'albanais"};
 let teams=[],items=[],matches={},skiers=[],team=null,cat='all',q='',shown=PAGE,read={};
 const $=id=>document.getElementById(id);
@@ -248,7 +255,7 @@ function renderClubs(){
  const gs=[...new Set(teams.filter(t=>t.group).map(t=>t.group))].map(g=>{const mem=teams.filter(t=>t.group===g);const n=mem.reduce((s,t)=>s+unread(t.id),0);const key='g:'+g;
   return `<button class="club wide" style="--c:#2b3640" data-t="${esc(key)}" aria-pressed="${team===key}">${ICON.star}<span class="crest">+${mem.length}${bubble(n)}</span>
   <span><span class="nm">${esc(g)}</span><span class="sub">${n?`${n} nouvelle${n>1?'s':''} news`:'À jour'}</span>${mem.map(t=>{const m=matches[t.id]||{};const nx=m.next&&m.next.opp&&upcoming(m.next.date,t.sport)?m.next:null;const d=nx&&toD(nx.date);const u=unread(t.id);
-   return `<span class="ln"><span class="dot" style="background:${col(t.col)}"></span><span><b>${esc(t.name)}</b>${u?` <b class="r V">${u}</b>`:''}${nx?` · ${d?esc(shortDay(d))+(hasTime(nx.date)?', '+hm(d):''):''} ${nx.home===false?'à':'vs'} ${esc(nx.opp)}`:''}</span></span>`}).join('')}</span></button>`});
+   return `<span class="ln gl"><span class="dot" style="background:${col(t.col)}"></span><span><b>${esc(t.name)}</b>${u?` <b class="r V">${u}</b>`:''}${nx?` · ${d?esc(shortDay(d))+(hasTime(nx.date)?', '+hm(d):''):''} ${nx.home===false?'à':'vs'} ${esc(nx.opp)}`:''}</span></span>`}).join('')}</span></button>`});
  $('clubs').innerHTML=main.join('')+gs.join('');
 }
 function renderAgenda(){
@@ -284,7 +291,7 @@ function renderFeed(){
 }
 function metaHTML(i,t,d){const site=/^[a-z0-9.-]+\.[a-z]{2,}$/i.test(i.site||'')?i.site:'';
  return `${site?`<img src="https://www.google.com/s2/favicons?domain=${esc(site)}&sz=32" alt="" loading="lazy">`:''}<span class="src">${esc(i.source||'')}</span><span>${hasTime(i.date)?esc(ago(d)):''}</span>
-   <span class="tag team">${esc(t.name)}</span>${i.cat&&i.cat!=='club'?`<span class="tag ${esc(i.cat)}">${esc(CATNAME[i.cat]||i.cat)}</span>`:''}${i.cat==='transfert'?(i.rumeur===false?'<span class="tag transfert">Officiel</span>':'<span class="tag rum">Rumeur</span>'):''}${nMore(i)?`<span class="tag nsrc">+${nMore(i)} source${nMore(i)>1?'s':''}</span>`:''}${i.orig?`<span class="tag tr" title="${esc(i.orig)}">traduit ${LNG[String(i.from).slice(0,2)]?(LNG[String(i.from).slice(0,2)].startsWith('l')?'de ':'')+LNG[String(i.from).slice(0,2)]:''}</span>`:''}`}
+   <span class="tag team">${esc(t.name)}</span>${i.cat==='transfert'?(i.rumeur===false?'<span class="tag transfert">Transfert officiel</span>':'<span class="tag rum">Rumeur</span>'):i.cat&&i.cat!=='club'?`<span class="tag ${esc(i.cat)}">${esc(CATNAME[i.cat]||i.cat)}</span>`:''}${nMore(i)?`<span class="tag nsrc" title="${nMore(i)+1} journaux">+${nMore(i)}</span>`:''}`}
 let lastList=[],curId=null;
 const moreOf=i=>(Array.isArray(i.more)?i.more:[]).filter(m=>safeUrl(m.link)||safeUrl(m.url));
 const nMore=i=>moreOf(i).length;
@@ -324,7 +331,7 @@ function renderSkiers(){
  $('skgrid').innerHTML=list.map(s=>{const re=wordRe(s.search||s.name);const n=ski.filter(i=>isNew(i)&&re.test(norm(i.title+' '+(i.orig||'')))).length;
   return `<button class="sk${s.wide?' wide':''}" data-q="${esc(s.search||s.name)}">${n?`<span class="cn cnt">${n}</span>`:''}<span class="t2"><b class="n2">${esc(s.name)}</b><span class="badges"><span class="nat ${esc(s.nat)}">${esc(s.nat)}</span></span></span>${s.brand?`<span class="brand">Skis <b>${esc(s.brand)}</b></span>`:''}${(s.facts||[]).length?`<ul>${s.facts.slice(0,s.wide?8:3).map(f=>`<li>${esc(f)}</li>`).join('')}</ul>`:''}${(s.gossip||[]).length?`<h5>Coulisses</h5><ul>${s.gossip.map(f=>`<li>${esc(f)}</li>`).join('')}</ul>`:''}</button>`}).join('');
 }
-function renderSrcs(){$('srcs').innerHTML=teams.map(t=>`<div class="srcbox"><h4><span class="dot" style="background:${col(t.col)}"></span>${esc(t.name)}</h4>${(t.sources||[]).filter(([n,u])=>safeUrl(u)).map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join('')}</div>`).join('')}
+function renderSrcs(){$('srcs').innerHTML=teams.map(t=>`<details class="srcbox"><summary><span class="dot" style="background:${col(t.col)}"></span>${esc(t.name)}</summary><div class="sl">${(t.sources||[]).filter(([n,u])=>safeUrl(u)).map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join('')}</div></details>`).join('')}
 function all(){renderAgenda();renderClubs();renderCats();renderFeed();renderSkiers();renderSrcs()}
 function saveRead(){const keep={};for(const i of items)if(read[i.id])keep[i.id]=read[i.id];read=keep;try{localStorage.setItem('fs-read',JSON.stringify(read))}catch(e){}}
 try{const r=JSON.parse(localStorage.getItem('fs-read')||'{}');if(r&&typeof r==='object')read=r}catch(e){}

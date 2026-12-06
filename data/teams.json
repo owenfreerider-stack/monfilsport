@@ -72,8 +72,11 @@
    "judo",
    "juniores",
    "natacao",
+   "player profile",
    "polo aquatico",
+   "profil du joueur",
    "rugby",
+   "spielerprofil",
    "sub-19",
    "sub-23",
    "tenis de mesa",
@@ -155,8 +158,11 @@
    "judo",
    "juniores",
    "natacao",
+   "player profile",
    "polo aquatico",
+   "profil du joueur",
    "rugby",
+   "spielerprofil",
    "sub-19",
    "sub-23",
    "tenis de mesa",
@@ -217,8 +223,11 @@
    "judo",
    "juniores",
    "natacao",
+   "player profile",
    "polo aquatico",
+   "profil du joueur",
    "rugby",
+   "spielerprofil",
    "sub-19",
    "sub-23",
    "tenis de mesa",
@@ -251,7 +260,9 @@
    ]
   ],
   "kw": [
-   "benfica"
+   "benfica",
+   "encarnados",
+   "aguias"
   ]
  },
  {
@@ -296,12 +307,16 @@
    ]
   ],
   "kw": [
-   "lausanne",
    "lhc",
-   "lausanne hc"
+   "lausanne hc",
+   "lausanne-hc"
   ],
   "exclude": [
    "basket",
+   "billets",
+   "billetterie",
+   "boutique",
+   "commandez",
    "damen",
    "dames",
    "fc lausanne",
@@ -322,6 +337,7 @@
    "u17",
    "u20",
    "unihockey",
+   "vip",
    "volley",
    "women",
    "women's",
@@ -330,7 +346,13 @@
   "own": [
    "lausannehc.ch",
    "lausanne hc"
-  ]
+  ],
+  "weak": [
+   "lausanne",
+   "vaudois",
+   "lions"
+  ],
+  "rescue": true
  },
  {
   "id": "nl",
@@ -356,38 +378,24 @@
   "kw": [
    "national league",
    "ligue nationale",
-   "nl",
-   "fribourg",
    "gotteron",
-   "berne",
    "scb",
    "geneve-servette",
    "servette",
    "gshc",
-   "davos",
    "hcd",
-   "zoug",
    "evz",
-   "bienne",
    "ehcb",
-   "lugano",
    "ambri",
    "kloten",
    "langnau",
    "scl tigers",
-   "tigers",
    "rapperswil",
    "lakers",
    "ajoie",
    "ajoulots",
-   "zurich",
    "zsc",
-   "lausanne",
    "lhc",
-   "zug",
-   "bern",
-   "biel",
-   "genf",
    "fr gotteron",
    "hc davos",
    "ev zug",
@@ -457,6 +465,23 @@
    "ligue nationale",
    "hockey",
    "suisse",
+   "nl"
+  ],
+  "weak": [
+   "fribourg",
+   "berne",
+   "bern",
+   "davos",
+   "zoug",
+   "zug",
+   "bienne",
+   "biel",
+   "lugano",
+   "zurich",
+   "lausanne",
+   "genf",
+   "geneve",
+   "tigers",
    "nl"
   ]
  },
@@ -573,6 +598,12 @@
   ],
   "own": [
    "zsclions.ch"
+  ],
+  "rescue": true,
+  "weak": [
+   "zurich",
+   "lions",
+   "zurcher"
   ]
  },
  {
@@ -601,7 +632,7 @@
   ],
   "kw": [
    "stuttgart",
-   "vfb"
+   "vfb stuttgart"
   ],
   "exclude": [
    "amateure",
@@ -632,8 +663,11 @@
    "judo",
    "juniores",
    "natacao",
+   "player profile",
    "polo aquatico",
+   "profil du joueur",
    "rugby",
+   "spielerprofil",
    "sub-19",
    "sub-23",
    "tenis de mesa",
@@ -704,8 +738,11 @@
    "judo",
    "juniores",
    "natacao",
+   "player profile",
    "polo aquatico",
+   "profil du joueur",
    "rugby",
+   "spielerprofil",
    "sub-19",
    "sub-23",
    "tenis de mesa",
