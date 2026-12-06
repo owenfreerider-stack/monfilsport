@@ -451,7 +451,32 @@ FR_HINT = re.compile(r"\b(le|la|les|des|du|une|est|pour|avec|dans|sur|apres|cont
 
 TR = {"blocked": False, "last": 0.0}
 
+TRC = None    # memoire des traductions deja faites (un meme titre revient a chaque passage)
+LINKS = None  # memoire des adresses reelles derriere les liens Google News
+
+def _caches():
+    global TRC, LINKS
+    if TRC is None:
+        TRC = load("tr_cache.json", {})
+        LINKS = load("links.json", {})
+
+def save_caches():
+    if TRC is not None:
+        save("tr_cache.json", dict(list(TRC.items())[-3000:]))
+        save("links.json", dict(list(LINKS.items())[-3000:]))
+
 def translate(text):
+    _caches()
+    key = text.strip()
+    if key in TRC:
+        out, src = TRC[key]
+        return out, src
+    out, src = _translate(text)
+    if out and len(key) <= 400:
+        TRC[key] = [out, src]
+    return out, src
+
+def _translate(text):
     if TR["blocked"]:
         raise RuntimeError("traduction en pause (limite Google)")
     wait = 0.6 - (time.time() - TR["last"])
@@ -533,12 +558,19 @@ def translate_news(news, limit=250):
 GN = {"n": 0, "blocked": False, "last": 0.0}
 GN_MAX = 70  # Google limite le nombre de liens qu'on peut "ouvrir" par passage
 
+def gn_cached(url):
+    _caches()
+    return url.rstrip("/").split("?")[0].split("/")[-1] in LINKS
+
 def gnews_real_url(url):
     """Retrouve l'adresse du journal derriere un lien Google News."""
     p = urllib.parse.urlparse(url)
     parts = p.path.split("/")
     if p.netloc != "news.google.com" or len(parts) < 3 or parts[-2] not in ("articles", "read"):
         return url
+    _caches()
+    if parts[-1] in LINKS:
+        return LINKS[parts[-1]]
     if GN["blocked"] or GN["n"] >= GN_MAX:
         return url  # on reessaiera au prochain passage
     wait = 2.0 - (time.time() - GN["last"])
@@ -547,7 +579,10 @@ def gnews_real_url(url):
     GN["n"] += 1
     GN["last"] = time.time()
     try:
-        return _gnews_decode(url, parts[-1])
+        real = _gnews_decode(url, parts[-1])
+        if real != url:
+            LINKS[parts[-1]] = real
+        return real
     except urllib.error.HTTPError as e:
         if e.code == 429:
             GN["blocked"] = True
@@ -924,7 +959,7 @@ def summarize(news, cache, max_groups=30, sport_of=None, teams_by_id=None):
                 continue
             link = m.get("link")
             if not link or "news.google.com" in link:
-                if GN["blocked"] or GN["n"] >= GN_MAX:
+                if (GN["blocked"] or GN["n"] >= GN_MAX) and not gn_cached(m["url"]):
                     continue
                 try:
                     link = gnews_real_url(m["url"])
@@ -1042,7 +1077,7 @@ def enrich(news, limit=70):
             break
         if d.get("enr", 0) >= 2 or done >= limit:
             continue
-        if not d.get("link") and (GN["blocked"] or GN["n"] >= GN_MAX):
+        if not d.get("link") and (GN["blocked"] or GN["n"] >= GN_MAX) and not gn_cached(d["url"]):
             continue  # limite Google atteinte : on garde l'essai pour le prochain passage
         d["enr"] = d.get("enr", 0) + 1
         done += 1
@@ -1181,6 +1216,7 @@ def main():
         ids = load("tsdb_ids.json", {})
         save("matches.json", update_matches(teams, load("matches.json", {}), ids))
         save("tsdb_ids.json", ids)
+    save_caches()
     save("status.json", {"updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")})
 
 if __name__ == "__main__":
