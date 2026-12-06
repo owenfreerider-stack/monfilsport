@@ -1169,7 +1169,11 @@ def main():
         news = translate_news(update_news(teams, load("news.json", [])))
         news = translate_news(cluster(news, teams))
         cache = load("articles.json", {})
-        news = [d for d in summarize(news, cache, sport_of={t["id"]: t["sport"] for t in teams}, teams_by_id={t["id"]: t for t in teams}) if not d.get("drop")]
+        news = summarize(news, cache, sport_of={t["id"]: t["sport"] for t in teams}, teams_by_id={t["id"]: t for t in teams})
+        gone = [d["id"] for d in news if d.get("drop")]
+        if gone:  # news retirees (vieil article, autre sport...) : on s'en souvient pour ne pas les reprendre
+            save("checked.json", sorted(set(load("checked.json", [])) | set(gone))[-4000:])
+        news = [d for d in news if not d.get("drop")]
         keep = {k for d in news for k in [d["id"]] + [m.get("id") or m.get("url") for m in d.get("more", [])]}
         save("articles.json", {k: v for k, v in cache.items() if k in keep})
         save("news.json", news)
