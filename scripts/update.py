@@ -902,7 +902,7 @@ def fix_cut_title(cur, path):
             return " ".join(words[:-1] + [tail])
     return None
 
-def summarize(news, cache, max_groups=30, sport_of=None, teams_by_id=None):
+def summarize(news, cache, max_groups=60, sport_of=None, teams_by_id=None):
     """Pour chaque news : lit l'article (et ceux des autres journaux sur le meme sujet) et ecrit un resume de 5-6 phrases."""
     sport_of = sport_of or {}
     tb = teams_by_id or {}
