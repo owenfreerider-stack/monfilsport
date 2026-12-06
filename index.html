@@ -64,6 +64,12 @@ html.has-wall .day,html.has-wall .band h2,html.has-wall h1{text-shadow:0 1px 10p
 .wphoto{display:flex;justify-content:center;margin-top:14px;cursor:pointer}
 .wphoto span{display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-weight:600}
 .set-note{color:var(--soft);font-size:13px;text-align:center;margin:10px 0 0}
+.cphs{display:flex;flex-direction:column;gap:8px}
+.cph{display:flex;align-items:center;gap:10px;min-width:0}
+.cph b{flex:1;min-width:0;font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.cth{flex:none;width:44px;height:44px;border-radius:10px;background:var(--ph,linear-gradient(150deg,var(--c),color-mix(in srgb,var(--c) 58%,#000))) center/cover,var(--c)}
+.cph .btn{padding:7px 12px;font-size:14px}
+.cph .cx{padding:7px 10px}
 .mk{display:grid;grid-template-columns:118px minmax(0,1fr);gap:14px;align-items:start}
 .mkprev{position:relative;aspect-ratio:9/16;border-radius:14px;overflow:hidden;border:2px solid var(--line);background:var(--card);display:grid;place-items:center;color:var(--soft);font-size:12px;text-align:center;padding:6px}
 .mkctl{display:flex;flex-direction:column;gap:12px;min-width:0}
@@ -94,6 +100,9 @@ html.has-wall .day,html.has-wall .band h2,html.has-wall h1{text-shadow:0 1px 10p
 .club:focus-visible,.club[aria-pressed=true]{outline-color:var(--acc)}
 .club.wide{grid-column:span 2}
 .club>svg{position:absolute;right:-14px;top:-8px;width:140px;height:140px;opacity:.18}
+.club.ph{background:linear-gradient(180deg,rgba(0,0,0,.12) 0%,rgba(0,0,0,.35) 40%,color-mix(in srgb,var(--c) 70%,#000) 100%),var(--ph) center/cover no-repeat,var(--c)}
+.club.ph>svg{display:none}
+.club.ph .nm,.club.ph .sub,.club.ph .ln{text-shadow:0 1px 6px rgba(0,0,0,.6)}
 .crest{position:relative;width:60px;height:60px;border-radius:50%;background:#fff;color:var(--c);display:grid;place-items:center;font:800 19px "Barlow Condensed",sans-serif;box-shadow:inset 0 0 0 3px var(--c),inset 0 0 0 6px #fff,inset 0 0 0 8px var(--c2,var(--c)),0 4px 10px rgba(0,0,0,.25)}
 .crest.sm{font-size:15px}
 .crest .n{position:absolute;top:-10px;right:-24px;min-width:30px;height:30px;padding:0 8px;border-radius:99px;background:var(--lime);color:#0e1512;font:800 18px/30px "Barlow Condensed",sans-serif;text-align:center;box-shadow:0 0 0 3px rgba(0,0,0,.3)}
@@ -249,6 +258,9 @@ input:focus{outline:2px solid var(--acc);outline-offset:1px}
   <h3 class="set-t">Fond d'écran</h3>
   <div class="walls" id="walls"></div>
   <label class="wphoto"><input type="file" accept="image/*" id="wfile" hidden><span>📷 Mettre ma photo</span></label>
+  <h3 class="set-t">Photo sur la carte d'un club</h3>
+  <div class="cphs" id="cardph"></div>
+  <input type="file" accept="image/*" id="cfile" hidden>
   <h3 class="set-t">Créer mon fond avec un logo</h3>
   <div class="mk"><div class="mkprev" id="mkprev"></div><div class="mkctl">
     <label class="wphoto"><input type="file" accept="image/*" id="wlogo" hidden><span>🖼️ Choisir le logo</span></label>
@@ -306,13 +318,23 @@ function skiLines(m){let h='';const rs=(m&&Array.isArray(m.races)?m.races:[]).fi
  if(m&&m.last&&m.last.winner)h+=`<span class="ln gl"><i>Dernier</i><span>${esc(String(m.last.winner).split(' ').slice(-1)[0])}</span></span>`;return h}
 function heads(id){return items.filter(i=>i.team===id).sort((a,b)=>String(b.date).localeCompare(String(a.date))).slice(0,2).map(i=>`<span class="hl">${esc(i.title)}</span>`).join('')}
 function bubble(n){return n?`<span class="n">${n>99?'99+':n}</span>`:''}
+// ---------- photo sur la carte d'un club (gardee sur ce telephone) ----------
+const CARDOK=/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/;
+function cardAll(){try{return JSON.parse(localStorage.getItem('cardimg')||'{}')||{}}catch(e){return {}}}
+function cardPhoto(id){const v=cardAll()[id];return typeof v==='string'&&CARDOK.test(v)?v:''}
+function cardSave(id,data){const m=cardAll();if(data)m[id]=data;else delete m[id];try{localStorage.setItem('cardimg',JSON.stringify(m));return true}catch(e){return false}}
+function cardTargets(){return teams.filter(t=>!t.group).map(t=>({id:t.id,name:t.name,c:col(t.col)})).concat([...new Set(teams.filter(t=>t.group).map(t=>t.group))].map(g=>({id:'g:'+g,name:g,c:'#2b3640'})))}
+function renderCardPh(){$('cardph').innerHTML=cardTargets().map(x=>{const ph=cardPhoto(x.id);
+ return `<div class="cph"><span class="cth" style="--c:${x.c}${ph?`;--ph:url('${ph}')`:''}"></span><b>${esc(x.name)}</b><button class="btn" data-cph="${esc(x.id)}">📷 ${ph?'Changer':'Photo'}</button>${ph?`<button class="btn cx" data-cdel="${esc(x.id)}" aria-label="Enlever la photo de ${esc(x.name)}">✕</button>`:''}</div>`}).join('')}
 function renderClubs(){
  const main=teams.filter(t=>!t.group).map(t=>{const n=unread(t.id);const ski=t.sport==='ski';const wide=t.wide;
-  return `<button class="club${wide?' wide':''}" style="--c:${col(t.col)};--c2:${col(t.col2||t.col)}" data-t="${esc(t.id)}" aria-pressed="${team===t.id}">${ICON[t.animal]||ICON[t.sport]||ICON.star}
+  const ph=cardPhoto(t.id);
+  return `<button class="club${wide?' wide':''}${ph?' ph':''}" style="--c:${col(t.col)};--c2:${col(t.col2||t.col)}${ph?`;--ph:url('${ph}')`:''}" data-t="${esc(t.id)}" aria-pressed="${team===t.id}">${ICON[t.animal]||ICON[t.sport]||ICON.star}
   <span class="crest${(t.ab||'').length>3?' sm':''}">${esc(t.ab||t.name.slice(0,3).toUpperCase())}${bubble(n)}</span>
   <span><span class="nm">${esc(t.name)}</span><span class="sub">${n?`${n} nouvelle${n>1?'s':''} news`:'À jour'}${t.league?' · '+esc(t.league):''}</span>${ski?skiLines(matches[t.id]):matches[t.id]?lastLine(matches[t.id])+nextLine(matches[t.id],t.sport):heads(t.id)}</span></button>`});
  const gs=[...new Set(teams.filter(t=>t.group).map(t=>t.group))].map(g=>{const mem=teams.filter(t=>t.group===g);const n=mem.reduce((s,t)=>s+unread(t.id),0);const key='g:'+g;
-  return `<button class="club" style="--c:#2b3640" data-t="${esc(key)}" aria-pressed="${team===key}">${ICON.star}<span class="crest">+${mem.length}${bubble(n)}</span>
+  const ph=cardPhoto(key);
+  return `<button class="club${ph?' ph':''}" style="--c:#2b3640${ph?`;--ph:url('${ph}')`:''}" data-t="${esc(key)}" aria-pressed="${team===key}">${ICON.star}<span class="crest">+${mem.length}${bubble(n)}</span>
   <span><span class="nm">${esc(g)}</span><span class="sub">${n?`${n} nouvelle${n>1?'s':''} news`:'À jour'}</span>${mem.map(t=>{const m=matches[t.id]||{};const nx=m.next&&m.next.opp&&upcoming(m.next.date,t.sport)?m.next:null;const d=nx&&toD(nx.date);const u=unread(t.id);
    return `<span class="ln gl"><span class="dot" style="background:${col(t.col)}"></span><span><b>${esc(t.name)}</b>${u?` <b class="r V">${u}</b>`:''}${nx?`<small class="nx">${d?esc(shortDay(d))+(hasTime(nx.date)?', '+hm(d):''):''} ${nx.home===false?'à':'vs'} ${esc(nx.opp)}</small>`:''}</span></span>`}).join('')}</span></button>`});
  $('clubs').innerHTML=main.join('')+gs.join('');
@@ -416,9 +438,11 @@ function renderWalls(){const w=wallGet();const cur=w?(w.type==='photo'||w.type==
   teams.map(t=>`<button class="wopt" data-w="${esc(t.id)}" aria-pressed="${cur===t.id}"><span class="sw" style="--sw:${wallBg(t)}">${ICON[t.animal]||ICON[t.sport]||ICON.star}${esc(t.ab||'')}</span>${esc(t.name)}</button>`).join('')+
   (cur==='photo'&&/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(w.data)?`<button class="wopt" data-w="photo" aria-pressed="true"><span class="sw" style="--sw:url('${w.data}') center/cover">&nbsp;</span>Ma photo</button>`:'')+
   (cur==='logo'&&IMGOK.test(w.logo||'')?`<button class="wopt" data-w="logo" aria-pressed="true"><span class="sw" style="--sw:${logoBg(w.bg)}">${logoHTML(w,false)}</span>Mon logo</button>`:'')}
-function openSet(){mk=null;renderWalls();renderMk();$('wnote').textContent="Le fond reste sur ce téléphone.";$('set').hidden=false}
+function openSet(){mk=null;renderWalls();renderMk();renderCardPh();$('wnote').textContent="Le fond reste sur ce téléphone.";$('set').hidden=false}
 $('gear').addEventListener('click',openSet);
 $('set').addEventListener('click',e=>{if(e.target.closest('[data-sclose]')){$('set').hidden=true;return}
+ const cp=e.target.closest('[data-cph]');if(cp){cardTarget=cp.dataset.cph;$('cfile').click();return}
+ const cd=e.target.closest('[data-cdel]');if(cd){cardSave(cd.dataset.cdel,null);renderCardPh();renderClubs();return}
  const bg=e.target.closest('[data-bg]');if(bg){mk.bg=bg.dataset.bg;mkSave();return}
  const ly=e.target.closest('[data-lay]');if(ly){mk.lay=ly.dataset.lay;mkSave();return}
  const b=e.target.closest('[data-w]');if(!b)return;const v=b.dataset.w;if(v==='photo'||v==='logo')return;
@@ -428,6 +452,13 @@ $('wfile').addEventListener('change',async e=>{const f=e.target.files&&e.target.
   c.getContext('2d').drawImage(img,0,0,c.width,c.height);let q=.8,data=c.toDataURL('image/jpeg',q);while(data.length>1.6e6&&q>.4){q-=.15;data=c.toDataURL('image/jpeg',q)}
   if(!wallSet({type:'photo',data})){$('wnote').textContent="La photo est trop lourde pour ce téléphone, essaie-en une autre.";return}
   applyWall();renderWalls();$('wnote').textContent="Photo enregistrée sur ce téléphone."}catch(err){$('wnote').textContent="Impossible de lire cette photo."}
+ e.target.value=''});
+let cardTarget=null;
+$('cfile').addEventListener('change',async e=>{const f=e.target.files&&e.target.files[0];const id=cardTarget;if(!f||!id)return;
+ try{const img=await createImageBitmap(f);const sc=Math.min(1,800/Math.max(img.width,img.height));const c=document.createElement('canvas');c.width=Math.round(img.width*sc);c.height=Math.round(img.height*sc);
+  c.getContext('2d').drawImage(img,0,0,c.width,c.height);let q=.8,data=c.toDataURL('image/jpeg',q);while(data.length>4.5e5&&q>.4){q-=.1;data=c.toDataURL('image/jpeg',q)}
+  if(!cardSave(id,data)){$('wnote').textContent="Plus de place sur ce téléphone : enlève une autre photo d'abord.";return}
+  renderCardPh();renderClubs();$('wnote').textContent="Photo mise sur la carte."}catch(err){$('wnote').textContent="Impossible de lire cette photo."}
  e.target.value=''});
 $('wlogo').addEventListener('change',async e=>{const f=e.target.files&&e.target.files[0];if(!f)return;
  try{const img=await createImageBitmap(f);const sc=Math.min(1,700/Math.max(img.width,img.height));const c=document.createElement('canvas');c.width=Math.round(img.width*sc);c.height=Math.round(img.height*sc);
