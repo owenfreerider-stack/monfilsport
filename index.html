@@ -31,6 +31,31 @@ h2{font-size:28px;margin-bottom:14px}
 .today{font-family:"Barlow Condensed",sans-serif;font-weight:600;font-size:20px;color:var(--soft)}
 .today::first-letter,.day::first-letter{text-transform:uppercase}
 .upd{color:var(--soft);font-size:14px}
+.tright{display:flex;align-items:center;gap:10px}
+.gear{all:unset;cursor:pointer;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--card);border:1px solid var(--line);color:var(--ink)}
+/* fond d'ecran */
+#wall{position:fixed;inset:0;z-index:-1;pointer-events:none;display:none;overflow:hidden}
+html.has-wall #wall{display:block}
+#wall .wg{position:absolute;inset:0;background:var(--wbg)}
+#wall svg{position:absolute;right:-18vmax;bottom:-12vmax;width:95vmax;height:95vmax;opacity:.16}
+#wall .veil{position:absolute;inset:0;background:linear-gradient(180deg,color-mix(in srgb,var(--bg) 30%,transparent) 0,color-mix(in srgb,var(--bg) 62%,transparent) 340px,color-mix(in srgb,var(--bg) 80%,transparent) 100%)}
+html.has-wall body{background:transparent}
+html.has-wall .day,html.has-wall .band h2,html.has-wall h1{text-shadow:0 1px 10px color-mix(in srgb,var(--bg) 90%,transparent)}
+/* reglages */
+.set{position:fixed;inset:0;z-index:60;display:flex;align-items:flex-end;justify-content:center}
+.set-back{position:absolute;inset:0;background:rgba(0,0,0,.45)}
+.set-card{position:relative;width:min(620px,100%);max-height:88dvh;overflow:auto;background:var(--bg);border-radius:22px 22px 0 0;padding:16px 18px calc(18px + env(safe-area-inset-bottom,0px))}
+.set-head{display:flex;justify-content:space-between;align-items:center}
+.set-head h2{margin:0}
+.set-t{font:600 15px Barlow,sans-serif;color:var(--soft);margin:14px 0 10px}
+.walls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.wopt{all:unset;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:12px;text-align:center;line-height:1.2}
+.wopt .sw{width:100%;aspect-ratio:3/4;border-radius:12px;border:2px solid var(--line);background:var(--sw);position:relative;overflow:hidden;display:grid;place-items:center;color:#fff;font:800 16px "Barlow Condensed",sans-serif}
+.wopt .sw svg{position:absolute;width:120%;height:120%;right:-30%;bottom:-25%;opacity:.25}
+.wopt[aria-pressed="true"] .sw{border-color:var(--acc);box-shadow:0 0 0 3px var(--acc)}
+.wphoto{display:flex;justify-content:center;margin-top:14px;cursor:pointer}
+.wphoto span{display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-weight:600}
+.set-note{color:var(--soft);font-size:13px;text-align:center;margin:10px 0 0}
 .upd b{color:var(--ink);font-weight:600}
 /* agenda */
 .agenda{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(190px,220px);gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;margin-bottom:22px;scrollbar-width:thin}
@@ -55,7 +80,7 @@ h2{font-size:28px;margin-bottom:14px}
 .crest .n{position:absolute;top:-10px;right:-24px;min-width:30px;height:30px;padding:0 8px;border-radius:99px;background:var(--lime);color:#0e1512;font:800 18px/30px "Barlow Condensed",sans-serif;text-align:center;box-shadow:0 0 0 3px rgba(0,0,0,.3)}
 .nm{display:block;font:800 26px/1.05 "Barlow Condensed",sans-serif}
 .sub{display:block;font-size:13px;opacity:.85;margin-bottom:6px}
-.ln.gl{flex-wrap:nowrap!important;align-items:flex-start}.ln.gl .dot{flex:none;margin-top:6px}
+.ln.gl{flex-wrap:nowrap!important;align-items:flex-start}.ln.gl small.nx{display:block;opacity:.85;font-size:12px}.ln.gl .dot{flex:none;margin-top:6px}
 .ln{display:flex;gap:8px;align-items:baseline;font-size:14px;line-height:1.35;padding-top:5px;border-top:1px solid rgba(255,255,255,.2);margin-top:5px}
 .ln i{font-style:normal;opacity:.72;flex:none;width:58px}
 .ln .dot{width:10px;height:10px;border-radius:50%;flex:none;box-shadow:0 0 0 1.5px #fff;align-self:center}
@@ -176,7 +201,7 @@ input:focus{outline:2px solid var(--acc);outline-offset:1px}
 <div class="band"><div class="wrap">
   <div class="top">
     <div><h1>Mon fil sport</h1><div class="today" id="today"></div></div>
-    <div class="upd" id="upd">Chargement…</div>
+    <div class="tright"><div class="upd" id="upd">Chargement…</div><button class="gear" id="gear" aria-label="Réglages" title="Réglages"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M19.4 13a7.5 7.5 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.2h-4l-.4 2.7a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.5 7.5 0 0 0 0 2l-2.2 1.6 2 3.5 2.5-1c.5.4 1.1.7 1.7 1l.4 2.7h4l.4-2.7c.6-.3 1.2-.6 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></button></div>
   </div>
   <div class="agenda" id="agenda" aria-label="Prochains matchs et courses"></div>
   <div class="clubs" id="clubs"></div>
@@ -199,6 +224,14 @@ input:focus{outline:2px solid var(--acc);outline-offset:1px}
   <p class="note">Mis à jour automatiquement toutes les heures, de 6h à minuit. Chaque news a un résumé et, en dessous, les liens vers les articles.</p>
 </div></div>
 
+<div id="wall" aria-hidden="true"></div>
+<div class="set" id="set" hidden role="dialog" aria-modal="true" aria-label="Réglages"><div class="set-back" data-sclose></div><div class="set-card">
+  <div class="set-head"><h2>Réglages</h2><button class="sh-x" data-sclose aria-label="Fermer">✕</button></div>
+  <h3 class="set-t">Fond d'écran</h3>
+  <div class="walls" id="walls"></div>
+  <label class="wphoto"><input type="file" accept="image/*" id="wfile" hidden><span>📷 Mettre ma photo</span></label>
+  <p class="set-note" id="wnote">Le fond reste sur ce téléphone.</p>
+</div></div>
 <div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-label="Détail de la news"><div class="sh-back" data-close></div><article class="sh-card" id="shCard"><div class="sh-bar" id="shBar"><button class="sh-x" data-close aria-label="Fermer">✕</button></div><div class="sh-body" id="shBody"></div><div class="sh-foot"><a class="sh-go" id="shGo" target="_blank" rel="noopener"></a><div class="sh-nav"><button id="shPrev">‹ Précédente</button><button id="shNext">Suivante ›</button></div></div></article></div>
 <script>
 {
@@ -243,19 +276,19 @@ function ago(d){const m=Math.round((Date.now()-d)/6e4);if(m<60)return `il y a ${
 function lastLine(m){if(!m||!m.last||!m.last.opp)return'';return `<span class="ln"><i>Dernier</i>${m.last.result?`<b class="r ${esc(m.last.result)}">${esc(m.last.result)}</b>`:''}<span>${esc(m.last.score||'')} ${m.last.home===false?'à':'vs'} ${esc(m.last.opp)}</span></span>`}
 function nextLine(m,sport){const n=m&&m.next;if(!n||!n.opp||!upcoming(n.date,sport))return'';const d=toD(n.date);return `<span class="ln"><i>Prochain</i><span>${d?esc(shortDay(d))+(hasTime(n.date)?', '+hm(d):''):''} · ${n.home===false?'à':'vs'} ${esc(n.opp)}${n.tv?`<br>📺 ${esc(n.tv)}`:''}</span></span>`}
 function skiLines(m){let h='';const rs=(m&&Array.isArray(m.races)?m.races:[]).filter(r=>upcoming(r.date)).sort((a,b)=>String(a.date).localeCompare(String(b.date)));
- for(const who of ['Hommes','Femmes']){const r=rs.find(x=>x.who===who);if(r){const d=toD(r.date);h+=`<span class="ln"><i>${who}</i><span>${d?esc(shortDay(d)):''} · ${esc(r.label)}${r.tv?`<br>📺 ${esc(r.tv)}`:''}</span></span>`}}
- if(m&&m.last&&m.last.label)h+=`<span class="ln"><i>Dernier</i><span>${esc(m.last.label)} : ${esc(m.last.winner||'')}</span></span>`;return h}
+ for(const who of ['Hommes','Femmes']){const r=rs.find(x=>x.who===who);if(r){const d=toD(r.date);h+=`<span class="ln gl"><i>${who==='Hommes'?'H':'F'}</i><span>${d?esc(shortDay(d)):''} · ${esc(String(r.label).split(' · ')[0])}${r.tv?` · 📺 ${esc(r.tv)}`:''}</span></span>`}}
+ if(m&&m.last&&m.last.winner)h+=`<span class="ln gl"><i>Dernier</i><span>${esc(String(m.last.winner).split(' ').slice(-1)[0])}</span></span>`;return h}
 function heads(id){return items.filter(i=>i.team===id).sort((a,b)=>String(b.date).localeCompare(String(a.date))).slice(0,2).map(i=>`<span class="hl">${esc(i.title)}</span>`).join('')}
 function bubble(n){return n?`<span class="n">${n>99?'99+':n}</span>`:''}
 function renderClubs(){
- const main=teams.filter(t=>!t.group).map(t=>{const n=unread(t.id);const ski=t.sport==='ski';const wide=ski||t.wide;
+ const main=teams.filter(t=>!t.group).map(t=>{const n=unread(t.id);const ski=t.sport==='ski';const wide=t.wide;
   return `<button class="club${wide?' wide':''}" style="--c:${col(t.col)};--c2:${col(t.col2||t.col)}" data-t="${esc(t.id)}" aria-pressed="${team===t.id}">${ICON[t.animal]||ICON[t.sport]||ICON.star}
   <span class="crest${(t.ab||'').length>3?' sm':''}">${esc(t.ab||t.name.slice(0,3).toUpperCase())}${bubble(n)}</span>
   <span><span class="nm">${esc(t.name)}</span><span class="sub">${n?`${n} nouvelle${n>1?'s':''} news`:'À jour'}${t.league?' · '+esc(t.league):''}</span>${ski?skiLines(matches[t.id]):matches[t.id]?lastLine(matches[t.id])+nextLine(matches[t.id],t.sport):heads(t.id)}</span></button>`});
  const gs=[...new Set(teams.filter(t=>t.group).map(t=>t.group))].map(g=>{const mem=teams.filter(t=>t.group===g);const n=mem.reduce((s,t)=>s+unread(t.id),0);const key='g:'+g;
-  return `<button class="club wide" style="--c:#2b3640" data-t="${esc(key)}" aria-pressed="${team===key}">${ICON.star}<span class="crest">+${mem.length}${bubble(n)}</span>
+  return `<button class="club" style="--c:#2b3640" data-t="${esc(key)}" aria-pressed="${team===key}">${ICON.star}<span class="crest">+${mem.length}${bubble(n)}</span>
   <span><span class="nm">${esc(g)}</span><span class="sub">${n?`${n} nouvelle${n>1?'s':''} news`:'À jour'}</span>${mem.map(t=>{const m=matches[t.id]||{};const nx=m.next&&m.next.opp&&upcoming(m.next.date,t.sport)?m.next:null;const d=nx&&toD(nx.date);const u=unread(t.id);
-   return `<span class="ln gl"><span class="dot" style="background:${col(t.col)}"></span><span><b>${esc(t.name)}</b>${u?` <b class="r V">${u}</b>`:''}${nx?` · ${d?esc(shortDay(d))+(hasTime(nx.date)?', '+hm(d):''):''} ${nx.home===false?'à':'vs'} ${esc(nx.opp)}`:''}</span></span>`}).join('')}</span></button>`});
+   return `<span class="ln gl"><span class="dot" style="background:${col(t.col)}"></span><span><b>${esc(t.name)}</b>${u?` <b class="r V">${u}</b>`:''}${nx?`<small class="nx">${d?esc(shortDay(d))+(hasTime(nx.date)?', '+hm(d):''):''} ${nx.home===false?'à':'vs'} ${esc(nx.opp)}</small>`:''}</span></span>`}).join('')}</span></button>`});
  $('clubs').innerHTML=main.join('')+gs.join('');
 }
 function renderAgenda(){
@@ -332,7 +365,31 @@ function renderSkiers(){
   return `<button class="sk${s.wide?' wide':''}" data-q="${esc(s.search||s.name)}">${n?`<span class="cn cnt">${n}</span>`:''}<span class="t2"><b class="n2">${esc(s.name)}</b><span class="badges"><span class="nat ${esc(s.nat)}">${esc(s.nat)}</span></span></span>${s.brand?`<span class="brand">Skis <b>${esc(s.brand)}</b></span>`:''}${(s.facts||[]).length?`<ul>${s.facts.slice(0,s.wide?8:3).map(f=>`<li>${esc(f)}</li>`).join('')}</ul>`:''}${(s.gossip||[]).length?`<h5>Coulisses</h5><ul>${s.gossip.map(f=>`<li>${esc(f)}</li>`).join('')}</ul>`:''}</button>`}).join('');
 }
 function renderSrcs(){$('srcs').innerHTML=teams.map(t=>`<details class="srcbox"><summary><span class="dot" style="background:${col(t.col)}"></span>${esc(t.name)}</summary><div class="sl">${(t.sources||[]).filter(([n,u])=>safeUrl(u)).map(([n,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join('')}</div></details>`).join('')}
-function all(){renderAgenda();renderClubs();renderCats();renderFeed();renderSkiers();renderSrcs()}
+// ---------- fond d'ecran ----------
+function wallGet(){try{return JSON.parse(localStorage.getItem('wall')||'null')}catch(e){return null}}
+function wallSet(v){try{if(v)localStorage.setItem('wall',JSON.stringify(v));else localStorage.removeItem('wall');return true}catch(e){return false}}
+function wallBg(t){return `linear-gradient(160deg,${col(t.col)} 0%,color-mix(in srgb,${col(t.col)} 55%,#000) 70%,color-mix(in srgb,${col(t.col2||t.col)} 30%,#000) 100%)`}
+function applyWall(){const w=wallGet();const el=$('wall');document.documentElement.classList.toggle('has-wall',!!w);if(!w){el.innerHTML='';return}
+ if(w.type==='photo'&&w.data&&/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(w.data)){el.innerHTML=`<div class="wg" style="--wbg:url('${w.data}') center/cover no-repeat"></div><div class="veil"></div>`;return}
+ const t=tOf(w.team);if(!t){document.documentElement.classList.remove('has-wall');el.innerHTML='';return}
+ el.innerHTML=`<div class="wg" style="--wbg:${wallBg(t)}"></div>${ICON[t.animal]||ICON[t.sport]||ICON.star}<div class="veil"></div>`}
+function renderWalls(){const w=wallGet();const cur=w?(w.type==='photo'?'photo':w.team):'none';
+ $('walls').innerHTML=`<button class="wopt" data-w="none" aria-pressed="${cur==='none'}"><span class="sw" style="--sw:var(--card);color:var(--soft)">Aucun</span>Sans fond</button>`+
+  teams.map(t=>`<button class="wopt" data-w="${esc(t.id)}" aria-pressed="${cur===t.id}"><span class="sw" style="--sw:${wallBg(t)}">${ICON[t.animal]||ICON[t.sport]||ICON.star}${esc(t.ab||'')}</span>${esc(t.name)}</button>`).join('')+
+  (cur==='photo'&&/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(w.data)?`<button class="wopt" data-w="photo" aria-pressed="true"><span class="sw" style="--sw:url('${w.data}') center/cover">&nbsp;</span>Ma photo</button>`:'')}
+function openSet(){renderWalls();$('wnote').textContent="Le fond reste sur ce téléphone.";$('set').hidden=false}
+$('gear').addEventListener('click',openSet);
+$('set').addEventListener('click',e=>{if(e.target.closest('[data-sclose]')){$('set').hidden=true;return}
+ const b=e.target.closest('[data-w]');if(!b)return;const v=b.dataset.w;if(v==='photo')return;
+ wallSet(v==='none'?null:{type:'team',team:v});applyWall();renderWalls()});
+$('wfile').addEventListener('change',async e=>{const f=e.target.files&&e.target.files[0];if(!f)return;
+ try{const img=await createImageBitmap(f);const sc=Math.min(1,1280/Math.max(img.width,img.height));const c=document.createElement('canvas');c.width=Math.round(img.width*sc);c.height=Math.round(img.height*sc);
+  c.getContext('2d').drawImage(img,0,0,c.width,c.height);let q=.8,data=c.toDataURL('image/jpeg',q);while(data.length>1.6e6&&q>.4){q-=.15;data=c.toDataURL('image/jpeg',q)}
+  if(!wallSet({type:'photo',data})){$('wnote').textContent="La photo est trop lourde pour ce téléphone, essaie-en une autre.";return}
+  applyWall();renderWalls();$('wnote').textContent="Photo enregistrée sur ce téléphone."}catch(err){$('wnote').textContent="Impossible de lire cette photo."}
+ e.target.value=''});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('set').hidden)$('set').hidden=true});
+function all(){applyWall();renderAgenda();renderClubs();renderCats();renderFeed();renderSkiers();renderSrcs()}
 function saveRead(){const keep={};for(const i of items)if(read[i.id])keep[i.id]=read[i.id];read=keep;try{localStorage.setItem('fs-read',JSON.stringify(read))}catch(e){}}
 try{const r=JSON.parse(localStorage.getItem('fs-read')||'{}');if(r&&typeof r==='object')read=r}catch(e){}
 $('today').textContent=wd(new Date(),{weekday:'long',day:'numeric',month:'long'});
