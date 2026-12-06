@@ -1,21 +1,33 @@
 {
  "zsc": {
   "last": {
-   "date": "2026-11-29",
-   "opp": "HC Ajoie",
+   "date": "2026-12-05",
+   "opp": "SCL Tigers",
    "home": true,
-   "score": "4-3",
-   "result": "V",
+   "score": "1-5",
+   "result": "D",
+   "comp": "National League"
+  },
+  "next": {
+   "date": "2026-12-06T14:45:00Z",
+   "opp": "Davos",
+   "home": false,
    "comp": "National League"
   }
  },
  "lhc": {
   "last": {
-   "date": "2026-12-02",
-   "opp": "SCL Tigers",
+   "date": "2026-12-05",
+   "opp": "Zug",
    "home": true,
-   "score": "2-1",
-   "result": "V",
+   "score": "3-4",
+   "result": "D",
+   "comp": "National League"
+  },
+  "next": {
+   "date": "2026-12-18T18:45:00Z",
+   "opp": "SCL Tigers",
+   "home": false,
    "comp": "National League"
   }
  },
@@ -76,6 +88,12 @@
    "score": "4-0",
    "result": "V",
    "comp": "Liga Portugal"
+  },
+  "next": {
+   "date": "2026-12-10T20:00:00Z",
+   "opp": "OFI",
+   "home": true,
+   "comp": "Ligue Europa"
   }
  },
  "bayern": {
