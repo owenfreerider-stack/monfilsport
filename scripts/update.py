@@ -222,7 +222,7 @@ def update_news(teams, old):
         own = [norm(x) for x in t.get("own", [])]
         excl = [norm(x) for x in t.get("exclude", []) + NOISE]
         # les mots exclus se testent sur le titre d'origine (la traduction peut ajouter "espoirs", "dames"...)
-        if excluded(norm(n.get("orig") or n["title"]), t) or not (team_match(nt, t) or (n.get("body_ok") and t.get("rescue")) or (own and any(o in src for o in own))):
+        if excluded(norm(n.get("orig") or n["title"]), t) or not (team_match(nt, t) or (n.get("body_ok") and t.get("rescue")) or (own and any(o in src for o in own) and (not t.get("rescue") or n.get("summary")))):
             del by_id[nid]
             continue
         if n.get("cat") != "coulisses":  # reclasse avec les mots-cles actuels (titre traduit + original)
@@ -259,10 +259,11 @@ def update_news(teams, old):
                 if excluded(nt, t) or has_kw(nt, [norm(x) for x in base]) or any(b in src for b in BAD_SOURCES):
                     continue
                 body_check = False
-                if not team_match(nt, t) and not (own and any(o in src for o in own)):
-                    if not t.get("rescue"):
+                if not team_match(nt, t):
+                    if not t.get("rescue") and not (own and any(o in src for o in own)):
                         continue
-                    body_check = True  # le titre ne nomme pas le club : on lira l'article avant de l'accepter
+                    if t.get("rescue"):
+                        body_check = True  # le titre ne nomme pas le club (meme sur le site du club) : on lira l'article avant
                 cat, rumeur = classify(title)
                 if t.get("sport") == "ski" and cat == "club" and not has_kw(nt, skier_kw):
                     continue  # ski : seulement coulisses, resultats et skieurs suivis
@@ -299,7 +300,10 @@ def update_news(teams, old):
             txt = teaser(real)
             ntx = norm(txt)
             # le club doit etre cite des le debut de l'article (pas juste en passant)
-            if txt and team_match(ntx[:250], tmap[doc["team"]]) and not any(has_kw(ntx, [x]) for x in excl):
+            tt = tmap[doc["team"]]
+            own_src = any(norm(o) in norm(doc.get("source", "") + " " + doc.get("site", "")) for o in tt.get("own", []))
+            other = has_kw(ntx[:900], [norm(x) for x in tt.get("body_exclude", [])])  # equipe feminine, juniors...
+            if txt and (team_match(ntx[:250], tt) or own_src) and not other and not any(has_kw(ntx, [x]) for x in excl):
                 doc["link"], doc["body_ok"], doc["sum_raw"] = real, 1, txt
                 by_id[doc["id"]] = doc
                 saved += 1
@@ -843,6 +847,26 @@ def lines_to_french(lines):
     out = [l.strip() for l in fr.split("\n") if l.strip()]
     return out or None
 
+def fix_cut_title(cur, path):
+    """'Inquietude a Benfica ... de Len…' + adresse '.../inquietude-a-benfica-...-de-lenglet' -> titre complet."""
+    base = re.sub(r"\s*(…|\.\.\.)\s*$", "", cur).strip()
+    words = base.split()
+    if len(words) < 3:
+        return None
+    slug = urllib.parse.unquote(path.rstrip("/").split("/")[-1])
+    slug = re.sub(r"\.(html?|php|aspx?)$", "", slug)
+    sw = [w for w in re.split(r"[-_]+", norm(slug)) if w and not re.fullmatch(r"\d{4,}|[0-9a-f]{8,}", w)]
+    nw = [re.sub(r"[^a-z0-9]", "", norm(w)) for w in words]
+    k = len(nw) - 1  # le dernier mot est coupe
+    sw2 = [re.sub(r"[^a-z0-9]", "", w) for w in sw]
+    for i in range(0, max(1, len(sw2) - k)):
+        if [w for w in sw2[i:i + k]] == [w for w in nw[:k] if w] and len(sw2) > i + k and sw2[i + k].startswith(nw[k]) and sw2[i + k] != nw[k]:
+            rest = sw[i + k:]
+            last = rest[0]
+            tail = " ".join([words[-1] + last[len(nw[k]):]] + rest[1:])
+            return " ".join(words[:-1] + [tail])
+    return None
+
 def summarize(news, cache, max_groups=30, sport_of=None, teams_by_id=None):
     """Pour chaque news : lit l'article (et ceux des autres journaux sur le meme sujet) et ecrit un resume de 5-6 phrases."""
     sport_of = sport_of or {}
@@ -856,6 +880,18 @@ def summarize(news, cache, max_groups=30, sport_of=None, teams_by_id=None):
                 d["drop"] = 1
         if any(w in path for w in t.get("path_exclude", [])) or has_kw(both, [norm(x) for x in t.get("body_exclude", [])]):
             d["drop"] = 1
+        # titre coupe ("... de Len…") : on le complete avec l'adresse de l'article
+        cur = d.get("orig") or d["title"]
+        if re.search(r"(…|\.\.\.)\s*$", cur) and path:
+            fixed = fix_cut_title(cur, path)
+            if fixed:
+                if d.get("orig"):
+                    d["orig"] = fixed
+                    fr = to_french(fixed, tries=1)
+                    if fr:
+                        d["title"] = clean_title(fr)
+                else:
+                    d["title"] = fixed
         # nettoie les resumes deja faits (phrases "connectez-vous", "fonctionnalite"...)
         if d.get("summary"):
             ss = sentences(d["summary"]) or [d["summary"]]
