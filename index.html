@@ -36,7 +36,11 @@ h2{font-size:28px;margin-bottom:14px}
 /* fond d'ecran */
 #wall{position:fixed;inset:0;z-index:-1;pointer-events:none;display:none;overflow:hidden}
 html.has-wall #wall{display:block}
-#wall .wg{position:absolute;inset:0;background:var(--wbg)}
+#wall .wg,.mkprev .wg,.wopt .sw .wg{position:absolute;inset:0;background:var(--wbg)}
+#wall .wl,.mkprev .wl,.wopt .sw .wl{position:absolute;inset:0;background:var(--wlogo) center 46%/62% auto no-repeat}
+#wall .wl.grand,.mkprev .wl.grand,.wopt .sw .wl.grand{background-size:150% auto;background-position:center;opacity:.3}
+#wall .wl.motif,.mkprev .wl.motif,.wopt .sw .wl.motif{background-size:24% auto;background-repeat:space;background-position:center;opacity:.22}
+#wall .veil.lt{background:linear-gradient(180deg,color-mix(in srgb,var(--bg) 25%,transparent) 0,color-mix(in srgb,var(--bg) 45%,transparent) 340px,color-mix(in srgb,var(--bg) 55%,transparent) 100%)}
 #wall svg{position:absolute;right:-18vmax;bottom:-12vmax;width:95vmax;height:95vmax;opacity:.16}
 #wall .veil{position:absolute;inset:0;background:linear-gradient(180deg,color-mix(in srgb,var(--bg) 30%,transparent) 0,color-mix(in srgb,var(--bg) 62%,transparent) 340px,color-mix(in srgb,var(--bg) 80%,transparent) 100%)}
 html.has-wall body{background:transparent}
@@ -56,6 +60,17 @@ html.has-wall .day,html.has-wall .band h2,html.has-wall h1{text-shadow:0 1px 10p
 .wphoto{display:flex;justify-content:center;margin-top:14px;cursor:pointer}
 .wphoto span{display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:999px;background:var(--card);border:1px solid var(--line);font-weight:600}
 .set-note{color:var(--soft);font-size:13px;text-align:center;margin:10px 0 0}
+.mk{display:grid;grid-template-columns:118px minmax(0,1fr);gap:14px;align-items:start}
+.mkprev{position:relative;aspect-ratio:9/16;border-radius:14px;overflow:hidden;border:2px solid var(--line);background:var(--card);display:grid;place-items:center;color:var(--soft);font-size:12px;text-align:center;padding:6px}
+.mkctl{display:flex;flex-direction:column;gap:12px;min-width:0}
+.mkctl .wphoto{margin:0;justify-content:flex-start}
+.mklab{font-size:13px;color:var(--soft);margin:0 0 6px}
+.cols{display:flex;flex-wrap:wrap;gap:8px}
+.cols button{all:unset;cursor:pointer;width:30px;height:30px;border-radius:50%;background:var(--sw);border:2px solid var(--line)}
+.cols button[aria-pressed="true"]{box-shadow:0 0 0 3px var(--acc)}
+.seg{display:flex;gap:6px;flex-wrap:wrap}
+.seg button{all:unset;cursor:pointer;padding:7px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);font-size:14px}
+.seg button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .upd b{color:var(--ink);font-weight:600}
 /* agenda */
 .agenda{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(190px,220px);gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px;margin-bottom:22px;scrollbar-width:thin}
@@ -230,6 +245,13 @@ input:focus{outline:2px solid var(--acc);outline-offset:1px}
   <h3 class="set-t">Fond d'écran</h3>
   <div class="walls" id="walls"></div>
   <label class="wphoto"><input type="file" accept="image/*" id="wfile" hidden><span>📷 Mettre ma photo</span></label>
+  <h3 class="set-t">Créer mon fond avec un logo</h3>
+  <div class="mk"><div class="mkprev" id="mkprev"></div><div class="mkctl">
+    <label class="wphoto"><input type="file" accept="image/*" id="wlogo" hidden><span>🖼️ Choisir le logo</span></label>
+    <div><p class="mklab">Couleur du fond</p><div class="cols" id="mkcols"></div></div>
+    <div><p class="mklab">Logo</p><div class="seg" id="mklay"><button data-lay="centre">Au centre</button><button data-lay="grand">En grand</button><button data-lay="motif">Motif</button></div></div>
+  </div></div>
+  <p class="set-note">Enregistre d'abord l'image du logo sur ton téléphone (par exemple depuis le site du club), puis choisis-la ici.</p>
   <p class="set-note" id="wnote">Le fond reste sur ce téléphone.</p>
 </div></div>
 <div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-label="Détail de la news"><div class="sh-back" data-close></div><article class="sh-card" id="shCard"><div class="sh-bar" id="shBar"><button class="sh-x" data-close aria-label="Fermer">✕</button></div><div class="sh-body" id="shBody"></div><div class="sh-foot"><a class="sh-go" id="shGo" target="_blank" rel="noopener"></a><div class="sh-nav"><button id="shPrev">‹ Précédente</button><button id="shNext">Suivante ›</button></div></div></article></div>
@@ -369,24 +391,44 @@ function renderSrcs(){$('srcs').innerHTML=teams.map(t=>`<details class="srcbox">
 function wallGet(){try{return JSON.parse(localStorage.getItem('wall')||'null')}catch(e){return null}}
 function wallSet(v){try{if(v)localStorage.setItem('wall',JSON.stringify(v));else localStorage.removeItem('wall');return true}catch(e){return false}}
 function wallBg(t){return `linear-gradient(160deg,${col(t.col)} 0%,color-mix(in srgb,${col(t.col)} 55%,#000) 70%,color-mix(in srgb,${col(t.col2||t.col)} 30%,#000) 100%)`}
+const IMGOK=/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/;
+const LAYS=['centre','grand','motif'];
+function logoBg(c){c=col(c);return `linear-gradient(160deg,${c} 0%,color-mix(in srgb,${c} 62%,#000) 100%)`}
+function logoHTML(w,veil){return `<div class="wg" style="--wbg:${logoBg(w.bg)}"></div>${w.logo&&IMGOK.test(w.logo)?`<div class="wl ${LAYS.includes(w.lay)?w.lay:'centre'}" style="--wlogo:url('${w.logo}')"></div>`:''}${veil?'<div class="veil lt"></div>':''}`}
+let mk=null;
+function mkCols(){const s=new Set();teams.forEach(t=>{[t.col,t.col2].forEach(c=>{if(c&&/^#[0-9a-f]{6}$/i.test(c))s.add(c.toLowerCase())})});['#111318','#ffffff'].forEach(c=>s.add(c));return [...s]}
+function renderMk(){const w=wallGet();if(!mk)mk=w&&w.type==='logo'?{...w}:{type:'logo',bg:(teams[0]&&teams[0].col)||'#111318',lay:'centre'};
+ $('mkprev').innerHTML=mk.logo?logoHTML(mk,false):'Ton fond apparaîtra ici';
+ $('mkcols').innerHTML=mkCols().map(c=>`<button data-bg="${esc(c)}" style="--sw:${esc(c)}" aria-label="Couleur ${esc(c)}" aria-pressed="${c===String(mk.bg).toLowerCase()}"></button>`).join('');
+ $('mklay').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lay===mk.lay))}
+function mkSave(){if(!mk.logo){renderMk();return}if(!wallSet(mk)){$('wnote').textContent="Le logo est trop lourd pour ce téléphone, essaie une autre image.";return}applyWall();renderWalls();renderMk()}
 function applyWall(){const w=wallGet();const el=$('wall');document.documentElement.classList.toggle('has-wall',!!w);if(!w){el.innerHTML='';return}
+ if(w.type==='logo'&&w.logo&&IMGOK.test(w.logo)){el.innerHTML=logoHTML(w,true);return}
  if(w.type==='photo'&&w.data&&/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(w.data)){el.innerHTML=`<div class="wg" style="--wbg:url('${w.data}') center/cover no-repeat"></div><div class="veil"></div>`;return}
  const t=tOf(w.team);if(!t){document.documentElement.classList.remove('has-wall');el.innerHTML='';return}
  el.innerHTML=`<div class="wg" style="--wbg:${wallBg(t)}"></div>${ICON[t.animal]||ICON[t.sport]||ICON.star}<div class="veil"></div>`}
-function renderWalls(){const w=wallGet();const cur=w?(w.type==='photo'?'photo':w.team):'none';
+function renderWalls(){const w=wallGet();const cur=w?(w.type==='photo'||w.type==='logo'?w.type:w.team):'none';
  $('walls').innerHTML=`<button class="wopt" data-w="none" aria-pressed="${cur==='none'}"><span class="sw" style="--sw:var(--card);color:var(--soft)">Aucun</span>Sans fond</button>`+
   teams.map(t=>`<button class="wopt" data-w="${esc(t.id)}" aria-pressed="${cur===t.id}"><span class="sw" style="--sw:${wallBg(t)}">${ICON[t.animal]||ICON[t.sport]||ICON.star}${esc(t.ab||'')}</span>${esc(t.name)}</button>`).join('')+
-  (cur==='photo'&&/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(w.data)?`<button class="wopt" data-w="photo" aria-pressed="true"><span class="sw" style="--sw:url('${w.data}') center/cover">&nbsp;</span>Ma photo</button>`:'')}
-function openSet(){renderWalls();$('wnote').textContent="Le fond reste sur ce téléphone.";$('set').hidden=false}
+  (cur==='photo'&&/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(w.data)?`<button class="wopt" data-w="photo" aria-pressed="true"><span class="sw" style="--sw:url('${w.data}') center/cover">&nbsp;</span>Ma photo</button>`:'')+
+  (cur==='logo'&&IMGOK.test(w.logo||'')?`<button class="wopt" data-w="logo" aria-pressed="true"><span class="sw" style="--sw:${logoBg(w.bg)}">${logoHTML(w,false)}</span>Mon logo</button>`:'')}
+function openSet(){mk=null;renderWalls();renderMk();$('wnote').textContent="Le fond reste sur ce téléphone.";$('set').hidden=false}
 $('gear').addEventListener('click',openSet);
 $('set').addEventListener('click',e=>{if(e.target.closest('[data-sclose]')){$('set').hidden=true;return}
- const b=e.target.closest('[data-w]');if(!b)return;const v=b.dataset.w;if(v==='photo')return;
+ const bg=e.target.closest('[data-bg]');if(bg){mk.bg=bg.dataset.bg;mkSave();return}
+ const ly=e.target.closest('[data-lay]');if(ly){mk.lay=ly.dataset.lay;mkSave();return}
+ const b=e.target.closest('[data-w]');if(!b)return;const v=b.dataset.w;if(v==='photo'||v==='logo')return;
  wallSet(v==='none'?null:{type:'team',team:v});applyWall();renderWalls()});
 $('wfile').addEventListener('change',async e=>{const f=e.target.files&&e.target.files[0];if(!f)return;
  try{const img=await createImageBitmap(f);const sc=Math.min(1,1280/Math.max(img.width,img.height));const c=document.createElement('canvas');c.width=Math.round(img.width*sc);c.height=Math.round(img.height*sc);
   c.getContext('2d').drawImage(img,0,0,c.width,c.height);let q=.8,data=c.toDataURL('image/jpeg',q);while(data.length>1.6e6&&q>.4){q-=.15;data=c.toDataURL('image/jpeg',q)}
   if(!wallSet({type:'photo',data})){$('wnote').textContent="La photo est trop lourde pour ce téléphone, essaie-en une autre.";return}
   applyWall();renderWalls();$('wnote').textContent="Photo enregistrée sur ce téléphone."}catch(err){$('wnote').textContent="Impossible de lire cette photo."}
+ e.target.value=''});
+$('wlogo').addEventListener('change',async e=>{const f=e.target.files&&e.target.files[0];if(!f)return;
+ try{const img=await createImageBitmap(f);const sc=Math.min(1,700/Math.max(img.width,img.height));const c=document.createElement('canvas');c.width=Math.round(img.width*sc);c.height=Math.round(img.height*sc);
+  c.getContext('2d').drawImage(img,0,0,c.width,c.height);let data=c.toDataURL('image/png');if(data.length>1.2e6)data=c.toDataURL('image/webp',.9);
+  mk.logo=data;mkSave();$('wnote').textContent="Logo enregistré sur ce téléphone."}catch(err){$('wnote').textContent="Impossible de lire cette image."}
  e.target.value=''});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('set').hidden)$('set').hidden=true});
 function all(){applyWall();renderAgenda();renderClubs();renderCats();renderFeed();renderSkiers();renderSrcs()}
