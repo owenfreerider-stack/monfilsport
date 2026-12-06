@@ -88,6 +88,20 @@
    "volley",
    "women",
    "womens"
+  ],
+  "feeds": [
+   {
+    "name": "Kicker",
+    "url": "https://newsfeed.kicker.de/team/fc-bayern-muenchen",
+    "lang": "de",
+    "all": true
+   },
+   {
+    "name": "FCBinside",
+    "url": "https://www.fcbinside.de/feed/",
+    "lang": "de",
+    "all": true
+   }
   ]
  },
  {
@@ -174,6 +188,14 @@
    "volley",
    "women",
    "womens"
+  ],
+  "feeds": [
+   {
+    "name": "Sky Sports",
+    "url": "https://www.skysports.com/rss/11675",
+    "lang": "en",
+    "all": true
+   }
   ]
  },
  {
@@ -276,6 +298,13 @@
    "benfica",
    "encarnados",
    "aguias"
+  ],
+  "feeds": [
+   {
+    "name": "Record",
+    "url": "https://www.record.pt/rss",
+    "lang": "pt"
+   }
   ]
  },
  {
@@ -465,6 +494,23 @@
    "viege",
    "zoug",
    "zsc"
+  ],
+  "feeds": [
+   {
+    "name": "Blick",
+    "url": "https://www.blick.ch/fr/sport/hockey/rss.xml",
+    "lang": "fr"
+   },
+   {
+    "name": "Planète Hockey",
+    "url": "https://planetehockey.com/feed/",
+    "lang": "fr"
+   },
+   {
+    "name": "24 Heures",
+    "url": "https://partner-feeds.publishing.tamedia.ch/rss/24heures/sports",
+    "lang": "fr"
+   }
   ]
  },
  {
@@ -625,6 +671,23 @@
    "/damen",
    "/nachwuchs",
    "/juniors"
+  ],
+  "feeds": [
+   {
+    "name": "Blick",
+    "url": "https://www.blick.ch/fr/sport/hockey/rss.xml",
+    "lang": "fr"
+   },
+   {
+    "name": "Blick",
+    "url": "https://www.blick.ch/sport/eishockey/rss.xml",
+    "lang": "de"
+   },
+   {
+    "name": "Planète Hockey",
+    "url": "https://planetehockey.com/feed/",
+    "lang": "fr"
+   }
   ]
  },
  {
@@ -686,7 +749,14 @@
     "https://www.fis-ski.com/"
    ]
   ],
-  "animal": "mountain"
+  "animal": "mountain",
+  "feeds": [
+   {
+    "name": "24 Heures",
+    "url": "https://partner-feeds.publishing.tamedia.ch/rss/24heures/sports",
+    "lang": "fr"
+   }
+  ]
  },
  {
   "id": "zsc",
@@ -834,6 +904,18 @@
    "viege",
    "zoug",
    "zsc"
+  ],
+  "feeds": [
+   {
+    "name": "Blick",
+    "url": "https://www.blick.ch/sport/eishockey/rss.xml",
+    "lang": "de"
+   },
+   {
+    "name": "Blick",
+    "url": "https://www.blick.ch/fr/sport/hockey/rss.xml",
+    "lang": "fr"
+   }
   ]
  },
  {
@@ -909,6 +991,14 @@
    "volley",
    "women",
    "womens"
+  ],
+  "feeds": [
+   {
+    "name": "Kicker",
+    "url": "https://newsfeed.kicker.de/team/vfb-stuttgart",
+    "lang": "de",
+    "all": true
+   }
   ]
  },
  {
