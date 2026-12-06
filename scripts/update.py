@@ -722,11 +722,16 @@ def article_sentences(url):
     out, seen = [], set()
     for b in blocks:
         b = re.sub(r"\s*[|–]\s*[^|–.]{3,80}$", "", b)
-        for snt in (sentences(b) or [b]):
+        parts = sentences(b) or [b]
+        if b.rstrip().endswith(("…", "...")):
+            parts = parts[:-1]  # la derniere phrase est coupee
+        for snt in parts:
             snt = snt.strip()
             ns = norm(snt)
             if not (40 <= len(snt) <= 330) or any(j in ns for j in JUNK_SENT) or snt.startswith("http"):
                 continue
+            if not re.search(r"[.!?»\"”)]$", snt):
+                continue  # phrase coupee (texte tronque par le journal)
             k = title_key(snt)[:80]
             if k in seen:
                 continue
