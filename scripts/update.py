@@ -147,6 +147,39 @@ def parse_feed(xml_bytes):
             out.append({"title": title, "url": link, "source": source, "site": site, "dt": dt})
     return out
 
+def _clean_html(x):
+    x = re.sub(r"<!\[CDATA\[|\]\]>", "", x or "")
+    x = htmlmod.unescape(re.sub(r"<[^>]+>", " ", x))
+    x = re.sub(r"L.article .{0,200}est apparu en premier sur .*$", "", x)
+    return re.sub(r"\s+", " ", x).strip()
+
+FEEDMEMO = {}  # un meme flux sert a plusieurs clubs : on ne le telecharge qu'une fois
+
+def parse_direct(xml_bytes, name):
+    """Flux RSS d'un journal (sans passer par Google) : titre, lien direct, date, chapeau."""
+    out = []
+    root = ET.fromstring(xml_bytes)
+    for it in root.iter("item"):
+        title = _clean_html(it.findtext("title"))
+        link = (it.findtext("link") or "").strip()
+        raw = (it.findtext("pubDate") or it.findtext("{http://purl.org/dc/elements/1.1/}date") or "").strip()
+        try:
+            dt = parsedate_to_datetime(raw)
+        except Exception:
+            try:
+                dt = datetime.fromisoformat(raw.replace("Z", "+00:00"))
+            except Exception:
+                continue
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        desc = _clean_html(it.findtext("description"))
+        if desc and title_key(desc)[:50] == title_key(title)[:50]:
+            desc = ""
+        if title and link.startswith("http"):
+            out.append({"title": title, "url": link, "source": name, "dt": dt, "desc": desc[:900],
+                        "site": urllib.parse.urlparse(link).netloc.replace("www.", "")})
+    return out
+
 def title_key(t):
     return re.sub(r"[^a-z0-9]+", " ", norm(t)).strip()[:80]
 
@@ -171,12 +204,25 @@ def team_match(nt, t):
     return bool(weak) and has_kw(nt, weak) and has_kw(nt, [norm(x) for x in t.get("ctx", HOCKEY_CTX)])
 
 NOISE_N = None
+# news qui n'apportent presque rien a lire (direct, compositions, photos, videos...) : mots entiers
+LOWVAL = ["direct", "en direct", "live", "liveticker", "live-ticker", "compositions", "composition", "aufstellung",
+          "aufstellungen", "lineups", "line-ups", "onze", "xi", "o onze", "spielinfos", "informations sur le jeu", "bilder",
+          "fotos", "fotogalerie", "galerie", "photos", "en images", "na integra", "en integralite", "in voller lange",
+          "em direto", "direto", "relato", "cm radio", "reportagem", "as it happened", "live blog", "video", "videos",
+          "videos:", "multimedia"]
+LOWVAL_N = None
+def low_value(text):
+    global LOWVAL_N
+    if LOWVAL_N is None:
+        LOWVAL_N = [norm(x) for x in LOWVAL]
+    return has_kw(norm(text), LOWVAL_N)
+
 def excluded(nt, t):
     """Mots exclus du club (mots entiers, ex. 'volley', 'benfica b') + bruit general (pronostics...)."""
     global NOISE_N
     if NOISE_N is None:
         NOISE_N = [norm(x) for x in NOISE]
-    return has_kw(nt, [norm(x).strip() for x in t.get("exclude", [])]) or any(x in nt for x in NOISE_N)
+    return has_kw(nt, [norm(x).strip() for x in t.get("exclude", [])]) or any(x in nt for x in NOISE_N) or low_value(nt)
 
 OTHER_PATHS = ["/modalidades", "/basquetebol", "/basket", "/hoquei", "/futsal", "/voleibol", "/volei", "/andebol",
                "/handball", "/eishockey", "/volleyball", "/futebol-feminino", "/frauen"]
@@ -222,7 +268,7 @@ def update_news(teams, old):
         own = [norm(x) for x in t.get("own", [])]
         excl = [norm(x) for x in t.get("exclude", []) + NOISE]
         # les mots exclus se testent sur le titre d'origine (la traduction peut ajouter "espoirs", "dames"...)
-        if excluded(norm(n.get("orig") or n["title"]), t) or not (team_match(nt, t) or (n.get("body_ok") and t.get("rescue")) or (own and any(o in src for o in own) and (not t.get("rescue") or n.get("summary")))):
+        if excluded(norm(n.get("orig") or n["title"]), t) or not (team_match(nt, t) or n.get("feed_all") or (n.get("body_ok") and t.get("rescue")) or (own and any(o in src for o in own) and (not t.get("rescue") or n.get("summary")))):
             del by_id[nid]
             continue
         if n.get("cat") != "coulisses":  # reclasse avec les mots-cles actuels (titre traduit + original)
@@ -241,12 +287,19 @@ def update_news(teams, old):
         own = [norm(x) for x in t.get("own", [])]
         if t.get("sport") == "ski":
             kws += skier_kw
-        for q in t.get("queries", []):
-            url, lang = feed_url(q)
+        sources = [("q", q) for q in t.get("queries", [])] + [("f", f) for f in t.get("feeds", [])]
+        for kind, q in sources:
+            direct = kind == "f"
             try:
-                items = parse_feed(get(url))
+                if direct:
+                    if q["url"] not in FEEDMEMO:
+                        FEEDMEMO[q["url"]] = parse_direct(get(q["url"], timeout=20), q["name"])
+                    lang, items = q.get("lang", "fr"), FEEDMEMO[q["url"]]
+                else:
+                    url, lang = feed_url(q)
+                    items = parse_feed(get(url))
             except Exception as e:
-                print(f"  ! {t['id']} '{q}': {e}", file=sys.stderr)
+                print(f"  ! {t['id']} '{q if not direct else q['name']}': {e}", file=sys.stderr)
                 continue
             for it in items:
                 if it["dt"] < cutoff:
@@ -259,7 +312,7 @@ def update_news(teams, old):
                 if excluded(nt, t) or has_kw(nt, [norm(x) for x in base]) or any(b in src for b in BAD_SOURCES):
                     continue
                 body_check = False
-                if not team_match(nt, t):
+                if not team_match(nt, t) and not (direct and q.get("all")):
                     if not t.get("rescue") and not (own and any(o in src for o in own)):
                         continue
                     if t.get("rescue"):
@@ -275,6 +328,12 @@ def update_news(teams, old):
                        "added": int(time.time() * 1000), "cat": cat, "lang": lang}
                 if cat == "transfert":
                     doc["rumeur"] = bool(rumeur)
+                if direct:
+                    doc["link"] = it["url"]  # lien direct : pas besoin de passer par Google
+                    if it.get("desc"):
+                        doc["desc"] = it["desc"]
+                    if q.get("all"):
+                        doc["feed_all"] = 1
                 if body_check:
                     if not any(r[0]["id"] == nid for r in rescue):
                         rescue.append((doc, kws, excl))
@@ -334,7 +393,8 @@ def cap_news(teams, news, factor=1):
 GENERIC = set(norm(w) for w in """national league ligue nationale hockey football foot ski coupe monde champions league
  premier bundesliga liga portugal europa conference janvier fevrier mars avril mai juin juillet aout septembre octobre
  novembre decembre lundi mardi mercredi jeudi vendredi samedi dimanche les des une nos son ses leur suisse officiel
- mercato video direct transfert rumeur info exclu breaking lions fc hc club""".split())
+ mercato video direct transfert rumeur info exclu breaking lions fc hc club munich nous vous city sv vfb tsg
+ spurs aguias encarnados""".split())
 
 def entities(title, team_words):
     """Noms propres du titre : un seul mot-cle par nom (ex. 'Roberto De Zerbi' -> 'zerbi')."""
@@ -382,6 +442,8 @@ def same_story(a, b, team_words):
     ent = a["_en"] & b["_en"]
     if ent and a.get("cat") == b.get("cat") == "match" and abs(a.get("_ts", 0) - b.get("_ts", 0)) < 30 * 3600:
         return True  # meme adversaire, meme jour : c'est le meme match
+    if ent and "match" in (a.get("cat"), b.get("cat")) and abs(a.get("_ts", 0) - b.get("_ts", 0)) < 36 * 3600:
+        return True  # avant-match, compte rendu, reactions autour du meme adversaire : un seul article
     if a.get("cat") == b.get("cat") == "match" and abs(a.get("_ts", 0) - b.get("_ts", 0)) < 6 * 3600 and not (a["_en"] and b["_en"] and not ent):
         return True  # deux comptes rendus de match a moins de 6 h : le meme match
     return (sim >= 0.5 and not short) or len(ent) >= 2 or (len(ent) >= 1 and len(common) >= 3)
@@ -432,7 +494,7 @@ def cluster(news, teams):
                 if m is n:
                     more.append({"id": n["id"], "dup": 1})
                 continue
-            c = {k: m[k] for k in ("id", "title", "source", "site", "url", "link", "date") if m.get(k)}
+            c = {k: m[k] for k in ("id", "title", "source", "site", "url", "link", "date", "desc") if m.get(k)}
             if m.get("summary1") or m.get("summary"):
                 c["summary"] = m.get("summary1") or m.get("summary")
             more.append(c)
@@ -976,6 +1038,8 @@ def summarize(news, cache, max_groups=60, sport_of=None, teams_by_id=None):
             except Exception as e:
                 cache[key] = []  # site ferme aux robots : on n'insiste pas
                 print(f"  ! lecture {key}: {e}", file=sys.stderr)
+            if not cache.get(key) and m.get("desc"):
+                cache[key] = sentences(m["desc"]) or [m["desc"]]  # article ferme : on prend le chapeau du flux
             if m is d:
                 d["dchk"] = 1
                 full = (PAGE.get(link) or {}).get("title") or ""
