@@ -134,7 +134,11 @@ input:focus{outline:2px solid var(--acc);outline-offset:1px}
 .item .lk:active{background:color-mix(in srgb,var(--acc) 8%,transparent)}
 .item .lk:focus-visible{outline:2px solid var(--acc);outline-offset:-2px}
 .item .lk{padding-top:0}
-.club-band{margin:0 -14px 10px;padding:6px 14px;background:linear-gradient(90deg,var(--c),color-mix(in srgb,var(--c) 70%,#000));color:#fff;font:700 14px/1.2 "Barlow Condensed",Barlow,sans-serif;letter-spacing:.04em;text-transform:uppercase}
+.club-band{display:flex;align-items:center;gap:9px;margin:0 -14px 10px;padding:6px 14px;background:linear-gradient(90deg,var(--c),color-mix(in srgb,var(--c) 70%,#000));color:#fff;font:700 14px/1.2 "Barlow Condensed",Barlow,sans-serif;letter-spacing:.04em;text-transform:uppercase}
+.club-band span{flex:1;min-width:0}
+.club-band small{font-size:15px}
+.bb{flex:none;display:grid;place-items:center;min-width:34px;height:24px;padding:0 6px;border-radius:7px;background:#fff;color:var(--c);font:800 12px/1 Barlow,sans-serif;font-style:normal;letter-spacing:0;box-shadow:inset 0 0 0 2px color-mix(in srgb,var(--c) 35%,#fff)}
+.bb.ph{width:28px;min-width:28px;height:28px;padding:0;border-radius:50%;background:var(--ph) center/cover}
 .item p.ex{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .fband{display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--card);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:12px;padding:10px 14px;margin-top:14px;font-weight:600}
 .fband button{all:unset;cursor:pointer;color:var(--acc);font-weight:600;white-space:nowrap}
@@ -368,12 +372,13 @@ function renderFeed(){
  for(const i of list.slice(0,shown)){const t=tOf(i.team);const d=toD(i.date)||new Date();const lab=dayLabel(d);
   if(lab!==cur){if(cur)html+='</ul>';html+=`<h3 class="day">${esc(lab)}</h3><ul class="feed">`;cur=lab}
   html+=`<li class="item${isNew(i)?' new':''}" style="--c:${col(t.col)}" data-id="${esc(i.id)}"><button class="lk" data-open="${esc(i.id)}">
-   <div class="club-band"><span>${SPORTI[t.sport]?SPORTI[t.sport]+' ':''}${esc(t.name)}</span></div>
+   <div class="club-band">${bandBadge(t)}<span>${esc(t.name)}</span><small>${SPORTI[t.sport]||''}</small></div>
    <div class="meta">${metaHTML(i,t,d,false)}</div>
    <h3>${esc(i.title)}</h3>${i.summary?`<p class="ex">${esc(i.summary)}</p>`:''}</button></li>`}
  $('feed').innerHTML=banner+html+'</ul>';
 }
 const SPORTI={foot:'⚽',hockey:'🏒',ski:'⛷️'};
+function bandBadge(t){const ph=cardPhoto(t.id);return ph?`<i class="bb ph" style="--ph:url('${ph}')"></i>`:`<i class="bb">${esc(t.ab||t.name.slice(0,3).toUpperCase())}</i>`}
 function metaHTML(i,t,d,showTeam=true){const site=/^[a-z0-9.-]+\.[a-z]{2,}$/i.test(i.site||'')?i.site:'';
  return `${site?`<img src="https://www.google.com/s2/favicons?domain=${esc(site)}&sz=32" alt="" loading="lazy">`:''}<span class="src">${esc(i.source||'')}</span><span>${hasTime(i.date)?esc(ago(d)):''}</span>
    ${showTeam?`<span class="tag team">${SPORTI[t.sport]?SPORTI[t.sport]+' ':''}${esc(t.name)}</span>`:''}${i.cat==='transfert'?(i.rumeur===false?'<span class="tag transfert">Transfert officiel</span>':'<span class="tag rum">Rumeur</span>'):i.cat?`<span class="tag ${i.cat==='club'?'actu':esc(i.cat)}">${esc(i.cat==='club'?'Actu':(CATNAME[i.cat]||i.cat))}</span>`:''}${nMore(i)?`<span class="tag nsrc" title="${nMore(i)+1} journaux">+${nMore(i)}</span>`:''}`}
