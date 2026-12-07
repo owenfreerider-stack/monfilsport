@@ -304,6 +304,11 @@
     "name": "Record",
     "url": "https://www.record.pt/rss",
     "lang": "pt"
+   },
+   {
+    "name": "Maisfutebol",
+    "url": "https://maisfutebol.iol.pt/rss",
+    "lang": "pt"
    }
   ]
  },
@@ -510,6 +515,11 @@
     "name": "24 Heures",
     "url": "https://partner-feeds.publishing.tamedia.ch/rss/24heures/sports",
     "lang": "fr"
+   },
+   {
+    "name": "Tribune de Genève",
+    "url": "https://partner-feeds.publishing.tamedia.ch/rss/tdg/sports",
+    "lang": "fr"
    }
   ]
  },
@@ -687,6 +697,21 @@
     "name": "Planète Hockey",
     "url": "https://planetehockey.com/feed/",
     "lang": "fr"
+   },
+   {
+    "name": "Tribune de Genève",
+    "url": "https://partner-feeds.publishing.tamedia.ch/rss/tdg/sports",
+    "lang": "fr"
+   },
+   {
+    "name": "24 Heures",
+    "url": "https://partner-feeds.publishing.tamedia.ch/rss/24heures/sports",
+    "lang": "fr"
+   },
+   {
+    "name": "SRF",
+    "url": "https://www.srf.ch/sport/bnf/rss/718",
+    "lang": "de"
    }
   ]
  },
@@ -755,6 +780,16 @@
     "name": "24 Heures",
     "url": "https://partner-feeds.publishing.tamedia.ch/rss/24heures/sports",
     "lang": "fr"
+   },
+   {
+    "name": "Tribune de Genève",
+    "url": "https://partner-feeds.publishing.tamedia.ch/rss/tdg/sports",
+    "lang": "fr"
+   },
+   {
+    "name": "SRF",
+    "url": "https://www.srf.ch/sport/bnf/rss/718",
+    "lang": "de"
    }
   ]
  },
@@ -915,6 +950,11 @@
     "name": "Blick",
     "url": "https://www.blick.ch/fr/sport/hockey/rss.xml",
     "lang": "fr"
+   },
+   {
+    "name": "SRF",
+    "url": "https://www.srf.ch/sport/bnf/rss/718",
+    "lang": "de"
    }
   ]
  },
