@@ -69,7 +69,7 @@ NOISE = ["pronostic", "prognostico", "vorhersage", "prediction", "tipp ", "palpi
          "youth league", "juniors", "espoirs", "feminin", "women", "frauen", "wsl", "quiz", "fantasy", "fpl ",
          "ea fc", "replay", "highlights", "compos probables", "compo probable", "predicted lineup", "predicted xi",
          "probable lineup", "voraussichtliche aufstellung", "ticker", "liveblog", "noten", "player ratings",
-         "notes des joueurs", "les notes", "resume et buts", "video :", "en images", "photos :", "horaire", "programme tv"]
+         "notes des joueurs", "les notes", "resume et buts", "video :", "en images", "photos :", "photo :", "foto:", "fotos:", "horaire", "programme tv"]
 BAD_SOURCES = ["facebook", "youtube", "instagram", "tiktok", "twitter", "reddit", "pinterest", "sportskeeda",
                "newsnow", "dailymotion", "bettingexpert", "oddschecker", "flashscore", "sofascore", "livescore"]
 TRUSTED = ["equipe", "rmc", "eurosport", "footmercato", "foot mercato", "le parisien", "20 minutes", "24 heures", "blick",
@@ -1338,6 +1338,20 @@ COMP = {"German Bundesliga": "Bundesliga", "English Premier League": "Premier Le
         "English FA Cup": "FA Cup", "Swiss National League": "National League",
         "Portuguese Taca de Portugal": "Coupe du Portugal", "Champions Hockey League": "Champions Hockey League"}
 
+# chaine TV en Suisse selon la competition (saison 2026/27)
+TV_CH = {"Bundesliga": "Sky Sport", "Coupe d'Allemagne": "Sky Sport", "Premier League": "Sky Sport",
+         "Ligue des champions": "blue Sport", "Ligue Europa": "blue Sport", "Ligue Conférence": "blue Sport",
+         "National League": "MySports"}
+
+def last_of(e, tid):
+    home = side(e, tid)
+    hs, as_ = e.get("intHomeScore"), e.get("intAwayScore")
+    if hs in (None, "") or as_ in (None, ""):
+        return None
+    a, b = (int(hs), int(as_)) if home else (int(as_), int(hs))
+    return {"date": e.get("dateEvent"), "opp": e.get("strAwayTeam") if home else e.get("strHomeTeam"),
+            "home": home, "score": f"{a}-{b}", "result": "V" if a > b else "D" if a < b else "N", "comp": comp(e)}
+
 def comp(e):
     l = e.get("strLeague") or ""
     return COMP.get(l, l)
@@ -1347,6 +1361,11 @@ def side(e, tid):
 
 def update_matches(teams, old, ids):
     out = dict(old)
+    cal = load("ski_calendar.json", [])  # calendrier Coupe du monde (a mettre a jour chaque saison)
+    if cal:
+        today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        up = sorted((r for r in cal if r["date"] >= today), key=lambda r: r["date"])
+        out["ski"] = {"races": [dict(r, tv="RTS 2") for w in ("Hommes", "Femmes") for r in [x for x in up if x["who"] == w][:6]]}
     for t in teams:
         if not t.get("tsdb") or t.get("sport") == "ski":
             continue
@@ -1361,16 +1380,24 @@ def update_matches(teams, old, ids):
                 tid = res[0]["idTeam"]
                 ids[t["id"]] = tid
             m = {}
-            last = (tsdb("eventslast.php", id=tid).get("results") or [])
+            cands = []
+            last = (tsdb("eventslast.php", id=tid).get("results") or [])  # (version gratuite : matchs a domicile seulement)
             if last:
-                e = last[0]
-                home = side(e, tid)
-                hs, as_ = e.get("intHomeScore"), e.get("intAwayScore")
-                if hs not in (None, "") and as_ not in (None, ""):
-                    a, b = (int(hs), int(as_)) if home else (int(as_), int(hs))
-                    m["last"] = {"date": e.get("dateEvent"), "opp": e.get("strAwayTeam") if home else e.get("strHomeTeam"),
-                                 "home": home, "score": f"{a}-{b}", "result": "V" if a > b else "D" if a < b else "N",
-                                 "comp": comp(e)}
+                cands.append(last_of(last[0], tid))
+            # le "prochain match" d'avant est peut-etre joue : on va chercher son score (domicile ou exterieur)
+            prev = (old.get(t["id"]) or {}).get("next") or {}
+            if prev.get("id") and prev.get("date", "9") < datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M"):
+                try:
+                    ev = (tsdb("lookupevent.php", id=prev["id"]).get("events") or [None])[0]
+                    if ev:
+                        cands.append(last_of(ev, tid))
+                except Exception as e2:
+                    print(f"  ! score {t['id']}: {e2}", file=sys.stderr)
+            if (old.get(t["id"]) or {}).get("last"):
+                cands.append(old[t["id"]]["last"])
+            cands = [c for c in cands if c and c.get("date")]
+            if cands:
+                m["last"] = max(cands, key=lambda c: c["date"])
             nxt = (tsdb("eventsnext.php", id=tid).get("events") or [])
             dur = timedelta(minutes=165 if t["sport"] == "hockey" else 115)  # un match fini n'est plus "prochain"
             nxt = [e for e in nxt if (ev_time(e) or datetime.max.replace(tzinfo=timezone.utc)) > datetime.now(timezone.utc) - dur]
@@ -1380,7 +1407,9 @@ def update_matches(teams, old, ids):
                 dt = ev_time(e)
                 m["next"] = {"date": dt.strftime("%Y-%m-%dT%H:%M:%SZ") if dt else e.get("dateEvent"),
                              "opp": e.get("strAwayTeam") if home else e.get("strHomeTeam"), "home": home,
-                             "comp": comp(e)}
+                             "comp": comp(e), "id": e.get("idEvent")}
+                if TV_CH.get(m["next"]["comp"]):
+                    m["next"]["tv"] = TV_CH[m["next"]["comp"]]
             if m:
                 prev_tv = ((old.get(t["id"]) or {}).get("next") or {}).get("tv")
                 if prev_tv and "next" in m and "tv" not in m["next"] and (old.get(t["id"]) or {}).get("next", {}).get("opp") == m["next"]["opp"]:
