@@ -1411,6 +1411,16 @@ def main():
             save("checked.json", sorted(set(load("checked.json", [])) | set(gone))[-4000:])
         news = [d for d in news if not d.get("drop")]
         news = merge_by_summary(news, teams)
+        for d in news:  # liens « la meme info ailleurs » : sans doublon, 8 au maximum
+            seen, mm = {title_key(d["title"])[:60]}, []
+            for m in sorted(d.get("more", []), key=lambda m: (not m.get("link"), not m.get("summary"))):
+                k1, k2 = m.get("link") or m.get("url"), title_key(m.get("title", ""))[:60]
+                if not m.get("title") or k1 in seen or k2 in seen:
+                    continue
+                seen.update([k1, k2])
+                mm.append(m)
+            if "more" in d:
+                d["more"] = mm[:8]
         keep = {k for d in news for k in [d["id"]] + [m.get("id") or m.get("url") for m in d.get("more", [])]}
         save("articles.json", {k: v for k, v in cache.items() if k in keep})
         save("news.json", news)
