@@ -211,7 +211,8 @@ LOWVAL = ["direct", "en direct", "live", "liveticker", "live-ticker", "compositi
           "fotos", "fotogalerie", "galerie", "photos", "en images", "na integra", "en integralite", "in voller lange",
           "em direto", "direto", "relato", "cm radio", "reportagem", "as it happened", "live blog", "video", "videos",
           "videos:", "multimedia", "images", "les images", "autres matchs", "autres matches", "les buteurs des",
-          "die tore der", "os golos da", "resultats et classement"]
+          "die tore der", "os golos da", "resultats et classement", "arbitre", "arbitres", "arbitrage", "schiedsrichter",
+          "referee", "referees", "ref watch", "arbitro", "arbitragem", "var"]
 LOWVAL_N = None
 def low_value(text):
     global LOWVAL_N
@@ -1001,7 +1002,7 @@ def article_sentences(url):
                 return out
     return out
 
-DATA_WORDS = ["arbitres", "arbitre :", "spect.", "spectateurs :", "sog", "buts :", "classement", "penalites", "tirs au but :",
+DATA_WORDS = ["arbitres", "arbitre", "referee", "schiedsrichter", "arbitro", "spect.", "spectateurs :", "sog", "buts :", "classement", "penalites", "tirs au but :",
               "schiedsrichter", "zuschauer", "tore:", "tabelle", "rangliste", "arbitros", "assistencia", "golos:"]
 
 def looks_like_data(x):
