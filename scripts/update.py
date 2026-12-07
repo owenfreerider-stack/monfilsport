@@ -159,6 +159,7 @@ FEEDMEMO = {}  # un meme flux sert a plusieurs clubs : on ne le telecharge qu'un
 def parse_direct(xml_bytes, name):
     """Flux RSS d'un journal (sans passer par Google) : titre, lien direct, date, chapeau."""
     out = []
+    xml_bytes = re.sub(rb'xmlns="http://purl.org/rss/1.0/"', b"", xml_bytes)  # flux RSS 1.0 (ex. tz.de)
     root = ET.fromstring(xml_bytes)
     for it in root.iter("item"):
         title = _clean_html(it.findtext("title"))
@@ -174,6 +175,24 @@ def parse_direct(xml_bytes, name):
         if dt.tzinfo is None:
             dt = dt.replace(tzinfo=timezone.utc)
         desc = _clean_html(it.findtext("description"))
+        if desc and title_key(desc)[:50] == title_key(title)[:50]:
+            desc = ""
+        if title and link.startswith("http"):
+            out.append({"title": title, "url": link, "source": name, "dt": dt, "desc": desc[:900],
+                        "site": urllib.parse.urlparse(link).netloc.replace("www.", "")})
+    A = "{http://www.w3.org/2005/Atom}"
+    for it in root.iter(A + "entry"):  # flux Atom (ex. watson)
+        title = _clean_html(it.findtext(A + "title"))
+        le = it.find(A + "link[@rel='alternate']") or it.find(A + "link")
+        link = (le.get("href") if le is not None else "") or ""
+        raw = (it.findtext(A + "published") or it.findtext(A + "updated") or "").strip()
+        try:
+            dt = datetime.fromisoformat(raw.replace("Z", "+00:00"))
+        except Exception:
+            continue
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        desc = _clean_html(it.findtext(A + "summary") or it.findtext(A + "content"))
         if desc and title_key(desc)[:50] == title_key(title)[:50]:
             desc = ""
         if title and link.startswith("http"):
