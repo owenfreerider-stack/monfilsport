@@ -328,6 +328,8 @@ def update_news(teams, old):
                        "added": int(time.time() * 1000), "cat": cat, "lang": lang}
                 if cat == "transfert":
                     doc["rumeur"] = bool(rumeur)
+                if direct and it.get("desc") and (low_value(it["desc"][:120]) or "highlights" in norm(it["desc"][:120])):
+                    continue  # le chapeau annonce une video / des images
                 if direct:
                     doc["link"] = it["url"]  # lien direct : pas besoin de passer par Google
                     if it.get("desc"):
@@ -545,18 +547,45 @@ def _translate(text):
     if wait > 0:
         time.sleep(wait)
     TR["last"] = time.time()
+    if TR.get("alt"):
+        return _translate_alt(text)
     url = ("https://translate.googleapis.com/translate_a/single?client=gtx&sl=auto&tl=fr&dt=t&q="
            + urllib.parse.quote(text))
     try:
         data = json.loads(get(url, timeout=15).decode("utf-8"))
     except urllib.error.HTTPError as e:
         if e.code == 429:
-            TR["blocked"] = True
-            print("  ! Google Traduction limite les requetes : pause jusqu'au prochain passage", file=sys.stderr)
+            TR["alt"] = True  # premier service bloque : on passe au second
+            print("  ! Google Traduction (1) limite les requetes : on passe au second service", file=sys.stderr)
+            return _translate_alt(text)
         raise
     out = "".join(seg[0] for seg in (data[0] or []) if seg and seg[0])
     src = data[2] if len(data) > 2 and isinstance(data[2], str) else ""
     return out.strip(), src
+
+def _translate_alt(text):
+    """Second service de traduction Google (autre limite), utilise quand le premier bloque."""
+    url = ("https://clients5.google.com/translate_a/t?client=dict-chrome-ex&sl=auto&tl=fr&q="
+           + urllib.parse.quote(text))
+    try:
+        data = json.loads(get(url, timeout=15).decode("utf-8"))
+    except urllib.error.HTTPError as e:
+        if e.code == 429:
+            TR["blocked"] = True
+            print("  ! Google Traduction (2) limite aussi : pause jusqu'au prochain passage", file=sys.stderr)
+        raise
+    # formes possibles : [["texte", "en"]], ["texte"], {"sentences": [{"trans": ...}], "src": "en"}
+    if isinstance(data, dict):
+        out = "".join(x.get("trans", "") for x in data.get("sentences", []))
+        return out.strip(), data.get("src", "")
+    first = data[0] if data else ""
+    if isinstance(first, list):
+        out, src = str(first[0]).strip(), (first[1] if len(first) > 1 and isinstance(first[1], str) else "")
+    else:
+        out, src = str(first).strip(), ""
+    if not out or (title_key(out) == title_key(text) and not src.startswith("fr")):
+        raise RuntimeError("second service : pas de traduction")
+    return out, src
 
 def looks_french(text):
     return len(FR_HINT.findall(norm(text))) >= max(2, len(text) // 120)
