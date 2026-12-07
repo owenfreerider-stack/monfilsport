@@ -33,34 +33,34 @@
  },
  "stuttgart": {
   "last": {
-   "comp": "Coupe d'Allemagne",
    "date": "2026-12-01",
+   "opp": "Dynamo Dresden",
    "home": true,
-   "opp": "Dynamo Dresde",
+   "score": "2-1",
    "result": "V",
-   "score": "2-1"
+   "comp": "DFB-Pokal"
   },
   "next": {
-   "comp": "Bundesliga",
-   "date": "2026-12-06T17:30:00+01:00",
-   "home": false,
-   "opp": "Elversberg"
+   "date": "2026-12-09T20:00:00Z",
+   "opp": "Lille",
+   "home": true,
+   "comp": "Ligue des champions"
   }
  },
  "palace": {
   "last": {
-   "comp": "Premier League",
-   "date": "2026-12-02",
-   "home": false,
-   "opp": "Chelsea",
+   "date": "2026-11-29",
+   "opp": "Hull City",
+   "home": true,
+   "score": "2-3",
    "result": "D",
-   "score": "1-2"
+   "comp": "Premier League"
   },
   "next": {
-   "comp": "Premier League",
-   "date": "2026-12-05T16:00:00+01:00",
+   "date": "2026-12-10T17:45:00Z",
+   "opp": "Jagiellonia Białystok",
    "home": false,
-   "opp": "Aston Villa"
+   "comp": "Ligue Europa"
   }
  },
  "spurs": {
