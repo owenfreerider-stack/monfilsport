@@ -153,6 +153,7 @@ def _clean_html(x):
     x = re.sub(r"L.article .{0,200}est apparu en premier sur .*$", "", x)
     return re.sub(r"\s+", " ", x).strip()
 
+GQ = {"blocked": False}  # recherches Google News bloquees pour ce passage
 FEEDMEMO = {}  # un meme flux sert a plusieurs clubs : on ne le telecharge qu'une fois
 
 def parse_direct(xml_bytes, name):
@@ -288,7 +289,10 @@ def update_news(teams, old):
         own = [norm(x) for x in t.get("own", [])]
         if t.get("sport") == "ski":
             kws += skier_kw
-        sources = [("q", q) for q in t.get("queries", [])] + [("f", f) for f in t.get("feeds", [])]
+        # recherches Google : la moitie a chaque passage (en alternance), pour ne pas se faire bloquer
+        hour = datetime.now(timezone.utc).hour
+        qs = [q for i, q in enumerate(t.get("queries", [])) if i == 0 or (i + hour) % 2 == 0]
+        sources = [("f", f) for f in t.get("feeds", [])] + [("q", q) for q in qs]
         for kind, q in sources:
             direct = kind == "f"
             try:
@@ -297,8 +301,17 @@ def update_news(teams, old):
                         FEEDMEMO[q["url"]] = parse_direct(get(q["url"], timeout=20), q["name"])
                     lang, items = q.get("lang", "fr"), FEEDMEMO[q["url"]]
                 else:
+                    if GQ["blocked"]:
+                        continue
                     url, lang = feed_url(q)
                     items = parse_feed(get(url))
+            except urllib.error.HTTPError as e:
+                if not direct and e.code == 429:
+                    GQ["blocked"] = True  # Google News bloque : on arrete les recherches pour ce passage
+                    print("  ! Google News limite les recherches : on continue avec les journaux lus directement", file=sys.stderr)
+                else:
+                    print(f"  ! {t['id']} '{q if not direct else q['name']}': {e}", file=sys.stderr)
+                continue
             except Exception as e:
                 print(f"  ! {t['id']} '{q if not direct else q['name']}': {e}", file=sys.stderr)
                 continue
