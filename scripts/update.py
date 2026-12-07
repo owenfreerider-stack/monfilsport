@@ -209,7 +209,8 @@ LOWVAL = ["direct", "en direct", "live", "liveticker", "live-ticker", "compositi
           "aufstellungen", "lineups", "line-ups", "onze", "xi", "o onze", "spielinfos", "informations sur le jeu", "bilder",
           "fotos", "fotogalerie", "galerie", "photos", "en images", "na integra", "en integralite", "in voller lange",
           "em direto", "direto", "relato", "cm radio", "reportagem", "as it happened", "live blog", "video", "videos",
-          "videos:", "multimedia"]
+          "videos:", "multimedia", "images", "les images", "autres matchs", "autres matches", "les buteurs des",
+          "die tore der", "os golos da", "resultats et classement"]
 LOWVAL_N = None
 def low_value(text):
     global LOWVAL_N
@@ -927,6 +928,16 @@ def article_sentences(url):
                 return out
     return out
 
+DATA_WORDS = ["arbitres", "arbitre :", "spect.", "spectateurs :", "sog", "buts :", "classement", "penalites", "tirs au but :",
+              "schiedsrichter", "zuschauer", "tore:", "tabelle", "rangliste", "arbitros", "assistencia", "golos:"]
+
+def looks_like_data(x):
+    """Resultats, classements, listes de buteurs... : pas une phrase a lire."""
+    nx = norm(x)
+    digits = sum(ch.isdigit() for ch in x)
+    return (digits > 0.12 * max(1, len(x)) or len(re.findall(r"\d+\s*[-:]\s*\d+", x)) >= 3
+            or any(w in nx for w in DATA_WORDS) or len(re.findall(r"\(\d", x)) >= 3)
+
 def pick_sentences(groups, title, n=6, limit=820):
     """groups = [phrases de l'article 1, phrases de l'article 2, ...] -> les phrases qui resument le mieux,
     en evitant de repeter la meme info (chaque phrase choisie doit apporter des mots nouveaux)."""
@@ -942,7 +953,7 @@ def pick_sentences(groups, title, n=6, limit=820):
     for si, g in enumerate(groups):
         for pos, x in enumerate(g):
             tk = tokens(x)
-            if len(tk) >= 4:
+            if len(tk) >= 4 and not looks_like_data(x):
                 bonus = (1.35 if pos == 0 else 1.15 if pos <= 2 else 1.0) * (1.15 if re.search(r"\d+\s*[-:]\s*\d+", x) else 1.0)
                 cands.append([pos, si, x, tk, bonus])
     chosen, covered, size = [], set(), 0
@@ -1021,7 +1032,7 @@ def summarize(news, cache, max_groups=60, sport_of=None, teams_by_id=None):
         # nettoie les resumes deja faits (phrases "connectez-vous", "fonctionnalite"...)
         if d.get("summary"):
             ss = sentences(d["summary"]) or [d["summary"]]
-            keep = [x for x in ss if not any(j in norm(x) for j in FR_JUNK)]
+            keep = [x for x in ss if not any(j in norm(x) for j in FR_JUNK) and not looks_like_data(x)]
             if len(keep) < len(ss):
                 d["summary"] = " ".join(keep)
                 if len(d["summary"]) < 80:
