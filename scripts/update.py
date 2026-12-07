@@ -1217,8 +1217,11 @@ def summarize(news, cache, max_groups=60, sport_of=None, teams_by_id=None):
         have = [m for m in srcs if cache.get(m.get("id") or m.get("url")) and cache.get(m.get("id") or m.get("url")) != [OLD_MARK]]
         ids = sorted(m.get("id") or m.get("url") for m in have)
         if not have and not d.get("summary") and srcs and all((m.get("id") or m.get("url")) in cache for m in srcs):
-            d["drop"] = 1  # aucun journal ne laisse lire l'article : rien a resumer, on ne garde pas une news vide
-            print(f"  - retire (article illisible): {d['title'][:70]}", file=sys.stderr)
+            if d.get("cat") == "match":
+                d["drop"] = 1  # un match sans texte n'apporte rien (le score est deja en haut) : on le retire
+                print(f"  - retire (match illisible): {d['title'][:70]}", file=sys.stderr)
+            else:
+                d["noread"] = 1  # transfert, rumeur, coulisses... : on garde, meme sans texte
             continue
         if not have or (d.get("sumsrc") == ids and d.get("sv") == 4):
             continue
