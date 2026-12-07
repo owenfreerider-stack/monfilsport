@@ -101,6 +101,22 @@
     "url": "https://www.fcbinside.de/feed/",
     "lang": "de",
     "all": true
+   },
+   {
+    "name": "Foot Mercato",
+    "url": "https://www.footmercato.net/flux-rss",
+    "lang": "fr"
+   },
+   {
+    "name": "Transfermarkt",
+    "url": "https://www.transfermarkt.de/rss/news",
+    "lang": "de"
+   },
+   {
+    "name": "tz",
+    "url": "https://www.tz.de/sport/fc-bayern/rssfeed.rdf",
+    "lang": "de",
+    "all": true
    }
   ]
  },
@@ -193,6 +209,17 @@
    {
     "name": "Sky Sports",
     "url": "https://www.skysports.com/rss/11675",
+    "lang": "en",
+    "all": true
+   },
+   {
+    "name": "Foot Mercato",
+    "url": "https://www.footmercato.net/flux-rss",
+    "lang": "fr"
+   },
+   {
+    "name": "talkSPORT",
+    "url": "https://talksport.com/football/tottenham-hotspur/feed/",
     "lang": "en",
     "all": true
    }
@@ -309,6 +336,11 @@
     "name": "Maisfutebol",
     "url": "https://maisfutebol.iol.pt/rss",
     "lang": "pt"
+   },
+   {
+    "name": "Foot Mercato",
+    "url": "https://www.footmercato.net/flux-rss",
+    "lang": "fr"
    }
   ]
  },
@@ -520,6 +552,11 @@
     "name": "Tribune de Genève",
     "url": "https://partner-feeds.publishing.tamedia.ch/rss/tdg/sports",
     "lang": "fr"
+   },
+   {
+    "name": "watson",
+    "url": "https://www.watson.ch/fr/api/2.0/rss/index.xml?tag=Sport",
+    "lang": "fr"
    }
   ]
  },
@@ -712,6 +749,11 @@
     "name": "SRF",
     "url": "https://www.srf.ch/sport/bnf/rss/718",
     "lang": "de"
+   },
+   {
+    "name": "watson",
+    "url": "https://www.watson.ch/fr/api/2.0/rss/index.xml?tag=Sport",
+    "lang": "fr"
    }
   ]
  },
@@ -790,6 +832,11 @@
     "name": "SRF",
     "url": "https://www.srf.ch/sport/bnf/rss/718",
     "lang": "de"
+   },
+   {
+    "name": "watson",
+    "url": "https://www.watson.ch/fr/api/2.0/rss/index.xml?tag=Sport",
+    "lang": "fr"
    }
   ]
  },
@@ -955,6 +1002,11 @@
     "name": "SRF",
     "url": "https://www.srf.ch/sport/bnf/rss/718",
     "lang": "de"
+   },
+   {
+    "name": "watson",
+    "url": "https://www.watson.ch/fr/api/2.0/rss/index.xml?tag=Sport",
+    "lang": "fr"
    }
   ]
  },
@@ -1038,6 +1090,16 @@
     "url": "https://newsfeed.kicker.de/team/vfb-stuttgart",
     "lang": "de",
     "all": true
+   },
+   {
+    "name": "Foot Mercato",
+    "url": "https://www.footmercato.net/flux-rss",
+    "lang": "fr"
+   },
+   {
+    "name": "Transfermarkt",
+    "url": "https://www.transfermarkt.de/rss/news",
+    "lang": "de"
    }
   ]
  },
@@ -1114,6 +1176,13 @@
    "volley",
    "women",
    "womens"
+  ],
+  "feeds": [
+   {
+    "name": "Foot Mercato",
+    "url": "https://www.footmercato.net/flux-rss",
+    "lang": "fr"
+   }
   ]
  }
 ]
