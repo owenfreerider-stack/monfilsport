@@ -446,7 +446,26 @@ ALIAS = {"ajoulots": "ajoie", "jurassiens": "ajoie", "zug": "zoug", "zougois": "
          "lakers": "rapperswil", "saint": "st", "lausannois": "lausanne", "vaudois": "lausanne", "zurich": "zsc",
          "zurichois": "zsc", "munchen": "munich", "muenchen": "munich", "spurs": "tottenham", "aguias": "benfica"}
 
+DISCIPLINES = {"geant", "slalom", "descente", "super", "combine", "riesenslalom", "abfahrt"}
+_SKI = []
+
+def ski_names():
+    if not _SKI:
+        for x in load("skiers.json", []):
+            k = norm(x.get("search") or x.get("name", "")).split()
+            if k and len(k[-1]) >= 4:
+                _SKI.append(k[-1])
+    return _SKI
+
 def same_story(a, b, team_words):
+    if a.get("team") == b.get("team") == "ski" and abs(a.get("_ts", 0) - b.get("_ts", 0)) < 36 * 3600:
+        # meme skieur, meme course : une seule news (sauf si les disciplines sont differentes)
+        names = ski_names()
+        sk = {x for x in names if x in a["_tk"] and x in b["_tk"]}
+        da = {d for d in DISCIPLINES if d in a["_tk"]}
+        db = {d for d in DISCIPLINES if d in b["_tk"]}
+        if sk and not (da and db and not (da & db)):
+            return True
     if title_key(a["title"]) == title_key(b["title"]):
         return True
     ta, tb = a["_tk"] - team_words - WEAK, b["_tk"] - team_words - WEAK
@@ -466,6 +485,45 @@ def same_story(a, b, team_words):
 
 def matches_group(n, host, w):
     return any(same_story(n, m, w) for m in [host] + host.get("_mem", []))
+
+def merge_by_summary(news, teams):
+    """Deux news du meme club dont les resumes racontent la meme chose (memes noms propres) : un seul article."""
+    tw = {t["id"]: {norm(w) for w in re.findall(r"\w+", " ".join([t["name"]] + t.get("cluster_ignore", t.get("kw", []))))} for t in teams}
+    def ts(n):
+        try:
+            return datetime.fromisoformat(n["date"].replace("Z", "+00:00")).timestamp()
+        except Exception:
+            return 0
+    info = {}
+    for n in news:
+        if n.get("summary"):
+            txt = n["summary"][:450]
+            info[n["id"]] = ({ALIAS.get(w, w) for w in entities(txt, tw.get(n["team"], set()))}, tokens(txt), ts(n))
+    out, gone, merged = [], set(), 0
+    for i, a in enumerate(news):
+        if a["id"] in gone:
+            continue
+        if a["id"] in info:
+            ea, ta, sa = info[a["id"]]
+            for b in news[i + 1:]:
+                if b["id"] in gone or b["id"] not in info or b["team"] != a["team"]:
+                    continue
+                eb, tb_, sb = info[b["id"]]
+                common = ea & eb
+                ratio = len(ta & tb_) / max(1, min(len(ta), len(tb_)))
+                if abs(sa - sb) < 48 * 3600 and len(common) >= 3 and ratio >= 0.3:
+                    gone.add(b["id"])
+                    merged += 1
+                    c = {k: b[k] for k in ("id", "title", "source", "site", "url", "link", "date", "desc") if b.get(k)}
+                    c["summary"] = b.get("summary1") or b["summary"]
+                    a.setdefault("more", []).append(c)
+                    a["more"].extend(b.get("more", []))
+                    a.setdefault("summary1", a["summary"])
+                    a["summary"] = mix_summaries([a["summary1"], c["summary"]])
+                    a["mix"] = max(2, a.get("mix", 1) + 1)
+        out.append(a)
+    print(f"regroupees grace aux resumes: {merged}")
+    return out
 
 def cluster(news, teams):
     """Fusionne les news d'un meme club qui racontent la meme chose (48 h d'ecart max)."""
@@ -861,7 +919,9 @@ JUNK_SENT = ["cookie", "abonn", "newsletter", "javascript", "publicit", "inscri"
              "whatsapp", "instagram", "twitter", "facebook", "tiktok", "app ", "podcast", "updated", "mis a jour",
              "funcionalidade", "fonctionnalite", "autenticad", "registe-se", "registad", "fazer login", "iniciar sessao",
              "vous devez vous connecter", "connectez-vous", "einloggen", "log in", "login", "melde dich"]
-FR_JUNK = ["fonctionnalite", "vous devez vous connecter", "connectez-vous", "inscrivez-vous", "inscrit sur le site",
+FR_JUNK = ["suivez des maintenant votre club", "cela signifie que vous recevez", "contenu adapte a vos besoins",
+           "ajoutez plus d'equipes", "obtenez du contenu personnalise", "utilisez egalement la fonction",
+           "vous trouverez ici tous les resultats", "fonctionnalite", "vous devez vous connecter", "connectez-vous", "inscrivez-vous", "inscrit sur le site",
            "abonnez-vous", "cookies", "javascript"]
 PAGE = {}  # url -> {"title": titre complet, "old": True si l'article a plus de 3 semaines}
 OLD_MARK = "__old__"
@@ -1136,6 +1196,10 @@ def summarize(news, cache, max_groups=60, sport_of=None, teams_by_id=None):
         # 2) ecrire le resume avec tout ce qui a ete lu
         have = [m for m in srcs if cache.get(m.get("id") or m.get("url")) and cache.get(m.get("id") or m.get("url")) != [OLD_MARK]]
         ids = sorted(m.get("id") or m.get("url") for m in have)
+        if not have and not d.get("summary") and srcs and all((m.get("id") or m.get("url")) in cache for m in srcs):
+            d["drop"] = 1  # aucun journal ne laisse lire l'article : rien a resumer, on ne garde pas une news vide
+            print(f"  - retire (article illisible): {d['title'][:70]}", file=sys.stderr)
+            continue
         if not have or (d.get("sumsrc") == ids and d.get("sv") == 4):
             continue
         if TR["blocked"]:
@@ -1326,6 +1390,7 @@ def main():
         if gone:  # news retirees (vieil article, autre sport...) : on s'en souvient pour ne pas les reprendre
             save("checked.json", sorted(set(load("checked.json", [])) | set(gone))[-4000:])
         news = [d for d in news if not d.get("drop")]
+        news = merge_by_summary(news, teams)
         keep = {k for d in news for k in [d["id"]] + [m.get("id") or m.get("url") for m in d.get("more", [])]}
         save("articles.json", {k: v for k, v in cache.items() if k in keep})
         save("news.json", news)
