@@ -12,7 +12,9 @@
    "date": "2026-12-16T18:45:00Z",
    "opp": "Genève-Servette HC",
    "home": false,
-   "comp": "National League"
+   "comp": "National League",
+   "id": "2519178",
+   "tv": "MySports"
   }
  },
  "lhc": {
@@ -28,7 +30,9 @@
    "date": "2026-12-18T18:45:00Z",
    "opp": "SCL Tigers",
    "home": false,
-   "comp": "National League"
+   "comp": "National League",
+   "id": "2519183",
+   "tv": "MySports"
   }
  },
  "stuttgart": {
@@ -76,7 +80,9 @@
    "date": "2026-12-14T20:00:00Z",
    "opp": "Hull City",
    "home": false,
-   "comp": "Premier League"
+   "comp": "Premier League",
+   "id": "2494147",
+   "tv": "Sky Sport"
   }
  },
  "benfica": {
@@ -92,7 +98,9 @@
    "date": "2026-12-10T20:00:00Z",
    "opp": "OFI",
    "home": true,
-   "comp": "Ligue Europa"
+   "comp": "Ligue Europa",
+   "id": "2594847",
+   "tv": "blue Sport"
   }
  },
  "bayern": {
@@ -108,54 +116,84 @@
    "date": "2026-12-08T20:00:00Z",
    "opp": "Slavia Prague",
    "home": true,
-   "comp": "Ligue des champions"
+   "comp": "Ligue des champions",
+   "id": "2594570",
+   "tv": "blue Sport"
   }
  },
  "ski": {
-  "last": {
-   "label": "Géant H · Copper Mountain",
-   "winner": "Lucas Pinheiro Braathen"
-  },
   "races": [
-   {
-    "date": "2026-12-04",
-    "label": "Descente · Beaver Creek",
-    "who": "Hommes"
-   },
-   {
-    "date": "2026-12-05",
-    "label": "Super-G · Beaver Creek",
-    "who": "Hommes"
-   },
-   {
-    "date": "2026-12-06",
-    "label": "Géant · Beaver Creek",
-    "who": "Hommes"
-   },
    {
     "date": "2026-12-12",
     "label": "Géant · Val d'Isère",
-    "who": "Hommes"
+    "who": "Hommes",
+    "tv": "RTS 2"
    },
    {
     "date": "2026-12-13",
     "label": "Slalom · Val d'Isère",
-    "who": "Hommes"
+    "who": "Hommes",
+    "tv": "RTS 2"
+   },
+   {
+    "date": "2026-12-18",
+    "label": "Descente · Val Gardena",
+    "who": "Hommes",
+    "tv": "RTS 2"
+   },
+   {
+    "date": "2026-12-19",
+    "label": "Super-G · Val Gardena",
+    "who": "Hommes",
+    "tv": "RTS 2"
+   },
+   {
+    "date": "2026-12-20",
+    "label": "Alta Badia",
+    "who": "Hommes",
+    "tv": "RTS 2"
+   },
+   {
+    "date": "2026-12-21",
+    "label": "Alta Badia",
+    "who": "Hommes",
+    "tv": "RTS 2"
    },
    {
     "date": "2026-12-11",
-    "label": "Descente · Beaver Creek",
-    "who": "Femmes"
+    "label": "Beaver Creek",
+    "who": "Femmes",
+    "tv": "RTS 2"
    },
    {
     "date": "2026-12-12",
-    "label": "Descente · Beaver Creek",
-    "who": "Femmes"
+    "label": "Beaver Creek",
+    "who": "Femmes",
+    "tv": "RTS 2"
    },
    {
     "date": "2026-12-13",
-    "label": "Super-G · Beaver Creek",
-    "who": "Femmes"
+    "label": "Beaver Creek",
+    "who": "Femmes",
+    "tv": "RTS 2"
+   },
+   {
+    "date": "2026-12-18",
+    "label": "Saint-Moritz",
+    "who": "Femmes",
+    "tv": "RTS 2"
+   },
+   {
+    "date": "2026-12-19",
+    "label": "Saint-Moritz",
+    "who": "Femmes",
+    "tv": "RTS 2"
+   },
+   {
+    "date": "2026-12-20",
+    "label": "Saint-Moritz",
+    "who": "Femmes",
+    "tv": "RTS 2"
    }
   ]
  }
