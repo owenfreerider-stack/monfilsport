@@ -7,6 +7,12 @@
    "score": "1-5",
    "result": "D",
    "comp": "National League"
+  },
+  "next": {
+   "date": "2026-12-16T18:45:00Z",
+   "opp": "Genève-Servette HC",
+   "home": false,
+   "comp": "National League"
   }
  },
  "lhc": {
@@ -59,11 +65,17 @@
  },
  "spurs": {
   "last": {
-   "date": "2026-12-03",
-   "opp": "Fulham",
+   "date": "2026-12-06",
+   "opp": "Arsenal",
    "home": true,
    "score": "1-1",
    "result": "N",
+   "comp": "Premier League"
+  },
+  "next": {
+   "date": "2026-12-14T20:00:00Z",
+   "opp": "Hull City",
+   "home": false,
    "comp": "Premier League"
   }
  },
