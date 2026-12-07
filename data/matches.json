@@ -48,7 +48,9 @@
    "date": "2026-12-09T20:00:00Z",
    "opp": "Lille",
    "home": true,
-   "comp": "Ligue des champions"
+   "comp": "Ligue des champions",
+   "id": "2594575",
+   "tv": "blue Sport"
   }
  },
  "palace": {
@@ -64,7 +66,9 @@
    "date": "2026-12-10T17:45:00Z",
    "opp": "Jagiellonia Białystok",
    "home": false,
-   "comp": "Ligue Europa"
+   "comp": "Ligue Europa",
+   "id": "2594856",
+   "tv": "blue Sport"
   }
  },
  "spurs": {
