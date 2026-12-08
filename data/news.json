@@ -1,5 +1,51 @@
 [
  {
+  "id": "nl-0431d44610",
+  "team": "nl",
+  "title": "Hockey sur glace NL : ZSC sans faute en prolongation, Ajoie forte",
+  "source": "sport.ch",
+  "site": "sport.ch",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUFpjZDZkWDFBUEYzUGtFY3gzNExnXzJkRTJNSUd2VUVLLVdZRVJIZk5LQ0RoM2pWV0J2ZmJuN3NUNVlJbFJuR0hGbXVqdW84MWo3aHVhZk9DS0JoRU9ieVJTRjV1NVBXNFFqVmJlMENqV1VoT1JDRGlZMjcyVDVpd0VkWk9GajBfc2h0d3dvVlZhWFV5M3N1a0pXZXlBaDZPM1ZRVUt4QnVXSWlrQWVRenpFWWN4RjY2?oc=5",
+  "date": "2026-12-08T14:31:02Z",
+  "added": 1796742551985,
+  "cat": "transfert",
+  "lang": "de",
+  "tr": 1,
+  "orig": "Eishockey NL: ZSC in Overtime makellos, Ajoie stark",
+  "from": "de",
+  "rumeur": true,
+  "cv": 2,
+  "link": "https://sport.ch/nla/1679806/die-zsc-lions-sind-in-der-extrazeit-unbezwingbar-und-ajoie-sammelt-wertvolle-bonuspunkte",
+  "dchk": 1,
+  "noread": 1
+ },
+ {
+  "id": "stuttgart-c459b53501",
+  "team": "stuttgart",
+  "title": "Blessé, non nommé, mauvaise forme : le VfB doit improviser en défense",
+  "source": "Kicker",
+  "site": "kicker.de",
+  "url": "https://www.kicker.de/verletzt-nicht-nominiert-formschwach-vfb-muss-in-der-abwehr-improvisieren-1279170/artikel#omrss",
+  "date": "2026-12-08T14:29:00Z",
+  "added": 1796742573996,
+  "cat": "blessure",
+  "lang": "de",
+  "link": "https://www.kicker.de/verletzt-nicht-nominiert-formschwach-vfb-muss-in-der-abwehr-improvisieren-1279170/artikel#omrss",
+  "desc": "Als ob die Stuttgarter nicht schon genug Sorgen haben, muss VfB-Trainer Sebastian Hoeneß jetzt in der Champions League gegen Lille OSC auch noch in der Abwehr improvisieren.",
+  "feed_all": 1,
+  "tr": 1,
+  "orig": "Verletzt, nicht nominiert, formschwach: VfB muss in der Abwehr improvisieren",
+  "from": "de",
+  "cv": 2,
+  "dchk": 1,
+  "summary": "Comme si Stuttgart n'avait pas déjà assez de soucis, l'entraîneur du VfB Sebastian Hoeneß doit désormais aussi improviser en défense en Ligue des champions contre le Lille OSC.",
+  "mix": 1,
+  "sumsrc": [
+   "stuttgart-c459b53501"
+  ],
+  "sv": 4
+ },
+ {
   "id": "bayern-3323751f79",
   "team": "bayern",
   "title": "La jeune star Tresoldi réagit de manière significative aux rumeurs du Bayern",
@@ -81,6 +127,29 @@
   "sv": 4
  },
  {
+  "id": "stuttgart-0cf3974054",
+  "team": "stuttgart",
+  "title": "« Pas surpris » par son niveau, le VfB Stuttgart « avait anticipé » la victoire du LOSC sur le Bayern",
+  "source": "Le Petit Lillois",
+  "site": "lepetitlillois.com",
+  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE92SnEyT19tTmVLQkVQcXVlSVIzMUUzX1owd1Y4VEhDU01ZdVBDcWZ5SjlhUlpJRWhQd2c2MXpCUXFfODVqX2hkSnZfWEMxYXFvYWEtNTM4UHZnNDBqLXZHUVEtdDBFWUY5R0E3NkFNVzJDMkJXTEI5QWZrOA?oc=5",
+  "date": "2026-12-08T12:35:00Z",
+  "added": 1796742577494,
+  "cat": "match",
+  "lang": "fr",
+  "tr": 1,
+  "cv": 2,
+  "more": [],
+  "link": "https://lepetitlillois.com/2026/12/08/niveau-vfb-stuttgart-bayern-losc/",
+  "dchk": 1,
+  "summary": "Sebastian Hoeneß (VfB Stuttgart) a avoué \"avoir anticipé\" la défaite du Bayern face au LOSC, même \"s'il dérape\" en Ligue 1, n'a plus \"rien à prouver\" à ses yeux. À la veille de sa réception, ils font du LOSC, pas surpris par sa victoire sur le Bayern Munich, un adversaire à leur hauteur. C’est du moins ce qu’estime Bixente Lizarazu, ex-international français et consultant, pour expliquer la mauvaise passe lilloise. Malgré tout, cela pourrait bien donner de la force aux Dogues à l’approche de leur prochain rendez-vous européen. Cette rencontre peut s’avérer décisive dans la course à la qualification pour les play-offs. Traîné dans la poussière deux jours plus tôt, sur une série de trois matchs sans victoire (2n, 1d) en championnat, le VfB Stuttgart n’avait pas de quoi bomber le torse.",
+  "mix": 1,
+  "sumsrc": [
+   "stuttgart-0cf3974054"
+  ],
+  "sv": 4
+ },
+ {
   "id": "zsc-f694bb6ac1",
   "team": "zsc",
   "title": "Actualité du hockey sur glace suisse – Rathgeb et Meyer en équipe nationale – Wetter sera bienbien",
@@ -99,25 +168,27 @@
   "from": "de",
   "cv": 2,
   "dchk": 1,
-  "summary": "Vous trouverez ici les brèves nouvelles les plus importantes de la journée concernant les événements de hockey sur glace en Suisse. Lorsque l'Euro Hockey Tour se rendra à Zurich dans le cadre des «Ice Hockey Games», deux mutations se produiront dans l'équipe suisse. Le défenseur Christian Marti et l'attaquant Jonas Taibel doivent renoncer à participer au tournoi à domicile de l'Euro Hockey Tour en raison de blessures. L'entraîneur-chef Jan Cadieux a nommé le défenseur Yannick Rathgeb de Fribourg-Gottéron et l'attaquant Dario Meyer de l'EHC Kloten. Gian-Marco Wetter change de club au sein de la Ligue nationale après la saison en cours. Selon une annonce sur la page d'accueil du club, l'attaquant de 26 ans, qui travaille pour les Rapperswil-Jona Lakers, rejoint l'EHC Bienne pour un contrat de trois ans. Cela signifie que l'équipe de la Nati pour les matchs contre la Suède (10.",
-  "mix": 2,
+  "summary": "Vous trouverez ici les brèves nouvelles les plus importantes de la journée concernant les événements de hockey sur glace en Suisse. Deux changements dans l'équipe nationale suisse pour l'Euro Hockey Tour à Zurich. Le défenseur Christian Marti et l'attaquant Jonas Taibel sont blessés. L'entraîneur-chef Jan Cadieux a nommé le défenseur Yannick Rathgeb de Fribourg-Gottéron et l'attaquant Dario Meyer de l'EHC Kloten. Décembre tour à tour sur la Suède, la République tchèque et la Finlande. Gian-Marco Wetter change de club au sein de la Ligue nationale après la saison en cours. Cela signifie que l'équipe de la Nati pour les matchs contre la Suède (10. Affrontez nos experts en hockey, formez votre propre groupe de pari ou affrontez simplement toute la communauté. Chaque pourboire compte, car les trois meilleurs pronostiqueurs ne sont pas les seuls à recevoir un prix.",
+  "mix": 3,
   "sumsrc": [
+   "zsc-445771015d",
    "zsc-f694bb6ac1"
   ],
   "sv": 4,
   "more": [
    {
-    "id": "zsc-445771015d",
-    "title": "Nati: le ZSC et la star fribourgeoise sont blessés",
+    "id": "zsc-464470b5b5",
+    "title": "Le ZSC et la star fribourgeoise sont blessés",
     "source": "Blick",
     "site": "blick.ch",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcS1uR0JOYy1pUXBjN1RSNThZQk5uQ3FvdFU2UkN2LWkxOW13UVlRZnAwWkd1Q3J0TFB2VWFEZ1Vzb3RSaEJMaGRzTUp1TjdOMmlBSTdubjF5eGktQS1qUDViUHlTc2p3eU1iTHRNeVlRMzZqTzdwYUI4ejJTTUFYZWNCbmpsX2RvTm9QT0ljMUQ2Njl1UjFROF8wV0FUazM4aXJwX3ZZVGtEV184NGV6eTN3?oc=5",
+    "url": "https://www.blick.ch/sport/eishockey/nati/hockey-nati-marti-und-taibel-verletzt-rathgeb-und-meyer-kommen/sdywh6j",
     "link": "https://www.blick.ch/sport/eishockey/nati/hockey-nati-marti-und-taibel-verletzt-rathgeb-und-meyer-kommen/sdywh6j",
-    "date": "2026-12-08T09:41:39Z",
-    "summary": "Deux changements dans l'équipe nationale suisse pour l'Euro Hockey Tour à Zurich. Le défenseur Christian Marti et l'attaquant Jonas Taibel sont blessés. Cela signifie que l'équipe de la Nati pour les matchs contre la Suède (10. Ajoutez dès maintenant l'équipe nationale de hockey sur glace à vos équipes pour ne rien manquer."
+    "date": "2026-12-08T09:41:28Z",
+    "desc": "Zwei Änderungen im Kader der Schweizer Nati für die Euro Hockey Tour in Zürich. Verteidiger Christian Marti und Stürmer Jonas Taibel fallen verletzt aus.",
+    "summary": "Deux changements dans l'équipe nationale suisse pour l'Euro Hockey Tour à Zurich. Le défenseur Christian Marti et l'attaquant Jonas Taibel sont blessés. Cela signifie que l'équipe de la Nati pour les matchs contre la Suède (10. Affrontez nos experts en hockey, formez votre propre groupe de pari ou affrontez simplement toute la communauté. Chaque pourboire compte, car les trois meilleurs pronostiqueurs ne sont pas les seuls à recevoir un prix. Des prix de tombola seront également tirés au sort parmi tous les participants."
    }
   ],
-  "summary1": "Vous trouverez ici les brèves nouvelles les plus importantes de la journée concernant les événements de hockey sur glace en Suisse. Lorsque l'Euro Hockey Tour se rendra à Zurich dans le cadre des «Ice Hockey Games», deux mutations se produiront dans l'équipe suisse. Le défenseur Christian Marti et l'attaquant Jonas Taibel doivent renoncer à participer au tournoi à domicile de l'Euro Hockey Tour en raison de blessures. L'entraîneur-chef Jan Cadieux a nommé le défenseur Yannick Rathgeb de Fribourg-Gottéron et l'attaquant Dario Meyer de l'EHC Kloten. Gian-Marco Wetter change de club au sein de la Ligue nationale après la saison en cours. Selon une annonce sur la page d'accueil du club, l'attaquant de 26 ans, qui travaille pour les Rapperswil-Jona Lakers, rejoint l'EHC Bienne pour un contrat de trois ans."
+  "summary1": "Vous trouverez ici les brèves nouvelles les plus importantes de la journée concernant les événements de hockey sur glace en Suisse. Deux changements dans l'équipe nationale suisse pour l'Euro Hockey Tour à Zurich. Le défenseur Christian Marti et l'attaquant Jonas Taibel sont blessés. L'entraîneur-chef Jan Cadieux a nommé le défenseur Yannick Rathgeb de Fribourg-Gottéron et l'attaquant Dario Meyer de l'EHC Kloten. Décembre tour à tour sur la Suède, la République tchèque et la Finlande. Gian-Marco Wetter change de club au sein de la Ligue nationale après la saison en cours."
  },
  {
   "id": "bayern-d905546b7b",
@@ -187,12 +258,26 @@
   "cv": 2,
   "link": "https://www.laliberte.ch/articles/sports/hockey-sur-glace/un-nouvel-attaquant-suisse-a-bienne-des-la-saison-prochaine-1502967",
   "dchk": 1,
-  "summary": "Le HC Bienne a annoncé mardi avoir mis sous contrat Gian-Marco Wetter dès la saison prochaine. L'attaquant suisse de 26 ans a signé pour trois ans avec le club de National League, soit jusqu'en 2030. Après huit saisons passées sous les couleurs de Rapperswil-Jona, Wetter s'apprête à découvrir une autre formation de l'élite suisse. Formé à Davos, il a disputé plus de 300 matches en première division, et a participé à cinq campagnes de play-off. Cette saison, Wetter comptabilise 17 points (11 buts) en 28 rencontres avec les Lakers. De piquet, l’arrière de Fribourg-Gottéron a été appelé par Jan Cadieux pour disputer l’Euro Hockey Tour à Zurich.",
-  "mix": 1,
+  "summary": "Le HC Bienne a annoncé mardi avoir mis sous contrat Gian-Marco Wetter dès la saison prochaine. L'attaquant suisse de 26 ans a signé pour trois ans avec le club de National League, soit jusqu'en 2030. Après huit saisons passées sous les couleurs de Rapperswil-Jona, Wetter s'apprête à découvrir une autre formation de l'élite suisse. Formé à Davos, il a disputé plus de 300 matches en première division, et a participé à cinq campagnes de play-off. Cette saison, Wetter comptabilise 17 points (11 buts) en 28 rencontres avec les Lakers. De piquet, l’arrière de Fribourg-Gottéron a été appelé par Jan Cadieux pour disputer l’Euro Hockey Tour à Zurich. Il obtient un contrat de trois ans avec les Seeländer. L'ancien junior de Davos a disputé 352 matchs de Ligue nationale pour le HCD et les Lakers. Dans la saison en cours, il compte onze buts et six passes décisives en 28 matchs.",
+  "mix": 2,
   "sumsrc": [
    "nl-d49331db9d"
   ],
-  "sv": 4
+  "sv": 4,
+  "more": [
+   {
+    "id": "nl-70f5d1c2e7",
+    "title": "Changements météorologiques à l'EHC Bienne",
+    "source": "Blick",
+    "site": "blick.ch",
+    "url": "https://www.blick.ch/sport/eishockey/nl/national-legue-gian-marco-wetter-wechselt-von-den-lakers-zu-biel/tgky258",
+    "link": "https://www.blick.ch/sport/eishockey/nl/national-legue-gian-marco-wetter-wechselt-von-den-lakers-zu-biel/tgky258",
+    "date": "2026-12-08T11:35:55Z",
+    "desc": "Gian-Marco Wetter wechselt von den Lakers zum EHC Biel.",
+    "summary": "Gian-Marco Wetter quitte les Lakers pour l'EHC Bienne. Il obtient un contrat de trois ans avec les Seeländer. L'ancien junior de Davos a disputé 352 matchs de Ligue nationale pour le HCD et les Lakers. Dans la saison en cours, il compte onze buts et six passes décisives en 28 matchs."
+   }
+  ],
+  "summary1": "Le HC Bienne a annoncé mardi avoir mis sous contrat Gian-Marco Wetter dès la saison prochaine. L'attaquant suisse de 26 ans a signé pour trois ans avec le club de National League, soit jusqu'en 2030. Après huit saisons passées sous les couleurs de Rapperswil-Jona, Wetter s'apprête à découvrir une autre formation de l'élite suisse. Formé à Davos, il a disputé plus de 300 matches en première division, et a participé à cinq campagnes de play-off. Cette saison, Wetter comptabilise 17 points (11 buts) en 28 rencontres avec les Lakers. De piquet, l’arrière de Fribourg-Gottéron a été appelé par Jan Cadieux pour disputer l’Euro Hockey Tour à Zurich."
  },
  {
   "id": "nl-13db591332",
@@ -230,6 +315,15 @@
     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONEc4eGV4aEJ2bGExSWNpUURrY09qRzZZMU5oYUZJVUlHSGxZNjJVRXdMb2pHb3lfNHZSQ3JpY051VFNaR0Q2STV4ZVRCUzNzdEg3cFdQOThhcVJtbTAtcWswUWxzQ0pjQUVqYWZvaklRM1RIaURuQkk3ZndSMExFdTRRNW5YZEZSZXd6a212RERHdnk1aUNPY09fMUJMOUdpem5GdG5wdVRsdjh4Q0FNMUhFdl9yMXFY?oc=5",
     "date": "2026-12-08T11:52:34Z",
     "link": "https://www.bluewin.ch/fr/sport/hockey-sur-glace/un-nouvel-attaquant-suisse-bienne-d-s-la-saison-prochaine-li.3703253"
+   },
+   {
+    "id": "nl-4341702aa0",
+    "title": "Hockey sur glace, Ligue nationale : Gian-Marco Wetter quitte les SCRJ Lakers pour l'EHC Bienne.",
+    "source": "sport.ch",
+    "site": "sport.ch",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeFFnTlhpbms1VUNNZnh3ZjViY3Y4NlVtc3JkckhVUzRpNlBWeEZZQzhTUVh4Y21ublNlZ1hoRExGNzVEUGhPRVRKcF84Ni1jbWVQSW9PcklNQnc1cnlFc3hhV3FJYkZGNnlKMmJtNUVhaFl2NTRSU2RVRmo5RzVyWC1ySXVzX1VvM1VqZE1yYUd3dEE?oc=5",
+    "date": "2026-12-08T11:07:45Z",
+    "link": "https://sport.ch/nla/1679769/scrj-stuermer-wetter-wechselt-innterhalb-der-national-league"
    }
   ],
   "dchk": 1,
@@ -238,6 +332,31 @@
   "sumsrc": [
    "nl-13db591332",
    "nl-83c409c3b7"
+  ],
+  "sv": 4
+ },
+ {
+  "id": "stuttgart-06a507638f",
+  "team": "stuttgart",
+  "title": "VfB Stuttgart Transfermarkt : El Khannouss laisse ouvert l'avenir à Stuttgart",
+  "source": "Stuttgarter Zeitung",
+  "site": "stuttgarter-zeitung.de",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNTUdyMHhlakdiY08yWmdBNjVxclpDTTV3NElJa1owUTdiOVdPMEU2TGFNQUV4dUVtbDBjeHdsaThBMjlNNnQ1Z0hMdzg5b0VXdGdBQnlLZzZNUTJwM3YyUkxub2RlX0NWVmlzeE5EeXRzMk9qcXo2dktmYkpnTnRKM1gya3pHTlhtMkdZWDRzdDhLWTE1Rkg0S19OdTlMWWNheWx0OEE5a0E3TzBNSGtRanpZWjVkeUNBSEg1Z3N0WTV3YnMwQkVWTTBJdHNHb2paUWZUT0duRjdjSTQ?oc=5",
+  "date": "2026-12-08T11:51:26Z",
+  "added": 1796742579163,
+  "cat": "transfert",
+  "lang": "de",
+  "rumeur": true,
+  "tr": 1,
+  "orig": "VfB Stuttgart Transfermarkt: El Khannouss lässt Zukunft in Stuttgart offen",
+  "from": "de",
+  "cv": 2,
+  "link": "https://www.stuttgarter-zeitung.de/sport/vfb-stuttgart/vfb-stuttgart-transfermarkt-el-khannouss-laesst-zukunft-in-stuttgart-offen-79190929.html",
+  "dchk": 1,
+  "summary": "Le téléscripteur des transferts du VfB montre toutes les actualités, changements, rumeurs et développements actuels concernant le VfB Stuttgart sur le marché des transferts : qui est nouveau ? Nous vous tiendrons au courant même après la fin de la phase de transfert - et pas seulement sur l'équipe professionnelle Blanc-Rouge. En outre, nous garderons également un œil sur l'évolution du secteur des jeunes, des U21 aux U17.",
+  "mix": 1,
+  "sumsrc": [
+   "stuttgart-06a507638f"
   ],
   "sv": 4
  },
@@ -298,32 +417,6 @@
   "sv": 4
  },
  {
-  "id": "nl-70f5d1c2e7",
-  "team": "nl",
-  "title": "Changements météorologiques à l'EHC Bienne",
-  "source": "Blick",
-  "site": "blick.ch",
-  "url": "https://www.blick.ch/sport/eishockey/nl/national-legue-gian-marco-wetter-wechselt-von-den-lakers-zu-biel/tgky258",
-  "date": "2026-12-08T11:35:55Z",
-  "added": 1796736389859,
-  "cat": "transfert",
-  "lang": "de",
-  "rumeur": true,
-  "link": "https://www.blick.ch/sport/eishockey/nl/national-legue-gian-marco-wetter-wechselt-von-den-lakers-zu-biel/tgky258",
-  "desc": "Gian-Marco Wetter wechselt von den Lakers zum EHC Biel.",
-  "tr": 1,
-  "orig": "Wetter wechselt zum EHC Biel",
-  "from": "de",
-  "cv": 2,
-  "dchk": 1,
-  "summary": "Gian-Marco Wetter quitte les Lakers pour l'EHC Bienne. Il obtient un contrat de trois ans avec les Seeländer. L'ancien junior de Davos a disputé 352 matchs de Ligue nationale pour le HCD et les Lakers. Dans la saison en cours, il compte onze buts et six passes décisives en 28 matchs. Ajoutez plus d'équipes ou utilisez également la fonction dans le football avec les équipes de la Super League, ainsi que de la Challenge League et des meilleures ligues internationales. Obtenez du contenu personnalisé et ne manquez jamais une histoire.",
-  "mix": 1,
-  "sumsrc": [
-   "nl-70f5d1c2e7"
-  ],
-  "sv": 4
- },
- {
   "id": "stuttgart-1fb4a1d055",
   "team": "stuttgart",
   "title": "Top 8 ? Top 24 ? Les chances des titulaires allemands de CL",
@@ -346,6 +439,53 @@
   "mix": 1,
   "sumsrc": [
    "stuttgart-1fb4a1d055"
+  ],
+  "sv": 4
+ },
+ {
+  "id": "spurs-e00210b9eb",
+  "team": "spurs",
+  "title": "La position de Tottenham sur le départ de Solanke…",
+  "source": "YSscores",
+  "site": "ysscores.com",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR1BMVi1PQXlwamU3YVNEMGVlOXBlZmhEa1RaVXBNZHl3VkloeWZwRzAyZk5WaF9pSUJXdUxISzJkaFRBRzZURWRZQ2N6bmR5TUltbGRsanZaVVdUMFRMU3I5OS1yN1REU1dTdWdLSlM0ZHZHQ3RJdnp1UVh5SEloekVSdDF3Zk1lRG55RlpnZDNCVUlVMnBVUVdhelFvLXNUblpDVDdyWl9oaUk?oc=5",
+  "date": "2026-12-08T11:32:38Z",
+  "added": 1796742515548,
+  "cat": "transfert",
+  "lang": "fr",
+  "rumeur": true,
+  "tr": 1,
+  "cv": 2,
+  "link": "https://www.ysscores.com/fr/news/14116933/la-position-de-tottenham-sur-le-d%C3%A9part-de-solanke-en-janvier",
+  "dchk": 1,
+  "summary": "Tottenham envisage l'avenir de l'attaquant Dominic Solanke, alors que le club prévoit de signer un nouvel attaquant lors du prochain mercato d'hiver. Cela pourrait ouvrir la voie au départ du joueur anglais à la fin de la saison. Selon \"Football Insider\", rapporté par le journaliste Pete O'Rourke, Tottenham ne souhaite pas vendre Solanke en janvier, mais pourrait écouter les offres qui lui sont présentées cet été, si le nouvel attaquant réussit à s'adapter à l'équipe sous la direction de Roberto De Zerbi. Dominic Solanke a été titulaire lors du dernier match contre Arsenal après avoir été sur le banc contre Fulham. Il a marqué deux buts et délivré une passe décisive en 13 matches dans la Premier League cette saison.",
+  "mix": 1,
+  "sumsrc": [
+   "spurs-e00210b9eb"
+  ],
+  "sv": 4
+ },
+ {
+  "id": "spurs-a8838abbf3",
+  "team": "spurs",
+  "title": "\"Je déteste ça\" – James Maddison explique en détail sa blessure à Tottenham et sa condition physique",
+  "source": "Football London",
+  "site": "football.london",
+  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb3g4UEFraFNTa3BMUmlVWDVfb1lUZWJ4bUNvWDE2a0Jqb1ZHMXRFOWZIREctRjE0NEwyblBkb1NVY0RrMndUZ2ZEblNIaFpYc09qVml5Q21GMzdCdjExcEk2RkFXWVFRT0M4eU5vc2NtR2luTFNBTzEwVzU2SVBta2EwcHBNOEFTU2NfazFvTE8?oc=5",
+  "date": "2026-12-08T11:23:56Z",
+  "added": 1796742517186,
+  "cat": "blessure",
+  "lang": "en",
+  "tr": 1,
+  "orig": "'I hate it' - James Maddison explains his Tottenham injury and fitness situation in detail",
+  "from": "en",
+  "cv": 2,
+  "link": "https://www.football.london/tottenham-hotspur-fc/news/i-hate-it-james-maddison-35025457",
+  "dchk": 1,
+  "summary": "James Maddison déteste regarder Tottenham depuis les tribunes, mais a expliqué comment il exploite la science du sport moderne pour s'assurer qu'il peut être plus disponible pour Roberto De Zerbi. Le joueur de 30 ans a subi une blessure au ligament croisé antérieur l'année dernière – techniquement deux d'entre elles – ce qui signifie qu'il a passé 18 mois entre deux départs en Premier League. Cependant, entre-temps, il a été crucial pour Tottenham, marquant deux fois contre Sunderland et impressionnant contre Ipswich et Arsenal lors du derby du nord de Londres dimanche. J'ai étudié sans relâche les données des gars qui souffrent de blessures au LCA depuis si longtemps et vous obtenez de petits revers à votre retour simplement parce que l'intensité des matchs est si élevée et surtout maintenant, mais je travaille dur pour essayer de rester en forme, pour rester disponible et jouer mon football parce que ça m'a tellement manqué l'année dernière.",
+  "mix": 1,
+  "sumsrc": [
+   "spurs-a8838abbf3"
   ],
   "sv": 4
  },
@@ -445,6 +585,24 @@
    "lhc-c4bd6c3054"
   ],
   "sv": 4
+ },
+ {
+  "id": "bayern-e1561c3667",
+  "team": "bayern",
+  "title": "Nicolo Tresoldi écarte un départ en janvier malgré l’intérêt du Bayern, d’Arsenal et du Barça",
+  "source": "Tribuna.com",
+  "site": "tribuna.com",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb0JqcnV2QmRjS3d4WFlFZVEwUDFSN0VGelFueHgybTl1UDVjV3NjUl9Yd1hORHZuVkxRczFFXy1HSGZ1WnZqSFMzbVlUMXk4SnQ1WDhUS3AtRjNBa3FGdEE3QUE5cFhxWGF3akhaZTBfTlJNZzhvdnNOeEtRT21HYW00aUxSRlpzU2dOUVFPN2pQZHowa2pPaFNxbzd0ZVlQcUZ2S0E3cHdOQm5Od25UTDR5Qzg3YklVZC1qVzNNY0xxUkZ1SUVYY9IBzgFBVV95cUxPVXhpUi0zM2drZkVyMTU1XzJWOVEzcXY5b09DNlZaRTF5cXFtSmRZMW1zeGUtUHAzMFBUVkVrc1dCMEw4a281YlZTemlPSWkyWjhuQkY4RzBWem03bHVDNXhuajlFaGRFUjlHTFdfaFFRdlV4NjN4VFVMX1JTYkdTOHBoc2xxLThHd0w0ejF0MVFJZHowaG1Rd29ESHVodkdySm41elBUTW9XcTg1R1VzanZvY3Z4OXdGbmdoRlVPdEJzaHNJWUdONFZzaXlLQQ?oc=5",
+  "date": "2026-12-08T10:14:29Z",
+  "added": 1796742505688,
+  "cat": "transfert",
+  "lang": "fr",
+  "rumeur": true,
+  "tr": 1,
+  "cv": 2,
+  "link": "https://tribuna.com/fr/news/2026-12-08-nicolo-tresoldi-ecarte-un-depart-en-janvier-malgre-linteret-du-bayern-darsenal-et-du-barc/",
+  "dchk": 1,
+  "noread": 1
  },
  {
   "id": "zsc-8a0d76d06e",
@@ -571,6 +729,30 @@
     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdGxTUXNKOGlnaEVCSl95ZFVLSnhPX0w0UjlxLXlQN3kxN2kzOGpHSFpWSDgtb0RUVTVqQWp1RU0zdkxnc2lKSE1IZmhmYS1RcnA4UmpfYWczUTlHVU9laGpUd0VvS2x1TkFyZzRQSHpsWmFRMzBaSGhYeXF5UTlHOUt4bV9nUzdNY3puRFdrNHhtSWNOY2hIZmxUWQ?oc=5",
     "date": "2026-12-08T12:29:30Z",
     "link": "https://africafootunited.com/bayern-munich-slavia-prague-des-stats-qui-ne-laissent-aucun-doute/"
+   },
+   {
+    "id": "bayern-6024405307",
+    "title": "Bayern Munich contre Slavia Prague",
+    "source": "Kicker",
+    "site": "kicker.de",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE16RTAxZHJYQ04yZTB0bnUyb1RoQkhLWHhNa1VlSFBQbkxNV0RyYmxVR1FuN2J4ZWh0UksxMHVkX0hyQW43RmFRd2JVR1lFTnZfWDJtaThvZVVCVGtGVlBrYXN1Wi1kSXdnWUE?oc=5",
+    "date": "2026-12-08T14:07:59Z"
+   },
+   {
+    "id": "bayern-f1478e5323",
+    "title": "L'entraîneur du Slavia Prague, adversaire du Bayern, a un bilan peu glorieux",
+    "source": "SPORT1",
+    "site": "sport1.de",
+    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNYTFYaG05VXJLRG9GYkFIaUROZi1lUmN4eVFITTdYc1hkeXBhS3lJT3ZtOGRIYWI0SmtXM25Gbmh0R3k2WXVZQWxudXpzMW1YQUNkYVI3Wkg2RzlCcURXakRLRms0a1E2Z2JQRDZxTGVWek9ySS0zNlk2Rk1WVVdEbHpNdUl2UUt6S2x3R1VRQmF2bDJVSlF1N1JfM1BBaGkwU0FUZV9YNkpRN3JiLUFseVZ4czA1ZGZCWnhyWHQzbktqbzg?oc=5",
+    "date": "2026-12-08T09:59:00Z"
+   },
+   {
+    "id": "bayern-5f444bb52a",
+    "title": "Ligue des champions - Kompany dans le stress de fin d'année : Prague au lieu de cadeaux de Noël - Bayern - SZ.de",
+    "source": "SZ.de",
+    "site": "sueddeutsche.de",
+    "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQLWhWUENHYm1OYVNnaThzQ0VqUU9JR2hUQU5UckZfQUZPZDYtNDc3OGZDcExNSHdGQTdMa0gyV0dINFB2UUF0RXRhdjFiVm8tZVJTN2tfTlFwUmVfczJackZZWktxUDk1Qm9iY01LYTVhNjJ3VzVtOUM1VTNTcFl1YXN2MzVYTXozQTU1U2R2NDZhRThFS1B1OXpIRVMzaFBYQ0czQ2Y3TU9ZR3VEaS0xbzdPWjRsam9IcDRBZGo3VEZzNHlNa0tCb2Z5RFhmdU9uZ19FVnZwR2tDTm5QUDFwU181Z0VUQV9RMWxKWDBPelQ?oc=5",
+    "date": "2026-12-07T13:57:21Z"
    }
   ],
   "summary": "Le FC Bayern accueille ce soir le Slavia Prague en Ligue des champions. Michael Olise a provoqué des surprises avec un look modifié lors de l'entraînement. Avant le match à domicile contre le champion tchèque du Slavia Prague, l'attention des observateurs n'était pas seulement portée sur le style de jeu tactique de Vincent Kompany. SPORT BILD explique où vous pouvez regarder le match de première classe en direct à la télévision et en direct. L'international allemand était absent de la victoire 1-0 contre Paderborn en raison de sa suspension pour carton rouge en Bundesliga. Le coup d'envoi est à 21h, la diffusion sur Prime débute à 20h.",
@@ -904,13 +1086,27 @@
   "cv": 2,
   "link": "https://www.givemesport.com/fernandes-de-zerbi-tottenham-arsenal/",
   "dchk": 1,
-  "summary": "Tottenham a réalisé une vaillante performance pour maintenir Arsenal, leader de la Premier League, à un match nul 1-1 lors du derby du nord de Londres dimanche. L'équipe de Roberto De Zerbi a commencé le match du bon pied et a marqué le premier but à la 37e minute, alors que Mohammed Kudus rencontrait le centre d'Andy Robertson avant de lancer un effort acrobatique au fond des filets, ne laissant aucune chance à David Raya. C'était sa troisième titularisation en quatre matches et il a impressionné contre les Gunners par son approche agressive, positive et énergique. S'il continue à performer comme ça - et comme il l'a fait depuis ses débuts complets contre Ipswich - De Zerbi devrait continuer à choisir Williams-Barnett, ce qui pose à l'Italien un énorme dilemme de sélection lorsque Savio sera de retour en forme.",
-  "mix": 2,
+  "summary": "FREE TO WATCH: Highlights from Spurs’ match against Arsenal in the Premier League. Mohammed Kudus a salué l’état d’esprit sans crainte de Tottenham et le soutien de ses supporters après le nul 1-1 face à Arsenal dans le derby du nord de Londres en Premier League. Mais pour les Gunners, cette nouvelle n'a plus le même impact. L’action est partie d’un bon mouvement initié par le jeune Luca Williams-Barnett, qui a trouvé Andrew Robertson sur le côté gauche. L’attaquant de 26 ans s’est alors élevé pour reprendre le ballon d’une volée acrobatique, ne laissant aucune chance à David Raya. La première occasion est survenue à la 36e minute. Andy Robertson wants Tottenham's senior players to protect wonderkid Luca Williams-Barnett at all costs.",
+  "mix": 6,
   "sumsrc": [
-   "spurs-4c66ec2b68"
+   "spurs-4c66ec2b68",
+   "spurs-c90d182818",
+   "spurs-ca3dedc640",
+   "spurs-f28a4424c1",
+   "spurs-f90bfda93c"
   ],
   "sv": 4,
   "more": [
+   {
+    "id": "spurs-1d5e4cba88",
+    "title": "Andy Robertson explique ce que les stars de Tottenham doivent faire pour Luca Williams-Barnett",
+    "source": "Football London",
+    "site": "football.london",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS2hFY1l2dmRKMjk2bUNuY0JlT3l2OXBoa0k4QzlDX285V2JhY2dKeFlJdjlfWkR6al82Z3ZIbU5kUTRZU19GcV9keFNkMnlLY2dEUGV4VW9IYXk2VWMtLUdkYWd4SU90NlpEU0tpaDI0dy1CRDJmNm9zLUp4VFppT2RwSEdfYl9yUHl2aWNmZE9ES2JYZEJVRFFlMHdkaHZOOFhR?oc=5",
+    "link": "https://www.football.london/tottenham-hotspur-fc/news/andy-robertson-explains-what-tottenham-35020771",
+    "date": "2026-12-07T12:03:27Z",
+    "summary": "Andy Robertson wants Tottenham's senior players to protect wonderkid Luca Williams-Barnett at all costs. Dimanche, lors du derby du nord de Londres qui s'est soldé par un match nul 1-1 entre Tottenham Hotspur et Arsenal au Tottenham Hotspur Stadium, le milieu de terrain des Spurs, Rodrigo Bentancur, a terminé la rencontre avec une grosse déchirure dans le bas du dos de son maillot domicile Nike 26-27. Il faut remonter au 21 novembre pour comprendre que ce bonhomme a quelque chose de spécial. Il est alors aligné d'entrée pour la première fois de sa jeune carrière par Roberto De Zerbi contre Ipswich en championnat. He's not the finished article but he's an incredible talent, an incredible player,\" said the 32-year-old. Hopefully his career has massive potential and I’m sure he’ll live up to it.\""
+   },
    {
     "id": "spurs-f90bfda93c",
     "title": "Gabriel annule la frappe merveilleuse de Kudus lors d'un tirage au sort dramatique du derby",
@@ -919,8 +1115,7 @@
     "url": "https://www.skysports.com/watch/video/13620940/spurs-1-1-arsenal-premier-league-highlights",
     "link": "https://www.skysports.com/watch/video/13620940/spurs-1-1-arsenal-premier-league-highlights",
     "date": "2026-12-06T18:37:00Z",
-    "desc": "FREE TO WATCH: Highlights from Spurs’ match against Arsenal in the Premier League.",
-    "summary": "Mohammed Kudus a salué l’état d’esprit sans crainte de Tottenham et le soutien de ses supporters après le nul 1-1 face à Arsenal dans le derby du nord de Londres en Premier League. Avant ce match, Manchester City, rival d'Arsenal pour le titre, avait été tenu en échec (1-1) par Brentford. À la 37e minute, l’ailier ghanéen a débloqué la rencontre d’une superbe reprise acrobatique dans la surface, à la réception d’un centre d’Andrew Robertson. Mais pour les Gunners, cette nouvelle n'a plus le même impact. Cependant, lors du match du 7 décembre au matin, l'équipe de Mikel Arteta n'était pas au mieux de sa forme. Nous les respectons, mais une fois sur le terrain, nous avons tous deux jambes et c’est ce que nous essayons de montrer."
+    "desc": "FREE TO WATCH: Highlights from Spurs’ match against Arsenal in the Premier League."
    },
    {
     "id": "spurs-ca3dedc640",
@@ -959,31 +1154,25 @@
     "link": "https://onefootball.com/fr/video/empate-del-arsenal-y-tottenham-43912549"
    },
    {
-    "id": "spurs-508574acca",
-    "title": "Arsenal accroché par Tottenham : le débat sur les renforts",
-    "source": "KarloBag.eu",
-    "site": "karlobag.eu",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLXJITTNUQlRUT0lDNjluRWs2TUNEVGJqQkhXSHhMdEdlLWQ5OE1KS0xSZzVSQnFsSlBDMGg1N3ZpdElzdGVpOVJPTFV5NksxUm1hTDhJT094RXEtclBwR3JVeEhmaU1tdWJZbVlTSzlYZ1lOSmExRFR2LUthRUR6VjJBU1dmbnF3eDVEWlU4b3BucllESWNnRDhBQmhEcG9rSnd4MWNlWHdLT18xQ2VQNVN1R3h1Qjg?oc=5",
-    "date": "2026-12-07T04:26:28Z"
+    "id": "spurs-364348cddd",
+    "title": "\"Jamie Redknapp soutient Luca Williams-Barnett \"intrépide\" pour jouer davantage pour Tottenham\".",
+    "source": "Sky Sports",
+    "site": "skysports.com",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYWt2aG9sM3ZuSnBILVZmd2xDNzF0ek5meTA5dHlCaENmb3c5UGJLSGQxeG9SS3VMRzhzUE1PTXZsckhQdnQyTG0tRWpZZFYwSmV6WDR6bDh2TWppTlhLWmZuR3FKYk9YSmN6Ni1oaGNtRGpaQmZkc0I1U3laYWt5c3VYMlhyUEo3Y1hDMWx2SjV5d0JrRVh3X0V6dmVvOXAzcXRYcEh4Zm1PaDZjQWx2TG5BRXkyR1puUVN6TFdiVHc?oc=5",
+    "link": "https://www.skysports.com/football/video/13620963/jamie-redknapp-backs-fearless-williams-barnett-to-play-more-for-tottenham",
+    "date": "2026-12-06T20:00:07Z"
    },
    {
-    "id": "spurs-15accde889",
-    "title": "Tottenham Hotspur 1-1 Arsenal : cinq choses que nous avons apprises alors que Gabriel obtient un point vital",
-    "source": "https://aftv.co.uk/",
-    "site": "aftv.co.uk",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUmNhWFNoazFBYm5mVTk5T3ZXWWdqaFRlQ1VOQUthUTg4YkFWR2VwMHVyU2cyTTYxVmZOX0dHbVpJeGhEX0hKSVlYLVFXWGtjY1RGRncxdGVmbE9BSDJzRk85VFdRQkpWdHlncE1iVEFER1ppWjVNRHMwZy1PVUVkT1IxcXc3S3M2aU9RTnc2TC1KQjNvOXhZMloya1NUUWhEc0RLdUtuVm44Rk50TXowRjR6VXUtbFk?oc=5",
-    "date": "2026-12-07T06:55:00Z"
-   },
-   {
-    "id": "spurs-1b0b0ce0da",
-    "title": "Tottenham ouvre le score dans le derby face à Arsenal grâce à une reprise fabuleuse de Kudus",
-    "source": "CANAL+",
-    "site": "canalplus.com",
-    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNc19qUFdlRWxlamFVUjdwSG5JdThUc3kxdFR0bmQ2eURYZzlIOExlTGxpVjFlQ0stclpublNqZTRPZ3lYZnQwa28yMnM1UGd4U1Z5T0RfN05ydnpObXhMUWZ1Nl96c0FFdGllMGtuZVd6cXZ2WmE2eGFRRTRlazNqRzgzaDdKMF9oMXNkd2pWN2J0dUtnakR3TlVvSWRIdGhIVTMwQmdtaE8xMGpCTVlJTDIzTWpwZGZ3QlpqMG1xSE9wLWFpYzhUTWxDUGNBZGQtUUpmOXQxdW5kV2Zfd3YzaVJxVV9fZ1lVbGhnRjB6dS1FQQ?oc=5",
-    "date": "2026-12-06T19:28:17Z"
+    "id": "spurs-931d879d06",
+    "title": "Tottenham : qui est Luca Williams-Barnett, le nouveau crack de De Zerbi, étincelant contre Arsenal et futur grand nom du football anglais",
+    "source": "Onze Mondial",
+    "site": "onzemondial.com",
+    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQeEtpSkY4d2xfV0tTVGFHWW44Sk5QTS03NUtTTGFUdVo3VFA4eWRyOVB2U3RrNmw2ZUV4RWU2a0RUbTRISGl3akxHLWtfUDg5Z0xtTE1HZDYyVUpIM2d0R1M4U2xhVm5kZ0YtSFFYMGdzdG5VR1dfSU5NaFdMaVNEUFM4emtYU0JySnV4YlBRZzZDa2RGQ1VQNjNia2x1VUdsYWpEd0VUczUtcnc3NFpBNEdxRDFuYUFMajFrZF9OQlZFaDdmZUFzazdLaUM2Y1FQdXhuSy1xMEZQLXdMNU1MS0ZBeEN1YTBDZ0xfcm1ZcmJhYUdPUmVtbUNuZDhZcnRMRGhPTFVMRnN4ckVWSDNEd3BB?oc=5",
+    "date": "2026-12-07T14:03:00Z",
+    "link": "https://www.onzemondial.com/premier-league/tottenham-qui-est-luca-williams-barnett-le-nouveau-crack-de-de-zerbi-etincelant-contre-arsenal-et-futur-grand-nom-du-football-anglais-1013756"
    }
   ],
-  "summary1": "Tottenham a réalisé une vaillante performance pour maintenir Arsenal, leader de la Premier League, à un match nul 1-1 lors du derby du nord de Londres dimanche. L'équipe de Roberto De Zerbi a commencé le match du bon pied et a marqué le premier but à la 37e minute, alors que Mohammed Kudus rencontrait le centre d'Andy Robertson avant de lancer un effort acrobatique au fond des filets, ne laissant aucune chance à David Raya. C'était sa troisième titularisation en quatre matches et il a impressionné contre les Gunners par son approche agressive, positive et énergique. S'il continue à performer comme ça - et comme il l'a fait depuis ses débuts complets contre Ipswich - De Zerbi devrait continuer à choisir Williams-Barnett, ce qui pose à l'Italien un énorme dilemme de sélection lorsque Savio sera de retour en forme."
+  "summary1": "FREE TO WATCH: Highlights from Spurs’ match against Arsenal in the Premier League. Mohammed Kudus a salué l’état d’esprit sans crainte de Tottenham et le soutien de ses supporters après le nul 1-1 face à Arsenal dans le derby du nord de Londres en Premier League. Mais pour les Gunners, cette nouvelle n'a plus le même impact. L’action est partie d’un bon mouvement initié par le jeune Luca Williams-Barnett, qui a trouvé Andrew Robertson sur le côté gauche. L’attaquant de 26 ans s’est alors élevé pour reprendre le ballon d’une volée acrobatique, ne laissant aucune chance à David Raya. La première occasion est survenue à la 36e minute."
  },
  {
   "id": "bayern-5d299a3d52",
@@ -1075,23 +1264,6 @@
   "cv": 2,
   "more": [],
   "link": "https://www.lequipe.fr/Football/Actualites/De-l-ombre-de-manuel-neuer-a-la-lumiere-de-la-ligue-des-champions-sven-ulreich-la-doublure-historique-du-bayern-munich-au-parcours-dramatique/1749232",
-  "dchk": 1,
-  "noread": 1
- },
- {
-  "id": "benfica-ff340e7c04",
-  "team": "benfica",
-  "title": "Benfica Lisbonne / Celtic Glasgow",
-  "source": "CANAL+",
-  "site": "canalplus.com",
-  "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNS0hZSE1WWXlYSUx2TlBZN3dTUVJrR0J4UkUyQWZMRGZhT0xnWks0VHpZLWxFOHhqR0xKcy1Sb0poMmdFN1VGQl84SWZid0pZNTRMdm1CbktZbldXOF9UMm5Hb1Jwdy1CQl9ZbUNSdkRJclplUDN3TjlJZGtXUnpjMW5KTFdEdWhXWXRMMVlCc3Nqb0YwaWtPYUpHRzI2QkNFV05wWjhrLW53T091V0lnVGh1VnV0d0Rrc1N6UE85THJmTEJUWEJkSWRXQzdKNWVFQzJVamJLQzF5MnJCTHlGenI0dnVYSmdlWjJ3UA?oc=5",
-  "date": "2026-12-08T02:57:29Z",
-  "added": 1796727771161,
-  "cat": "club",
-  "lang": "fr",
-  "tr": 1,
-  "cv": 2,
-  "link": "https://www.canalplus.com/cg/sport/benfica-lisbonne-celtic-glasgow/h/32268129_59999/cg/fonctionnalites/mode-expert/europa-league/pid125619-statistiques.html",
   "dchk": 1,
   "noread": 1
  },
@@ -1227,28 +1399,6 @@
   ]
  },
  {
-  "id": "stuttgart-992e9dff2b",
-  "team": "stuttgart",
-  "title": "Centreurs fous, déséquilibre et joueurs majeurs blessés… Décryptage du VfB Stuttgart",
-  "source": "Le Petit Lillois",
-  "site": "lepetitlillois.com",
-  "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcUFwdnFOckV4RkJDWkVoV3YxeG1fRG1PTEVvT3NlTENZY0pXQUJua2s5QmxjNnQzZzlOTDdTcllHMkdWU2I2SkE2Vlg4ODJEUk0wX21rTGdtNFNWNVhWSEVSdHBPNDdOQlp4aGxqQlEtSkEyZ3dhU05saGN2UF84dDZGejcwV1E0Vnc?oc=5",
-  "date": "2026-12-07T20:01:00Z",
-  "added": 1796676075583,
-  "cat": "blessure",
-  "lang": "fr",
-  "tr": 1,
-  "cv": 2,
-  "link": "https://lepetitlillois.com/2026/12/07/decryptage-vfb-stuttgart-la-petite-causerie/",
-  "dchk": 1,
-  "summary": "A l'approche de la rencontre VfB Stuttgart - LOSC, dans le cadre de la 6e journée de Ligue des Champions, décryptage du club allemand dans notre émission La Petite Causerie. Deux jours avant chaque rencontre, Le Petit Lillois plonge au cœur du prochain adversaire : sa dynamique, ses points forts, ses faiblesses et ses joueurs à suivre. Actuel douzième de Bundesliga, étrillé par le promu Elversberg ce dimanche (5-2), Stuttgart traverse certainement sa pire saison depuis l’exercice 2022-2023, qui s’était achevé par un barrage de relégation. La faute à une cascade de blessures en défense – les habituels titulaires Jeff Chabot, Finn Jeltsch et Maximilian Mittelstädt, pour ne citer qu’eux, sont blessés – et à une équipe plus déstructurée que jamais à la perte du ballon.",
-  "mix": 1,
-  "sumsrc": [
-   "stuttgart-992e9dff2b"
-  ],
-  "sv": 4
- },
- {
   "id": "spurs-4f371fce6c",
   "team": "spurs",
   "title": "Man Utd affronte Chelsea au troisième tour de la FA Cup",
@@ -1344,29 +1494,6 @@
    "nl-5a3a6c1ee9"
   ],
   "sv": 4
- },
- {
-  "id": "stuttgart-bbf274b8c3",
-  "team": "stuttgart",
-  "title": "Newcastle s'intéresse au gardien Dennis Seimen, du Stuttgart",
-  "source": "Tu Futbolero",
-  "site": "tufutbolero.com",
-  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOcW9RWVBSTGZjUzI0dFVBNWxvY1VZQnpHYjdGUmpVaTJWLV9UQ21QS2JWVE9ycVFORG1aQXJ1NVQxTm9LOFVCRTBZb0xYXzF3YnhmS2RoSk5zMW0zWHZnUVJqdXZxbUJvWHBJS09GT0FpN3ByWEtJNzJuZ083U2pEdlRZU2pOS3N1VWRsdFpBUmxYRjEyOG5zRG94S1dveXA2c0M0NjZJblp5THY4?oc=5",
-  "date": "2026-12-07T18:34:17Z",
-  "added": 1796676075583,
-  "cat": "transfert",
-  "lang": "fr",
-  "rumeur": true,
-  "cv": 2,
-  "link": "https://www.tufutbolero.com/fr/actualites/newcastle-s-interesse-au-gardien-dennis-seimen-du-stuttgart-9eb70a",
-  "dchk": 1,
-  "summary": "Newcastle suit aussi Bilal El Khannouss, dont le Stuttgart réclame 40 millions d'euros, bonus compris, pour le mercato d'hiver. Newcastle United surveille de près le gardien du VfB Stuttgart Dennis Seimen, 21 ans, qui a gardé sa cage inviolée à trois reprises en huit apparitions en Bundesliga cette saison. Une heure avant chaque match, on t’envoie l’horaire et où le regarder, et au coup de sifflet final, le résultat. Le milieu marocain serait mécontent à Stuttgart, car il préfère jouer axial plutôt que sur le côté, et l'entraîneur Sebastian Hoeneß serait agacé par son style de jeu risqué. Réalisée à partir d’une information publiée par Bulinews ; les scores des matchs sont vérifiés dans notre base de données. Fais tes pronostics sur LaLiga, la Ligue des champions et plus, et défie tes amis sur TuFutbolero.",
-  "mix": 1,
-  "sumsrc": [
-   "stuttgart-bbf274b8c3"
-  ],
-  "sv": 4,
-  "tr": 1
  },
  {
   "id": "nl-52c0eb611c",
@@ -1810,6 +1937,27 @@
   "sv": 4
  },
  {
+  "id": "benfica-4a243607ed",
+  "team": "benfica",
+  "title": "Benfica officialise Jurásek: détails du transfert - Record",
+  "source": "Record",
+  "site": "record.pt",
+  "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxONGt1UWRnNkF1SDlfeVlyTmd0NGdiLXJ2X3lXSGFNRFVHVzVBdV9tOHFCcnV3eGRfaHdzQ0tVUkxza3NqR0t6aEowcUtNNkktalA2ODFkWU5ZUWRfYnM4M090NkZqNkwyYTh2Nk5Ua0s5X2U4SGltamNMbUItUDFrbl8tS3FGWU5mc2pteTFXUC1oNGJDTEVacDNmaUJNOUJCU2dlQ0JsSFBJTnpVakNPMkxpYU5vRzBFdjhlWlBRUDh0UFNEZW1GRThwMlFQakxYbzlUMUpjREh2bjFZWDA5NmszaDJjMEV6ZENZUHI5Q1JmTEFDVm43RG1TaUhLY0h3LWpHaTR0M3JBV1l1NlpTXy11eG03UHpXVmV5ZXh3?oc=5",
+  "date": "2026-12-07T13:27:55Z",
+  "added": 1796742526437,
+  "cat": "transfert",
+  "lang": "pt",
+  "rumeur": false,
+  "tr": 1,
+  "orig": "Benfica oficializa Jurásek: os detalhes da transferência - Record",
+  "from": "pt-PT",
+  "cv": 2,
+  "more": [],
+  "link": "https://www.record.pt/saber-mais/loadmoresabermais?contentStartIndex=252&friendlyUrl=saber-mais&urlRefParameters=%3Fref%3DSaber%20Mais_BlocoSaberMais&lastContentId=3236248&searchKeywords=Slavia",
+  "dchk": 1,
+  "noread": 1
+ },
+ {
   "id": "nl-6e92e137bc",
   "team": "nl",
   "title": "AMBRÌ-PIOTTA – Rien de grave pour Roby Järventie",
@@ -1825,11 +1973,14 @@
   "tr": 1,
   "cv": 2,
   "dchk": 1,
-  "summary": "La blessure contractée par Roby Järventie hier lors de la rencontre à Fribourg ne serait finalement pas grave. Dimanche, les Dragons ont dominé les Tessinois (4-3), non sans trembler. Le meilleur compteur d’Ambri-Piotta se sentirait déjà mieux et pourrait ainsi retrouver le groupe de Jussi Tapola dès la reprise du championnat, après la pause consacrée aux équipes nationales. Menés 2-1 à la 26e, les joueurs de Roger Rönnberg ont retrouvé un peu de leur verve offensive de samedi soir à Bienne (6-0). Chargé contre la bande par Andrea Glauser, le Finlandais se tenait la main en regagnant les vestiaires. C'est Michael Joly qui a réduit l'écart.",
-  "mix": 2,
+  "summary": "Après quatre défaites, Fribourg-Gottéron écrase Bienne 6-0. C'était un match de la peur samedi en National League à Bienne entre les Seelandais et Fribourg. Dimanche, les Dragons ont dominé les Tessinois (4-3), non sans trembler. Ambri prolonge Schnarr et Järventie jusqu'en 2031. Et Gottéron s'en est sorti avec la manière 6-0. Dépassé, Säteri a cédé sa place à Östlund à la 22e sur le 4-0 de Richard.",
+  "mix": 5,
   "sumsrc": [
+   "nl-6aa2b83c00",
    "nl-6e92e137bc",
-   "nl-9b0ea884f4"
+   "nl-81972ac027",
+   "nl-9b0ea884f4",
+   "nl-aa1e2f8fff"
   ],
   "sv": 4,
   "more": [
@@ -1848,7 +1999,8 @@
     "source": "Blick",
     "site": "blick.ch",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbmc1YmJhVDBBWWE0OG5uVHIweE1WbWdCc3lQLWZPdUlwdG1IVDJZcmgwTWp0RTNCT3BqS2V3bXY3Vjg4YTJXZ21jTFg4Wl9Wa2hCQWNWeFhZTDc4VlNpTEo5eWNzaFFuRExybGtWZGZDdXdKZzZsel9XSFdocTRUbnF4M0d6SWIwX0gwU2ZYbHN0d0FGRU1iTnZBZlQydDZmS2w2MkpibW9VNG1wYmxzcDZkX0MtZw?oc=5",
-    "date": "2026-12-05T21:18:00Z"
+    "date": "2026-12-05T21:18:00Z",
+    "link": "https://www.blick.ch/fr/sport/hockey/national-league/hockey-soiree-parfaite-pour-killian-mottet-et-fribourg/h287q9r"
    },
    {
     "id": "nl-81972ac027",
@@ -1856,7 +2008,8 @@
     "source": "Dosya Haber",
     "site": "dosyahaber.com",
     "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTndIMkNpN01lRFhNWkIwdFRsNnZzVlpWOVlEVkVvVmdjN1JibnNYakdmM1dBNU80MDNDZHE0M0lwckxDdHpiUm1IYWotZjlSTHpaTkFRTm9VVlFIQmFYbWhwbjFDeGhFNUlTODN2bkM4WUpEeHZlREhNZVk5ZGhtOXlSMlZrUkRaUkt3TzN0TVhONC00U2xYNnNKWFFqYzloTHVBcmdPdjNMVWpE?oc=5",
-    "date": "2026-12-05T21:26:00Z"
+    "date": "2026-12-05T21:26:00Z",
+    "link": "https://dosyahaber.com/post/national-league-fribourg-gotteron-se-relance-avec-un-6-0-a-bienne-17537384595054"
    },
    {
     "id": "nl-aa1e2f8fff",
@@ -1864,7 +2017,8 @@
     "source": "blue News",
     "site": "bluewin.ch",
     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZFdKbU9PcXBVampsXzRETDhvTlBoMUlSYU1fcDA5NjI4Y2hFRUZmRE8taXI5cVVXV0duSnMtZmhwbFFERWlJcWEwX0RFcHlaTEx6ZzRLUkZBSnd0Nkk5TXAyMzNjMVVTbU1YOThDUk9lODB2SVhfTU1ybFk4VzdXZWZSeHp6WFYtazYwalBWTmRfSDVwcU1SdDY3eldDZ29kWllhTXFCWHEyc1pPQjd1aXFPbzRSLWZDZnlN?oc=5",
-    "date": "2026-12-05T21:16:00Z"
+    "date": "2026-12-05T21:16:00Z",
+    "link": "https://www.bluewin.ch/fr/sport/hockey-sur-glace/fribourg-gotteron-crache-du-feu-et-reduit-bienne-en-cendres-li.3700239"
    }
   ]
  },
@@ -2002,78 +2156,6 @@
   "sv": 4
  },
  {
-  "id": "spurs-1d5e4cba88",
-  "team": "spurs",
-  "title": "Andy Robertson explique ce que les stars de Tottenham doivent faire pour Luca Williams-Barnett",
-  "source": "Football London",
-  "site": "football.london",
-  "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS2hFY1l2dmRKMjk2bUNuY0JlT3l2OXBoa0k4QzlDX285V2JhY2dKeFlJdjlfWkR6al82Z3ZIbU5kUTRZU19GcV9keFNkMnlLY2dEUGV4VW9IYXk2VWMtLUdkYWd4SU90NlpEU0tpaDI0dy1CRDJmNm9zLUp4VFppT2RwSEdfYl9yUHl2aWNmZE9ES2JYZEJVRFFlMHdkaHZOOFhR?oc=5",
-  "date": "2026-12-07T12:03:27Z",
-  "added": 1796649748918,
-  "cat": "club",
-  "lang": "en",
-  "tr": 1,
-  "orig": "Andy Robertson explains what Tottenham stars must do for Luca Williams-Barnett",
-  "from": "en",
-  "cv": 2,
-  "more": [
-   {
-    "id": "spurs-364348cddd",
-    "title": "\"Jamie Redknapp soutient Luca Williams-Barnett \"intrépide\" pour jouer davantage pour Tottenham\".",
-    "source": "Sky Sports",
-    "site": "skysports.com",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQYWt2aG9sM3ZuSnBILVZmd2xDNzF0ek5meTA5dHlCaENmb3c5UGJLSGQxeG9SS3VMRzhzUE1PTXZsckhQdnQyTG0tRWpZZFYwSmV6WDR6bDh2TWppTlhLWmZuR3FKYk9YSmN6Ni1oaGNtRGpaQmZkc0I1U3laYWt5c3VYMlhyUEo3Y1hDMWx2SjV5d0JrRVh3X0V6dmVvOXAzcXRYcEh4Zm1PaDZjQWx2TG5BRXkyR1puUVN6TFdiVHc?oc=5",
-    "link": "https://www.skysports.com/football/video/13620963/jamie-redknapp-backs-fearless-williams-barnett-to-play-more-for-tottenham",
-    "date": "2026-12-06T20:00:07Z"
-   },
-   {
-    "id": "spurs-931d879d06",
-    "title": "Tottenham : qui est Luca Williams-Barnett, le nouveau crack de De Zerbi, étincelant contre Arsenal et futur grand nom du football anglais",
-    "source": "Onze Mondial",
-    "site": "onzemondial.com",
-    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQeEtpSkY4d2xfV0tTVGFHWW44Sk5QTS03NUtTTGFUdVo3VFA4eWRyOVB2U3RrNmw2ZUV4RWU2a0RUbTRISGl3akxHLWtfUDg5Z0xtTE1HZDYyVUpIM2d0R1M4U2xhVm5kZ0YtSFFYMGdzdG5VR1dfSU5NaFdMaVNEUFM4emtYU0JySnV4YlBRZzZDa2RGQ1VQNjNia2x1VUdsYWpEd0VUczUtcnc3NFpBNEdxRDFuYUFMajFrZF9OQlZFaDdmZUFzazdLaUM2Y1FQdXhuSy1xMEZQLXdMNU1MS0ZBeEN1YTBDZ0xfcm1ZcmJhYUdPUmVtbUNuZDhZcnRMRGhPTFVMRnN4ckVWSDNEd3BB?oc=5",
-    "date": "2026-12-07T14:03:00Z",
-    "link": "https://www.onzemondial.com/premier-league/tottenham-qui-est-luca-williams-barnett-le-nouveau-crack-de-de-zerbi-etincelant-contre-arsenal-et-futur-grand-nom-du-football-anglais-1013756"
-   },
-   {
-    "id": "spurs-c814f63c43",
-    "title": "Tottenham - Les excuses de Roberto De Zerbi à Mikel Arteta et Arsenal après sa célébration",
-    "source": "MadeInFoot",
-    "site": "madeinfoot.ouest-france.fr",
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObVJfWEZzaDJTZVlOaVNRZXRCT2k2MzBLakNqY042LWdUd214NlYtak1WU1EzRzY2UFg2YXpnTDlBRTBhVk52c3RDWGtOY1hnOUE5MzBSYnFrVHZZYUcwTjNCdWhCa3Npbm5mdmEwSlFIMXZOTUFLek1QdW1GY2lvLV9MTTNBc3ptb2U5YU5ZRXpuTjBtM2E0bDNzemdOZ1VLbUhCUWpkZDFXWXE1d2NzcFpDTHliNVdLNjVac05hcDlDT2Z6RU9LZGE2bTJFUXR6czkxN1VKbkJOUmwzUnNNN2pjWQ?oc=5",
-    "date": "2026-12-07T08:55:00Z",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-tottenham-les-excuses-de-roberto-de-zerbi-a-mikel-arteta-et-arsenal-apres-sa-celebration-548233.html"
-   },
-   {
-    "id": "spurs-f4d1d5c684",
-    "title": "Le maillot domicile 26-27 de Bentancur (Tottenham) se déchire largement face à Arsenal",
-    "source": "Footy Headlines",
-    "site": "footyheadlines.com",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNU1Q2WlA3ajQ4aGFyUzFWOTRDTG9rdXNwa002TFNpOWs0SlpVYnVkZF9OVXVtSG9jR1VvWXdIVUdiRmdEYUdTZnF6SklNWWt1MkNsclJjdUpfTjNnYnFLTVhNekE4UDNkamI2M3dGbUhoTkF1eTB3UlIyNy1fYWVrV1NvQ2RtbTZNRmlfQVkySUtlTzNRNTFBSlFKbHF2ZkFuVm9qazA5b0pPYUtlTWYtbGpYd25YMld5X2NWWnpxa3lHcXMxUnpB?oc=5",
-    "date": "2026-12-07T12:02:04Z",
-    "link": "https://www.footyheadlines.com/fr/7760/le-maillot-domicile-26-27-de-bentancur-tottenham-se-dechire-largement-face-a-arsenal.html"
-   },
-   {
-    "id": "spurs-d6298fcedd",
-    "title": "Maddison de retour : Tottenham face à Arsenal",
-    "source": "rdcsport.cd",
-    "site": "rdcsport.cd",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1URERYUUV0b29vdEo5OFJkc05ZSkdGU3hDQW9RRXFoenFYWmV1UjdqelZsT2dkQVVXNXZzaG1CWGQxVF8xbElyMlNCWW5pVjJmUnpQTFRjZXVIUzlRRmZNOUowSFUzY2xNV2c?oc=5",
-    "date": "2026-12-06T12:02:42Z"
-   }
-  ],
-  "link": "https://www.football.london/tottenham-hotspur-fc/news/andy-robertson-explains-what-tottenham-35020771",
-  "dchk": 1,
-  "summary": "Andy Robertson wants Tottenham's senior players to protect wonderkid Luca Williams-Barnett at all costs. Dimanche, lors du derby du nord de Londres qui s'est soldé par un match nul 1-1 entre Tottenham Hotspur et Arsenal au Tottenham Hotspur Stadium, le milieu de terrain des Spurs, Rodrigo Bentancur, a terminé la rencontre avec une grosse déchirure dans le bas du dos de son maillot domicile Nike 26-27. Il faut remonter au 21 novembre pour comprendre que ce bonhomme a quelque chose de spécial. Il est alors aligné d'entrée pour la première fois de sa jeune carrière par Roberto De Zerbi contre Ipswich en championnat. He's not the finished article but he's an incredible talent, an incredible player,\" said the 32-year-old. Hopefully his career has massive potential and I’m sure he’ll live up to it.\"",
-  "mix": 3,
-  "sumsrc": [
-   "spurs-1d5e4cba88",
-   "spurs-931d879d06",
-   "spurs-f4d1d5c684"
-  ],
-  "sv": 4
- },
- {
   "id": "benfica-23078e8579",
   "team": "benfica",
   "title": "Plus de 1.600 supporters de l'OFI attendus à Luz pour le duel avec Benfica",
@@ -2179,14 +2261,24 @@
     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRW9uSXlDQVBQZzcxbEdYc2FNeldzLTRieFk3bmhoMmpCdHVwZnpYaFJ2YVJScm04cmM5TllTdkxPRVZXalFzNVJIQ1ZzSHgtdWY0a1JtVVY2cVZ5VnlkSHphU0ZfMVY4UHQ0UkU5U3dYLWJhSVdfaDU5NHpBY2xaUzNPRVZCX1czS2N2clU0aGlrV2pCeDNJbzNQMGdjNmd6SlUyS0JVZUIzUWJtU2ZpWHVzbF8xWmcwODkxUHBzc09EaEd5cW1GNXVwbGhpWUxJ?oc=5",
     "link": "https://www.lequipe.fr/Football/Actualites/Hakon-haraldsson-au-milieu-pour-le-match-de-ligue-des-champions-de-lille-a-stuttgart/1749228",
     "date": "2026-12-07T22:43:53Z"
+   },
+   {
+    "id": "stuttgart-b5f7aaf468",
+    "title": "Stuttgart – Lille : heure, chaîne et où regarder le match",
+    "source": "AfricaFoot",
+    "site": "africafoot.com",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbHdhVXpHZDl4M1kyNEJZS3ZmNnYtMVFFSUxPcjJaLUdycmRjWmdtSi1HNEtxaTByUzdVUEwwRUxyNFkySGJ5M2oxY05Ja2hkV1M1TndkWXJLdXFDUW1PM1VwVUI2ZmpxMXVZclRWc2ZxSURMVG03WmpZT0E2Nks2Nk93?oc=5",
+    "date": "2026-12-08T14:13:02Z",
+    "link": "https://africafoot.com/stuttgart-lille-heure-chaine-et-ou-regarder-le-match/"
    }
   ],
   "link": "https://www.stuttgarter-zeitung.de/sport/vfb-stuttgart/vfb-stuttgart-news-der-einsatz-von-maximilian-mittelstaedt-gegen-osc-lille-wackelt-79709463.html",
   "dchk": 1,
-  "summary": "Toutes les actualités du VfB Stuttgart, des faits intéressants, des actualités - enrichies de vidéos, de photos et des dernières actualités des réseaux sociaux. C'est ce que propose notre blog d'actualité sur les Blancs-Rouges de Bad Cannstatt. Professionnels, de près, préparés de manière compacte - nos journalistes du VfB parlent chaque semaine du VfB Stuttgart, de sa forme actuelle et des sujets qui préoccupent les supporters. Actualités, informations générales, analyses : sur notre page d'aperçu du VfB Stuttgart, vous trouverez tout ce que le cœur d'un fan du VfB désire.",
-  "mix": 1,
+  "summary": "Alle News zum VfB Stuttgart, Wissenswertes, Aktuelles – angereichert mit Videos, Bildern und dem Neuesten aus den sozialen Netzwerken. Le VfB Stuttgart reçoit le LOSC Lille à l’occasion de la sixième journée de la phase de ligue de la Ligue des champions. Cette rencontre oppose deux clubs qui ont un besoin urgent de points pour préserver leurs chances de décrocher une place en barrages. Le club allemand veut interrompre sa mauvaise dynamique actuelle de deux revers d’affilée dans le tournoi, tandis que la formation française vise un deuxième succès consécutif face à un adversaire de Bundesliga. Après un revers d’un but lors de la manche aller dans le Nord de la France, Stuttgart avait renversé la situation devant son public pour décrocher le trophée (2-1 au score cumulé).",
+  "mix": 2,
   "sumsrc": [
-   "stuttgart-713ef39278"
+   "stuttgart-713ef39278",
+   "stuttgart-b5f7aaf468"
   ],
   "sv": 4
  },
@@ -2267,84 +2359,6 @@
   "mix": 1,
   "sumsrc": [
    "benfica-45e2b1b185"
-  ],
-  "sv": 4
- },
- {
-  "id": "nl-671821deee",
-  "team": "nl",
-  "title": "Un attaquant laisse voler le SCB – aucun effet de coaching à Bienne",
-  "source": "Blick",
-  "site": "blick.ch",
-  "url": "https://www.blick.ch/sport/eishockey/nl/scb-fliegt-mit-baumgartner-kein-trainer-effekt-bei-biel/ehj9763",
-  "date": "2026-12-07T08:36:09Z",
-  "added": 1796736389863,
-  "cat": "club",
-  "lang": "de",
-  "link": "https://www.blick.ch/sport/eishockey/nl/scb-fliegt-mit-baumgartner-kein-trainer-effekt-bei-biel/ehj9763",
-  "desc": "Ein Bieler Spieler lästert über den entlassenen Trainer Dubé, doch das Team ist unter dem neuen Chef Jokinen zu keiner Reaktion fähig. HCD-Lemieux sorgte beim EVZ für Unruhe, heisser Baumgartner lässt den SCB fliegen. Die letzte NL-Woche unter der Lupe.",
-  "tr": 1,
-  "orig": "Ein Stürmer lässt SCB fliegen – kein Trainer-Effekt bei Biel",
-  "from": "de",
-  "cv": 2,
-  "dchk": 1,
-  "summary": "Un joueur de Bienne parle du licenciement de l'entraîneur Dubé, mais l'équipe n'est pas en mesure de réagir sous la direction du nouveau patron Jokinen. HCD-Lemieux a provoqué des troubles à l'EVZ, chaud Baumgartner laisse voler le SCB. L’équipe devrait peut-être reconsidérer si son style de jeu a rendu son ex-entraîneur perplexe. Si un entraîneur dit devant toute l'équipe qu'il ne sait plus quoi faire de nous, je pense qu'il n'est pas à sa place\", a clairement déclaré le vétéran. C’était il y a longtemps, mais nous voulions nous rassembler en équipe. Depuis que le SCB a perdu 8-1 à domicile contre Zoug avant la dernière pause de la Nati, les Bernois ont remporté neuf matchs sur dix.",
-  "mix": 1,
-  "sumsrc": [
-   "nl-671821deee"
-  ],
-  "sv": 4
- },
- {
-  "id": "stuttgart-474e2faa4c",
-  "team": "stuttgart",
-  "title": "Elversberg a battu Stuttgart 5-2, Futkeu a marqué un doublé le jour de son anniversaire.",
-  "source": "Vietnam.vn",
-  "site": "vietnam.vn",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbW81RzlGRHVqSnBYbWoyTFZGa1lBcW9mY3JjLWpnenIxT0Jha01JRDF4LW9RaUNndzJpa3ByODBhaHg3UlRCeUUxYXNNZ2xja2RsNWMxdjNZR2I1dk8wYnhXRWltT25PQ0FXbnJYMUlIWjR0NGxRb1lNakRKRXJUVjg1NTlLNzdET3BYamdzSDQ0eVFWVi1QYlV3?oc=5",
-  "date": "2026-12-07T08:32:11Z",
-  "added": 1796633348376,
-  "cat": "match",
-  "lang": "fr",
-  "tr": 1,
-  "cv": 2,
-  "more": [
-   {
-    "id": "stuttgart-8cb6196ce1",
-    "title": "Elversberg-Stuttgart 5-2 : le doublé de Noel Futkeu",
-    "source": "KarloBag.eu",
-    "site": "karlobag.eu",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSFVHOFVEVzBZSHNLOHlBQ1FrZGNfQmpKU0xRZHZqYnQ3V1RxaVB3LWNMLTdXN3lMaVRuaXRjNHdCVy1FNC1wQ19sd2o1Zks0LVF5NFd6dWhzMk1kY1FyTm84c0VCWWpDX2dsMVh2ekNIYy1pRlFGczY0T1ZId194UmcwdXVsQ3pOOWs0V2VwMmktS05qeUl6WDNNbmFzMWxVNjA4MXFiTjM2REVxbHY2ZjUya1p3ZHc?oc=5",
-    "date": "2026-12-06T20:31:40Z",
-    "link": "https://karlobag.eu/fr/sport/elversberg-domine-stuttgart-5-2-futkeu-signe-un-double-pour-ses-24-ans-lors-de-l-bnxob/"
-   },
-   {
-    "id": "stuttgart-6aa403345a",
-    "title": "Elversberg 5-2 Stuttgart : Futkeu double, El Khannouss passeur",
-    "source": "Sport News Africa",
-    "site": "sportnewsafrica.com",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV3lNeWQ1RjVjZWNFak5pR2lld3RmbW5jTjdhZ2JRaVlVeDFoTEdJWDExWl9qMjNRM3VsTms1V293ZGVhUUJOd0JYcWlIaEExTlhLVkVLSkdkRVpGWG1nRmdIYmJnSEJ6dGp4NDNJQnQ5VUtmbHJtU3R6NkFTQzAyZzBiZUx5NU1CNm43YThyUURkVENZc2EyNG9yVFBYblVB?oc=5",
-    "date": "2026-12-06T18:42:25Z",
-    "link": "https://sportnewsafrica.com/actualites/elversberg-bat-stuttgart-5-2-grace-au-double-de-noel-futkeu/"
-   },
-   {
-    "id": "stuttgart-2abaad82e1",
-    "title": "El Khannouss décisif malgré le naufrage de Stuttgart",
-    "source": "Mountakhab.net",
-    "site": "mountakhab.net",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZGh6aThNaVFSdlFmVy1zUWNOVnFrdkduMlkyY0d4czRrQUktLUV3RkdERGVaRmZ2eGpMRnlpVV96NlVTYllMZk9Ba0Y1OGZWSV80djlyaGZwaFlpS3I5ZkhNSzJMTUUtbFlPVWNuVzlJNXRHZjEydkxKTzExOG5pRzBB?oc=5",
-    "date": "2026-12-07T06:48:28Z",
-    "link": "https://mountakhab.net/el-khannouss-decisif-malgre-le-naufrage-de-stuttgart/"
-   }
-  ],
-  "link": "https://www.vietnam.vn/fr/elversberg-thang-stuttgart-5-2-futkeu-lap-cu-dup-dung-ngay-sinh-nhat",
-  "dchk": 1,
-  "summary": "(HTV) - Les promus de Bundesliga, originaires d'une ville d'environ 13 000 habitants, ont marqué cinq buts dans l'élite allemande pour la première fois, écrasant le VfB Stuttgart 5-2 lors de la 12e journée. Bundesliga, journée 12 : Elversberg bat Stuttgart 5-2 avec un doublé de Futkeu. Bilal El Khannouss (Maroc) a offert une passe décisive. Alors que son équipe était menée 4-1, le Lion de l’Atlas s’est illustré à la 76e minute en délivrant une passe décisive à Dženan Pejčinović, dont la reprise de la tête a permis aux visiteurs de réduire l’écart et d’entretenir un mince espoir de retour dans la partie. À la 72e minute, le remplaçant Maurice Krattenmacher a profité d'une erreur de Seimen pour porter le score à 4-0. Il s'agissait du troisième but de Krattenmacher cette saison après son entrée en jeu.",
-  "mix": 3,
-  "sumsrc": [
-   "stuttgart-2abaad82e1",
-   "stuttgart-474e2faa4c",
-   "stuttgart-6aa403345a"
   ],
   "sv": 4
  },
@@ -2640,30 +2654,13 @@
   "tr": 1,
   "orig": "Tottenham injury update: Udogie, Tel, Savio latest return dates",
   "from": "en",
-  "cv": 2
- },
- {
-  "id": "benfica-9a0b849491",
-  "team": "benfica",
-  "title": "Pavlidis corps et âme : l'attaquant ne pense pas à quitter Benfica en janvier",
-  "source": "Record",
-  "site": "record.pt",
-  "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/pavlidis-de-corpo-e-alma-avancado-nao-pensa-na-saida-em-janeiro",
-  "date": "2026-12-07T05:00:00Z",
-  "added": 1796633305883,
-  "cat": "club",
-  "lang": "pt",
-  "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/pavlidis-de-corpo-e-alma-avancado-nao-pensa-na-saida-em-janeiro",
-  "desc": "Goleador dos encarnados não quer deixar a Luz sem ser campeão",
-  "tr": 1,
-  "orig": "Pavlidis de corpo e alma: avançado não pensa na saída do Benfica em janeiro",
-  "from": "pt-PT",
   "cv": 2,
+  "link": "https://www.standard.co.uk/sport/football/tottenham-injury-update-udogie-tel-savio-latest-news-return-dates-b1307881.html",
   "dchk": 1,
-  "summary": "Les chiffres de Vangelis Pavlidis le placent sur le podium des meilleurs buteurs du football européen et, naturellement, il commence à être un nom convoité sous d'autres latitudes. Mais, pour l’instant, l’attaquant n’envisage pas de s’envoler vers un autre championnat. Même s'il a déjà reconnu vouloir jouer dans les \"meilleurs championnats\", Pavlidis n'envisage pas de quitter Benfica en janvier. Une nouvelle qui peut reposer l'univers rouge et noir.",
+  "summary": "Veuillez cliquer sur « Autoriser et continuer » ci-dessous pour charger le contenu. Mais ce n’était pas une journée parfaite, du point de vue de la condition physique, puisque Destiny Udogie a été exclu de la feuille d’équipe, à seulement une semaine du retour de Tottenham à Hull. Lorsqu'on lui a demandé si l'Italien avait subi un autre revers, De Zerbi a expliqué qu'il gérait simplement ses minutes après avoir joué presque toute la durée contre Fulham la dernière fois. Mathys Tel est au milieu d'une longue absence alors qu'il continue de se remettre d'une blessure à la cheville subie contre Leeds en octobre. Tel a maintenant repris l'entraînement et on espérait qu'il pourrait revenir pour le derby du nord de Londres dimanche, bien qu'il ne figurait pas dans l'équipe de la journée. \"C'est une situation difficile à accepter\", a déclaré De Zerbi. «C'est un bon gars.",
   "mix": 1,
   "sumsrc": [
-   "benfica-9a0b849491"
+   "spurs-a90dfdc6c4"
   ],
   "sv": 4
  },
@@ -2940,27 +2937,6 @@
   "sv": 4
  },
  {
-  "id": "nl-2a3e49c4a7",
-  "team": "nl",
-  "title": "À domicile, les Dragons ont su faire le dos rond pour battre Ambri-Piotta",
-  "source": "Blick",
-  "site": "blick.ch",
-  "url": "https://www.blick.ch/fr/sport/hockey/national-league/hockey-les-highlights-de-fribourg-ambri/562hwrk",
-  "date": "2026-12-06T17:52:56Z",
-  "added": 1796587074395,
-  "cat": "club",
-  "lang": "fr",
-  "link": "https://www.blick.ch/fr/sport/hockey/national-league/hockey-les-highlights-de-fribourg-ambri/562hwrk",
-  "desc": "Retrouvez les highlights de la rencontre de National League entre Fribourg et Ambri.",
-  "tr": 1,
-  "cv": 2,
-  "dchk": 1,
-  "sumsrc": [
-   "nl-2a3e49c4a7"
-  ],
-  "sv": 4
- },
- {
   "id": "nl-5672f080f4",
   "team": "nl",
   "title": "Appelez-le l’Invincible LS: Au Lausanne-Sport, le renouveau a un visage de match nul",
@@ -3082,31 +3058,6 @@
     "desc": "National League – Saison régulière HC Davos – ZSC Lions: 4-3Fribourg-Gottéron – HC Ambri-Piotta: 4-3HC Lugano – EHC Kloten: 4-1 Classement 1 ZSC Lions 27/63 (108-65)2 EV Zug 24/53 (88-50)3 SC Bern 27/53 (88-73)4 HC Ambri-Piotta 28/47 (89-83)5 SCL Tigers 29/45 (97-82)6 Lausanne HC 29/42 (85-93)7 Genève-Servette HC 28/42 (73-89)8 HC Lugano 28/41 (85-84)9 Fribourg-Gottéron ..."
    }
   ]
- },
- {
-  "id": "spurs-8b3e3645cf",
-  "team": "spurs",
-  "title": "Rapport : les Spurs devraient se tourner vers leurs rivaux pour le transfert de l'attaquant",
-  "source": "Yahoo Sports",
-  "site": "sports.yahoo.com",
-  "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOakNtV2JlRjJiNTRmbWR2eGZPZ1A1YmphZUl5VGN3S2xEU3A1ZmhKZnM1NGdCdDBVTm5jSzRsa2VMM3YteWxTOUdMZ0RjbndocGFCUFluWE9QOHJZNUZkbzhDZVBXa3NJYXlILXhIUmRzMG1TbUhoNUp5YWtGc3NYVVRhOENvWVAtVWdMUEpyUVJVMGZYLVE?oc=5",
-  "date": "2026-12-06T12:50:00Z",
-  "added": 1796565923150,
-  "cat": "transfert",
-  "lang": "en",
-  "cv": 2,
-  "link": "https://sports.yahoo.com/soccer/articles/report-spurs-looking-rivals-striker-125000363.html",
-  "tr": 1,
-  "orig": "Report: Spurs should be looking to rivals for striker move",
-  "from": "en",
-  "rumeur": true,
-  "summary": "Tottenham Transfer Talk : Pourquoi Jean-Philippe Mateta a du sens pour les Spurs en janvierTottenham s'est amélioré sous Roberto De Zerbi, c'est clair. Les résultats se sont stabilisés, l'ambiance s'est améliorée et la table semble plus saine qu'il y a quelques semaines. Malgré cela, un problème revient toujours sur eux, le manque de punch dès le départ. Quinze buts en 13 matches de Premier League ne signifie pas le retour d'une équipe aux ambitions européennes sérieuses, et cela explique pourquoi de nouvelles discussions autour d'un nouvel attaquant s'accélèrent. À première vue, c’est exactement le genre de démarche qui tend à diviser les gens. À l’heure actuelle, ils ont besoin de plus que de l’industrie et du fonctionnement.",
-  "mix": 1,
-  "sumsrc": [
-   "spurs-8b3e3645cf"
-  ],
-  "sv": 4,
-  "dchk": 1
  },
  {
   "id": "benfica-dd743a285e",
@@ -3325,103 +3276,6 @@
   ]
  },
  {
-  "id": "bayern-efc3b5727a",
-  "team": "bayern",
-  "title": "Mercato OM : Amine Gouiri au Bayern pour moins que prévu ?",
-  "source": "Foot Sur 7",
-  "site": "foot-sur7.fr",
-  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbk5nYWFVSTQyX19hLUtJUkhxMV84YUFJOTUyRjN3N1Y2cUdheFZPTlg2YmFpNENQYk0yS0RmYVN5eWhKT2RZVWtIZktSc2twU0ZaNnJRUl9sdmRQUFc3M242RHZBQkNmLUdCZVBsNU15bGN0Vk5VSU9yVnNEcFJDbUxMdEZvUzBxdzh0d2d1MA?oc=5",
-  "date": "2026-12-06T06:33:00Z",
-  "added": 1796541234021,
-  "cat": "transfert",
-  "lang": "fr",
-  "rumeur": true,
-  "cv": 2,
-  "more": [
-   {
-    "id": "bayern-eb5ac62ef6",
-    "title": "Mercato OM - Amine Gouiri sur l'intérêt du Bayern Munich : \"Je ne suis au courant de rien du tout\"",
-    "source": "MadeInFoot",
-    "site": "madeinfoot.ouest-france.fr",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbm10MXBDNmlyTXJVQjhyVk16ZHJFOGhoNnhwUDBmTjEyNlc2T3ZZNzNrUW1PbEhMNURTZTFid216NmVseTJtZDdSLU85S1dVVWF4bXVkVUhDRXdnbDhHaUF2SVp3RXpTMzBEdGhlemZ5RzBDNzFWTXBVUlV4LVlQNkVUeFdXRlFFZE94MWhXZHNyWVhiLWZQNWpib01qYjU0TUthRi1NMk1Kbm5uQVhUN3lIeGZNZHd4cktlLUU0X25RcGNFaXAzOW5jOEowdDFkZ2dwLVo0SWpJbW1BOGRTUXBCRVJ0Zng0?oc=5",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-amine-gouiri-sur-l-interet-du-bayern-munich-je-ne-suis-au-courant-de-rien-du-tout-547916.html",
-    "date": "2026-12-04T12:45:00Z"
-   },
-   {
-    "id": "bayern-8ea7e9e2dc",
-    "title": "Mercato OM : Amine Gouiri répond à la rumeur Bayern Munich",
-    "source": "Foot Mercato",
-    "site": "footmercato.net",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeFRmM09EMkJzWm54ZWQ3M0NfVi1yQWlBSGN2RFFyUkVLV3Y2RTlqakhqZUZtRV9mckx2YWFGdGs4X290dDRNQ1ZNdUpOUXZ0a2Q4S2hSYzBwT1dINHZGOWdpRHBPaW82SmJJTHNGYVZ3QjlNTXZrZm5ac2JxUU90TzhaU1l0UWZJcWpGV0pZQVU3ajlzVzhRUDFtaGo3Zw?oc=5",
-    "date": "2026-12-04T09:45:00Z",
-    "link": "https://www.footmercato.net/a8714998373966418833-om-amine-gouiri-repond-a-la-rumeur-bayern-munich"
-   },
-   {
-    "id": "bayern-44f7193cbd",
-    "title": "Mercato OM : Amine Gouiri flatté par la rumeur Bayern Munich, mais…",
-    "source": "Football Club de Marseille",
-    "site": "footballclubdemarseille.fr",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdHhOZlNHMVBmZWtLYm1rcHNScW5qM2IyWEJ6dVlmeFdLMWdYcEJrbWtTVHFuZHNXVVNFLXloYUZGNktBQ1lsZWUtSmpsUTF3UjF1ejRRVmFWU1QtTER4RXJvYmtpUDBMOU5uUWhVOUU1bjZoVmRqWTc4TkRQblNBV3JqT25hNGNud2hWS3dLVm5mdF9OckM3T2FBSFY0bU16YjBn?oc=5",
-    "date": "2026-12-04T20:15:29Z",
-    "link": "https://www.footballclubdemarseille.fr/om-actualites/om-amine-gouiri-repond-rumeur-bayern-munich.html"
-   },
-   {
-    "id": "bayern-ebf3edaf4d",
-    "title": "Mercato OM : Ce que cache la sortie d'Amine Gouiri face à l'intérêt du Bayern Munich",
-    "source": "Score.fr",
-    "site": "score.fr",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONExyV051ZVlIZmI5LWVGa1YzbTJXd0EzUlUtdEJ1RWZKREZORkpQLW55OGE4a0gyUlFJdmppcjJrZ09SNDBWVjRkS0FBVmgxY1B6NjE2V29NeUpyUEJ4eGxjUHN3alEzYjJreFc2ejBCYjVLMDNsajZMYTE3clpVUXRBVXgyOUhOODBLQTNic1ZUNW5aZ3gyWjRuZHpvTVh5ckc2cGF4WjZzejduSXp0dFlTbjFzT0trUWFxS0V6RQ?oc=5",
-    "date": "2026-12-04T17:45:05Z",
-    "link": "https://www.score.fr/football/articles/mercato-om-ce-que-cache-la-sortie-d-amine-gouiri-face-a-l-interet-du-bayern-munich/"
-   },
-   {
-    "id": "bayern-df212c58ca",
-    "title": "Mercato : Amine Gouiri répond à l’intérêt du Bayern Munich",
-    "source": "DzBallon",
-    "site": "dzballon.com",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNFZEOVkzWkVBQ050UDRiME94UlBuWkZxeXFTeEFfWWtFdlRpSkVucGg5QVVFUFF4dTFKMXBFeEtXNlNndGp2LXRZLXhGclRXTmRzVzZRTE1yaF9lUXpEd2FyLTl2VF9GQkdrYk9mTF90WVUxemoxZ0luMngxVVNId3F2eHRUa0wzXzgxbnVYZDljZw?oc=5",
-    "date": "2026-12-04T14:23:10Z"
-   },
-   {
-    "id": "bayern-19eaa04d26",
-    "title": "La réponse surprenante de Gouiri à l'intérêt du Bayern Munich",
-    "source": "Goal.com",
-    "site": "goal.com",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYXNuUG1EN2JFVDNoa0NaV3E3amxBWERhUlBpVEpNdmRBOV9pNjA1ZDZ3X2VzMmF5ZEV5YXAxTjJ3T0RTT3ZBb1lvYzhJenNVMzd4eV9qX29tZmhyN3dyVkZFV054T2QyMkVzVGVaU0Job3JBOXlTZXFBU29BR1R5ZGoyZkZvTFpkajdkdnpoeno1ZWFmeFl6S28yNGZfanBqemE1cVhnUUxJVzAzRVVJ?oc=5",
-    "date": "2026-12-04T13:36:38Z"
-   },
-   {
-    "id": "bayern-591d31e1a0",
-    "title": "Mercato - Amine Gouiri sur l'intérêt du Bayern Munich : \"Je ne suis au courant de rien du tout\"",
-    "source": "MadeInMarseillais",
-    "site": "madeinmarseillais.ouest-france.fr",
-    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQYm5mZmZDVDd1eW5jdWhRTm1LeHFRLUZ0cmNiYk5fR0VBU2xHdGhLeVlZcWRvNTZiSjBkMFdRN01ycFJjZ0VjWHB3TjJLdDFaZEoxdHVOOTZTeC1wOFBhbW5vYTF2U3lBTlJ3MWpvMU1FYlo4Y0o4c1ZZV0llNzZqR2FkQV9CV1hWT28wRTdGbDIyby03aGhsaFJTcWt6d1BUSmppZE1hdFRWNmV1ZHRkVW5YRDdsZ2FmUTktQTM5RTl4b0pRYXJTTFhMOG9wZ1hMRjlPRjNFdmMtdUVOeFRhNzQteFFfREpxN2NWZzhSZ1NGcTh1?oc=5",
-    "date": "2026-12-04T12:45:00Z"
-   },
-   {
-    "id": "bayern-e18791329f",
-    "title": "Mercato OM : “Je ne suis au courant de rien du tout”, répond Gouiri sur la rumeur Bayern",
-    "source": "Yahoo",
-    "site": "yahoo.com",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUNU04RlRvbHRTZXpBSDBTak02bmRrRDIyMEtfYm16cG1ydGtEVHFlWjVTNzF0SWVkUlBJYVN0d1ROMU00YVZlQmQzMTJ0bEc2WjhFMWNPeGwtZVM2NS1CSEoxd1R1aEROcDU3eGZBd0FmY0VWZUE?oc=5",
-    "date": "2026-12-04T09:31:13Z"
-   }
-  ],
-  "enr": 2,
-  "link": "https://www.foot-sur7.fr/799236-mercato-om-amine-gouiri-au-bayern-pour-moins-que-prevu",
-  "summary": "Sous contrat avec l’Olympique de Marseille jusqu’en 2029, l’international algérien (30 sélections, 11 buts), en grande forme depuis le début de la saison, a profité de sa présence face aux médias en conférence de presse pour répondre à cette rumeur. Cité parmi les cibles du Bayern Munich, Amine Gouiri a répondu à la rumeur en conférence de presse et évoqué son avenir à l’OM. L’attaquant algérien se fait remarquer bien au-delà des frontières françaises. On ne sait pas après ce qu’il se passe dans le foot. On a l’habitude de voir ce genre de choses. C’est vrai que c’est un grand club, mais je reste concentré sur mon travail.",
-  "tr": 1,
-  "mix": 4,
-  "sumsrc": [
-   "bayern-44f7193cbd",
-   "bayern-8ea7e9e2dc",
-   "bayern-ebf3edaf4d",
-   "bayern-efc3b5727a"
-  ],
-  "sv": 4,
-  "dchk": 1
- },
- {
   "id": "spurs-3a6d395248",
   "team": "spurs",
   "title": "Tottenham – Arsenal : le derby londonien dimanche à 17h30 sur Canal+",
@@ -3539,6 +3393,29 @@
   "link": "https://www.record.pt/saber-mais/loadmoresabermais?contentStartIndex=348&friendlyUrl=saber-mais&urlRefParameters=%3Fref%3DSaber%20Mais_BlocoSaberMais&lastContentId=4461918&searchKeywords=Marco%20Silva",
   "dchk": 1,
   "noread": 1
+ },
+ {
+  "id": "nl-b5507c8589",
+  "team": "nl",
+  "title": "Ambri prolonge avec son duo offensif de feu",
+  "source": "Blick",
+  "site": "blick.ch",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPS1dKOXhtZDZoSXF6UGZ4ckg0OHN0T05kSjRlMVNyT1FOZEtaMW91X1lJNE1nd2gyNm12akNGUGNKWmxyWTFWdzVQRTlxWVdsbmwxc3EzZW95cURiTFRCMUVENnNHSVNnUG5RU2Vka3lkNVdHNEVYSnAyTG80eDAwMmhuOUhyNy0tc0ozbjUxTGQyREZMdnVuUDd6dWJkMkFBUDkyOEs1OA?oc=5",
+  "date": "2026-12-06T05:21:00Z",
+  "added": 1796742548974,
+  "cat": "transfert",
+  "lang": "fr",
+  "rumeur": true,
+  "tr": 1,
+  "cv": 2,
+  "link": "https://www.blick.ch/fr/sport/hockey/national-league/ambri-prolonge-avec-son-duo-offensif-de-feu/m4gtqh6",
+  "dchk": 1,
+  "summary": "Le club léventin a annoncé samedi la prolongation à long terme de deux pièces importantes de son secteur offensif. Roby Järventie et Nate Schnarr sont désormais liés au club jusqu'en 2031. Quelques minutes avant le coup d'envoi du match contre les Rapperswil-Jona Lakers, Ambri a officialisé deux prolongations anticipées. Il affiche pour sa part 30 points cette saison, avec 9 buts et 21 assists. Ils ont encore de belles années devant eux et disposent d'une marge de progression supplémentaire. Au-delà de leurs qualités sportives, leur personnalité et leur leadership peuvent également contribuer à l'épanouissement de notre jeune équipe», explique le directeur sportif Lars Weibel, cité dans le communiqué.",
+  "mix": 1,
+  "sumsrc": [
+   "nl-b5507c8589"
+  ],
+  "sv": 4
  },
  {
   "id": "spurs-7575188fd7",
@@ -4103,11 +3980,13 @@
   "rumeur": true,
   "cv": 2,
   "dchk": 1,
-  "summary": "Le nouvel entraîneur de Bienne, Olli Jokinen, a été repoussé sur la glace lors de ses débuts en Ligue nationale. Et la semaine prochaine, il ne pourra pas s'entraîner avec son équipe autant qu'il le souhaiterait, malgré la pause de l'équipe nationale. Les SCRJ Lakers ont beaucoup mieux travaillé dans le duel en sous-sol et ont remporté une victoire méritée 4-1. Eggenberger aurait même pu décider du match, mais à la 57e minute, il a laissé tomber. Vous pourriez constater en quelques instants que la confiance en soi n’est pas vraiment bonne en ce moment. Il s'agit de détails qui, à son avis, peuvent être rapidement ajustés.",
-  "mix": 2,
+  "summary": "L'entraîneur Olli Jokinen s'est incliné 4-1 à Rapperswil-Jona pour ses débuts avec Bienne vendredi en National League. Jeff Skinner a pourtant ouvert la marque dès la 2e après avoir repris la rondelle ayant rebondi sur la jambière du gardien Melvin Nyffeler. Aux Vernets, Genève-Servette a concédé une 5e défaite en six matches contre Lugano (4-1). Doch nach dem missglückten ersten Auftritt gibt er sich zahm. Prenant le dessus sur Simon Le Coultre, Marco Zanetti a donné l'avantage aux Bianconeri à la 48e, avant que Roman Tanner (57e) et Nick Shore (58e, dans la cage vide) n'assurent le succès des visiteurs. En prolongation, les Vaudois ont résisté aux assauts des Aviateurs à 4 contre 4 pour filer aux tirs au but, où le Lions l'ont emporté 3-2 grâce aux deux réussites de Brännström.",
+  "mix": 4,
   "sumsrc": [
    "nl-13376580f1",
-   "nl-394c8681a5"
+   "nl-394c8681a5",
+   "nl-4b68aff25b",
+   "nl-76b4e0e7ab"
   ],
   "sv": 4,
   "more": [
@@ -4127,7 +4006,8 @@
     "source": "Rhône FM",
     "site": "rhonefm.ch",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRzE3c01EWkV5TlNoNVlpeHl3Z3ZIUHNGWkxVck12Nk1Jbmx2OWotbV9kWm5uUVY1RVVNZktwY1p4aXFpemdhMHg2LV9JbW9XZVdTQi1TQVNtNWJzTkgyUTR0cWVmdWliOUFZd3ZGOFk3czdwWmxpTFdNa2N6T1p4bTFxdFZOVUQwRW80TGhmdjBLWFk2SHFSNWIwNTJRellXckQw?oc=5",
-    "date": "2026-12-04T21:30:44Z"
+    "date": "2026-12-04T21:30:44Z",
+    "link": "https://www.rhonefm.ch/suisse/national-league-olli-jokinen-defait-pour-ses-debuts-avec-bienne-1894351"
    },
    {
     "id": "nl-76b4e0e7ab",
@@ -4135,7 +4015,8 @@
     "source": "La Liberté",
     "site": "laliberte.ch",
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNNWJpWjN0TnA0NTVKOHZSRkFIZGNiT0hxTUNkOWprM1pNMW1rYUV5ZW9YYldqcXEzSmlkRHdhcWpudGZFeld4UUo5RU1VNXVmTnBoUGZMSWE5Nm53ekt3TzZpdnRiNXpTcVZVX0VCbXIzRUY4bzFXczhpdTNVbTFMZkhIYXZGRlhoUEM2ZzRUS1I1dWwzRlRHcVhCVVozZFUyOWNSV1Y2R3FIM3F0NEx2UlJwSmV6TWdOYnV3T0puSnY1R3ZfOWFHdg?oc=5",
-    "date": "2026-12-04T21:30:00Z"
+    "date": "2026-12-04T21:30:00Z",
+    "link": "https://www.laliberte.ch/articles/sports/hockey-sur-glace/national-league-olli-jokinen-defait-pour-ses-debuts-avec-bienne-1501706"
    }
   ]
  },
@@ -4820,53 +4701,6 @@
   "dchk": 1
  },
  {
-  "id": "ski-b06b469d6d",
-  "team": "ski",
-  "title": "Loïc Meillard annonce être atteint d'un virus",
-  "source": "watson",
-  "site": "watson.ch",
-  "url": "https://www.watson.ch/fr/sport/sante/576054335-loic-meillard-annonce-etre-atteint-d-un-virus",
-  "date": "2026-12-02T17:24:40Z",
-  "added": 1796731652711,
-  "cat": "club",
-  "lang": "fr",
-  "link": "https://www.watson.ch/fr/sport/sante/576054335-loic-meillard-annonce-etre-atteint-d-un-virus",
-  "desc": "«Je souffre d'un cytomégalovirus»: Loïc Meillard a donné une explication à ses récentes contre-performances en Coupe du monde lors d'un entretien à Blick diffusé mardi. Les symptômes de ce virus appartenant à la famille de l'herpès se sont déclarés peu après sa 2e place lors du géant d'ouverture à Sölden, a confié le skieur d'Hérémence au tabloïd alémanique. Après avoir souffert d'un état grippal, Meillard a indiqué ressentir une vive fatigue, qui freine sa récupération. «Lors du géant de dimanche dernier, la pause entre la première et la seconde manche était trop courte pour me permettre de récupérer correctement», a expliqué le champion olympique de slalom à Blick. Ayant terminé au 22e rang du géant de Copper Mountain le 29 novembre, le skieur d'Hérémence a renoncé aux entraînements en vue du géant dominical de Beaver Creek. Il a cependant confirmé qu'il serait au départ de la course. ",
-  "tr": 1,
-  "cv": 2,
-  "dchk": 1,
-  "summary": "«Je souffre d'un cytomégalovirus»: Loïc Meillard a donné une explication à ses récentes contre-performances. Les symptômes de ce virus appartenant à la famille de l'herpès se sont déclarés peu après sa 2e place lors du géant d'ouverture à Sölden, a confié le skieur d'Hérémence au tabloïd alémanique. Après avoir souffert d'un état grippal, Meillard a indiqué ressentir une vive fatigue, qui freine sa récupération. «Lors du géant de dimanche dernier, la pause entre la première et la seconde manche était trop courte pour me permettre de récupérer correctement», a expliqué le champion olympique de slalom à Blick. Il a cependant confirmé qu'il serait au départ de la course. (ats)",
-  "mix": 1,
-  "sumsrc": [
-   "ski-b06b469d6d"
-  ],
-  "sv": 4
- },
- {
-  "id": "ski-4078fd6389",
-  "team": "ski",
-  "title": "Pinheiro Braathen a trouvé où faire mal à Odermatt",
-  "source": "watson",
-  "site": "watson.ch",
-  "url": "https://www.watson.ch/fr/sport/ski-alpin/775321604-ski-un-duel-odermatt-pinheiro-braathen-a-beaver-creek",
-  "date": "2026-12-02T13:55:41Z",
-  "added": 1796731652712,
-  "cat": "club",
-  "lang": "fr",
-  "link": "https://www.watson.ch/fr/sport/ski-alpin/775321604-ski-un-duel-odermatt-pinheiro-braathen-a-beaver-creek",
-  "desc": "Le skieur brésilien, qui a affiché ses ambitions de gros globe, règne actuellement en maître sur le géant, l'épreuve de prédilection du Suisse. Mais «Odi» a une chance en or de reprendre son trône au général, à la fin de cette semaine. Marco Odermatt reste bien évidemment le grand favori à sa propre succession au classement général de la Coupe du monde. Mais la conquête du gros globe de cristal pourrait se révéler plus ardue que les années précédentes pour le Nidwaldien. Huitième dimanche du géant de Copper Mountain, Odermatt accuse déjà 208 points de retard sur Lucas Pinheiro Braathen au général. Il n'a pas eu l'occasion de faire parler ses qualités de glisseur dans le Colorado, le super-G de samedi ayant été annulé en raison des chutes de neige et du vent. Il serait évidemment prématuré de tirer des conclusions à ce stade de la saison, dont le point d'orgue sera constitué par les Mondi",
-  "tr": 1,
-  "cv": 2,
-  "more": [],
-  "dchk": 1,
-  "summary": "Mais la conquête du gros globe de cristal pourrait se révéler plus ardue que les années précédentes pour le Nidwaldien. Huitième dimanche du géant de Copper Mountain, Odermatt accuse déjà 208 points de retard sur Lucas Pinheiro Braathen au général. Il n'a pas eu l'occasion de faire parler ses qualités de glisseur dans le Colorado, le super-G de samedi ayant été annulé en raison des chutes de neige et du vent. Il serait évidemment prématuré de tirer des conclusions à ce stade de la saison, dont le point d'orgue sera constitué par les Mondiaux de Crans-Montana. Le Brésilien a joint le geste à la parole, lui qui avait annoncé son intention de se mêler à la lutte pour le gros globe. Les Autrichiens et surtout les Allemands semblent avoir franchi un nouveau palier.",
-  "mix": 1,
-  "sumsrc": [
-   "ski-4078fd6389"
-  ],
-  "sv": 4
- },
- {
   "id": "lhc-9037bbcc52",
   "team": "lhc",
   "title": "Ligue Nationale : Lausanne HC - SCL Tigres (02.12.2026)",
@@ -4911,28 +4745,5 @@
   ],
   "sv": 4,
   "dchk": 1
- },
- {
-  "id": "ski-270235b5f9",
-  "team": "ski",
-  "title": "Camille Rast remporte sa première victoire de la saison",
-  "source": "watson",
-  "site": "watson.ch",
-  "url": "https://www.watson.ch/fr/sport/etats-unis/854476703-ski-alpin-camille-rast-remporte-sa-premiere-victoire-de-la-saison",
-  "date": "2026-11-29T19:57:32Z",
-  "added": 1796731652716,
-  "cat": "match",
-  "lang": "fr",
-  "link": "https://www.watson.ch/fr/sport/etats-unis/854476703-ski-alpin-camille-rast-remporte-sa-premiere-victoire-de-la-saison",
-  "desc": "Camille Rast a offert à la Suisse son premier succès de la saison en Coupe du monde. La Valaisanne a remporté le slalom de Killington (Etats-Unis), sa cinquième victoire au total. Troisième de la manche initiale à 0''18 de la leader provisoire Mikaela Shiffrin, Camille Rast a sorti le grand jeu sur un deuxième parcours plus «facile». La championne du monde 2025 a pris les commandes avec 0''09 d'avance sur l'Albanaise Lara Colturi (2e au final), qui avait pourtant fait forte impression sur le second tracé. Le chrono établi par la skieuse de Vétroz s'est avéré intouchable, même pour la femme aux désormais 100 podiums dans un slalom de Coupe du monde, l'Américaine Mikaela Shiffrin, qui a commis plusieurs fautes en seconde manche et doit se contenter du 3e rang, à 0''59 de la lauréate du jour. C'est la deuxième fois que Camille Rast s'impose en slalom à Killington, où elle avait décroché il ",
-  "tr": 1,
-  "cv": 2,
-  "dchk": 1,
-  "summary": "Camille Rast s'est offert son premier succès de la saison en Coupe du monde. La Valaisanne a remporté le slalom de Killington, sa cinquième victoire au total. Troisième de la manche initiale à 0''18 de la leader provisoire Mikaela Shiffrin, Camille Rast a sorti le grand jeu sur un deuxième parcours plus «facile». La championne du monde 2025 a pris les commandes avec 0''09 d'avance sur l'Albanaise Lara Colturi (2e au final), qui avait pourtant fait forte impression sur le second tracé. Elle n'avait pas encore décroché de podium cet hiver, mais montait en puissance avec un 5e rang en slalom à Gurgl et une 5e place samedi en géant dans le Vermont. «C'est la première fois que je gagne deux fois de suite au même endroit.",
-  "mix": 1,
-  "sumsrc": [
-   "ski-270235b5f9"
-  ],
-  "sv": 4
  }
 ]
