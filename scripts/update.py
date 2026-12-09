@@ -69,7 +69,7 @@ NOISE = ["pronostic", "prognostico", "vorhersage", "prediction", "tipp ", "palpi
          "youth league", "juniors", "espoirs", "feminin", "women", "frauen", "wsl", "quiz", "fantasy", "fpl ",
          "ea fc", "replay", "highlights", "compos probables", "compo probable", "predicted lineup", "predicted xi",
          "probable lineup", "voraussichtliche aufstellung", "ticker", "liveblog", "noten", "player ratings",
-         "notes des joueurs", "les notes", "resume et buts", "video :", "en images", "photos :", "photo :", "foto:", "fotos:", "horaire", "programme tv"]
+         "notes des joueurs", "les notes", "resume et buts", "video :", "en images", "photos :", "photo :", "foto:", "fotos:", "▶", "📺", "horaire", "programme tv"]
 BAD_SOURCES = ["facebook", "youtube", "instagram", "tiktok", "twitter", "reddit", "pinterest", "sportskeeda",
                "newsnow", "dailymotion", "bettingexpert", "oddschecker", "flashscore", "sofascore", "livescore"]
 TRUSTED = ["equipe", "rmc", "eurosport", "footmercato", "foot mercato", "le parisien", "20 minutes", "24 heures", "blick",
@@ -465,6 +465,8 @@ ALIAS = {"ajoulots": "ajoie", "jurassiens": "ajoie", "zug": "zoug", "zougois": "
          "luganesi": "lugano", "bianconeri": "lugano", "leventins": "ambri", "piotta": "ambri", "grisons": "davos",
          "lakers": "rapperswil", "saint": "st", "lausannois": "lausanne", "vaudois": "lausanne", "zurich": "zsc",
          "zurichois": "zsc", "munchen": "munich", "muenchen": "munich", "spurs": "tottenham", "aguias": "benfica"}
+
+VIDEO_PATHS = ["/play/", "/video/", "/videos/", "/video-", "/multimedia/", "/tv/"]  # pages video : rien a lire
 
 DISCIPLINES = {"geant", "slalom", "descente", "super", "combine", "riesenslalom", "abfahrt"}
 _SKI = []
@@ -1108,8 +1110,19 @@ def summarize(news, cache, max_groups=60, sport_of=None, teams_by_id=None):
         if sport_of.get(d["team"]) == "foot":
             if any(w in path for w in OTHER_PATHS) or re.search(r"\ba 100\b|centaine", both) or has_kw(both, OTHER_SPORTS):
                 d["drop"] = 1
-        if any(w in path for w in t.get("path_exclude", [])) or has_kw(both, [norm(x) for x in t.get("body_exclude", [])]):
+        if any(w in path for w in t.get("path_exclude", []) + VIDEO_PATHS) or has_kw(both, [norm(x) for x in t.get("body_exclude", [])]):
             d["drop"] = 1
+        # titre qui ne parle pas du club (ex. tirage de la FA Cup) : on prend la phrase du resume qui parle du club
+        if d.get("summary") and t and not team_match(norm(d["title"]), t) and t.get("sport") != "ski":
+            for x in sentences(d["summary"]):
+                if team_match(norm(x), t):
+                    x = x.strip().rstrip(".")
+                    if len(x) > 120:
+                        cut = x.rfind(",", 50, 120)
+                        x = x[:cut] if cut > 0 else x[:x.rfind(" ", 60, 118)] + "…"
+                    d.setdefault("title0", d["title"])
+                    d["title"] = x
+                    break
         # titre coupe ("... de Len…") : on le complete avec l'adresse de l'article
         cur = d.get("orig") or d["title"]
         if re.search(r"(…|\.\.\.)\s*$", cur) and path:
