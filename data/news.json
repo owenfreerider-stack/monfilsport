@@ -1,5 +1,61 @@
 [
  {
+  "id": "bayern-e17c2c8891",
+  "team": "bayern",
+  "title": "La Bavière est inquiète ! Jeux de calcul après la débâcle historique du CL",
+  "source": "FCBinside",
+  "site": "fcbinside.de",
+  "url": "https://fcbinside.de/2026/12/10/bayern-bangt-ums-weiterkommen-rechenspiele-nach-historischem-cl-debakel/",
+  "date": "2026-12-10T05:30:44Z",
+  "added": 1796885465891,
+  "cat": "club",
+  "lang": "de",
+  "link": "https://fcbinside.de/2026/12/10/bayern-bangt-ums-weiterkommen-rechenspiele-nach-historischem-cl-debakel/",
+  "desc": "Nach der historischen 3:5-Pleite gegen Slavia Prag droht der FC Bayern, seine sportlichen Ziele in der Champions League deutlich zu verfehlen. Aktuelle Berechnungen zeigen, wie gering die Chancen auf den direkten Achtelfinaleinzug mittlerweile sind und wie realistisch ein vorzeitiges Ausscheiden ist. Mit acht Punkten aus sechs Spielen hat der FC Bayern den schlechtesten Champions-League-Start seit […] Der Beitrag Bayern bangt! Rechenspiele nach historischem CL-Debakel erschien zuerst auf FCBinside - Aktuelle FC Bayern News .",
+  "feed_all": 1,
+  "tr": 1,
+  "orig": "Bayern bangt! Rechenspiele nach historischem CL-Debakel",
+  "from": "de",
+  "cv": 2,
+  "more": [
+   {
+    "id": "bayern-2e1aef824c",
+    "title": "Commentaire sur l'embarras 3:5 : Mia san qui ? Mauvaise attitude, Bavière !",
+    "source": "BILD",
+    "site": "bild.de",
+    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUlczS2FzUzcxSmo4Z3VleFA0Q0hkb3VpMldqTmtlS25GMGRzN3ZqQlJJVUVsWVhMQnN0ZXBBTkNYNEs5R243eDUwTkRDRlFFTS1hNnM2RklvSDhuRmRGNUVmMk5WMmwtWF9LNno5MS1WbkNQLTZaT2lHYk9LbmRiYWFIeDBsMTFydDJjWHdfb1pLTXZ3ejBxRUNOTF9velRtNTJwa0pXT09kaEsyMEhTUjVJZ015bHJCakNFWnkyVERudw?oc=5",
+    "date": "2026-12-09T10:01:11Z",
+    "link": "https://www.bild.de/sport/fussball/kommentar-zur-3-5-blamage-mia-san-wer-falsche-einstellung-bayern-6b187792e1dfb4489f2d9e0d"
+   }
+  ],
+  "dchk": 1,
+  "summary": "Après la débâcle de Prague, le Bayern doit s'inquiéter de sa progression en CL. Les calculs actuels montrent à quel point le danger est grand. Non, ils se sont quand même embarrassés contre le Slavia Prague avec une équipe (soi-disant) au top ! Sans Jamal Musiala dans sa meilleure forme, il manque également d’esprit de classe mondiale. Un embarras, le nul 3-3 à Stavanger, pourrait être une erreur. Avec dix points, la probabilité de figurer parmi les 24 meilleures équipes est de 85,5 pour cent.",
+  "mix": 2,
+  "sumsrc": [
+   "bayern-2e1aef824c",
+   "bayern-e17c2c8891"
+  ],
+  "sv": 4
+ },
+ {
+  "id": "lhc-b010505f8b",
+  "team": "lhc",
+  "title": "La Genevoise Laure Mériguet rejoint le Lausanne HC",
+  "source": "Blick",
+  "site": "blick.ch",
+  "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWUdHV0F3QTNodWVhaDFYM3FtMmJWSmlVV1ZFMUVwZkluRlM2eVJFdjdXN2FIcDdjalpianYtbk1PbHI3ZVJ6WE5BNzFaX2VxYVFZaUIzMy05WkkxSlF5a0t2WC1kYWt4dG5fY21aZnlsLWg3MXVXYVZLOXA2c3h5QkRDTmgwUXhEZ0t3TWtNc0h5ZkU4eGRiVXhOODZKeVBhdHU1QzB3?oc=5",
+  "date": "2026-12-10T01:05:39Z",
+  "added": 1796885578720,
+  "cat": "transfert",
+  "lang": "fr",
+  "rumeur": true,
+  "tr": 1,
+  "cv": 2,
+  "link": "https://www.blick.ch/fr/sport/hockey/womens-league/hockey-laure-meriguet-rejoint-le-lausanne-hc/nk56t6w",
+  "dchk": 1,
+  "noread": 1
+ },
+ {
   "id": "benfica-2df70218e1",
   "team": "benfica",
   "title": "Benfica bat V. Setúbal et consolide son leadership en Série 2",
@@ -27,7 +83,7 @@
  {
   "id": "stuttgart-b600a31303",
   "team": "stuttgart",
-  "title": "Undav : « Je me sens au sol et ça vient coup au cou après coup au cou »",
+  "title": "Pour la troisième fois consécutive, le VfB Stuttgart n'a pas réussi à marquer en Ligue des champions et les Souabes…",
   "source": "Kicker",
   "site": "kicker.de",
   "url": "https://www.kicker.de/undav-gefuehlt-am-boden-und-es-kommt-nackenschlag-ueber-nackenschlag-1279690/artikel#omrss",
@@ -48,12 +104,13 @@
   "sumsrc": [
    "stuttgart-b600a31303"
   ],
-  "sv": 4
+  "sv": 4,
+  "title0": "Undav : « Je me sens au sol et ça vient coup au cou après coup au cou »"
  },
  {
   "id": "stuttgart-cafa9828da",
   "team": "stuttgart",
-  "title": "\"Une défaite qui est plus qu'une défaite\"",
+  "title": "Le VfB Stuttgart est toujours à la traîne par rapport à ses exigences",
   "source": "Kicker",
   "site": "kicker.de",
   "url": "https://www.kicker.de/eine-niederlage-die-mehr-als-eine-niederlage-ist-1279712/video#omrss",
@@ -73,6 +130,53 @@
   "mix": 1,
   "sumsrc": [
    "stuttgart-cafa9828da"
+  ],
+  "sv": 4,
+  "title0": "\"Une défaite qui est plus qu'une défaite\""
+ },
+ {
+  "id": "benfica-c415bfc560",
+  "team": "benfica",
+  "title": "Benfica-OFI jeudi en Europa League : Benfica privé de trois joueurs",
+  "source": "Tu Futbolero",
+  "site": "tufutbolero.com",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNmsxSVpWU0x5OVhNNUh6WEhFV0NoZFR3VlFTY1JOcE9Fc0d0SENSWEVReE5vU1N6enp4aTBQd3dEbUlEanBSdTF0VHVyMlpRallYNnFMYmg1S3RFVzhYYVc5cEx0NzB4bzNrMFQ4QUF4c1NjbHV2OVVYMGxtNERaMzNWczdWRGk0ZlNkMl92MXJKWHBtc09JRzhMMW5wWnk0ZHBxTkVtQVhsQQ?oc=5",
+  "date": "2026-12-09T23:05:40Z",
+  "added": 1796885489658,
+  "cat": "club",
+  "lang": "fr",
+  "tr": 1,
+  "cv": 2,
+  "link": "https://www.tufutbolero.com/fr/actualites/benfica-ofi-jeudi-en-europa-league-benfica-prive-de-trois-9043c2",
+  "dchk": 1,
+  "summary": "Benfica reçoit l'OFI jeudi 10 décembre en Europa League, avec trois absents et quatre victoires lors de ses cinq derniers matchs. Les deux équipes arrivent à ce rendez-vous après cinq matchs disputés dans la compétition. Une heure avant chaque match, on t’envoie l’horaire et où le regarder, et au coup de sifflet final, le résultat. Barreiro manque la rencontre à cause d'une blessure à la cuisse, E. Nos données donnent 45 % pour l'équipe locale, 45 % pour le match nul et 10 % pour l'équipe visiteuse. Fais tes pronostics sur LaLiga, la Ligue des champions et plus, et défie tes amis sur TuFutbolero.",
+  "mix": 1,
+  "sumsrc": [
+   "benfica-c415bfc560"
+  ],
+  "sv": 4
+ },
+ {
+  "id": "spurs-fe5841df71",
+  "team": "spurs",
+  "title": "Tottenham prévoit un concours de sauts de Noël et une fusillade avec le Père Noël pour le choc de Charlton",
+  "source": "To The Lane And Back",
+  "site": "tothelaneandback.com",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTkpqSi05X2R1YWJ0QjRVUk1Ra0lMZ0VoMHR0MUYza3hwb1FUOUc2TGloSXhzUGNpTExPZ2p5UzdXa1NFWGxrb1lOQ19ldGZwNFpQN1JEbHVjc1FXQlAxd2lROElZbGFtR3JnZXlpQjZNWHJsR3ltMmg2WFBtRko5R0dBTDZLWEVvdjdRajR1djBrSHVfWUNQcURZZl9NazBvOXZXbGVobFU?oc=5",
+  "date": "2026-12-09T23:00:00Z",
+  "added": 1796885482084,
+  "cat": "coulisses",
+  "lang": "en",
+  "tr": 1,
+  "orig": "Tottenham plan Christmas jumper contest and Santa shootout for Charlton clash",
+  "from": "en",
+  "cv": 2,
+  "link": "https://tothelaneandback.com/2026/12/09/tottenham-christmas-jumper-contest-santa-shootout-charlton-clash/",
+  "dchk": 1,
+  "summary": "Célébrez la journée de match avec le concours de sauts de Noël de Tottenham et la fusillade du Père Noël alors que l'équipe se prépare à affronter Charlton dans un match festif. Tottenham Hotspur Women demande à ses supporters de porter leurs pulls de Noël les plus laids lors de la visite de Charlton Athletic à Brisbane Road le vendredi 11 décembre. Il y a un prix pour le fan dont le pull convient le mieux, et une fusillade à l'aveugle avec le Père Noël fait partie des activités prévues avant le match. Le derby de Londres débute à 19 heures, heure britannique, après que la trêve internationale ait tenu les Spurs à l'écart de l'action nationale pendant près de trois semaines. Le match devait initialement avoir lieu dimanche, mais a été avancé de deux jours pour une couverture en direct sur Sky Sports. Pour ceux qui préfèrent la musique live, la chorale Leyton Natural Voices se produira dans la galerie.",
+  "mix": 1,
+  "sumsrc": [
+   "spurs-fe5841df71"
   ],
   "sv": 4
  },
@@ -99,32 +203,6 @@
   "mix": 1,
   "sumsrc": [
    "stuttgart-a0c38a3472"
-  ],
-  "sv": 4
- },
- {
-  "id": "stuttgart-85af7c9c42",
-  "team": "stuttgart",
-  "title": "Al-Dakhil fait une erreur, Führich n'a pas de chance : le VfB perd contre Lille",
-  "source": "Kicker",
-  "site": "kicker.de",
-  "url": "https://www.kicker.de/al-dakhil-patzt-fuehrich-im-alu-pech-vfb-verliert-gegen-lille-1279692/video#omrss",
-  "date": "2026-12-09T22:22:07Z",
-  "added": 1796861386832,
-  "cat": "club",
-  "lang": "de",
-  "link": "https://www.kicker.de/al-dakhil-patzt-fuehrich-im-alu-pech-vfb-verliert-gegen-lille-1279692/video#omrss",
-  "desc": "Der frühe Fehler im Aufbau von Al-Dakhil, der letztlich zu Uedas Führung führte, war letztlich entscheidend. Der VfB Stuttgart verliert gegen Lille OSC knapp mit 0:1. Die Highlights der Partie gibt es hier im Video.",
-  "feed_all": 1,
-  "tr": 1,
-  "orig": "Al-Dakhil patzt, Führich im Alu-Pech: VfB verliert gegen Lille",
-  "from": "de",
-  "cv": 2,
-  "dchk": 1,
-  "summary": "L'erreur précoce d'Al-Dakhil lors de la préparation, qui a finalement conduit à l'avantage d'Ueda, s'est finalement révélée décisive. Le VfB Stuttgart s'incline de peu 0-1 face au Lille OSC. Les moments forts du jeu peuvent être retrouvés ici dans la vidéo.",
-  "mix": 1,
-  "sumsrc": [
-   "stuttgart-85af7c9c42"
   ],
   "sv": 4
  },
@@ -190,6 +268,23 @@
   "sv": 4
  },
  {
+  "id": "stuttgart-6f282b2e32",
+  "team": "stuttgart",
+  "title": "Lille ramène trois points de Stuttgart et recolle aux barrages",
+  "source": "SO FOOT.com",
+  "site": "sofoot.com",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMzRvXzN6aTV1WHZ6Tmt3RHNCY0lmZFhJQ0NOMmpYWkE0WWtva1hLUUZESmxQX0M2LTg1cFd6VGtoZzk0QnFVOWZTWU1IUXNCX0tIS3ViUG9KTGc1b2cyR2U1T29GdW15WjVQYkxOcDFIY29jQ0EteTRtSnBmdDhSSktTdFFVd2NhdUQ0RWhUVzN3YUdLLXBCbEcxMzVOcFJEWkdhSEJ5M3ZsOVQ3bXlEaklOcnUzRThzREN0RDlBdnRwdw?oc=5",
+  "date": "2026-12-09T21:55:47Z",
+  "added": 1796885846141,
+  "cat": "club",
+  "lang": "fr",
+  "tr": 1,
+  "cv": 2,
+  "link": "https://www.sofoot.com/breves/ligue-des-champions-lille-enchaine-en-faisant-tomber-stuttgart-a-lexterieur-grace-a-ayase-ueda",
+  "dchk": 1,
+  "noread": 1
+ },
+ {
   "id": "spurs-e16cff4592",
   "team": "spurs",
   "title": "Tottenham rejette catégoriquement l'offre de 8 millions d'euros de Trabzonspor pour son paria avant la fenêtre de janvier",
@@ -210,40 +305,6 @@
   "mix": 1,
   "sumsrc": [
    "spurs-e16cff4592"
-  ],
-  "sv": 4
- },
- {
-  "id": "bayern-a61b7c1fdd",
-  "team": "bayern",
-  "title": "Mercato : Gouiri n’ira pas au Bayern Munich cet hiver",
-  "source": "Sport.fr",
-  "site": "sport.fr",
-  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUXhMZjVRQU5ZTkJGcDVXWEFDWmpieTRHanFXVk4yeUwzQVVYUlhiYlB3TXRNZ005dlZMTnRkMnF5YVdqRzJuTjVGMW9VQmJBMGFlZnMzYjB5V000bTNlLXBxdEY4Qno5NlJGLVE3Q1NralU2MzJCRmxvcFN2ZUY5RHB4OHF6dVh2UXR6R1RRNkE3dGxhaXNWTw?oc=5",
-  "date": "2026-12-09T21:15:00Z",
-  "added": 1796854572241,
-  "cat": "transfert",
-  "lang": "fr",
-  "rumeur": true,
-  "tr": 1,
-  "cv": 2,
-  "more": [
-   {
-    "id": "bayern-dd7de6fe1a",
-    "title": "Mercato : Le Bayern Munich prêt à débourser 80 millions d'euros pour un crack de Côme (ce n'est pas Nico Paz)",
-    "source": "beIN SPORTS",
-    "site": "beinsports.com",
-    "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNcGY1SDZTQk4xWWRCOGFhU3V3QklxN1MwbE9tUlI2THpXOExmcVhNeXFMQ01QcHlQZUVsSXVyS0djWEFhNnNKdTJCRXNpSWlPRnNVeHVsZ0x2alVrTE43SXVIbDlXR3RBRnlkWktFOUxDejZQWmZaTVo3SGNkMmE4alg2ekxZX19jTldIOU9QTzl4ZkNKai13b3J4eHB6cHhrWHRVazF6NHBtSzl3VldTV1JDenFzdEYtOGdqWlhFSzVLazJhbWtkcGV5SWR4cno3cVUxZGxMeTZZZ0ZBVWRrdVVFWVU2by0xLTl3SzZqLXQ0aVljbE9WNGY5Z1FORlV4RGh2UXAwWVBYRWhNcU96QjF0M19oUlRCeklPekNvaTJGaDRhcUNLVERoMjN5Y0x0MnFocjFTUQ?oc=5",
-    "date": "2026-12-09T15:33:39Z",
-    "link": "https://www.beinsports.com/fr-fr/football/mercato-football_mercato/articles/mercato-le-bayern-munich-pr%C3%AAt-%C3%A0-d%C3%A9bourser-80-millions-d-euros-pour-un-crack-de-c%C3%B4me-ce-n-est-pas-nico-paz-2026-12-09"
-   }
-  ],
-  "link": "https://www.sport.fr/football/mercato-gouiri-nira-pas-au-bayern-munich-cet-hiver-1509835.shtm",
-  "dchk": 1,
-  "summary": "En quête de renforts, le Bayern Munich a contacté Côme pour le milieu croate Martin Baturina. Un transfert estimé à 80 millions d'euros est évoqué pour la pépite. L'incroyable première partie de saison de Côme ne laisse pas insensible. Et les intérêts pour ses joueurs, magnifiés par Cesc Fabregas, ne cessent d'augmenter. Véritable meneur de jeu de Côme, 5e de Serie A, mais surtout 4e de Ligue des champions (avec la possibilité de prendre la tête en cas de large victoire contre le Real Betis ce mercredi), le milieu créateur croate est surveillé par de nombreuses grosses écuries. Selon TeamTalk, plusieurs clubs anglais sont sur le dossier, notamment Tottenham, Chelsea Aston Villa ou encore Manchester United, qui souhaite en faire le successeur de Bruno Fernandes à l'été 2027.",
-  "mix": 1,
-  "sumsrc": [
-   "bayern-dd7de6fe1a"
   ],
   "sv": 4
  },
@@ -484,33 +545,9 @@
   "sv": 4
  },
  {
-  "id": "benfica-7cd5f4f74e",
-  "team": "benfica",
-  "title": "Aperçu-football-marco-silva-benfica-ofi-creta-6-day-league-phase-european-league",
-  "source": "Site Oficial do Sport Lisboa e Benfica",
-  "site": "slbenfica.pt",
-  "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPWGFwRkdmRkFvXzlHdk01N3U2THBPQTZyMjJ3VWpiZ1Vna1BNRURPNUJfcGxmcVgyQkl4S3Jidjc4WXdHWTdUNFhEUjZrTWlVcjJDREotQl9jM3h5LS1qZWpRQWxrN2J5b0JLUGQ1YXVSUnptbXVxWDBUWlVmRmVZODFfN1p4S2VLQ216QUtROUl6eDktQmkxR1VvWDE4TFZ1cUJ6b3lrSWw4N2xwdGEwMl9rMEJMeXZtUndoa01VNnR0cGdsSy1MXzRCZWR2TVRHS0IxN1ZR?oc=5",
-  "date": "2026-12-09T18:19:10Z",
-  "added": 1796847942669,
-  "cat": "club",
-  "lang": "fr",
-  "tr": 1,
-  "orig": "Futebol-antevisao-marco-silva-benfica-ofi-creta-6-jornada-fase-de-liga-liga-europa",
-  "from": "pt-PT",
-  "cv": 2,
-  "link": "https://www.slbenfica.pt/fr-fr/agora/noticias/2026/12/09/futebol-antevisao-marco-silva-benfica-ofi-creta-6-jornada-fase-de-liga-liga-europa",
-  "dchk": 1,
-  "summary": "Avant-match de Marco Silva du match Benfica-OFI Crète, comptant pour la 6e journée de la phase de ligue de la Ligue Europa. Quelle stratégie comptez-vous adopter pour contourner un bloc défensif qui devrait se présenter très compact ? Et, après deux victoires 4-0, ce match peut-il confirmer que ce qui s’est passé il y a deux semaines n’était qu’un accident de parcours ? Et comment Samuel Soares a-t-il réagi psychologiquement à la perte de sa place de titulaire au profit de Trubin ? Quel est le point sur Lenglet, Jhon Durán et Leandro Barreiro ? Comme nous l’avons déjà indiqué, il souffre d’une surcharge musculaire et ne sera pas en état de participer à cette rencontre.",
-  "mix": 1,
-  "sumsrc": [
-   "benfica-7cd5f4f74e"
-  ],
-  "sv": 4
- },
- {
   "id": "zsc-59a737a2cb",
   "team": "zsc",
-  "title": "Ils ont provoqué une dispute - maintenant ils forment un duo d'entraîneurs",
+  "title": "En tant qu'entraîneur de l'EVZ, Dan Tangnes a eu une bataille de mots légendaire avec l'entraîneur-chef du ZSC",
   "source": "Blick",
   "site": "blick.ch",
   "url": "https://www.blick.ch/sport/eishockey/fuenf-jahre-nach-beschimpfungen-tanges-ist-groenborgs-assistent/qlkv14k",
@@ -526,12 +563,13 @@
   "from": "de",
   "cv": 2,
   "dchk": 1,
-  "summary": "En tant qu'entraîneur de l'EVZ, Dan Tangnes a eu une bataille de mots légendaire avec l'entraîneur-chef du ZSC, Rikard Grönborg. «Ce n'était pas le seul argument», explique Grönborg, qui a désormais emmené Tangnes avec lui à Zurich en tant qu'assistant chez Tre Kronor. Les insultes de l’entraîneur-chef de Zoug suivent immédiatement. Les arbitres escortent les combattants hors de la glace. Logiquement, les médias suédois se souviennent également de l'incident émotionnel et le présentent avant la première collaboration entre les opposants de l'époque. \"Je ne suis pas fier de ce moment\", admet l'homme de 47 ans, \"mais nous nous sommes retrouvés pour prendre un café après et nous nous sommes rapidement réconciliés.\"",
+  "summary": "En tant qu'entraîneur de l'EVZ, Dan Tangnes a eu une bataille de mots légendaire avec l'entraîneur-chef du ZSC, Rikard Grönborg. «Ce n'était pas le seul argument», explique Grönborg, qui a désormais emmené Tangnes avec lui à Zurich en tant qu'assistant chez Tre Kronor. Les insultes de l’entraîneur-chef de Zoug suivent immédiatement. Logiquement, les médias suédois se souviennent également de l'incident émotionnel et le présentent avant la première collaboration entre les opposants de l'époque. \"Je ne suis pas fier de ce moment\", admet l'homme de 47 ans, \"mais nous nous sommes retrouvés pour prendre un café après et nous nous sommes rapidement réconciliés.\"",
   "mix": 1,
   "sumsrc": [
    "zsc-59a737a2cb"
   ],
-  "sv": 4
+  "sv": 4,
+  "title0": "Ils ont provoqué une dispute - maintenant ils forment un duo d'entraîneurs"
  },
  {
   "id": "ski-00e4696923",
@@ -548,12 +586,24 @@
   "cv": 2,
   "link": "https://www.ski-nordique.net/ski-alpin-9-victoires-en-109-courses-la-france-attend-un-successeur-a-clement-nol-a-val-disere.6758226-87570.html",
   "dchk": 1,
-  "summary": "Depuis 1967, Val d'Isère a accueilli 109 courses de Coupe du monde masculine. Un nom écrase tous les autres côté tricolore : Alexis Pinturault, vainqueur à quatre reprises, en slalom (2012, 2019) et en géant (2016, 2017). Le Courchevelois partage ce total avec Michael von Grünigen et Marco Odermatt. Seul Marcel Hirscher fait mieux, avec sept succès. Pierre-Emmanuel Dalcin a ajouté une deuxième descente en 2007, avant que Mathieu Faivre ne s'offre le géant de décembre 2016, devant Pinturault, 3e. Depuis le slalom remporté par Clément Noël le 12 décembre 2021, plus aucun Français n'a gagné à Val d'Isère.",
-  "mix": 1,
+  "summary": "Marco Odermatt, Alexis Pinturault, Clément Noël, Mikaela Shiffrin — suivez la saison live. Après avoir gagné son billet à Zinal en Coupe d’Europe, Lio Baraldi va disputer sa première Coupe du monde, samedi lors du géant de Val d’Isère. Les Français n'en ont gagné que neuf, pour sept vainqueurs différents. « J’ai juste eu le temps d’appeler ma mère et c’est tombé un quart d’heure plus tard. » « Je n’avais pas le choix, je devais performer l’année dernière sinon je n’allais pas être garder vu mon âge (22 ans) », explique celui qui s’était bien relancé au sein du team Orsatus pendant l’hiver 2024-2025. Par discipline, le géant domine avec quatre victoires, devant le slalom (trois) et la descente (deux).",
+  "mix": 2,
   "sumsrc": [
-   "ski-00e4696923"
+   "ski-00e4696923",
+   "ski-bd8dc39938"
   ],
-  "sv": 4
+  "sv": 4,
+  "more": [
+   {
+    "id": "ski-bd8dc39938",
+    "title": "Ski alpin – Coupe du monde. « C’est énorme » : l'Isérois Lio Baraldi est prêt pour sa grande première à Val d’Isère",
+    "source": "Le Dauphiné Libéré",
+    "site": "ledauphine.com",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYVcyNXBmMjJWQzBnQ0FMMmIwT2Vhd2kwZFFzMU1ZTmZCMVZGV2xDR0FCT1hGVTF5VFEtSF9TcERJNXhlTFlBdjBCSHl5NlNKbGdWZUN3NGhZODhwa3p5cVN6WkxWWVhfNXBZM0hfUjBZaGpqbkRQUzdoVWoxa05ZWlA5WkJsMmNGdDkxem50TlRYaFhWUlBPWU1lZGp6RktFR0lxUzlLNVFwOWpSQW9YdklmT2Q1WmdrQko0?oc=5",
+    "date": "2026-12-10T05:07:36Z",
+    "link": "https://www.ledauphine.com/skichrono/2026/12/10/c-est-enorme-lio-baraldi-est-pret-pour-sa-grande-premiere-a-val-d-isere"
+   }
+  ]
  },
  {
   "id": "zsc-b25a72e8d9",
@@ -1317,11 +1367,24 @@
   "cv": 2,
   "dchk": 1,
   "summary": "Le joueur de 32 ans affiche une moyenne de 0,68 point par match, faisant de lui le défenseur le plus prolifique de l’effectif lausannois à ce jour. Le Lausanne HC a annoncé mercredi la prolongation du contrat de son défenseur américain Connor Carrick. Initialement engagé jusqu'au 24 décembre, il jouera sous le maillot des Lions jusqu'au terme de la saison. Arrivé le 8 octobre dernier sur les bords du Léman, notamment pour pallier l'absence de Colin Miller, le défenseur de 32 ans a su convaincre à Malley, après une première saison en Suisse avec Lugano. Il s'est fait l'auteur de 13 points (5 buts et 8 assists) en 19 rencontres de National League avec le LHC.",
-  "mix": 1,
+  "mix": 2,
   "sumsrc": [
    "nl-b6dd8e9476"
   ],
-  "sv": 4
+  "sv": 4,
+  "more": [
+   {
+    "id": "nl-08a8702a42",
+    "title": "Appelé en renfort, Connor Carrick finira la saison avec Lausanne",
+    "source": "blue News",
+    "site": "bluewin.ch",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYWdXYUdHd2ZpYTVRcWptNER5Z0VqamlyOTNzbm5KQ0pHeW5xOGlsNGwxWDV2WWdkWWhTaVh6cmxGOEt2TXBFLUNuWTJpdFJPRERmY1lqOEk4c0p2ODdZandjcXhpYmpDZWZfdmdJSk83YTNzMEpNSlNYc1VQZ3dTc0NFZi16ZDZ6am9NZmN2WmU3bEg4Q08tdWRrR2xIcDA0RGNnTnN4RGk?oc=5",
+    "link": "https://www.bluewin.ch/fr/sport/hockey-sur-glace/connor-carrick-finira-la-saison-avec-lausanne-li.3704956",
+    "date": "2026-12-09T14:15:00Z",
+    "summary": "Le Lausanne HC a annoncé mercredi la prolongation du contrat de son défenseur américain Connor Carrick. Initialement engagé jusqu'au 24 décembre, il jouera avec les Lions jusqu'au terme de la saison. Arrivé le 8 octobre dernier sur les bords du Léman, notamment pour pallier l'absence de Colin Miller, le défenseur de 32 ans a su convaincre à Malley, après une première saison en Suisse avec Lugano. Il s'est fait l'auteur de 13 points (5 buts et 8 assists) en 19 rencontres de National League avec le LHC."
+   }
+  ],
+  "summary1": "Le joueur de 32 ans affiche une moyenne de 0,68 point par match, faisant de lui le défenseur le plus prolifique de l’effectif lausannois à ce jour. Le Lausanne HC a annoncé mercredi la prolongation du contrat de son défenseur américain Connor Carrick. Initialement engagé jusqu'au 24 décembre, il jouera sous le maillot des Lions jusqu'au terme de la saison. Arrivé le 8 octobre dernier sur les bords du Léman, notamment pour pallier l'absence de Colin Miller, le défenseur de 32 ans a su convaincre à Malley, après une première saison en Suisse avec Lugano. Il s'est fait l'auteur de 13 points (5 buts et 8 assists) en 19 rencontres de National League avec le LHC."
  },
  {
   "id": "bayern-7f3d37520f",
@@ -1569,25 +1632,6 @@
   "from": "en",
   "cv": 2,
   "link": "https://www.canalplus.com/ml/sport/tottenham-hotspur-crystal-palace/h/32297354_59999/fonctionnalites/mode-expert/premier-league/pid103627-stats-epl.html",
-  "dchk": 1,
-  "noread": 1
- },
- {
-  "id": "nl-b73410a1e5",
-  "team": "nl",
-  "title": "Hockey sur glace, Ligue Nationale : La onzième équipe de la semaine de la saison 2026/27",
-  "source": "sport.ch",
-  "site": "sport.ch",
-  "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOcHFGMWFXVl9fU0haQjc5bGtZcTJRaFlZaDRCUFdLay1WRDEzOHZWLTFyaURaR1BORXZ6QjZ1dUlOcnpKLUY1cGhJMElEY09adU0yQjJXOTZoTnU3LWMxZ1FwdmcyLVAyRkNYVGdoUXJFNkFvUFJpa21raUZZZ0F2enc3OTRHZjZwcDBJSndUS0xYY0EyRVI5WW1VSXhZNG16Z2hZbA?oc=5",
-  "date": "2026-12-09T13:52:12Z",
-  "added": 1796831058707,
-  "cat": "club",
-  "lang": "de",
-  "tr": 1,
-  "orig": "Eishockey, National League: Das elfte Team der Woche der Saison 2026/27",
-  "from": "de",
-  "cv": 2,
-  "link": "https://sport.ch/nla/1680022/drei-bekannte-gesichter-sichern-sich-erneut-einen-platz-im-team-der-woche",
   "dchk": 1,
   "noread": 1
  },
@@ -2402,6 +2446,23 @@
   "noread": 1
  },
  {
+  "id": "palace-6aeb114ab7",
+  "team": "palace",
+  "title": "Crystal Palace / Manchester United",
+  "source": "CANAL+",
+  "site": "canalplus.com",
+  "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ3NRejZMUWI3b01lVjBQcVFxTkN2SVFtLU9SMElZRVhybGg5TFFBeVpYU3Q5MnQwTHFOaVc0dFVyQ2xhcjI2SmNaWC1lMXFSNW5MT0Z3Wlc5em9SWlJTTGxOM3hxZERlOWtGMHRWdE91RFR4bERneWpqbnRGSGl1YjkwTXpPaWQzR3IyNWNXN0NtUTBtc1hrZEFDWQ?oc=5",
+  "date": "2026-12-09T01:40:36Z",
+  "added": 1796885848537,
+  "cat": "club",
+  "lang": "fr",
+  "tr": 1,
+  "cv": 2,
+  "link": "https://www.canalplus.com/bj/sport/crystal-palace-manchester-united/h/32390615_50001/streaming/",
+  "dchk": 1,
+  "noread": 1
+ },
+ {
   "id": "spurs-ee098f8ffa",
   "team": "spurs",
   "title": "Nouvelles du transfert de Tottenham Hotpsur : la position de retour des Spurs de Lankshear sera-t-elle « révélée » avant la fenêtre de janvier",
@@ -2605,42 +2666,6 @@
   "sv": 4
  },
  {
-  "id": "spurs-31cae9b5d6",
-  "team": "spurs",
-  "title": "Newcastle soumet une offre de 24 millions de livres sterling pour l'objectif de Tottenham alors qu'ils avancent dans la course aux transferts",
-  "source": "Spurs Web",
-  "site": "spurs-web.com",
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdlEzTHlaU2s0NGhmVHJqY0kyOXd4cmRkQk5UaXZsdXFJRkFOa3VmZDFueXZvRmRtV2t6c1lZQkg2aFgzNnZjR000RThvX3NRSzZubTN1dVctOWhUMkhZbDVfeWUtVDRSNk55SERESHRHZ3FXS1FRbjlmRVBWc09LYl9GTmoyYVVHeXVOT2NXVjNyMElJbjVka3Rkc3R1VkYwd0ZTNGxJTE82SW1Eb1VrRDdmT05tLW1SRVYw?oc=5",
-  "date": "2026-12-08T19:30:00Z",
-  "added": 1796760625311,
-  "cat": "coulisses",
-  "lang": "en",
-  "tr": 1,
-  "orig": "Newcastle submit £24m bid for Tottenham target as they move ahead in transfer race",
-  "from": "en",
-  "cv": 2,
-  "link": "https://www.spurs-web.com/spurs-news/newcastle-submit-24m-bid-for-tottenham-target-as-they-move-ahead-in-transfer-race/",
-  "dchk": 1,
-  "summary": "Newcastle United aurait soumis une offre de 24,2 millions de livres sterling pour Arthur Dias, cible du transfert de Tottenham, Barcelone étant également intéressée par le défenseur brésilien. Tottenham Hotspur est désormais en pole position dans la course à l'attaquant de Monza Gustavo Varela. Dominic est journaliste de football chez Football FanCast avec une expérience dans les dernières nouvelles, les reportages sur les transferts de Premier League et la couverture de la pyramide du football anglais. Ses performances lui ont également valu une reconnaissance internationale, le jeune ayant été sélectionné à trois reprises avec l'équipe brésilienne de Carlo Ancelotti. Les Magpies seraient en avance sur les autres prétendants du joueur dans les négociations. Cependant, l'entraîneur peut encore nourrir certaines inquiétudes quant au bilan global du joueur de 29 ans cette saison, étant donné qu'il n'a marqué que trois buts en 15 apparitions.",
-  "mix": 2,
-  "sumsrc": [
-   "spurs-31cae9b5d6",
-   "spurs-3bdb13c304"
-  ],
-  "sv": 4,
-  "more": [
-   {
-    "id": "spurs-3bdb13c304",
-    "title": "Tottenham mène la course pour recruter un attaquant de 29 millions de livres sterling avec 14 buts cette saison",
-    "source": "Football FanCast",
-    "site": "footballfancast.com",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeWtNZFlxT2xDRWZpZ1FkMWJqNEMzTnNBR2xKRkpLV0I3bU1VMF9DQzJXcW1SOTQwTUxEWWhsQVJCRTJDTnBXaFRQX0RTU3l4UDhhYy16V2lWY0QycEFGT2UxVkhKbzR2dkl4dEFaYjFna05wdTE2WHpUT3g1OGpWNFYyV0tiWGJtMXVEWmpqWUxHbDQwX0hr?oc=5",
-    "date": "2026-12-09T17:36:14Z",
-    "link": "https://www.footballfancast.com/tottenham-leading-transfer-race-to-sign-gustavo-varela-news/"
-   }
-  ]
- },
- {
   "id": "ski-d84f9c21e0",
   "team": "ski",
   "title": "«Il y a un travail incroyable derrière les records d’Odermatt et Klæbo.» L’Après-Ski en mode ski alpin et ski nordique",
@@ -2777,6 +2802,15 @@
     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPazg4Ukd1Q0pXVno0WDVLeEJLUjVuQ3R6emRrZXlFdUczQ2FZOEE2SFduMTFKUS1qUUNGQjQ4aGpMSGdObmVTaE85T3dxdDFFYWNUVDA2c2pnUlA5Vkp4ekJlY2tTeFdTdjdwUURvWUhRc2pSd3pWTmxGbzNfRHQ2RjdiX1FTYVh2NnNnTVE0UkpfTnJUenBFeXlEZ2pUdnBkeEx2eEFDVno?oc=5",
     "date": "2026-12-08T09:04:00Z",
     "link": "https://glorioso1904.pt/marco-silva-nao-esquece-pesadelo-europeu-e-muda-plano-no-benfica-para-o-ofi-creta"
+   },
+   {
+    "id": "benfica-321df3c090",
+    "title": "Benfica Lisbonne / OFI Crète Football Ligue Europa 2026-2027",
+    "source": "TV-Programme.com",
+    "site": "tv-programme.com",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVm1oU3VHVE41eV91UmQ0dEp0d2dzQVJqTnlQTW52dk9rcGM5aDZRcmhzNXIyWWE4T1RGZXJUQWhqTU0taEI0Yll1TXhJbl9sbEFVSjNmV1JRdFY3MHNNQW9pbnAtVzFZcEN2Wm9HT19HZXVtV1dGV2ZmVUZlWHJsWEJkV292Vmtmc1c3Q1lWQ2U5UQ?oc=5",
+    "date": "2026-12-07T05:21:17Z",
+    "link": "https://tv-programme.com/football-ligue-europa-sport/benfica-lisbonne-ofi-crete-e1182007"
    }
   ]
  },
@@ -2982,6 +3016,22 @@
     "site": "ici.fr",
     "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVVFReS0zZW10UEtHaU1GMVdtTXk1cXNlYlFsMFhWVWZxdUNaMjlpMndFMHcxWlYtUXc2d2dacVJxMjhjY1ZRWDBrM0hDNDVfYlRuaWZ3cU9ydE45UjQ3ZTNidGJ4eUwxcXAwUEFUSUFfeGZkajlVQlFPVUt5dVl4SXN2UGJtYk1WVG0xN3R4VE5nZE1SejQ1b0xhQ041Zi1YNGhCZGtqbWtkNzVwWWtGNWZxcm9JN09QX2pTTlF0WGhpYmQySXFiOUo4TnhIVnFGNjZibA?oc=5",
     "date": "2026-12-09T18:28:03Z"
+   },
+   {
+    "id": "stuttgart-7de9d048d1",
+    "title": "LOSC - Les mots pleins d'espoir de Davide Ancelotti après le précieux succès face à Stuttgart",
+    "source": "MadeInFoot",
+    "site": "madeinfoot.ouest-france.fr",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNdVQ3THY5dW5jY3pTRWxfenlvYkRsYmhnUjlGNlV3dllPeG8ybzZRUkwxeFFiZUc4SlRrYmsyWlZBTEs4RTBSWVBFdzRZbUpiWC1xQk9famViOVRzclQ1VWhrYVBWN0xXUmxrNFY5R0JtVnVsQ1g2ZWQ3WEx2cTh2SV9qU1lYVUpOYThtMTB5MkhqRkNPUnhrUGhTMzlZSnRRTk1JdFJfR2YzellxdFRselYwNU5oblhPbWI4UDQ0QUZWekY5cGg3QWJULUFKb0JhblBwa1NpaldlVmVrZ1NRNHQ3Z3dTb2s?oc=5",
+    "date": "2026-12-09T22:35:00Z"
+   },
+   {
+    "id": "stuttgart-3036ff4320",
+    "title": "Revivez Stuttgart - Lille (0-1)",
+    "source": "SO FOOT.com",
+    "site": "sofoot.com",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tNU52bUNsb041OGJBajJySFJYRTctTVdOcDVHX2MyZnVZcDVTbF90b3Z6MXNTcjZCY0NWSFRCdGRFdVhSeWpzTFJaam9YZUpHLXIwLVRBMDNfQWpRV3FyNnpseU9POE00?oc=5",
+    "date": "2026-12-09T22:04:00Z"
    }
   ],
   "summary": "Stuttgart reçoit Lille mercredi en Ligue des champions. Avant-match Stuttgart – Lille en Ligue des champions : le LOSC, 35e avec 1 point, défie le VfB, 14e avec 7 points, mercredi à 21h00 à la MHPArena. La rencontre se joue mercredi 9 décembre, lors de la 6e journée de Ligue des champions, à la MHP Arena. Stuttgart est un grand club en Allemagne », a confié le Lion de l’Atlas, expliquant que son choix de poursuivre une deuxième saison en Bundesliga répondait avant tout à sa volonté de progresser, sans pour autant se prononcer sur son avenir à plus long terme. Lille est 30e avec 4 points et, sur ses cinq derniers, a obtenu une victoire, un nul et trois défaites. La différence de buts raconte la même histoire, dans les deux sens.",
@@ -3341,6 +3391,28 @@
   "sumsrc": [
    "stuttgart-0cf3974054",
    "stuttgart-46d4acd1b5"
+  ],
+  "sv": 4
+ },
+ {
+  "id": "ski-24ceba06a8",
+  "team": "ski",
+  "title": "Ski alpin : Victoria Olivier s'impose dans la première descente de Coupe d'Europe de Saint-Moritz",
+  "source": "ski-nordique.net",
+  "site": "ski-nordique.net",
+  "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQREhmVG1nXzJ2Wi1FLVlhS3pXY1VKcmpYQTBZSjc3ZWd5SnVjYWFoSlFHV1RyeXhuaTFnbkplYWpSeWdGVzdyUFFITHhwRzZlOEJ4ZWlqb09yOXFqVGJYaEE0azVhbzAtU0dXOXJwQW90N0NXT2ZIUkhZcU94VVJ4VmdxUzVKUW92cGZpTkZiNGRqazlpYUQtYlhGVWxDbkVBV1ZZWHJNLVVZWE9PaG1LMHZCZVNzemMwbjkwX0JSVkVqXzhqMVV2MUczSjBqRWxqVWNWZktIemE?oc=5",
+  "date": "2026-12-08T12:18:00Z",
+  "added": 1796885755226,
+  "cat": "match",
+  "lang": "fr",
+  "tr": 1,
+  "cv": 2,
+  "link": "https://www.ski-nordique.net/ski-alpin-victoria-olivier-simpose-dans-la-premiere-descente-de-coupe-deurope-de-saint-moritz.6758137-72348.html",
+  "dchk": 1,
+  "summary": "Ski, biathlon, tennis, trail, cyclisme… Infos, résultats et réactions sélectionnées par la rédaction. Victoria Olivier, née en 2004, a remporté la première des deux descentes de Coupe d'Europe dames sur la piste de l'Engadine, avec 13 centièmes d'avance sur la Suissesse Fabienne Wenger. L'Italienne Ludovica Righi, elle aussi née en 2006, complète le podium à 0\"51. À domicile, les Suissesses ont trusté les places d'honneur. Lois Abouly termine 18e et Camille Mascot, partie avec le dossard 61, accroche une bonne 21e place. Le programme se poursuit à Saint-Moritz avec une deuxième descente jeudi 10 décembre, puis un super-G vendredi 11.",
+  "mix": 1,
+  "sumsrc": [
+   "ski-24ceba06a8"
   ],
   "sv": 4
  },
@@ -3842,7 +3914,18 @@
   "sumsrc": [
    "nl-7b64f8810e"
   ],
-  "sv": 4
+  "sv": 4,
+  "more": [
+   {
+    "id": "nl-270960c55c",
+    "title": "Hockey sur glace : l'attaquant de l'EVZ Hofmann absent pendant des semaines après une opération à la main",
+    "source": "sport.ch",
+    "site": "sport.ch",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcFR5M2lHMmYzRkdSTGpVMWJyaFBZVFNzNWtNbXY3WGRoeDRFSGxLanNKRU40VEpxQXlfZmw1SnkwVGh4QllaOUJ4R2VZa3I2alY1NzQtenhhMzR2LTZpSWo1TmxMR1lGTjBSWXB4TFNoRjJBRXZrUTFWVTgzTlFDZHVmdXdZUjR5dFZEN1Ewaw?oc=5",
+    "date": "2026-12-07T15:16:08Z",
+    "link": "https://sport.ch/ev-zug/1679588/hofmann-musste-sich-einer-operation-unterziehen-lassen"
+   }
+  ]
  },
  {
   "id": "benfica-0050e19260",
@@ -4655,29 +4738,6 @@
   "dchk": 1
  },
  {
-  "id": "ski-1044aa353f",
-  "team": "ski",
-  "title": "Ski alpin – Coupe du monde Kristoffersen pour lancer les débats, Anguenot mène les 7 Bleus… la liste de départ du géant de Beaver Creek",
-  "source": "Le Dauphiné Libéré",
-  "site": "ledauphine.com",
-  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeHdMakx1bnU1NEJrYVZhTnRuQkRJYXJpZXlkdTdmcTNMNUVmbUFzaUlEOVNqSjdWVnJ4blNxOVY2V292M2VUTGRXYXU5YU9fLS1WSHA5ZHZSZnhFTUJPaDNZT3ljWkNVeVNDb2ZiZUhSby1HVHgwSEMySzhEemFEQ3hzeEpBVzVMY0ZyM3hlLUVsaUlqalRUQ01BTFFUblNtbm9ZM01vMVA3am1TbXk1UVN0emFfd1RnSGlmWjJvUHNGazdxa2kzYXl3dmd5YmFHNG0wNUptN1BGRHVGWjhxYlVQVHBYSmdhVVE?oc=5",
-  "date": "2026-12-06T09:35:00Z",
-  "added": 1796843088826,
-  "cat": "transfert",
-  "lang": "fr",
-  "rumeur": true,
-  "tr": 1,
-  "cv": 2,
-  "link": "https://www.ledauphine.com/skichrono/2026/12/06/kristoffersen-pour-lancer-les-debats-anguenot-mene-les-7-bleus-la-liste-de-depart-du-geant-de-beaver-creek",
-  "dchk": 1,
-  "summary": "Après la descente et le super-G, le géant va clôturer le l’étape de Beaver Creek ce dimanche (18h et 21h). Pour pouvoir enregistrer un article, un compte est nécessaire. Ce troisième géant de l’hiver sera lancé par le Norvégien Henrik Kristoffersen, pas vraiment à l’aise depuis le début de la saison. À l'instar, intouchable lors de ces deux premiers stops, Lucas Pinheiro Braathen (qui n'est pas allé en bas en super-G samedi) entend poursuivre sa série victorieuse et portera le 7. Thibaut Favrot, non qualifié en seconde manche dimanche, voudra rebondir avec le dossard 23. À noter l’absence du Norvégien Eirik Hystad Solberg, 2e en slalom à Gurgl (son premier podium) et 19e à Copper Mountain.",
-  "mix": 1,
-  "sumsrc": [
-   "ski-1044aa353f"
-  ],
-  "sv": 4
- },
- {
   "id": "nl-08da62684a",
   "team": "nl",
   "title": "Ambiance apocalyptique et Hollywood à Bienne, mais au moins un transfert en guise de consolation",
@@ -4951,68 +5011,6 @@
   "sv": 4,
   "link": "https://www.skysports.com/football/news/13619628/aston-villa-3-3-crystal-palace-ibrahim-mbaye-rescues-stunning-point-as-villa-mount-16-minute-three-goal-comeback",
   "dchk": 1
- },
- {
-  "id": "palace-03eb817f9d",
-  "team": "palace",
-  "title": "Ang. : Crystal Palace gâche tout malgré Mateta",
-  "source": "Maxifoot",
-  "site": "maxifoot.fr",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOGltNVBVb2FaczFCQjhSLVJ0YUU3NDB6SVlYMmx0RFFmVVVJUFE0V2FmeHk0WVUxRFlZd2lhcHI0N1dROXVZVThjMXVJVXRXdS1IWG5MekR1Ml9QNDVVTmFRczRpNGJQRUN1RnhwTjNDaTNJaFVoNVNvNWlfNlNwWlFCTTN2VFpFUmJlRzZJTk5KdE9E?oc=5",
-  "date": "2026-12-05T17:10:03Z",
-  "added": 1796491124175,
-  "cat": "club",
-  "lang": "fr",
-  "tr": 1,
-  "cv": 2,
-  "more": [
-   {
-    "id": "palace-440eb5643e",
-    "title": "Premier League. Malgré un doublé de Jean-Philippe Mateta, Crystal Palace rejoint sur le fil par Mbaye et Aston Villa",
-    "source": "Ouest-France",
-    "site": "ouest-france.fr",
-    "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOT1pkOXZxT2Z3dDRnZEpZaHNBaFVkUGZ3ZnlYZFhmMFh4Wld6eUhWa0FCRWZuaWtPaTl4ODVHVEtQYnRGQzNQRzc2WjQwVHBtbld1UmVUV3BBcS12RmtsR2hRTHFJc21xMlFiNXZ2dVhua1pmdlh2dmFodHo5eG8xZVoxOGliWDFlOXhRWEtIOENEZlVUNzI0NEFSb1Z5Y09fU0wwWmdaN2tQazlCVXAzZVZOdnhqYnZoOEFfejUwT05NYV82MlFCb2pIQk1SRHV6VFR5Z00tenZ2SVVhNVRwU0ZkNzcxa0RkMHdqWlVsM1pVLV9BRTFtUjRaaHJiUjYxY3FXMUw1QWhacWE0a2FxdVdZQnNvaGdmZlVCX2w5VkRVTjRCYzNDSWdoUXFHdw?oc=5",
-    "date": "2026-12-05T17:10:15Z",
-    "link": "https://www.ouest-france.fr/sport/football/angleterre/premier-league-malgre-un-double-de-jean-philippe-mateta-crystal-palace-rejoint-sur-le-fil-par-mbaye-et-aston-villa-e4ae5d84-f0c9-11f1-92a4-d1a3d49e8576"
-   },
-   {
-    "id": "palace-44a264e032",
-    "title": "Aston Villa 3-3 Crystal Palace, Premier League : match terminé",
-    "source": "L'Équipe",
-    "site": "lequipe.fr",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVWd3bEtJdUFmVXJRLXRXNHc2QTN0bmhVWEFZUkREdmJ6eVZvYTFaamU1RFdObjJrNmZIUzN6ZGhJQ0Yxd2hJa21UY09KRFNWMVpQN0VZRVFoaWloUmJ3X1JtVWFfSFBxUzYyMUtPcUZ6eXB3YnAwTWlrTkdmS2NNbUFBZ3NIYnRyQVV6RUo3LUJFTDVvOEhwTGpFYU5WdWZneG9PYmpMSS0yeVZTbUNOQjFTLXJIU1BMQ0E?oc=5",
-    "date": "2026-12-04T17:06:12Z",
-    "link": "https://www.lequipe.fr/Football/match-direct/championnat-d-angleterre/2026-2027/aston-villa-crystal-palace-live/691425"
-   },
-   {
-    "id": "palace-f5f388e906",
-    "title": "Aston Villa vs Crystal Palace: Paul Merson raves over Jean-Philippe Mateta thunderbolt",
-    "source": "Sky Sports",
-    "site": "skysports.com",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOU3lxbkZGQkFCRFNOamRPdFdxRzNReVRCSkxqX3BZVUpXV0NjZ1RabUNEMzZ5YmN1ZHBBck1CWDdfSXpWLUtIZ0xUem4zVHljdjk4RE03S2t0dzFtTlVpVndBNVhPNm5NenAxY3h5TERLQUQ5dUpWRjVPeDk2Q2dPeA?oc=5",
-    "date": "2026-12-05T15:29:27Z",
-    "link": "https://www.skysports.com/football/video/13620331/merson-on-palace-screamer"
-   },
-   {
-    "id": "palace-72f27d2430",
-    "title": "Aston Villa – Crystal Palace : un doublé de Mateta pour rien, les Villans arrachent le nul",
-    "source": "Sport.fr",
-    "site": "sport.fr",
-    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMzBES0sxVlpOT0lSUjVGZzFTWm1mdVhaQlRrRE9yTjMtdUgtUENLa1FybnQyaXlQYXFFSHlrNkdXUmFJQ2pjMzlnbmcxXzJQYXM1bW41VHlBeVVaaGx4dmJUTEVwajBwei1aemlNTWtTWHFpdlJEOVYydkRFT2w5aUFVOE9EbmtTRmxLdkQ3MlFnY29aTHdBalE5MmdQOXM2ZEIxMjltYTlpV1BxT3RuS2NjcmFOWGt3U1J2ajdib19ZX0FqempB?oc=5",
-    "date": "2026-12-05T17:02:09Z",
-    "link": "https://www.sport.fr/football/aston-villa-crystal-palace-un-double-de-mateta-pour-rien-les-villans-arrachent-le-nul-1508029.shtm"
-   }
-  ],
-  "enr": 2,
-  "link": "https://www.maxifoot.fr/angleterre/crystal-palace-gache-tout-malgre-mateta-foot-468973.htm",
-  "dchk": 1,
-  "summary": "Malgré trois buts d'avance, Crystal Palace a concédé un nul sur la pelouse d'Aston Villa (3-3) ce samedi pour le compte de la 14e journée de Premier League. Paul Merson raves over Jean-Philippe Mateta screamer for Crystal Palace against Aston Villa. En première période, les Eagles ont déroulé grâce à un doublé de Mateta (13e, 42e) et un but de Pino (35e). De son côté, Aston Villa occupe le 11e rang.",
-  "mix": 2,
-  "sumsrc": [
-   "palace-03eb817f9d",
-   "palace-f5f388e906"
-  ],
-  "sv": 4
  },
  {
   "id": "lhc-c89846ad84",
