@@ -37,38 +37,30 @@
  },
  "stuttgart": {
   "last": {
-   "date": "2026-12-01",
-   "opp": "Dynamo Dresden",
-   "home": true,
-   "score": "2-1",
-   "result": "V",
-   "comp": "DFB-Pokal"
-  },
-  "next": {
-   "date": "2026-12-09T20:00:00Z",
+   "date": "2026-12-09",
    "opp": "Lille",
    "home": true,
-   "comp": "Ligue des champions",
-   "id": "2594575",
-   "tv": "blue Sport"
+   "score": "0-1",
+   "result": "D",
+   "comp": "Ligue des champions"
+  },
+  "next": {
+   "date": "2026-12-12T14:30:00Z",
+   "opp": "Union Berlin",
+   "home": true,
+   "comp": "Bundesliga",
+   "id": "2508842",
+   "tv": "Sky Sport"
   }
  },
  "palace": {
   "last": {
-   "date": "2026-11-29",
-   "opp": "Hull City",
-   "home": true,
-   "score": "2-3",
-   "result": "D",
-   "comp": "Premier League"
-  },
-  "next": {
-   "date": "2026-12-10T17:45:00Z",
+   "date": "2026-12-10",
    "opp": "Jagiellonia Białystok",
    "home": false,
-   "comp": "Ligue Europa",
-   "id": "2594856",
-   "tv": "blue Sport"
+   "score": "2-2",
+   "result": "N",
+   "comp": "Ligue Europa"
   }
  },
  "spurs": {
@@ -94,17 +86,9 @@
    "date": "2026-12-10",
    "opp": "OFI",
    "home": true,
-   "score": "5-0",
+   "score": "6-1",
    "result": "V",
    "comp": "Ligue Europa"
-  },
-  "next": {
-   "date": "2026-12-10T20:00:00Z",
-   "opp": "OFI",
-   "home": true,
-   "comp": "Ligue Europa",
-   "id": "2594847",
-   "tv": "blue Sport"
   }
  },
  "bayern": {
