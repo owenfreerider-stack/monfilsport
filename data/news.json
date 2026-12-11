@@ -1,5 +1,55 @@
 [
  {
+  "id": "bayern-5cce5b58ba",
+  "team": "bayern",
+  "title": "Prolongation au FC Bayern ? Il y a évidemment des doutes légitimes sur Olise",
+  "source": "FCBinside",
+  "site": "fcbinside.de",
+  "url": "https://fcbinside.de/2026/12/11/verlaengerung-beim-fc-bayern-bei-olise-gibt-es-offenbar-berechtigte-zweifel/",
+  "date": "2026-12-11T20:00:00Z",
+  "added": 1797021073366,
+  "cat": "transfert",
+  "lang": "de",
+  "link": "https://fcbinside.de/2026/12/11/verlaengerung-beim-fc-bayern-bei-olise-gibt-es-offenbar-berechtigte-zweifel/",
+  "desc": "Der FC Bayern würde Michael Olise gerne langfristig zum Gesicht des Vereins machen. Ob der französische Nationalspieler ähnliche Karrierepläne verfolgt, ist allerdings offen. Zwei Experten haben jedoch Zweifel daran geäußert, dass sich der Offensivstar langfristig an die Münchner bindet. Mit seiner rasanten sportlichen Entwicklung hat sich Michael Olise innerhalb kürzester Zeit in die absolute Weltklasse […] Der Beitrag Verlängerung beim FC Bayern? Bei Olise gibt es offenbar berechtigte Zweifel erschien zuerst auf FCBinside - Aktuelle FC Bayern News .",
+  "feed_all": 1,
+  "tr": 1,
+  "orig": "Verlängerung beim FC Bayern? Bei Olise gibt es offenbar berechtigte Zweifel",
+  "from": "de",
+  "rumeur": true,
+  "cv": 2,
+  "dchk": 1,
+  "summary": "Le FC Bayern souhaite prolonger le contrat de Michael Olise. Deux journalistes de BILD doutent d’un avenir à long terme. Avec une valeur marchande de 200 millions d'euros, le joueur de 24 ans est désormais le joueur le plus précieux de l'histoire du FC Bayern. Bien que l’ailier droit soit sous contrat jusqu’en 2029 et ne dispose pas de clause de sortie, l’équipe munichoise souhaite poser le plus tôt possible les bases d’un avenir commun. Le Paris Saint-Germain en particulier aurait une grande attirance pour l’international français. Le journaliste de BILD Heiko Niedderer a également du mal à imaginer qu'Olise, comme Arjen Robben ou Franck Ribéry, façonne le visage du FC Bayern pendant de nombreuses années encore.",
+  "mix": 1,
+  "sumsrc": [
+   "bayern-5cce5b58ba"
+  ],
+  "sv": 4
+ },
+ {
+  "id": "benfica-5050ab6956",
+  "team": "benfica",
+  "title": "Benfica : Jhon Durán purgera effectivement une suspension d'un match",
+  "source": "Maisfutebol",
+  "site": "maisfutebol.iol.pt",
+  "url": "https://maisfutebol.iol.pt/liga/benfica/benfica-jhon-duran-vai-mesmo-cumprir-um-jogo-de-castigo",
+  "date": "2026-12-11T19:34:00Z",
+  "added": 1797021086420,
+  "cat": "club",
+  "lang": "pt",
+  "link": "https://maisfutebol.iol.pt/liga/benfica/benfica-jhon-duran-vai-mesmo-cumprir-um-jogo-de-castigo",
+  "desc": "Avançado tinha sido expulso depois do final do jogo diante do Santa Clara",
+  "tr": 1,
+  "orig": "Benfica: Jhon Durán vai mesmo cumprir um jogo de castigo",
+  "from": "pt-PT",
+  "cv": 2,
+  "dchk": 1,
+  "sumsrc": [
+   "benfica-5050ab6956"
+  ],
+  "sv": 4
+ },
+ {
   "id": "benfica-31231894b2",
   "team": "benfica",
   "title": "L'ancien joueur de Benfica Pedro Marques prend la direction sportive de Majorque à partir de janvier",
@@ -83,9 +133,12 @@
   "from": "pt-PT",
   "cv": 2,
   "dchk": 1,
-  "summary": "Benfica a saisi la justice pour tenter de contester la centralisation des droits télévisuels et la Liga Portugal, dirigée par Reinaldo Teixeira, a même annulé la rencontre qu'elle avait prévue aujourd'hui, vendredi, avec Rui Costa, président des Reds. La Liga Portugal respecte pleinement et fait confiance aux tribunaux et a confiance dans la solidité des délibérations de ses membres, adoptées dans le strict respect de la loi et des statuts. Après que Benfica a annoncé avoir saisi la justice pour contester le processus de centralisation des droits télévisuels, une réunion d'urgence se tiendra ce vendredi au Estádio da Luz, en présence de Rui Costa et de Reinaldo Teixeira, président de la Ligue. La nouvelle a été rapportée par Rádio Renascença et confirmée par Record.",
-  "mix": 2,
+  "summary": "Après que Benfica a annoncé avoir saisi la justice pour contester le processus de centralisation des droits télévisuels, une réunion d'urgence se tiendra ce vendredi au Estádio da Luz, en présence de Rui Costa et de Reinaldo Teixeira, président de la Ligue. La Liga Portugal respecte pleinement et fait confiance aux tribunaux et a confiance dans la solidité des délibérations de ses membres, adoptées dans le strict respect de la loi et des statuts. La nouvelle a été rapportée par Rádio Renascença et confirmée par Record. L'organisme qui régit le football professionnel cherchera à sensibiliser les Reds aux mérites du processus en cours, contre lequel Benfica se bat, en soulignant les lourdes pertes que subiront les caisses des Aigles. Désormais, les partis vont tenter de rapprocher leurs positions.",
+  "mix": 4,
   "sumsrc": [
+   "benfica-08794748c5",
+   "benfica-506bd699eb",
+   "benfica-94ad329ac0",
    "benfica-fb4327ba63"
   ],
   "sv": 4,
@@ -98,8 +151,7 @@
     "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/reuniao-de-emergencia-na-luz-benfica-e-liga-vao-discutir-centralizacao-dos-direitos-televisivos",
     "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/reuniao-de-emergencia-na-luz-benfica-e-liga-vao-discutir-centralizacao-dos-direitos-televisivos",
     "date": "2026-12-10T19:58:00Z",
-    "desc": "Rui Costa e Reinaldo Teixeira tentam aproximar posições na sexta-feira",
-    "summary": "Après que Benfica a annoncé avoir saisi la justice pour contester le processus de centralisation des droits télévisuels, une réunion d'urgence se tiendra ce vendredi au Estádio da Luz, en présence de Rui Costa et de Reinaldo Teixeira, président de la Ligue. La nouvelle a été rapportée par Rádio Renascença et confirmée par Record. L'organisme qui régit le football professionnel cherchera à sensibiliser les Reds aux mérites du processus en cours, contre lequel Benfica se bat, en soulignant les lourdes pertes que subiront les caisses des Aigles. Dans un communiqué publié mercredi, il est estimé à 32 millions d'euros. Désormais, les partis vont tenter de rapprocher leurs positions. Du côté de la Liga Portugal, outre le président Reinaldo Teixeira, André Mosqueira do Amaral sera présent."
+    "desc": "Rui Costa e Reinaldo Teixeira tentam aproximar posições na sexta-feira"
    },
    {
     "id": "benfica-94ad329ac0",
@@ -138,6 +190,16 @@
     "link": "https://glorioso1904.pt/benfica-leva-liga-a-reuniao-de-emergencia-na-luz-apos-ameaca-de-perder-32-milhoes"
    },
    {
+    "id": "benfica-22fffeabed",
+    "title": "Centralisation: le FC Porto évoque une \"action en justice\" contre Benfica pour les dommages causés",
+    "source": "Maisfutebol",
+    "site": "maisfutebol.iol.pt",
+    "url": "https://maisfutebol.iol.pt/fc-porto/benfica/fc-porto-elogia-postura-da-liga-e-nao-descarta-acao-judicial-contra-o-benfica",
+    "link": "https://maisfutebol.iol.pt/fc-porto/benfica/fc-porto-elogia-postura-da-liga-e-nao-descarta-acao-judicial-contra-o-benfica",
+    "date": "2026-12-11T18:35:00Z",
+    "desc": "Em causa a tentativa das águias de impugnarem a centralização dos direitos televisivos"
+   },
+   {
     "id": "benfica-965689dc24",
     "title": "La Ligue annule sa réunion avec Benfica sur la centralisation des droits TV",
     "source": "ECO",
@@ -153,8 +215,7 @@
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSk5ORzBWcUUtVFp4T09lNDM5ZGEwOEJFVUlMNC1QLWFwUFlfTDFQSWZFV2t1UlpzQXBtRUxFUDNCUjJVZlJBLUE0a3RrMU1OTXBsVzZlazc4R1FneFBZVTZoSFpzWWQ0OWFrTlN1cVNpajNjc2lvS044Ym1aWDZyOFNoUkFqTlhSWm9yai1ZbXEwWXBtZk95YjdoSkFpNW9vdmlxUkhJaDc1WWpFU1lUdEpSbWVhR1FWZU9OZ0hNcmRPZw?oc=5",
     "date": "2026-12-11T14:55:19Z"
    }
-  ],
-  "summary1": "Benfica a saisi la justice pour tenter de contester la centralisation des droits télévisuels et la Liga Portugal, dirigée par Reinaldo Teixeira, a même annulé la rencontre qu'elle avait prévue aujourd'hui, vendredi, avec Rui Costa, président des Reds. La Liga Portugal respecte pleinement et fait confiance aux tribunaux et a confiance dans la solidité des délibérations de ses membres, adoptées dans le strict respect de la loi et des statuts."
+  ]
  },
  {
   "id": "bayern-8286646a8b",
@@ -270,7 +331,7 @@
   "cv": 2,
   "link": "https://tothelaneandback.com/2026/12/11/fc-porto-winger-valued-at-around-e30-mon-tottenham-radar/",
   "dchk": 1,
-  "summary": "Tottenham souhaite recruter l'ailier du FC Porto, William Gomes. Ils se sont remis d'un début lamentable et occupent désormais la 10e place du classement de la Premier League après une série d'une seule défaite lors de leurs neuf derniers matchs. Cependant, la créativité et le fait de marquer des buts restent une préoccupation. Il n’est pas surprenant que les Londoniens du nord soient à la recherche d’un nouvel attaquant, Dominic Solanke et Omar Marmoush n’ayant pas réussi à livrer la marchandise. Bien qu'il n'ait pas marqué, Samu Aghehowa a réalisé un match décent, alors que le FC Porto a stupéfié Liverpool 2-1. Le Brésilien a inscrit 13 buts toutes compétitions confondues et a aidé son équipe à remporter la Primeira Liga et la Supertaça Cândido de Oliveira.",
+  "summary": "Tottenham souhaite recruter l'ailier du FC Porto, William Gomes. Cependant, la créativité et le fait de marquer des buts restent une préoccupation. Il n’est pas surprenant que les Londoniens du nord soient à la recherche d’un nouvel attaquant, Dominic Solanke et Omar Marmoush n’ayant pas réussi à livrer la marchandise. Bien qu'il n'ait pas marqué, Samu Aghehowa a réalisé un match décent, alors que le FC Porto a stupéfié Liverpool 2-1. Le Brésilien a inscrit 13 buts toutes compétitions confondues et a aidé son équipe à remporter la Primeira Liga et la Supertaça Cândido de Oliveira.",
   "mix": 1,
   "sumsrc": [
    "spurs-c711daf570"
@@ -294,7 +355,7 @@
   "cv": 2,
   "link": "https://www.blick.ch/sport/eishockey/nl/schliifts-wie-schwer-wiegt-jaerventies-ausfall-fuer-ambri/72dxcyh",
   "dchk": 1,
-  "summary": "Ambri perd un acteur clé en la personne de Roby Järventie. Son absence est susceptible d’affaiblir particulièrement le jeu de pouvoir fort. Chez « SCHLIIFTS ? » Raphi Walser et Dino Kessler discutent de la quantité que le HC Ambri-Piotta peut absorber grâce à ses systèmes stables. Suivez dès maintenant votre club préféré en Ligue Nationale. Cela signifie que vous recevez un contenu adapté à vos besoins, chaque jeu en direct sur votre téléphone mobile et que vous ne manquez plus jamais une histoire.",
+  "summary": "Ambri perd un acteur clé en la personne de Roby Järventie. Son absence est susceptible d’affaiblir particulièrement le jeu de pouvoir fort. Raphi Walser et Dino Kessler discutent de la quantité que le HC Ambri-Piotta peut absorber grâce à ses systèmes stables.",
   "mix": 1,
   "sumsrc": [
    "nl-64cd0d4e3a"
@@ -362,10 +423,12 @@
   "from": "de",
   "cv": 2,
   "dchk": 1,
-  "summary": "Vous trouverez ici les brèves nouvelles les plus importantes de la journée concernant les événements de hockey sur glace en Suisse. Les Rapperswil-Jona Lakers ont réagi à la situation actuelle tendue en matière de personnel et ont recruté Brendan Leipsic. L'attaquant canadien de 32 ans a signé avec le St. Leipsic apporte l'expérience de 187 matchs dans la LNH. De 2020 jusqu’à la fin de la saison dernière, il a joué en Russie. Depuis, il reste en forme dans son pays natal, le Canada, comme disent les Lakers. Face à une infirmerie qui se remplit, les Rapperswil-Jona Lakers ont obtenu les services de Brendan Leipsic jusqu’à la fin de la saison. C’est toutefois en KHL qu’il a connu certains de ses plus beaux succès. La saison dernière, il évoluait au SKA Saint-Pétersbourg avant de poursuivre sa préparation au Canada ces derniers mois.",
-  "mix": 2,
+  "summary": "Hier finden Sie die wichtigsten Kurzmeldungen des Tages aus dem Schweizer Eishockey-Geschehen. Face à une infirmerie qui se remplit, les Rapperswil-Jona Lakers ont obtenu les services de Brendan Leipsic jusqu’à la fin de la saison. L’attaquant canadien de 32 ans débarque comme septième joueur étranger afin d’apporter des solutions supplémentaires au secteur offensif. Leipsic apporte son expérience acquise lors de 187 matches en NHL, disputés notamment avec Washington et avec Vancouver. C’est toutefois en KHL qu’il a connu certains de ses plus beaux succès. La saison dernière, il évoluait au SKA Saint-Pétersbourg avant de poursuivre sa préparation au Canada ces derniers mois.",
+  "mix": 3,
   "sumsrc": [
-   "nl-26695cee49"
+   "nl-26695cee49",
+   "nl-b9bc9ac942",
+   "nl-e77fe4b267"
   ],
   "sv": 4,
   "more": [
@@ -377,8 +440,7 @@
     "url": "https://planetehockey.com/rapperswil-un-renfort-en-attaque-avec-brendan-leipsic/",
     "link": "https://planetehockey.com/rapperswil-un-renfort-en-attaque-avec-brendan-leipsic/",
     "date": "2026-12-11T13:54:04Z",
-    "desc": "Face à une infirmerie qui se remplit, les Rapperswil-Jona Lakers ont obtenu les services de Brendan Leipsic jusqu’à la fin de la saison. L’attaquant canadien de 32 ans débarque comme septième joueur étranger afin d’apporter des solutions supplémentaires au secteur offensif. Le gaucher possède un parcours particulièrement étoffé. Repêché au troisième tour par Nashville, il ...",
-    "summary": "Face à une infirmerie qui se remplit, les Rapperswil-Jona Lakers ont obtenu les services de Brendan Leipsic jusqu’à la fin de la saison. L’attaquant canadien de 32 ans débarque comme septième joueur étranger afin d’apporter des solutions supplémentaires au secteur offensif. Leipsic apporte son expérience acquise lors de 187 matches en NHL, disputés notamment avec Washington et avec Vancouver. C’est toutefois en KHL qu’il a connu certains de ses plus beaux succès. La saison dernière, il évoluait au SKA Saint-Pétersbourg avant de poursuivre sa préparation au Canada ces derniers mois. Sablatnig avait rejoint le Seeland en décembre 2024 en provenance de Berne."
+    "desc": "Face à une infirmerie qui se remplit, les Rapperswil-Jona Lakers ont obtenu les services de Brendan Leipsic jusqu’à la fin de la saison. L’attaquant canadien de 32 ans débarque comme septième joueur étranger afin d’apporter des solutions supplémentaires au secteur offensif. Le gaucher possède un parcours particulièrement étoffé. Repêché au troisième tour par Nashville, il ..."
    },
    {
     "id": "nl-e77fe4b267",
@@ -389,8 +451,7 @@
     "date": "2026-12-11T16:12:42Z",
     "link": "https://www.rts.ch/sport/hockey/2026/article/national-league-rapperswil-engage-l-attaquant-brendan-leipsic-29445496.html"
    }
-  ],
-  "summary1": "Vous trouverez ici les brèves nouvelles les plus importantes de la journée concernant les événements de hockey sur glace en Suisse. Les Rapperswil-Jona Lakers ont réagi à la situation actuelle tendue en matière de personnel et ont recruté Brendan Leipsic. L'attaquant canadien de 32 ans a signé avec le St. Leipsic apporte l'expérience de 187 matchs dans la LNH. De 2020 jusqu’à la fin de la saison dernière, il a joué en Russie. Depuis, il reste en forme dans son pays natal, le Canada, comme disent les Lakers."
+  ]
  },
  {
   "id": "benfica-8db7a198d6",
@@ -616,7 +677,7 @@
  {
   "id": "stuttgart-72a35938f7",
   "team": "stuttgart",
-  "title": "Matthäus critique sévèrement le VfB et l'Undav",
+  "title": "Lothar Matthäus sprach im Interview mit dem kicker über die aktuelle Situation beim VfB Stuttgart und dessen Kapitän…",
   "source": "Kicker",
   "site": "kicker.de",
   "url": "https://www.kicker.de/matthaeus-mit-harter-kritik-am-vfb-und-undav-1280136/video#omrss",
@@ -649,7 +710,8 @@
    "stuttgart-5687fe74ad",
    "stuttgart-72a35938f7"
   ],
-  "sv": 4
+  "sv": 4,
+  "title0": "Matthäus critique sévèrement le VfB et l'Undav"
  },
  {
   "id": "stuttgart-a568b82083",
@@ -1582,29 +1644,6 @@
   "sv": 4
  },
  {
-  "id": "benfica-02145a7979",
-  "team": "benfica",
-  "title": "Benfica et la Liga se réunissent ce vendredi pour discuter de la centralisation",
-  "source": "Maisfutebol",
-  "site": "maisfutebol.iol.pt",
-  "url": "https://maisfutebol.iol.pt/liga/benfica/benfica-e-liga-vao-reunir-esta-sexta-feira-para-discutir-centralizacao",
-  "date": "2026-12-10T23:50:00Z",
-  "added": 1796971365734,
-  "cat": "club",
-  "lang": "pt",
-  "link": "https://maisfutebol.iol.pt/liga/benfica/benfica-e-liga-vao-reunir-esta-sexta-feira-para-discutir-centralizacao",
-  "desc": "Encontro terá lugar à tarde, no Estádio da Luz",
-  "tr": 1,
-  "orig": "Benfica e Liga vão reunir esta sexta-feira para discutir centralização",
-  "from": "pt-PT",
-  "cv": 2,
-  "dchk": 1,
-  "sumsrc": [
-   "benfica-02145a7979"
-  ],
-  "sv": 4
- },
- {
   "id": "benfica-e36b8d1fa1",
   "team": "benfica",
   "title": "Le bijou de Ramos, la mésaventure d'Adli et les cartons de Leverkusen et de Benfica",
@@ -2166,7 +2205,7 @@
   "cv": 2,
   "link": "https://www.skysports.com/football/news/13622439/jagiellonia-bialystok-2-2-crystal-palace-thomas-franks-side-lose-lead-for-third-game-running-in-europa-league-draw",
   "dchk": 1,
-  "summary": "L'incapacité de Crystal Palace à conserver l'avance s'est avérée une fois de plus coûteuse alors que l'équipe de Thomas Frank s'est effondrée sur un match nul 2-2 contre les Polonais de Jagiellonia Bialystok en Ligue Europa. Alors que la neige tombait fortement en Pologne, les Eagles se sont figés après que Jorgen Strand Larsen leur ait donné l'avantage à la 16e minute. Plutôt que de pousser l’initiative, les visiteurs se sont assis et ont invité à faire pression. Le centre du remplaçant Jean-Philippe Mateta a repéré Eddie Nketiah au bord de la surface de réparation, l'Anglais rentrant chez lui d'un coup de tonnerre pour ramener les visiteurs à égalité de nulle part. Cela ne suffirait cependant pas à leur donner l'élan nécessaire pour remporter les points, car les vainqueurs de la Conference League de la saison dernière n'ont pas réussi à se classer parmi les huit premiers du classement de la ligue.",
+  "summary": "L'incapacité de Crystal Palace à conserver l'avance s'est avérée une fois de plus coûteuse alors que l'équipe de Thomas Frank s'est effondrée sur un match nul 2-2 contre les Polonais de Jagiellonia Bialystok en Ligue Europa. Alors que la neige tombait fortement en Pologne, les Eagles se sont figés après que Jorgen Strand Larsen leur ait donné l'avantage à la 16e minute. Plutôt que de pousser l’initiative, les visiteurs se sont assis et ont invité à faire pression. Le centre du remplaçant Jean-Philippe Mateta a repéré Eddie Nketiah au bord de la surface de réparation, l'Anglais rentrant chez lui d'un coup de tonnerre pour ramener les visiteurs à égalité de nulle part.",
   "mix": 2,
   "sumsrc": [
    "palace-9e78c20106",
@@ -2262,6 +2301,16 @@
     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZGtPODVUSTF4akY2NkpvMlJaZWlVaE0tdHU5Q2txbUJvTzJNNmFVZHl5OUdTQkNGX3lLb25XOXdybURhbmdnOTRmeVFCZmh3aWlPdGtCVWlXc3hVWUNOWk9nVkJCeFU5dWZuOEtMaHZ0aWxBaGQyaFpHSUpQa3B1dGZrQldlVnRsX0RkejZzYzkxRVNDcjN0Ul9faDhtUlRIbkw0b0lDQ0JlVHNYME5vRXNB?oc=5",
     "date": "2026-12-11T17:15:42Z",
     "link": "https://www.lequipe.fr/Ski/Actualites/Le-depart-de-la-descente-de-beaver-creek-abaisse-en-raison-du-vent/1750174"
+   },
+   {
+    "id": "ski-b46c46ee73",
+    "title": "Coupe du monde de ski: Hütter gagne à Beaver Creek, les Suissesses hors du top 10",
+    "source": "24 Heures",
+    "site": "24heures.ch",
+    "url": "https://www.24heures.ch/beaver-creek-huetter-remporte-la-descente-suter-13e-552865569006",
+    "link": "https://www.24heures.ch/beaver-creek-huetter-remporte-la-descente-suter-13e-552865569006",
+    "date": "2026-12-11T19:15:29Z",
+    "desc": "L’Autrichienne signe son 11e succès en Coupe du monde. À 22 ans, Allison Mollin bouscule la hiérarchie sur le podium."
    }
   ]
  },
@@ -2823,32 +2872,6 @@
   "link": "https://sport.ch/hc-lugano/1680372/lugano-stuermer-muss-doch-noch-laenger-auf-sein-debuet-in-der-nationalmannschaft-warten",
   "dchk": 1,
   "noread": 1
- },
- {
-  "id": "bayern-bba667cd28",
-  "team": "bayern",
-  "title": "Urbig de retour contre Hoffenheim ? C'est la situation du gardien du Bayern",
-  "source": "FCBinside",
-  "site": "fcbinside.de",
-  "url": "https://fcbinside.de/2026/12/10/urbig-comeback-gegen-hoffenheim-so-ist-der-stand-beim-bayern-torhueter/",
-  "date": "2026-12-10T09:30:25Z",
-  "added": 1796903202300,
-  "cat": "coulisses",
-  "lang": "de",
-  "link": "https://fcbinside.de/2026/12/10/urbig-comeback-gegen-hoffenheim-so-ist-der-stand-beim-bayern-torhueter/",
-  "desc": "Nach zuletzt zahlreichen personellen Rückschlägen gibt es erfreuliche Nachrichten für den FC Bayern. Aktuellen Meldungen zufolge steht Jonas Urbig unmittelbar vor seinem Comeback. Der 23-Jährige soll am kommenden Wochenende gegen die TSG Hoffenheim wieder zwischen den Pfosten stehen. Seit dem DFB-Pokalspiel gegen Hertha BSC (6:1) musste Vincent Kompany auf Jonas Urbig verzichten. Der Schlussmann hatte […] Der Beitrag Urbig-Comeback gegen Hoffenheim? So ist der Stand beim Bayern-Torhüter erschien zuerst auf FCBinside - Aktuelle FC Bayern News .",
-  "feed_all": 1,
-  "tr": 1,
-  "orig": "Urbig-Comeback gegen Hoffenheim? So ist der Stand beim Bayern-Torhüter",
-  "from": "de",
-  "cv": 2,
-  "dchk": 1,
-  "summary": "Jonas Urbig est sur le point de faire son retour après son traumatisme crânien. Le gardien devrait à nouveau être dans les buts du Bayern contre Hoffenheim. Lors des deux matchs de compétition suivants contre le SC Paderborn et le Slavia Prague, Sven Ulreich s'est déplacé entre les poteaux. Alors que le vétéran a joué un rôle clé dans la victoire serrée 1-0 contre Paderborn, il a dû se débrouiller seul à cinq reprises contre les Tchèques. Vincent Kompany a récemment souligné que l'équipe munichoise ne voulait prendre aucun risque compte tenu du traumatisme crânien. L'état de santé du gardien est réévalué quotidiennement en étroite coordination avec le service médical.",
-  "mix": 1,
-  "sumsrc": [
-   "bayern-bba667cd28"
-  ],
-  "sv": 4
  },
  {
   "id": "bayern-7c1c50866e",
@@ -5869,6 +5892,29 @@
   ],
   "sv": 4,
   "dchk": 1
+ },
+ {
+  "id": "nl-9a3ee34cf4",
+  "team": "nl",
+  "title": "Seules deux équipes de National League peuvent vraiment être reléguées",
+  "source": "watson",
+  "site": "watson.ch",
+  "url": "https://www.watson.ch/fr/sport/hockey-sur-glace/158616003-hockey-seuls-kloten-et-les-lakers-peuvent-etre-relegues",
+  "date": "2026-12-03T04:31:58Z",
+  "added": 1797021108126,
+  "cat": "club",
+  "lang": "fr",
+  "link": "https://www.watson.ch/fr/sport/hockey-sur-glace/158616003-hockey-seuls-kloten-et-les-lakers-peuvent-etre-relegues",
+  "desc": "Des poids lourds comme Davos et Fribourg sont actuellement en crise. Mais ils n'ont aucun souci à se faire: même en perdant le barrage contre le champion de Swiss League, ils ne seraient pas relégués. Voici pourquoi. Pour comprendre le problème, un petit détour par la politique du hockey s’impose. La promotion et la relégation, directes ou indirectes, font partie de la culture sportive européenne, toutes disciplines confondues. La sanction de l’échec, avec la relégation, et l’espoir de nouveaux jours de gloire, avec la promotion, donnent du ressort à la compétition. En haut, le cauchemar de la relégation mobilise supporters et investisseurs pour sauver leur club. En bas, le rêve de la promotion les mobilise pour le faire monter. Le commerce des rêves a toujours été l’oxygène du sport professionnel. Ceux qui sont en haut cherchent à se prémunir contre la descente. Ceux qui sont en bas che",
+  "tr": 1,
+  "cv": 2,
+  "dchk": 1,
+  "summary": "En National League de hockey sur glace, seuls Rapperswil et Kloten pourraient vraiment être relégués en Swiss League. La promotion et la relégation, directes ou indirectes, font partie de la culture sportive européenne, toutes disciplines confondues. En haut, le cauchemar de la relégation mobilise supporters et investisseurs pour sauver leur club. Le commerce des rêves a toujours été l’oxygène du sport professionnel. Ceux qui sont en bas cherchent à faciliter la montée. Au lieu de deux ligues à 12 équipes, nous en avons désormais une à 14 et l’autre à 10.",
+  "mix": 1,
+  "sumsrc": [
+   "nl-9a3ee34cf4"
+  ],
+  "sv": 4
  },
  {
   "id": "lhc-a858056981",
