@@ -1,5 +1,31 @@
 [
  {
+  "id": "stuttgart-2bbf34ab95",
+  "team": "stuttgart",
+  "title": "« Comme un petit enfant » : Matthew donne suite à Undav",
+  "source": "Kicker",
+  "site": "kicker.de",
+  "url": "https://www.kicker.de/wie-ein-kleines-kind-matthaeus-legt-gegenueber-undav-nach-1280547/artikel#omrss",
+  "date": "2026-12-12T22:15:00Z",
+  "added": 1797114101489,
+  "cat": "club",
+  "lang": "de",
+  "link": "https://www.kicker.de/wie-ein-kleines-kind-matthaeus-legt-gegenueber-undav-nach-1280547/artikel#omrss",
+  "desc": "Inmitten der durchwachsenen Saison von Stuttgarts Deniz Undav geht der öffentliche Streit zwischen dem VfB-Kapitän und Rekordnationalspieler Lothar Matthäus in die dritte Runde. Auch Sportvorstand Fabian Wohlgemuth bezieht Stellung.",
+  "feed_all": 1,
+  "tr": 1,
+  "orig": "\"Wie ein kleines Kind\": Matthäus legt gegenüber Undav nach",
+  "from": "de",
+  "cv": 2,
+  "dchk": 1,
+  "summary": "Au milieu d'une saison mitigée de Deniz Undav de Stuttgart, la querelle publique entre le capitaine du VfB et le recordman national Lothar Matthäus entre au troisième tour. Le directeur sportif Fabian Wohlgemuth prend également position.",
+  "mix": 1,
+  "sumsrc": [
+   "stuttgart-2bbf34ab95"
+  ],
+  "sv": 4
+ },
+ {
   "id": "stuttgart-a2e18b76ae",
   "team": "stuttgart",
   "title": "\"J'ai remarqué peu avant le match\" : Hoeneß à propos des positions sur le banc des capitaines du VfB",
@@ -41,12 +67,79 @@
   "cv": 2,
   "link": "https://tribuna.com/fr/news/2026-12-12-liverpool-et-tottenham-ciblent-koni-de-winter-estime-a-40-m-pour-le-mercato-hivernal/",
   "dchk": 1,
-  "noread": 1
+  "noread": 1,
+  "more": [
+   {
+    "id": "spurs-d2265939dd",
+    "title": "Liverpool vise Koni De Winter pour 40 M€ en janvier, Tottenham a aussi contacté son entourage",
+    "source": "Yahoo Actualités",
+    "site": "fr.news.yahoo.com",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWjhsZmJrVEVNcXlBSzk2dndFOWN1dEtxdUlvQ3MycnF6Nk5PTEJqbXREem5sSFZzOFdkMDFKTUlJT2tzWUZoeDd3T3p0Ym5RQng2djJSNFVzeDRzeHNvS3dHRWMxN2RNYkpDZ0h2MzBMWFk3eGh6SmRTU08yWE1xUy1R?oc=5",
+    "date": "2026-12-12T16:01:21Z",
+    "link": "https://fr.news.yahoo.com/sport/liverpool-vise-koni-winter-40-160121615.html"
+   }
+  ],
+  "summary": "Liverpool a pris contact avec l’entourage de Koni De Winter, défenseur central de l’AC Milan, en vue d’un transfert en janvier. Tottenham s'intéresse aussi à l'international belge. Le club milanais devrait réclamer au moins 40 millions d'euros pour le joueur de 24 ans, sous contrat jusqu'en 2030, alors qu'Andoni Iraola cherche à renforcer sa défense dans une période difficile. Âgé de 24 ans, il compte parmi les défenseurs centraux les plus en vue de Serie A cette saison, et ses performances ont attiré l'attention de plusieurs clubs fortunés. À condition que Milan soit disposé à vendre. » Le média ajoute qu'une amélioration de son contrat dans le nord de l'Italie est également envisageable.",
+  "mix": 1,
+  "sumsrc": [
+   "spurs-d2265939dd"
+  ],
+  "sv": 4
+ },
+ {
+  "id": "spurs-22e46e4d67",
+  "team": "spurs",
+  "title": "Le directeur sportif d'Hoffenheim met fin aux spéculations sur l'avenir de Fisnik Asllani au milieu de l'intérêt de Tottenham",
+  "source": "To The Lane And Back",
+  "site": "tothelaneandback.com",
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMExOcno5MlhUNW1mZmVUVkVFRV84Z1BVUEJfMTdWU3k4SGpGQWJncjFGR2Njcm82b28zcHd6X0ppSTdJV09sTzVxYzRkckVLSEtaVEY2T0NBWXd5UDdfOEtiY05aakRiYy1CZlgwaTZvaVJvLTJkRTF4U212clI4VXp1Yk9mRkZVZm03ZHA5UDJZTUFtbGNmWTVkTUlfdXYxNGJEdW1kSTBxdUd5MzJxdW5yZnZFclI2TVF2WFhOVWxGTFE?oc=5",
+  "date": "2026-12-12T20:23:20Z",
+  "added": 1797114068918,
+  "cat": "transfert",
+  "lang": "en",
+  "tr": 1,
+  "orig": "Hoffenheim sporting director ends speculation surrounding Fisnik Asllani future amid Tottenham interest",
+  "from": "en",
+  "rumeur": true,
+  "cv": 2,
+  "link": "https://tothelaneandback.com/2026/12/12/hoffenheim-sporting-director-ends-fisnik-asllani-speculation-amid-tottenham-interest/",
+  "dchk": 1,
+  "summary": "Tottenham subit un coup dur alors que le directeur sportif de Hoffenheim a minimisé les suggestions selon lesquelles Fisnik Asllani pourrait déménager en janvier. Ce résultat met fin aux cinq victoires consécutives des Gunners dans le derby du nord de Londres. Les attaquants des Spurs ont été largement décevants, Dominic Solanke et Omar Marmoush ayant contribué à un total de seulement trois buts en championnat jusqu'à présent. Cela démontre l’exigence d’un nouveau n°9 capable de constamment mettre le ballon au fond des filets. Le triplé de l’avant-centre contre Anderlecht en Ligue Europa a encore renforcé sa réputation. « On peut supposer que les choses resteront très calmes pour nous pendant la fenêtre de transfert.",
+  "mix": 1,
+  "sumsrc": [
+   "spurs-22e46e4d67"
+  ],
+  "sv": 4
+ },
+ {
+  "id": "spurs-267775194a",
+  "team": "spurs",
+  "title": "Ben Jacobs dit que Tottenham est intéressé par l'arrière gauche de Bournemouth Adrien Truffert",
+  "source": "To The Lane And Back",
+  "site": "tothelaneandback.com",
+  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVUJ2c1NHRlk4ZDFScnpNNU9IQnJZT0FnTE5KTmZoYWU0OUpfMjh2ZzdmX0lucXBsTVUxaHNqbmdOeTVqVG13dWZlbzhxdGdTRkNkVzNfQ3BqMnMwME84RHBpbXJfN1JMT2Qyam5UNVFqT1ctYW5PWnFldnZRWWNoTEV1NWFieVhPNy1ZNHZSaTZLNFRKMDhlUXl4Z2UzMmUxNXRoa3F4bWFOb2FXbWRkQlAteHJKTUdIUDU4U1V6NA?oc=5",
+  "date": "2026-12-12T19:57:40Z",
+  "added": 1797114068916,
+  "cat": "transfert",
+  "lang": "en",
+  "tr": 1,
+  "orig": "Ben Jacobs says Tottenham are interested in Bournemouth left-back Adrien Truffert",
+  "from": "en",
+  "rumeur": true,
+  "cv": 2,
+  "link": "https://tothelaneandback.com/2026/12/12/ben-jacobs-tottenham-competition-man-united-bournemouth-left-back-adrien-truffert/",
+  "dchk": 1,
+  "summary": "Le journaliste fiable Ben Jacobs affirme que Tottenham est un admirateur de l'arrière gauche volant de Bournemouth, Adrien Truffert. Les Spurs suivent activement le développement de l’arrière latéral prometteur aux côtés de leurs rivaux de Premier League, Liverpool et Manchester United, organisant une bataille potentiellement féroce entre les meilleurs clubs anglais pour sa signature. Le club du nord de Londres continue de rechercher des talents de haut niveau pour renforcer la stabilité défensive lors des rotations d'équipe, faisant de la star de Bournemouth un profil attrayant pour l'équipe de recrutement de Hotspur Way. Le Français est également un habitué de l’équipe du nouveau manager Marco Rose, disputant jusqu’à présent les 14 matches de championnat. Il dit que les Lilywhites pourraient faire face à la concurrence de Man United s'ils décident de faire un pas pour le joueur l'année prochaine.",
+  "mix": 1,
+  "sumsrc": [
+   "spurs-267775194a"
+  ],
+  "sv": 4
  },
  {
   "id": "stuttgart-56f1d654b1",
   "team": "stuttgart",
-  "title": "Hoeneß se passe d'Undav : \"Il s'agissait de mettre la meilleure équipe possible sur le terrain\"",
+  "title": "Le VfB Stuttgart a résolu de justesse la tâche à domicile contre une Union décimée depuis longtemps et a porté le…",
   "source": "Kicker",
   "site": "kicker.de",
   "url": "https://www.kicker.de/hoeness-verzichtet-auf-undav-es-ging-darum-die-bestmoegliche-mannschaft-auf-den-platz-zu-bringen-1280503/artikel#omrss",
@@ -67,7 +160,8 @@
   "sumsrc": [
    "stuttgart-56f1d654b1"
   ],
-  "sv": 4
+  "sv": 4,
+  "title0": "Hoeneß se passe d'Undav : \"Il s'agissait de mettre la meilleure équipe possible sur le terrain\""
  },
  {
   "id": "nl-5f118c19bc",
@@ -89,6 +183,43 @@
   "mix": 1,
   "sumsrc": [
    "nl-5f118c19bc"
+  ],
+  "sv": 4
+ },
+ {
+  "id": "spurs-f839620480",
+  "team": "spurs",
+  "title": "La position de sortie du gardien du PSG, Lucas Chevalier, révélée au milieu de l'intérêt de Tottenham",
+  "source": "To The Lane And Back",
+  "site": "tothelaneandback.com",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTnZ3QmFwZXdhbzJzZHFfWjdfdERtVVBHaHlnMTJUcjMzOGgwR1pIYXBubHZhd3NkVFMwRTdpSGF1TmR5X05Tb1pGaENVN0dSbGFzUm1SUG0teXFpNkxHeFZNN3o4dUFkMGVZUk9xdlI4UWlkeGxPTklQOWxUQjRkdlFwLTl0NlFpd200RkZRVVVYN0VCYVM5RGVWV1Z1YUtJSjVUVmctNFNtbzV0dFNYV2JSdHFRVkE?oc=5",
+  "date": "2026-12-12T19:38:53Z",
+  "added": 1797114068918,
+  "cat": "transfert",
+  "lang": "en",
+  "tr": 1,
+  "orig": "PSG goalkeeper Lucas Chevalier exit stance revealed amid Tottenham interest",
+  "from": "en",
+  "rumeur": true,
+  "cv": 2,
+  "more": [
+   {
+    "id": "spurs-104c691057",
+    "title": "La position de sortie de Lucas Chevalier révélée alors que Tottenham prépare un mouvement « surprise »",
+    "source": "Football Insider",
+    "site": "footballinsider247.com",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQa1k3VDVLaU9IdUw3TWJLNDBrSnQ4cU1Pcl95akVmUGg0M0ctV09rVXpxd0huWi1oUU5lbVlMWm1GZ2p0QTVoRmdlUTNRa3RoZXNyb0lLaDdISFBsU0tXc1R6Ukp5Nk5RUExaQV9YM09HTmNXczB1SUpSdUlrWkN2NEZjcnNrMkJUYjFXYjV6Rndjdl9KZUdsazRMVHNUYXFIbjJHbEN5M1pCVmlGOW5fM1A0eEh3UXZvRjRxT2cwUQ?oc=5",
+    "date": "2026-12-11T18:00:00Z",
+    "link": "https://www.footballinsider247.com/tottenham-hotspur/lucas-chevaliers-exit-stance-revealed-as-tottenham-plot-surprise-move"
+   }
+  ],
+  "link": "https://tothelaneandback.com/2026/12/12/psg-goalkeeper-lucas-chevalier-exit-stance-revealed-amid-tottenham-interest/",
+  "dchk": 1,
+  "summary": "La position de sortie du gardien du PSG, Lucas Chevalier, révélée au milieu de l'intérêt de Tottenham. Tottenham Hotspur recherche un nouveau n°9 pour ajouter plus de buts à son équipe, après avoir marqué seulement 16 fois en 14 matchs. L'attaquant du FC Porto, Samu Aghehowa, a récemment été repéré contre Liverpool à Anfield en Ligue des champions. Il a fait 26 apparitions pour le club la saison dernière après un transfert de 33,3 millions de livres sterling en provenance de Lille en 2025, mais n'a pas encore participé à cette campagne. Matvey Safonov l'a remplacé en tant que n°1 du PSG, c'est pourquoi le joueur de 25 ans souhaite trouver un nouveau club à l'ouverture de la fenêtre de transfert, le football régulier en équipe première étant désormais sa priorité. Il est tombé en disgrâce sous Luis Enrique en janvier après avoir passé la première moitié de la saison dernière en tant que numéro un des Parisiens.",
+  "mix": 2,
+  "sumsrc": [
+   "spurs-104c691057",
+   "spurs-f839620480"
   ],
   "sv": 4
  },
@@ -115,7 +246,8 @@
   "sumsrc": [
    "zsc-dbf72d3b05"
   ],
-  "sv": 4
+  "sv": 4,
+  "more": []
  },
  {
   "id": "spurs-a8908898e1",
@@ -135,7 +267,7 @@
   "cv": 2,
   "link": "https://www.football.london/tottenham-hotspur-fc/news/mikey-moore-spurs-koln-bundesliga-35048444",
   "dchk": 1,
-  "summary": "Les médias allemands n'ont pas tardé à féliciter Mikey Moore alors que le joueur de 19 ans a inscrit un doublé pour le FC Cologne samedi après-midi. Moore a joué un rôle majeur dans la campagne de Cologne jusqu'à présent, accumulant 809 minutes sous René Wagner et apparaissant dans tous les matches de championnat du club sauf un cette saison. Il a ouvert son compteur de buts lors du match nul 1-1 du mois dernier contre le Bayern Munich, avant de véritablement retrouver sa forme contre le RB Leipzig samedi. Assurez-vous de ne jamais manquer les dernières nouvelles et opinions de Tottenham en faisant de Football London l'une de vos sources Google préférées. Quoi qu'il en soit, les fans de Cologne n'ont pas perdu de temps à partager leur admiration pour Moore, qui était essentiel à la victoire, scandant son nom autour du RheinEnergieSTADION sur l'air du single à succès de KC & The Sunshine Band de 1983, Give It Up.",
+  "summary": "Les médias allemands n'ont pas tardé à féliciter Mikey Moore alors que le joueur de 19 ans a inscrit un doublé pour le FC Cologne samedi après-midi. Moore a joué un rôle majeur dans la campagne de Cologne jusqu'à présent, accumulant 809 minutes sous René Wagner et apparaissant dans tous les matches de championnat du club sauf un cette saison. Il a ouvert son compteur de buts lors du match nul 1-1 du mois dernier contre le Bayern Munich, avant de véritablement retrouver sa forme contre le RB Leipzig samedi. Quoi qu'il en soit, les fans de Cologne n'ont pas perdu de temps à partager leur admiration pour Moore, qui était essentiel à la victoire, scandant son nom autour du RheinEnergieSTADION sur l'air du single à succès de KC & The Sunshine Band de 1983, Give It Up.",
   "mix": 1,
   "sumsrc": [
    "spurs-a8908898e1"
@@ -159,6 +291,17 @@
   "cv": 2,
   "more": [
    {
+    "id": "bayern-8a805bf522",
+    "title": "La malchance des blessures continue de hanter le FC Bayern",
+    "source": "Kicker",
+    "site": "kicker.de",
+    "url": "https://www.kicker.de/kompanys-anekdote-zum-verletzungspech-seit-luca-toni-nicht-mehr-gesehen-1280357/video#omrss",
+    "link": "https://www.kicker.de/kompanys-anekdote-zum-verletzungspech-seit-luca-toni-nicht-mehr-gesehen-1280357/video#omrss",
+    "date": "2026-12-12T10:48:15Z",
+    "desc": "Das Verletzungspech verfolgt den FC Bayern weiter. Gegen Hoffenheim droht auch Michael Olise auszufallen. Trainer Vincent Kompany bezeichnet es als \"ein bisschen Schicksal\".",
+    "summary": "Matouš Srb s'entraîne sous la direction de Vincent Kompany avec les professionnels du Bayern. Michael Olise risque également de passer à côté contre Hoffenheim. L’entraîneur veut renverser la situation avec son style de football. En interne, cependant, il y a maintenant eu un examen, comme l'a rapporté l'entraîneur à la demande de SPORT1. Il n'a déménagé du Slavia Prague à Munich qu'au cours de l'été. Samedi, Christoph Freund a été interrogé sur Srb lors de la conférence de presse avant le match de Bundesliga au TSG Hoffenheim : « C'est un gars très talentueux qui a encore du chemin à parcourir, mais nous sommes très heureux qu'il soit avec nous."
+   },
+   {
     "id": "bayern-269b15db39",
     "title": "Est-ce suffisant pour Hoffenheim ? Décision prise à Urbig !",
     "source": "FCBinside",
@@ -167,17 +310,65 @@
     "link": "https://fcbinside.de/2026/12/12/reicht-es-fuer-hoffenheim-entscheidung-bei-urbig-gefallen/",
     "date": "2026-12-12T15:50:01Z",
     "desc": "Der FC Bayern spielt am Sonntag auswärts bei der TSG Hoffenheim. Die personellen Sorgen beim Rekordmeister sind weiterhin vorhanden. Auch um einen Einsatz von Jonas Urbig, der sich kürzlich eine Kopfprellung zugezogen hatte, bangte man beim FCB. Noch auf der Pressekonferenz am Samstagvormittag teilte Vincent Kompany mit, dass Urbig zwar mittrainiert hatte, man aber noch […] Der Beitrag Reicht es für Hoffenheim? Entscheidung bei Urbig gefallen! erschien zuerst auf FCBinside - Aktuelle FC Bayern News ."
+   },
+   {
+    "id": "bayern-61603b93b3",
+    "title": "FC Bayern : Décision prise pour Jonas Urbig",
+    "source": "BILD",
+    "site": "bild.de",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeXRiMWc5c3d5SVpDeDdhbU9ucU1CaktjQ0VUMVNDZF82amtKV2FnQ0w0c0pORElYR2ZTV0xZa2Z0dURXc0ZFbEk5VktZSlFzaVVPWHJySWhiV0NQclR4dmZFSTl1V0VmbnR6bzUxQWtpVmFBRlVfTHZzMUhFbEpxbjFXcE56TDJENlh1SFY0UDJZQ0dUMzZ3RjNsclBtUkZEeFRFcVBVbHluUQ?oc=5",
+    "date": "2026-12-12T18:35:03Z",
+    "link": "https://www.bild.de/sport/fussball/fc-bayern-urbig-und-olise-fehlen-in-hoffenheim-6b1d79c8c406446a2f004501"
+   },
+   {
+    "id": "bayern-ff439bf921",
+    "title": "La réaction du FC Bayern ? Voici comment Kompany a géré la défaite contre Prague",
+    "source": "SPORT1",
+    "site": "sport1.de",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLTdqMjZ3Q2hMRGM5bmt0VjdFclMzc2xUVUVmajJNYWRJQ016VU1CX0FBVFZoZEJVdlNpcFB6QmJRZzN4OUhaYjVVdmJhaFdhOHBZNFBfQi1jaENqVktLdWdFNEhyRmdERVVDNlV6YW5ueHJtVFlibElyTTV2bXE2RTNobEtkVVVQRjlfMm1XamdDcHFXcUVuWTlR?oc=5",
+    "date": "2026-12-12T10:14:04Z",
+    "link": "https://www.sport1.de/news/fussball/bundesliga/2026/12/fc-bayern-in-hoffenheim-wohl-ohne-olise"
+   },
+   {
+    "id": "bayern-3a316c13c2",
+    "title": "Surprise à l'entraînement du Bayern : Kompany teste les anciens talents du Slavia",
+    "source": "FCBinside",
+    "site": "fcbinside.de",
+    "url": "https://fcbinside.de/2026/12/12/ueberraschung-im-bayern-training-kompany-testet-ex-slavia-talent/",
+    "link": "https://fcbinside.de/2026/12/12/ueberraschung-im-bayern-training-kompany-testet-ex-slavia-talent/",
+    "date": "2026-12-12T15:30:00Z",
+    "desc": "Vincent Kompany hat vor dem Hoffenheim-Spiel ein Campus-Talent bei den Profis mittrainieren lassen. Christoph Freund erklärt, wie er den 17-Jährigen einschätzt. Matouš Srb hat am Freitag mit den Profis des FC Bayern trainiert. Vincent Kompany nahm sich während der Einheit mehrfach Zeit für Gespräche mit dem 17-jährigen Mittelfeldspieler, wie die BILD beobachtete. Für Srb fiel […] Der Beitrag Überraschung im Bayern-Training: Kompany testet Ex-Slavia-Talent erschien zuerst auf FCBinside - Aktuelle FC Bayern News ."
+   },
+   {
+    "id": "bayern-21fe840f59",
+    "title": "Bundesliga - Kompany ressent « une pression sur le ballon » et reste fidèle à lui-même - Bayern - SZ.de",
+    "source": "SZ.de",
+    "site": "sueddeutsche.de",
+    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNNm1zQ19TN1VOa0ZRUUlFYXJtOFNMMThrUnpuc1BNTVlscFBabjJsNWdzQVRxVUpfRjVFUGQ3eFd4Ym9WVXpTbTR6RW1uSEZxZVZBcGc1djFOY1c1NkNOQWZhZ2k5REJrWlR5ZXhqNHlwUWhpQ0NES1MwdFRTWmltdFdpYW5rNFlMdUZsT0ZoTEhKejJEbl9YdndNaldydjdwdG4tRmtXMVgzb2Y4VXExeHRWYlpOSXY4NGwzTzJXbjEwYUVfaXFGWmg5TGsxYXR5Vl9LS0EzYUVCYjlhN0NoQnVMaDMxemoweGZHRS1aSldPZ0E?oc=5",
+    "date": "2026-12-12T11:35:24Z",
+    "link": "https://www.sueddeutsche.de/bayern/fussball-bundesliga-kompany-spuert-druck-auf-dem-kessel-und-bleibt-sich-treu-dpa.urn-newsml-dpa-com-20090101-261212-930-137523"
+   },
+   {
+    "id": "bayern-74c40c4d7b",
+    "title": "Mercato Bayern : faut-il croire un futur limogeage de Vincent Kompany ?",
+    "source": "TOP Mercato",
+    "site": "topmercato.com",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUlBLbjdRRW92b1VtZWo4dUNwWDd4M29GMlY5UlE2bk9mZjF5Q3pWb2ZxeGVZX1NsUWgwbExiamYzNmhNeFJIT0xYYW9IenF0V1FSdFUxdVlRXzI5ZGNmbWRFdVh4dUdmekRpZlllZVFQVU9qblBueWdLYnhITC01eVpaV0NHLWZFOVNWQXV6cTY1TUVYY1VyMWVmU2haT0g0c213S3pB?oc=5",
+    "date": "2026-12-11T20:47:30Z",
+    "link": "https://www.topmercato.com/2161916-mercato-bayern-faut-il-croire-un-futur-limogeage-de-vincent-kompany/"
    }
   ],
   "link": "https://www.sport1.de/news/fussball/bundesliga/2026/12/fc-bayern-jonas-urbig-faellt-wohl-gegen-tsg-hoffenheim-aus",
   "dchk": 1,
-  "summary": "Jonas Urbig est indisponible pour le FC Bayern pour la troisième fois consécutive. Il y a encore des points d’interrogation au niveau du personnel du FC Bayern. Il a ensuite raté les matchs contre le SC Paderborn (1:0) et contre le Slavia Prague (3:5). Lors de la conférence de presse de samedi matin, Vincent Kompany a annoncé qu'Urbig s'était entraîné, mais qu'il fallait encore attendre et voir avant de prendre une décision. Il était représenté par Sven Ulreich. Outre Urbig et Olise, le Bayern compte également Manuel Neuer, Konrad Laimer, Jamal Musiala, Ismael Saibari et Harry Kane blessés.",
-  "mix": 2,
+  "summary": "Le FC Bayern devra se passer de Jonas Urbig et Michael Olise à Hoffenheim. Il a ensuite raté les matchs contre le SC Paderborn (1:0) et contre le Slavia Prague (3:5). Lors de la conférence de presse de samedi matin, Vincent Kompany a annoncé qu'Urbig s'était entraîné, mais qu'il fallait encore attendre et voir avant de prendre une décision. Il était représenté par Sven Ulreich. Outre Urbig et Olise, le Bayern compte également Manuel Neuer, Konrad Laimer, Jamal Musiala, Ismael Saibari et Harry Kane blessés. Le Français n'était pas présent pour le dernier entraînement après jeudi et vendredi. Matouš Srb s'entraîne sous la direction de Vincent Kompany avec les professionnels du Bayern. Michael Olise risque également de passer à côté contre Hoffenheim. L’entraîneur veut renverser la situation avec son style de football.",
+  "mix": 4,
   "sumsrc": [
    "bayern-070c8fd31b",
-   "bayern-269b15db39"
+   "bayern-269b15db39",
+   "bayern-61603b93b3"
   ],
-  "sv": 4
+  "sv": 4,
+  "summary1": "Le FC Bayern devra se passer de Jonas Urbig et Michael Olise à Hoffenheim. Il a ensuite raté les matchs contre le SC Paderborn (1:0) et contre le Slavia Prague (3:5). Lors de la conférence de presse de samedi matin, Vincent Kompany a annoncé qu'Urbig s'était entraîné, mais qu'il fallait encore attendre et voir avant de prendre une décision. Il était représenté par Sven Ulreich. Outre Urbig et Olise, le Bayern compte également Manuel Neuer, Konrad Laimer, Jamal Musiala, Ismael Saibari et Harry Kane blessés. Le Français n'était pas présent pour le dernier entraînement après jeudi et vendredi."
  },
  {
   "id": "stuttgart-48f430be89",
@@ -319,7 +510,7 @@
   "cv": 2,
   "link": "https://www.football.london/tottenham-hotspur-fc/news/tottenham-guaranteed-without-nine-players-35048153",
   "dchk": 1,
-  "summary": "Les Spurs ont été impressionnants contre Arsenal le week-end dernier et l’équipe s’est beaucoup reposée alors qu’elle se prépare à affronter les Tigers. De Zerbi sait qu'il n'y a pas de matchs faciles en Premier League, Hull se lançant dans l'affrontement après une victoire 2-0 à Bournemouth. \"Nous devons très bien nous préparer car c'est un match difficile\", a déclaré l'Italien lors de sa conférence de presse d'avant-match. Assurez-vous de ne jamais manquer les dernières nouvelles et opinions de Tottenham en faisant de football.london l'une de vos sources Google préférées. Le Français s'est blessé contre Leeds début novembre mais a repris l'entraînement et pourrait jouer un rôle. De Zerbi a fourni des mises à jour sur Tel ainsi que Micky van de Ven, Luca Williams-Barnett, James Maddison, Sandro Tonali et Destiny Udogie avant le match.",
+  "summary": "Les Spurs ont été impressionnants contre Arsenal le week-end dernier et l’équipe s’est beaucoup reposée alors qu’elle se prépare à affronter les Tigers. De Zerbi sait qu'il n'y a pas de matchs faciles en Premier League, Hull se lançant dans l'affrontement après une victoire 2-0 à Bournemouth. \"Nous devons très bien nous préparer car c'est un match difficile\", a déclaré l'Italien lors de sa conférence de presse d'avant-match. Le Français s'est blessé contre Leeds début novembre mais a repris l'entraînement et pourrait jouer un rôle. De Zerbi a fourni des mises à jour sur Tel ainsi que Micky van de Ven, Luca Williams-Barnett, James Maddison, Sandro Tonali et Destiny Udogie avant le match.",
   "mix": 1,
   "sumsrc": [
    "spurs-a247f4ea17"
@@ -786,6 +977,52 @@
   "sv": 4
  },
  {
+  "id": "spurs-235e0d98e7",
+  "team": "spurs",
+  "title": "Transfert de Tottenham: Jacobs révèle que les Spurs veulent deux cibles pour Man Utd avant la fenêtre de janvier",
+  "source": "Football365",
+  "site": "football365.com",
+  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbTF1RGJ1MWN1dFM0Mk5PbUV3ZHBXeGZJY3RNVC1QYXNodUVDZlNxZjdicmV0anJ0X2Z6SktvYzhHbGJFUEVuZ01Ub1NpbXVLSFItM1RYTHplVl9wZVBubjVCTGZDeEt6c25pYXVBMkwzNDV3QWViR0pzZGVsNzl1SlllUFN2Zw?oc=5",
+  "date": "2026-12-12T11:56:00Z",
+  "added": 1797114068899,
+  "cat": "coulisses",
+  "lang": "en",
+  "tr": 1,
+  "orig": "Tottenham transfer: Jacobs reveals Spurs want two Man Utd targets ahead of January window",
+  "from": "en",
+  "cv": 2,
+  "more": [
+   {
+    "id": "spurs-19e259c29c",
+    "title": "Nouvelles du transfert de Man Utd: les Red Devils se battent contre Tottenham et Liverpool pour la star de Brighton",
+    "source": "Sports Mole",
+    "site": "amp.sportsmole.co.uk",
+    "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQUl9uNExQakpFT1hmSDBSY1phMEM1bUthaFM2Skl0YlNkb3haX19odHBLNkk0aWJYZ0hNR2Y5d1EwaG1xY1Fid3UtZjRXYjVMb09ZNlhZTjJBQ2R4Z0U2dHVKSmV4cnR2Ym9LeXI0N1hxMDIxMVpBVThVRU5sTjVrcFJCdk5PaGJoY0lMdG40Q2ZibU5aTkpaUlZwRUxIY0JDNklaX3V2czZPY1JtcjZta0FaX3hkbkExazF6dWRSN3RBTi1NczlUYnNBZ2tWcXhocVc2RllCWm9ZdWN6ME1fbVJhRkVIOTA?oc=5",
+    "date": "2026-12-12T17:17:50Z",
+    "link": "https://amp.sportsmole.co.uk/football/man-utd/transfer-talk/news/man-utd-battle-spurs-for-brighton-star-as-pochettino-eyes-statement-signing_611092.html"
+   },
+   {
+    "id": "spurs-45c66b7d81",
+    "title": "La chance de transfert de Man Utd en janvier alors que les yeux de Richarlison, exclu de Tottenham, bougent",
+    "source": "The Mirror",
+    "site": "mirror.co.uk",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWnZsMkVjRUg0WTFnZlVHVVQ5cU1PSDZjNmdpMkdyVmRncmo2aEl5djBLdURjZnh4bk0xREFON1hvMG5QLUtUenphOHJGVDZjdnJEdjhhcHhVamtmWEg5NHZDcUxHSi1RSW1kZjFxRVM1WHZQRlVYaXE0aDBjbUgwMDJQQ1gtUll4YWhsWHJ6U3ZxamVQelBtLXZuUVrSAaIBQVVfeXFMTm91dGpiMTdYRzdBVGtUczN5ZnpxZldDQzZtUE8zMy1ycU5sam1sY3c0SHljMFVDSHFBZmU1OHJRN0xJalFaOVNKdWxDQWJfUkdPcEtfUllZZnFrcUZHeExrV1ptRlY0WlFrNU9oZUxXaWtlNmlXRXZUNXVUWEJsWXh6SXY3b3VQR0xQTlk0dnRjQVk5MUFaM3U0YTdPUmE3Rm1B?oc=5",
+    "date": "2026-12-11T07:26:00Z",
+    "link": "https://www.mirror.co.uk/sport/football/transfer-news/man-utds-january-transfter-chance-37966163"
+   }
+  ],
+  "link": "https://www.football365.com/news/tottenham-truffert-jacobs-man-utd-raum-january",
+  "dchk": 1,
+  "summary": "Richarlison serait enthousiaste à l'idée de déménager à Manchester United et des rapports affirment que Mauricio Pochettino est un admirateur du Brésilien. Ils l'ont laissé en dehors de leur équipe de 25 joueurs en Premier League en septembre et il ne semble pas avoir d'avenir sous la direction de Roberto De Zerbi. Ajouter de la profondeur et de la qualité à la défense reste la priorité absolue des Red Devils, mais il semble que le recrutement d'un nouveau gardien soit également activement envisagé à Old Trafford. « J’ai mentionné Manchester United dans le passé avec Adrien Truffert, mais Tottenham est l’autre club de Premier League qui aime vraiment Truffert à l’arrière gauche. Antonin Kinsky a impressionné cette saison et a signé un nouveau contrat cet été, mais les Spurs penseraient qu'une mise à niveau entre les postes sera toujours nécessaire s'ils veulent se battre pour l'argenterie.",
+  "mix": 3,
+  "sumsrc": [
+   "spurs-19e259c29c",
+   "spurs-235e0d98e7",
+   "spurs-45c66b7d81"
+  ],
+  "sv": 4
+ },
+ {
   "id": "spurs-b1e9db5ecb",
   "team": "spurs",
   "title": "Nouvelles des transferts : Tottenham, Arsenal, as des yeux d’Aston Villa, 21 ans",
@@ -811,31 +1048,6 @@
   "sv": 4
  },
  {
-  "id": "spurs-605c88c274",
-  "team": "spurs",
-  "title": "Nouvelles du transfert de Tottenham: les géants de la Serie A envisagent un arrière gauche de 25 millions de livres sterling",
-  "source": "Vital Football",
-  "site": "vitalfootball.co.uk",
-  "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBrUkpfaFJ6YVg3c2tfMFRwWkk2bVl1XzU5Ty1KcVFZeXRLek9wTG5nbXF5cDFBWjQ3YzlqSlRTdGhEaEJZdjh6UDEwaEFORm5NTkwzQlBqZEtteVVybDFZRGZjc21tYkRqTmdSOF9LYVNwT25k?oc=5",
-  "date": "2026-12-12T11:43:23Z",
-  "added": 1797077482138,
-  "cat": "transfert",
-  "lang": "en",
-  "rumeur": true,
-  "tr": 1,
-  "orig": "Tottenham transfer news: Serie A giants eye £25m left-back",
-  "from": "en",
-  "cv": 2,
-  "link": "https://vitalfootball.co.uk/tottenham-transfer-news-25m-left-back/",
-  "dchk": 1,
-  "summary": "Nouvelles du transfert de Tottenham : l'intérêt de la Serie A pour un arrière gauche de 25 millions de livres sterling augmente, alors que devraient faire les Spurs lorsque janvier arrivera ? Cela mérite d’être noté, car des rapports antérieurs suggéraient qu’un déménagement rémunéré à Turin pourrait être possible. Udogie s'est fait un nom à l'Udinese, a eu 24 ans le mois dernier et est sous contrat jusqu'en 2030. L'international italien a débuté quatre de ses huit matches de Premier League, jouant 327 minutes, Andy Robertson étant souvent préféré. Mon point de vue est que les habitants du nord de Londres ont raison d’être prudents. Un accord temporaire pourrait donner au joueur un football régulier, mais cela priverait également De Zerbi de sa couverture dans une position où il ne peut guère se permettre d'être à court.",
-  "mix": 1,
-  "sumsrc": [
-   "spurs-605c88c274"
-  ],
-  "sv": 4
- },
- {
   "id": "spurs-6276e6cc31",
   "team": "spurs",
   "title": "Les quatre joueurs de Tottenham risquent une suspension en Premier League avec une énorme inquiétude pour Liverpool",
@@ -852,7 +1064,7 @@
   "cv": 2,
   "link": "https://www.football.london/tottenham-hotspur-fc/news/four-tottenham-players-risk-premier-35042972",
   "dchk": 1,
-  "summary": "Les matchs se déroulent à un rythme effréné pour Tottenham pendant la période de Noël, les hommes de Roberto De Zerbi disputant six matches sur une période de 23 jours. Le prochain match des Spurs sera Hull City, qui a remporté trois de ses quatre derniers matchs, le plus récemment battant Bournemouth à l'extérieur le week-end dernier. Ils sont très agressifs et ressentent ce type de jeu, surtout maintenant parce que nous construisons une nouvelle mentalité, un nouvel esprit, un nouveau style de jeu aussi. \"C'est trop facile de jouer un grand match contre une équipe de haut niveau ou dans un derby. Assurez-vous de ne jamais manquer les dernières nouvelles et opinions de Tottenham en faisant de football.london l'une de vos sources Google préférées. Avec de nombreux matchs à venir, il convient de noter que quatre joueurs de Tottenham sont sur le point d’être suspendus en Premier League pour avoir reçu trop de cartons jaunes.",
+  "summary": "Les matchs se déroulent à un rythme effréné pour Tottenham pendant la période de Noël, les hommes de Roberto De Zerbi disputant six matches sur une période de 23 jours. Le prochain match des Spurs sera Hull City, qui a remporté trois de ses quatre derniers matchs, le plus récemment battant Bournemouth à l'extérieur le week-end dernier. Ils sont très agressifs et ressentent ce type de jeu, surtout maintenant parce que nous construisons une nouvelle mentalité, un nouvel esprit, un nouveau style de jeu aussi. \"C'est trop facile de jouer un grand match contre une équipe de haut niveau ou dans un derby. Avec de nombreux matchs à venir, il convient de noter que quatre joueurs de Tottenham sont sur le point d’être suspendus en Premier League pour avoir reçu trop de cartons jaunes.",
   "mix": 1,
   "sumsrc": [
    "spurs-6276e6cc31"
@@ -877,82 +1089,24 @@
   "cv": 2,
   "link": "https://www.spurs-web.com/spurs-news/what-mauricio-pochettino-thinks-about-signing-richarlison-as-tottenham-set-20-price/",
   "dchk": 1,
-  "summary": "Les rumeurs d'un transfert de Richarlison de Tottenham à Manchester United pourraient avoir plus de longueur d'avance que certaines sources ne l'ont suggéré. Une sortie de Tottenham en janvier semble désormais inévitable pour l’ancien homme d’Everton, que les Lilywhites ont payé 60 millions de livres sterling pour signer en 2022, mais la question de savoir où il finira reste un énorme mystère. Ceci a maintenant été soutenu par The Sun, qui affirme que l’international brésilien « sauterait » sur l’occasion de déménager à Old Trafford dans la prochaine fenêtre. En outre, le rapport affirme que Mauricio Pochettino est un grand fan de l'attaquant, qui a été exclu par Roberto De Zerbi aux Spurs. Malgré les rumeurs croissantes liant l'attaquant à divers clubs de Premier League, dont United, un transfert en Turquie continue d'être présenté comme une forte possibilité pour le joueur.",
-  "mix": 1,
+  "summary": "Les rumeurs d'un transfert de Richarlison de Tottenham à Manchester United pourraient avoir plus de longueur d'avance que certaines sources ne l'ont suggéré. Mauricio Pochettino a révélé qu'il souhaitait que Manchester United recrute des joueurs éprouvés en Premier League, ce qui pourrait signifier qu'il tente d'attaquer son ancien club, Tottenham Hotspur. Malgré une victoire 3-1 contre Coventry City le week-end dernier, les Red Devils ont beaucoup de travail à faire pour sortir des trois derniers. Spurs Web a récemment relayé une mise à jour de Fabrizio Romano, qui a déclaré que Man Utd était la destination de rêve de Richarlison en janvier, alors que l'attaquant cherche une sortie du stade Tottenham Hotspur. Maintenant, nous devons être sûrs que le joueur puisse venir jouer dès le premier jour.\" Pochettino est un grand fan de l'international anglais, ce qu'il a démontré lors de leur séjour ensemble à Chelsea.",
+  "mix": 2,
   "sumsrc": [
-   "spurs-5e3b3dd6c5"
-  ],
-  "sv": 4
- },
- {
-  "id": "bayern-8a805bf522",
-  "team": "bayern",
-  "title": "La malchance des blessures continue de hanter le FC Bayern",
-  "source": "Kicker",
-  "site": "kicker.de",
-  "url": "https://www.kicker.de/kompanys-anekdote-zum-verletzungspech-seit-luca-toni-nicht-mehr-gesehen-1280357/video#omrss",
-  "date": "2026-12-12T10:48:15Z",
-  "added": 1797098668002,
-  "cat": "blessure",
-  "lang": "de",
-  "link": "https://www.kicker.de/kompanys-anekdote-zum-verletzungspech-seit-luca-toni-nicht-mehr-gesehen-1280357/video#omrss",
-  "desc": "Das Verletzungspech verfolgt den FC Bayern weiter. Gegen Hoffenheim droht auch Michael Olise auszufallen. Trainer Vincent Kompany bezeichnet es als \"ein bisschen Schicksal\".",
-  "feed_all": 1,
-  "tr": 1,
-  "orig": "Kompanys Anekdote zum Verletzungspech: \"Seit Luca Toni nicht mehr gesehen\"",
-  "from": "de",
-  "cv": 2,
-  "dchk": 1,
-  "summary": "Matouš Srb s'entraîne sous la direction de Vincent Kompany avec les professionnels du Bayern. Michael Olise risque également de passer à côté contre Hoffenheim. L’entraîneur veut renverser la situation avec son style de football. En interne, cependant, il y a maintenant eu un examen, comme l'a rapporté l'entraîneur à la demande de SPORT1. Il n'a déménagé du Slavia Prague à Munich qu'au cours de l'été. Samedi, Christoph Freund a été interrogé sur Srb lors de la conférence de presse avant le match de Bundesliga au TSG Hoffenheim : « C'est un gars très talentueux qui a encore du chemin à parcourir, mais nous sommes très heureux qu'il soit avec nous.",
-  "mix": 5,
-  "sumsrc": [
-   "bayern-21fe840f59",
-   "bayern-3a316c13c2",
-   "bayern-74c40c4d7b",
-   "bayern-8a805bf522",
-   "bayern-ff439bf921"
+   "spurs-5e3b3dd6c5",
+   "spurs-6d703dc9e2"
   ],
   "sv": 4,
   "more": [
    {
-    "id": "bayern-ff439bf921",
-    "title": "La réaction du FC Bayern ? Voici comment Kompany a géré la défaite contre Prague",
-    "source": "SPORT1",
-    "site": "sport1.de",
-    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLTdqMjZ3Q2hMRGM5bmt0VjdFclMzc2xUVUVmajJNYWRJQ016VU1CX0FBVFZoZEJVdlNpcFB6QmJRZzN4OUhaYjVVdmJhaFdhOHBZNFBfQi1jaENqVktLdWdFNEhyRmdERVVDNlV6YW5ueHJtVFlibElyTTV2bXE2RTNobEtkVVVQRjlfMm1XamdDcHFXcUVuWTlR?oc=5",
-    "date": "2026-12-12T10:14:04Z",
-    "link": "https://www.sport1.de/news/fussball/bundesliga/2026/12/fc-bayern-in-hoffenheim-wohl-ohne-olise"
-   },
-   {
-    "id": "bayern-3a316c13c2",
-    "title": "Surprise à l'entraînement du Bayern : Kompany teste les anciens talents du Slavia",
-    "source": "FCBinside",
-    "site": "fcbinside.de",
-    "url": "https://fcbinside.de/2026/12/12/ueberraschung-im-bayern-training-kompany-testet-ex-slavia-talent/",
-    "link": "https://fcbinside.de/2026/12/12/ueberraschung-im-bayern-training-kompany-testet-ex-slavia-talent/",
-    "date": "2026-12-12T15:30:00Z",
-    "desc": "Vincent Kompany hat vor dem Hoffenheim-Spiel ein Campus-Talent bei den Profis mittrainieren lassen. Christoph Freund erklärt, wie er den 17-Jährigen einschätzt. Matouš Srb hat am Freitag mit den Profis des FC Bayern trainiert. Vincent Kompany nahm sich während der Einheit mehrfach Zeit für Gespräche mit dem 17-jährigen Mittelfeldspieler, wie die BILD beobachtete. Für Srb fiel […] Der Beitrag Überraschung im Bayern-Training: Kompany testet Ex-Slavia-Talent erschien zuerst auf FCBinside - Aktuelle FC Bayern News ."
-   },
-   {
-    "id": "bayern-21fe840f59",
-    "title": "Bundesliga - Kompany ressent « une pression sur le ballon » et reste fidèle à lui-même - Bayern - SZ.de",
-    "source": "SZ.de",
-    "site": "sueddeutsche.de",
-    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNNm1zQ19TN1VOa0ZRUUlFYXJtOFNMMThrUnpuc1BNTVlscFBabjJsNWdzQVRxVUpfRjVFUGQ3eFd4Ym9WVXpTbTR6RW1uSEZxZVZBcGc1djFOY1c1NkNOQWZhZ2k5REJrWlR5ZXhqNHlwUWhpQ0NES1MwdFRTWmltdFdpYW5rNFlMdUZsT0ZoTEhKejJEbl9YdndNaldydjdwdG4tRmtXMVgzb2Y4VXExeHRWYlpOSXY4NGwzTzJXbjEwYUVfaXFGWmg5TGsxYXR5Vl9LS0EzYUVCYjlhN0NoQnVMaDMxemoweGZHRS1aSldPZ0E?oc=5",
-    "date": "2026-12-12T11:35:24Z",
-    "link": "https://www.sueddeutsche.de/bayern/fussball-bundesliga-kompany-spuert-druck-auf-dem-kessel-und-bleibt-sich-treu-dpa.urn-newsml-dpa-com-20090101-261212-930-137523"
-   },
-   {
-    "id": "bayern-74c40c4d7b",
-    "title": "Mercato Bayern : faut-il croire un futur limogeage de Vincent Kompany ?",
-    "source": "TOP Mercato",
-    "site": "topmercato.com",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUlBLbjdRRW92b1VtZWo4dUNwWDd4M29GMlY5UlE2bk9mZjF5Q3pWb2ZxeGVZX1NsUWgwbExiamYzNmhNeFJIT0xYYW9IenF0V1FSdFUxdVlRXzI5ZGNmbWRFdVh4dUdmekRpZlllZVFQVU9qblBueWdLYnhITC01eVpaV0NHLWZFOVNWQXV6cTY1TUVYY1VyMWVmU2haT0g0c213S3pB?oc=5",
-    "date": "2026-12-11T20:47:30Z",
-    "link": "https://www.topmercato.com/2161916-mercato-bayern-faut-il-croire-un-futur-limogeage-de-vincent-kompany/"
+    "id": "spurs-6d703dc9e2",
+    "title": "Oubliez Richarlison, les derniers commentaires de Mauricio Pochettino suggèrent que la star de Tottenham, à 35 millions de livres sterling,…",
+    "source": "Howl.Link",
+    "site": "t.co",
+    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBxczgweDRiZ2J3SGRZeTFRV3JkOU43SHRKSVlaeU5JbzlYTzExeXFRV2x0OExFSGkxRXFR?oc=5",
+    "date": "2026-12-12T22:06:13Z",
+    "link": "https://t.co/gETtOuEwxO"
    }
-  ],
-  "title0": "L'anecdote de Kompany sur la malchance avec les blessures : \"Je n'ai pas vu Toni depuis Luca\""
+  ]
  },
  {
   "id": "nl-4b21e1f934",
@@ -1265,9 +1419,10 @@
   "cv": 2,
   "link": "https://sports.yahoo.com/soccer/articles/real-madrid-revive-interest-90-084000203.html",
   "dchk": 1,
-  "summary": "Le Real Madrid pourrait revoir sa recherche d'une solution à long terme au poste d'arrière droit l'été prochain, avec le défenseur de Tottenham Hotspur Pedro Porro de retour sur le radar de recrutement du club. Tottenham pourrait reconsidérer une décision en janvier pour Nicolo Tresoldi après sa difficile prestation en Ligue des champions contre Liverpool. L'international espagnol attire à nouveau l'attention au Santiago Bernabeu, même si tout accord potentiel impliquerait d'importantes considérations financières et sportives. Alors que Tresoldi a connu une campagne 2026/27 prolifique dans l’ensemble, trouvant le chemin des filets 15 fois toutes compétitions confondues pour l’équipe belge, sa performance modérée lors de la défaite 3-0 de Bruges en Ligue des champions contre les hommes d’Arne Slot a incité à une nouvelle prudence parmi les prétendants pesant les investissements majeurs de mi-saison.",
-  "mix": 2,
+  "summary": "Real Madrid could revisit their search for a long-term solution at right-back next summer, with Tottenham Hotspur defender Pedro Porro back on the club's recruitment radar. Tottenham could reconsider a January move for Nicolo Tresoldi after his difficult Champions League display against Liverpool. Selon Het Nieuwsblad, le Milan ne le lâchera pas pour moins de 40 millions, soit le double de son investissement de 2025 auprès du Genoa ; contrat jusqu'en juin 2030. The Spanish international is once again attracting attention at the Santiago Bernabeu, although any potential deal would involve significant financial and sporting considerations. Selon Football Italia, le défenseur de 24 ans compte déjà huit sélections avec la Belgique. Seule une offre hors normes ferait changer ses plans.",
+  "mix": 3,
   "sumsrc": [
+   "spurs-7d1b0696e9",
    "spurs-7d6d3fc829",
    "spurs-bb98f63b7e"
   ],
@@ -1281,33 +1436,17 @@
     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNEZ5U0hmXzVGV2hyMF9GanlBWTNlTjUweVFzSG5xLXBXZHZ3VDZNY3l5dVhsRjh4NEpGWVI3eENXVEdlS0lhNm5adkpnbXUyek5rNXZmY0Rpd2hpalNaTDBmdXhuOWU0RW9raVlRelBCNHV2TVZOT2pwc0pYUHc5TnNqeHlYdS1yMFRkV2QyanVTNFVVcC1LaG1fbXpvelA3TGJWajR0YjVsWFc2U0lfZWpoeVhUSzk5dkU3OU9oRDFLTkU?oc=5",
     "date": "2026-12-10T16:00:00Z",
     "link": "https://tothelaneandback.com/2026/12/10/tottenham-reconsider-january-move-nicolo-tresoldi-difficult-champions-league-display/"
+   },
+   {
+    "id": "spurs-7d1b0696e9",
+    "title": "De Winter attire Liverpool et Tottenham : le Milan veut 40 millions",
+    "source": "Tu Futbolero",
+    "site": "tufutbolero.com",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUHFDcHZIbFg0aFZUVjBka0pWTUd5cFNDX1dmZWIzSVlaazNWSUFnb214QUdWazhYSmZveTBTUkFjWVdNdER6c0Y0a0tPenFuYU9vYzM0OXRsWXh0NE5VajFkYS0xZElhSGd1NVF3dVM5aXYyMUprV1U2dC1QWnM5c1VxNEVKNm1qMlAySXFtbnZWMEJMZWlmMy0zd2JjRHhLQkhqQmJRLUQ?oc=5",
+    "date": "2026-12-12T18:43:55Z",
+    "link": "https://www.tufutbolero.com/fr/actualites/de-winter-attire-liverpool-et-tottenham-le-milan-veut-40-5caf9f"
    }
   ]
- },
- {
-  "id": "spurs-9a45c03998",
-  "team": "spurs",
-  "title": "Nouvelles du transfert de Tottenham: les Spurs préparent une décision « surprise » en janvier pour le gardien du PSG",
-  "source": "Sports Mole",
-  "site": "sportsmole.co.uk",
-  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdkw4RWlScGk3MDdZUEVUZE9JWE5oMURMdlhZd1pQamNjdkNQVVZ6ZUxaQ1o4a2E1M3lYSVgyUzJNYmpSbmFleDdDR2xRNGhuY25nMlBDb0lhTlJNRkNkQ3NFQU41SlQwMEhOR0hzTHN0aGRCNlhEeDBJLXBPVWpJLXFNMnZUZDlfb1Z4TkRUeUEwMm14UmJCZmowRFVvaTNoUGtQR0YtQkR4NDRfWEVYR0lZYUZmWEtlNjVWVm8wSWR3dGFkRnNPbnhn?oc=5",
-  "date": "2026-12-12T07:46:00Z",
-  "added": 1797065504487,
-  "cat": "transfert",
-  "lang": "en",
-  "rumeur": true,
-  "tr": 1,
-  "orig": "Tottenham transfer news: Spurs plot 'surprise' January move for PSG goalkeeper",
-  "from": "en",
-  "cv": 2,
-  "link": "https://www.sportsmole.co.uk/football/spurs/transfer-talk/news/tottenham-plot-surprise-january-move-for-psg-goalkeeper_611062.html",
-  "dchk": 1,
-  "summary": "Tottenham Hotspur envisagerait de faire un pas pour le gardien du Paris Saint-Germain Lucas Chevalier, qui pourrait chercher un coup dans la fenêtre de janvier. Antonin Kinsky a débuté les 14 matches de Tottenham cette saison et a déjà gardé six cages inviolées, les Spurs affichant un bilan défensif impressionnant après avoir encaissé seulement 13 buts. Le Français était sans doute le meilleur gardien de Ligue 1 lors de la campagne 2024-25, ce qui lui a valu de rejoindre le PSG, et il ne fait aucun doute sur sa qualité. Recevez GRATUITEMENT des actualités quotidiennes et des aperçus détaillés des matchs des plus grandes ligues et compétitions du football mondial, directement dans votre boîte de réception.",
-  "mix": 1,
-  "sumsrc": [
-   "spurs-9a45c03998"
-  ],
-  "sv": 4
  },
  {
   "id": "benfica-6b41d3308c",
@@ -4046,52 +4185,6 @@
   ]
  },
  {
-  "id": "spurs-8518c6eeb4",
-  "team": "spurs",
-  "title": "Roberto De Zerbi confirme une énorme augmentation des blessures à Tottenham dans la mise à jour de six joueurs pour Hull City",
-  "source": "Football London",
-  "site": "football.london",
-  "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORGRrTnFzUGhVaTMybi05T1NfcmJnVGpSeHh1a2hfSHV3T1ZXeklHR1o1NFFNdWg4dkszc0w2Y1FTYWZyaDVraW1XQVh3eUNhaF92THZPeHExRmJ0elduWVNrVVJZM0Z0WUZVUlNTRFdsdGd0dGpwdVV0RTRUMW02NFk2VjRzQ05CS3N6LTdQamZLbmVC?oc=5",
-  "date": "2026-12-10T13:55:06Z",
-  "added": 1796924317849,
-  "cat": "blessure",
-  "lang": "en",
-  "tr": 1,
-  "orig": "Roberto De Zerbi confirms huge Tottenham injury boost in six-player update for Hull City",
-  "from": "en",
-  "cv": 2,
-  "link": "https://www.football.london/tottenham-hotspur-fc/news/roberto-de-zerbi-mathys-tel-35037019",
-  "dchk": 1,
-  "summary": "Mathys Tel est de retour pour Tottenham et disponible pour jouer contre Hull City lundi soir, a confirmé Roberto De Zerbi. Les Spurs ont été calmes et disciplinés pendant une grande partie du derby du nord de Londres et n’ont pas eu la chance de marquer un seul point. Nous devons très bien préparer ce match car c'est un match difficile. James Maddison, Micky van de Ven, Luca Williams-Barnett et Sandro Tonali n'ont pas été aperçus à l'entraînement aujourd'hui, mais De Zerbi a confirmé que la forme physique du quatuor est gérée et qu'ils sont tous disponibles pour la sélection. Il a également fourni une mise à jour encourageante sur Udogie. « Nous sommes en début de semaine et nous devons gérer du mieux que nous pouvons.",
-  "mix": 3,
-  "sumsrc": [
-   "spurs-69c668447e",
-   "spurs-8518c6eeb4",
-   "spurs-ef7b08883f"
-  ],
-  "sv": 4,
-  "more": [
-   {
-    "id": "spurs-69c668447e",
-    "title": "Roberto De Zerbi fait le point sur les blessures de l'équipe de Tottenham avant le voyage à Hull City avec VDV et LWB",
-    "source": "To The Lane And Back",
-    "site": "tothelaneandback.com",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPXzV1TXdmQ2FZSFRvclhKZW5nNEp5RWdoT2VNWnpuWlZnRHV2dXJ6TWpsNHhXeE5ZV3d3YWFscXhDYmdkLTR2Rk0zRFNvLUhPdjlOQWcxLVU4Mi1sWS1TVXB3VEthQ0FDLWxRc0dGN0ZRbmdua1ZmUU80elkxRVJCNEJWbmQ5czRFYnRTYlU5dzdyYzQ4ZU1GMndyY0lkdGhDTkxENA?oc=5",
-    "date": "2026-12-10T19:09:31Z",
-    "link": "https://tothelaneandback.com/2026/12/10/roberto-de-zerbi-tottenham-squad-injury-update-hull-city-game/"
-   },
-   {
-    "id": "spurs-ef7b08883f",
-    "title": "\"Ils le méritent\" - Hull City reçoit les éloges du patron de Tottenham Hotspur, Roberto De Zerbi",
-    "source": "Yorkshire Post",
-    "site": "yorkshirepost.co.uk",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbkxWRjdmZnd4Zy1QRExycFIzTGpxMTlVVVJIV0FDeGZCRDRESzEtM1dYTU1nLTBXS2YyaHNENzBybnZLUUNuUGxHcnY3czh4SHZkNUZ2bFBVT2JRdUlzX016SVZZZElQOXhRTnEwcWhIUzk1MUhXcmFhSFFZS2c4R2N5OWZyRWJabTlLenpzRFFpUHRTdWJGVl9qbThRc1lH?oc=5",
-    "date": "2026-12-11T09:47:00Z",
-    "link": "https://www.yorkshirepost.co.uk/sport/football/hull-city-tottenham-hotspur-roberto-de-zerbi-9499677"
-   }
-  ]
- },
- {
   "id": "ski-fdbcac82a3",
   "team": "ski",
   "title": "Ski alpin. Premier podium en Coupe d'Europe pour la Haut-Alpine Emy Charbonnier, top 6 pour Axelle Chevrier",
@@ -4295,95 +4388,6 @@
   ],
   "sv": 4,
   "more": []
- },
- {
-  "id": "stuttgart-cafa9828da",
-  "team": "stuttgart",
-  "title": "Le VfB Stuttgart est toujours à la traîne par rapport à ses exigences",
-  "source": "Kicker",
-  "site": "kicker.de",
-  "url": "https://www.kicker.de/eine-niederlage-die-mehr-als-eine-niederlage-ist-1279712/video#omrss",
-  "date": "2026-12-09T23:18:36Z",
-  "added": 1796861386832,
-  "cat": "match",
-  "lang": "de",
-  "link": "https://www.kicker.de/eine-niederlage-die-mehr-als-eine-niederlage-ist-1279712/video#omrss",
-  "desc": "Der VfB Stuttgart hinkt seinen Ansprüchen weiter hinterher, sagt kicker-Reporter Georgios Moissidis nach der 0:1-Pleite gegen Lille OSC.",
-  "feed_all": 1,
-  "tr": 1,
-  "orig": "\"Eine Niederlage, die mehr als eine Niederlage ist\"",
-  "from": "de",
-  "cv": 2,
-  "dchk": 1,
-  "summary": "Le VfB Stuttgart est toujours à la traîne par rapport à ses exigences, a déclaré le journaliste du kicker Georgios Moissidis après la défaite 0-1 contre le Lille OSC.",
-  "mix": 1,
-  "sumsrc": [
-   "stuttgart-cafa9828da"
-  ],
-  "sv": 4,
-  "title0": "\"Une défaite qui est plus qu'une défaite\"",
-  "more": [
-   {
-    "id": "stuttgart-ee42303ca8",
-    "title": "LOSC - Benjamin André très satisfait de la belle victoire du LOSC face au VfB Stuttgart",
-    "source": "MadeInFoot",
-    "site": "madeinfoot.ouest-france.fr",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdEFyR2UxYzhBZDd4anVTRGxzb1NKUmJub3VzVDlMVHZ2N1cwbWNkb2FJeDJYWXNSb0JTOFBBMENvTTFfMDFfWk9hZzZBYkd0Rkw4TzdNLUxXNDZndGNuck9IT3p0SUhyMmtybXpSTl9LQWoyUS1pVUN6YjduU2s2aTNVTjhQTkg4R1Z0ZjBnZ1BMSFZKdDZsZXRoQmExQ3BnVFF0QmswNk9EWkFjeXIyWVpnQjdJTTBxTFJXSV8xNTZNNWh2akVGV2NMSlBZN0lKalJ6Q1RPT1ktQ01jLUxz?oc=5",
-    "date": "2026-12-09T22:10:00Z",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-losc-benjamin-andre-tres-satisfait-de-la-belle-victoire-du-losc-face-au-vfb-stuttgart-548596.html"
-   },
-   {
-    "id": "stuttgart-ab7362a6a7",
-    "title": "Le LOSC décroche une victoire précieuse à Stuttgart pour continuer de croire aux play-offs de la Ligue des champions",
-    "source": "L'Équipe",
-    "site": "lequipe.fr",
-    "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPTUhBSFFqcWtuN2MzQ05jSDg4akJMZWR4X1JYWWF3QWctNkxfLV9ZMWw2Q05sd0JVa3dtaFZTYkRldHc0ZlRvcW5JYlhmQkFCUHczNnR4SUxlR21VVTltRmc5SkotTlNmckc0UUluS3I2ZjlBcUJfT0xlYS04Tl8wNVZjTTVnb040UVVfNnZweGk4ZlVCaWZoMEtsVWI5U21MSW04bmNIYzVCb1B1ZTFKVkUteDhLSUlxTVdHSm9hc1Z5ODJPNWNWRC1FSGdaY293blVuanRsQ1ZDVHpRRUtCcElUZUpGOEpOenVQNF9CVlRtbGRjekV5TkpyWQ?oc=5",
-    "date": "2026-12-09T21:53:41Z",
-    "link": "https://www.lequipe.fr/Football/Actualites/Le-losc-decroche-une-victoire-precieuse-a-stuttgart-pour-continuer-de-croire-aux-play-offs-de-la-ligue-des-champions/1749724"
-   },
-   {
-    "id": "stuttgart-1cfcbf34c2",
-    "title": "LOSC - Malgré la victoire face à Stuttgart, Olivier Létang tape du poing sur la table et réclame davantage à ses joueurs",
-    "source": "MadeInDogues",
-    "site": "madeindogues.ouest-france.fr",
-    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPMW1zdkJpX29wNlVveHkzeEFGdjhVeHpkUndJM3Q3dzJWenFMM3dkNFpTZXJKcDNWOWhxRVM2RXg4c2drSEtnLS1aaU9NdFNldjY0bDZtZEluN3R4QkhPS29YUWxGbDVLYmF4eGxpTEhpaUxrVDlGdHM4eE00a1lrblRWRTZLQVBUeUFuRS1vdl84SkF3YlBzVGllbnowTnQ5S0hFbENvVWhpU25BQTI3MmU2bVVqWUIxR3ZjQ1VhS2lZbDhTSFFhYmJCdlFISmJybU8wRGo3WWpWYVBHYXE3cC1zYXM4Nm9kRk5aU3I2dkxnX3RXTE5vbTQzU3BMNU9EN3d6ek9KaHFMX1di?oc=5",
-    "date": "2026-12-10T08:44:00Z",
-    "link": "https://madeindogues.ouest-france.fr/infos/article-losc-malgre-la-victoire-face-a-stuttgart-olivier-letang-tape-du-poing-sur-la-table-et-reclame-davantage-a-ses-joueurs-548657.html"
-   },
-   {
-    "id": "stuttgart-3036ff4320",
-    "title": "Revivez Stuttgart - Lille (0-1)",
-    "source": "SO FOOT.com",
-    "site": "sofoot.com",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1tNU52bUNsb041OGJBajJySFJYRTctTVdOcDVHX2MyZnVZcDVTbF90b3Z6MXNTcjZCY0NWSFRCdGRFdVhSeWpzTFJaam9YZUpHLXIwLVRBMDNfQWpRV3FyNnpseU9POE00?oc=5",
-    "date": "2026-12-09T22:08:14Z",
-    "link": "https://www.sofoot.com/articles/en-direct-stuttgart-lille"
-   },
-   {
-    "id": "stuttgart-2dbecbb7b1",
-    "title": "VfB Stuttgart contre OSC Lille : Encore une erreur, ça ne sert à rien – ce que Sebastian Hoeneß exige maintenant",
-    "source": "Stuttgarter Zeitung",
-    "site": "stuttgarter-zeitung.de",
-    "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNNnZJV25jVWFVOHJSa3hOa0FTMFdrLWxsd01yeVdNWk50bnF3MHhYcVRjZmlwcmg5UHpxWXI3TklJbURid1AzQUZHQ3QxRHNYMG5DSDA4SHRnZjZMNlBZc3hVdlNnNXpZc2lVOHVCakpnU0ZwdHFMeTIxR0tMLXo0THkya2FOZjBfNkY3SW1CeHEtSmJVZE95WjUxR2hxWVZJNHJQcnI1dTRfYzFHNnVfTWN0NERqcUFDeFpUT0lub0ZNY1pvNnRTVUg4SHhGRkhMRWxvM0hhaWhNN2pqSFpiUWR2M2xvUTZRaFJ1ZWdOa0lBMEI4N0RMX2hCclFoZjg?oc=5",
-    "date": "2026-12-09T22:34:24Z"
-   },
-   {
-    "id": "stuttgart-12f4253060",
-    "title": "Ayase Ueda marque dès la 3e minute, Lille gagne 1-0 sur la pelouse de Stuttgart",
-    "source": "Le Quotidien du Sport",
-    "site": "lequotidiendusport.fr",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOcVYxUWhWMjBlYmprT0xIOXJuamF5ZVJpQS1iX1phdmlMZmo2U2U4MjNfU2YzR3ZYYklPZTlNR0RPRk5PMWpWWGY4dk5DUVNIU1gzSGM3WTI2d2pXYlYtc05TUWhZWkJqRkZ2b2s4dWZIVHV5VUh3X09aOXB4ZXNXVk1WcWlKWlNtOHctRE9VdEp3UDR1SFRZRzg2aW0wZ2xObkF2cDdIcVpQUHkwUWVBa2FWRQ?oc=5",
-    "date": "2026-12-10T06:47:57Z"
-   },
-   {
-    "id": "stuttgart-9fbd4bf92a",
-    "title": "Ligue des champions : Ueda permet à Lille de s'imposer à Stuttgart et d'entretenir l'espoir une qualification (0-1)",
-    "source": "ici.fr",
-    "site": "ici.fr",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVVFReS0zZW10UEtHaU1GMVdtTXk1cXNlYlFsMFhWVWZxdUNaMjlpMndFMHcxWlYtUXc2d2dacVJxMjhjY1ZRWDBrM0hDNDVfYlRuaWZ3cU9ydE45UjQ3ZTNidGJ4eUwxcXAwUEFUSUFfeGZkajlVQlFPVUt5dVl4SXN2UGJtYk1WVG0xN3R4VE5nZE1SejQ1b0xhQ041Zi1YNGhCZGtqbWtkNzVwWWtGNWZxcm9JN09QX2pTTlF0WGhpYmQySXFiOUo4TnhIVnFGNjZibA?oc=5",
-    "date": "2026-12-10T06:20:31Z"
-   }
-  ]
  },
  {
   "id": "nl-385de8516a",
@@ -4966,40 +4970,6 @@
   "mix": 1,
   "sumsrc": [
    "lhc-920a75c120"
-  ],
-  "sv": 4
- },
- {
-  "id": "spurs-cf48ec1a11",
-  "team": "spurs",
-  "title": "La légende des Spurs et du Danemark Christian Eriksen annonce sa retraite à 34 ans",
-  "source": "L'Équipe",
-  "site": "lequipe.fr",
-  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNYW81OEtrZ2VtYzNEbDlicWZXWU1WSHd0M0NMSDl3YTVRRDlKTUhsZGx0Sjc1c2tLOHRHdm1FWUJnUXl5VGpkUmVxTHo1ZG5acXd3elBjd2NlTklpLVR0Ri1Qa0g1b2JLenpKa01ueTU1QjMxdDlqM28tWldPdnZYMUFPOFB1OWRDbUNhSVJoNWlDV3k5SmZyNEFuTEgtQVBQZFZ2X3lpTDU2dzlKUmktd3BldExybkNHS0Q2Ymp0U2pmb040WGVyYUk4WEw3UQ?oc=5",
-  "date": "2026-12-09T13:21:41Z",
-  "added": 1796823531710,
-  "cat": "coulisses",
-  "lang": "fr",
-  "tr": 1,
-  "cv": 2,
-  "link": "https://www.lequipe.fr/Football/Actualites/La-legende-des-spurs-et-du-danemark-christian-eriksen-annonce-sa-retraite-a-34-ans/1749545",
-  "dchk": 1,
-  "noread": 1,
-  "more": [
-   {
-    "id": "spurs-afe11e7e8d",
-    "title": "Tottenham rend un hommage sincère en 14 mots à Christian Eriksen après l'annonce de sa retraite",
-    "source": "To The Lane And Back",
-    "site": "tothelaneandback.com",
-    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRDREWUU2SzJSYlU3V0sxWjk4RlNzcG1ORTJUM01wYjlLWGE1dnYxZUVzNlZMcXpQZG9tUHVKUkpsMVd2U21NZTJfc1NxVGJRVk9oUDdfM0pmNGVNTjZLRWNQWTJEemhMeUQwQkU4MXE1d1ZaVW1IMlJQU0c4SDZ5ZGJ6Y1hyZ3N6Mkc5MVJROG56S3I1SjhjN1RYVFBmWUpVQkZGQ3p4Yl9fMUVzUWhkZXhvSzZQY2tPRUpURA?oc=5",
-    "date": "2026-12-09T21:09:31Z",
-    "link": "https://tothelaneandback.com/2026/12/09/tottenham-heartfelt-tribute-christian-eriksen-following-retirement-announcement/"
-   }
-  ],
-  "summary": "Tottenham Hotspur rend hommage à Christian Eriksen sur X après que l'ancien milieu de terrain des Spurs a annoncé sa retraite du football à 34 ans. Au cours de plus de six saisons à White Hart Lane, Wembley et au Tottenham Hotspur Stadium, le maestro danois a disputé plus de 300 apparitions toutes compétitions confondues, dont 226 matches de Premier League au cours desquels il a inscrit 51 buts et 59 passes décisives, s'imposant comme le rythme cardiaque de l'équipe de Mauricio Pochettino. Ayant quitté Wolfsburg d'un commun accord en septembre à la suite d'un nouvel effondrement sur le terrain lors du match international du Danemark contre l'Ukraine en juin, Eriksen a confirmé mercredi que se retirer était entièrement sa propre décision, admettant que c'était le bon moment pour clôturer le livre sur une vie dans le jeu.",
-  "mix": 1,
-  "sumsrc": [
-   "spurs-afe11e7e8d"
   ],
   "sv": 4
  },
@@ -6003,6 +5973,29 @@
   ],
   "sv": 4,
   "dchk": 1
+ },
+ {
+  "id": "nl-9a3ee34cf4",
+  "team": "nl",
+  "title": "Seules deux équipes de National League peuvent vraiment être reléguées",
+  "source": "watson",
+  "site": "watson.ch",
+  "url": "https://www.watson.ch/fr/sport/hockey-sur-glace/158616003-hockey-seuls-kloten-et-les-lakers-peuvent-etre-relegues",
+  "date": "2026-12-03T04:31:58Z",
+  "added": 1797114092205,
+  "cat": "club",
+  "lang": "fr",
+  "link": "https://www.watson.ch/fr/sport/hockey-sur-glace/158616003-hockey-seuls-kloten-et-les-lakers-peuvent-etre-relegues",
+  "desc": "Des poids lourds comme Davos et Fribourg sont actuellement en crise. Mais ils n'ont aucun souci à se faire: même en perdant le barrage contre le champion de Swiss League, ils ne seraient pas relégués. Voici pourquoi. Pour comprendre le problème, un petit détour par la politique du hockey s’impose. La promotion et la relégation, directes ou indirectes, font partie de la culture sportive européenne, toutes disciplines confondues. La sanction de l’échec, avec la relégation, et l’espoir de nouveaux jours de gloire, avec la promotion, donnent du ressort à la compétition. En haut, le cauchemar de la relégation mobilise supporters et investisseurs pour sauver leur club. En bas, le rêve de la promotion les mobilise pour le faire monter. Le commerce des rêves a toujours été l’oxygène du sport professionnel. Ceux qui sont en haut cherchent à se prémunir contre la descente. Ceux qui sont en bas che",
+  "tr": 1,
+  "cv": 2,
+  "dchk": 1,
+  "summary": "En National League de hockey sur glace, seuls Rapperswil et Kloten pourraient vraiment être relégués en Swiss League. La promotion et la relégation, directes ou indirectes, font partie de la culture sportive européenne, toutes disciplines confondues. En haut, le cauchemar de la relégation mobilise supporters et investisseurs pour sauver leur club. Le commerce des rêves a toujours été l’oxygène du sport professionnel. Ceux qui sont en bas cherchent à faciliter la montée. Au lieu de deux ligues à 12 équipes, nous en avons désormais une à 14 et l’autre à 10.",
+  "mix": 1,
+  "sumsrc": [
+   "nl-9a3ee34cf4"
+  ],
+  "sv": 4
  },
  {
   "id": "lhc-9037bbcc52",
