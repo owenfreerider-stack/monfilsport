@@ -1,5 +1,31 @@
 [
  {
+  "id": "stuttgart-48f430be89",
+  "team": "stuttgart",
+  "title": "« Hoeneß a reconnu les signes des temps » : Stuttgart avec un nouveau courage",
+  "source": "Kicker",
+  "site": "kicker.de",
+  "url": "https://www.kicker.de/hoeness-hat-die-zeichen-der-zeit-erkannt-stuttgart-mit-neuem-mut-1280507/video#omrss",
+  "date": "2026-12-12T18:53:53Z",
+  "added": 1797103001935,
+  "cat": "club",
+  "lang": "de",
+  "link": "https://www.kicker.de/hoeness-hat-die-zeichen-der-zeit-erkannt-stuttgart-mit-neuem-mut-1280507/video#omrss",
+  "desc": "Der VfB Stuttgart findet mit dem 2:1 gegen Union Berlin in die Erfolgsspur zurück und Trainer Sebastian Hoeneß hat anscheinend die richtigen Schlüsse gefasst. kicker-Reporter Georgios Moissidis berichtet.",
+  "feed_all": 1,
+  "tr": 1,
+  "orig": "\"Hoeneß hat die Zeichen der Zeit erkannt\": Stuttgart mit neuem Mut",
+  "from": "de",
+  "cv": 2,
+  "dchk": 1,
+  "summary": "Le VfB Stuttgart est de nouveau sur le chemin du succès avec une victoire 2-1 contre l'Union Berlin et son entraîneur Sebastian Hoeneß semble avoir tiré les bonnes conclusions. rapporte le journaliste kicker Georgios Moissidis.",
+  "mix": 1,
+  "sumsrc": [
+   "stuttgart-48f430be89"
+  ],
+  "sv": 4
+ },
+ {
   "id": "bayern-e484fd07d2",
   "team": "bayern",
   "title": "Succès sportif au lieu d’un contrat à un million de dollars : Matthäus appelle à repenser le Bayern",
@@ -155,7 +181,7 @@
   "cv": 2,
   "link": "https://glorioso1904.pt/benfica-perde-com-o-mafra-aos-905-e-soma-a-segunda-derrota-seguida-3-2",
   "dchk": 1,
-  "summary": "L'équipe de jeunes de Benfica a perdu face au CD Mafra, 3-2, ce samedi matin, sur le terrain n°1 du Campus adidas Benfica, lors d'un match de la 15ème journée de la Série 2 de la 1ère phase du Championnat National U19. Appelé à se transformer, Tomás Almeida décochait une bonne frappe, mais le gardien de Mafra empêchait le deuxième but de Benfica (23e). Benfica s'incline face à Mafra à 90'+5 et enregistre la deuxième défaite consécutive (3-2) Benfica renoue avec la victoire et prend la tête du championnat (2-0) Malgré la plus grande production offensive de l'équipe Glorioso, les visiteurs ont rétabli l'égalité à la 47e minute, avec Marco Figueiredo marquant 1-1. C'est Mafra qui a réussi un autre changement dans le score, à la 68', lorsque Francisco Santos, de la tête, a donné la meilleure séquence sur un corner de la droite (2-1).",
+  "summary": "L'équipe de jeunes de Benfica a perdu face au CD Mafra, 3-2, ce samedi matin, sur le terrain n°1 du Campus adidas Benfica, lors d'un match de la 15ème journée de la Série 2 de la 1ère phase du Championnat National U19. Appelé à se transformer, Tomás Almeida décochait une bonne frappe, mais le gardien de Mafra empêchait le deuxième but de Benfica (23e). C'est Mafra qui a réussi un autre changement dans le score, à la 68', lorsque Francisco Santos, de la tête, a donné la meilleure séquence sur un corner de la droite (2-1).",
   "mix": 1,
   "sumsrc": [
    "benfica-0871b40a29"
@@ -309,11 +335,12 @@
   "from": "de",
   "cv": 2,
   "dchk": 1,
-  "summary": "Harry Kane arbeitet nach seiner schweren Sprunggelenksverletzung intensiv an seinem Comeback beim FC Bayern. Harry Kane évoque sa blessure aux ligaments de la cheville, sa préparation rigoureuse et sa volonté de revenir plus fort avec le Bayern Munich et l’Angleterre. „Ich habe mich noch nie so gut gefühlt wie jetzt, und ich bin mir sicher, dass ich dieses Niveau wieder erreichen kann, sobald ich wieder voll fit bin“, erklärte der Bayern-Star im Gespräch mit dem britischen Independent. La sélection anglaise aura alors une belle occasion de mettre fin à 60 ans d’attente d’un trophée international masculin. Die Aussicht auf eine baldige Rückkehr des Engländers ist auch einer der Gründe, weshalb die Münchner derzeit bei der Verpflichtung eines neuen Mittelstürmers auf die Bremse treten.",
-  "mix": 2,
+  "summary": "Harry Kane travaille intensivement à son retour au FC Bayern après sa grave blessure à la cheville. Il livre également ses secrets de remise en forme et revient sur un moment privilégié avec José Mourinho. \"Je ne me suis jamais senti aussi bien qu'aujourd'hui et je suis sûr que je pourrai à nouveau atteindre ce niveau dès que je serai à nouveau en pleine forme\", a expliqué la star du Bayern dans une interview au British Independent. Malgré ses performances exceptionnelles ces dernières années, l’international anglais voit toujours en lui un potentiel de développement. « Je pense qu'être prêt à jouer est la meilleure chose que vous puissiez faire pour votre équipe et votre entraîneur. Cela permettrait de disputer les éventuels barrages de la Ligue des Champions.",
+  "mix": 3,
   "sumsrc": [
    "bayern-5799c8f467",
-   "bayern-7d7715ee48"
+   "bayern-7d7715ee48",
+   "bayern-e9988089f7"
   ],
   "sv": 4,
   "title0": "« Je ne me suis jamais senti aussi bien » : Kane déclare la guerre malgré sa blessure",
@@ -326,6 +353,15 @@
     "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNVVBCRkFzTVpoWkllbHVvRkF3ME9INk1aNlV6Vy14SW1zRUtXSWE2TGliTFRZRWM5NWRzN2tBaWZqeldkRndwdEtURE5JUXlEa2t6Wnk1UE9wVF9jbFN4YTY1QUItYmx5OGg2ZHBBVVVCT282d21yQTRYdHhhWmhYdXBsZXBwVEhHSkZHWFZpRS1OT18yaFJvLWViLWs3RU9JbWRuV2xzclQ0cnprY3Y3UU1uUlBvOGczN005YUVTd2JGUVVfSzJFTWJTSFdtOVM2UVR3RGJXdWg4elJoNDVoUFhaUldmVHpOVDN5QURCdE5NYk9hQzJTZjJNU0ZpVTN6YnhNaTFNeE85dkFaR3BZUTRHNA?oc=5",
     "date": "2026-12-12T15:00:46Z",
     "link": "https://www.goal.com/fr/news/harry-kane-evoque-sa-blessure-aux-ligaments-de-la-cheville-sa-preparation-rigoureuse-et-son-retour-avec-le-bayern-munich-et-l-angleterre/blt1034f815eaf586cd"
+   },
+   {
+    "id": "bayern-e9988089f7",
+    "title": "Un retour au FC Bayern ? Harry Kane annonce de grandes choses",
+    "source": "SPORT1",
+    "site": "sport1.de",
+    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX0hubUI2ZkR5bVJhX0JkNFUzRmlTN3RPdkxUNXRuTVluWHJoelRNM1NNN0hOUVpxY1IyOHRIWWVYRk5ucWc4M0pRNjNudWQxQzNMeS12VFhsMlBabUVfNDNLWm5QaF8zRk55dGVLVk8tQnljTTJvQV9yU1YxV2VOWmFkRURJcXVPM0FtRlhMeUt5MDBZdGNDd1VNOVFrdUpKMjVkeWcxR3JSVDNydGc?oc=5",
+    "date": "2026-12-12T16:07:00Z",
+    "link": "https://www.sport1.de/news/fussball/bundesliga/2026/12/comeback-beim-fc-bayern-harry-kane-kuendigt-grosses-an"
    }
   ]
  },
@@ -479,6 +515,38 @@
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeXRiMWc5c3d5SVpDeDdhbU9ucU1CaktjQ0VUMVNDZF82amtKV2FnQ0w0c0pORElYR2ZTV0xZa2Z0dURXc0ZFbEk5VktZSlFzaVVPWHJySWhiV0NQclR4dmZFSTl1V0VmbnR6bzUxQWtpVmFBRlVfTHZzMUhFbEpxbjFXcE56TDJENlh1SFY0UDJZQ0dUMzZ3RjNsclBtUkZEeFRFcVBVbHluUQ?oc=5",
     "date": "2026-12-12T17:24:09Z",
     "link": "https://www.bild.de/sport/fussball/fc-bayern-urbig-und-olise-fehlen-in-hoffenheim-6b1d79c8c406446a2f004501"
+   },
+   {
+    "id": "bayern-4964c4a90b",
+    "title": "PSG : Le directeur sportif du Bayern Munich ferme une nouvelle fois la porte à un départ de Michael Olise",
+    "source": "Footeo News",
+    "site": "news.footeo.com",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSFRpZ1BXRld5X0NuR2NtNHZIczZMcHBoVG9NYTJ1MkxmYm1rT2RDSW9YaEc1ZUtGM3d1elBxVUpsbV9PUm5SblJKbWpESUp2dmxpcFlGZWJoVDU1UkRqN01XU0oxZS0yNVpxUWd0RVJZSVFKeThHcWNjeE15YjgwNURrZmRnTnBaYnpaR2Z6cXF3cmRqemZDZDFwU2xqT0RfdXJRM19aOWxiZUR1Q203M0tvWUNUSU1MRS1vQllvb2l2LUQxNjMxMHhWU3NVMEZxdHg4VUF2dHpyWER6?oc=5",
+    "date": "2026-12-12T17:50:00Z"
+   },
+   {
+    "id": "bayern-65a4f3161e",
+    "title": "Football - Médias : Olise du Bayern menace d'échec contre Hoffenheim - Bayern - SZ.de",
+    "source": "SZ.de",
+    "site": "sueddeutsche.de",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZ0lmZGJ4RGJmbWNYUEFvSF8xUFo2TFh1anpPWmlNb3ppUkJhWnN2OFJIZE9ReEdQZ2FHOFplSG1UY0NOWFc1S3RFcTFYcmI4YVVzYnRFYjZ0dGpCVTFHRXlpM214RjAxOTlMWF9MSUt0cXV6MzhOMUxlV01HWjFVYjltcEZFdG5jTWIxTzkxMG00ZVdQTzFyRlh1QkxQdFBXT1RBVDlsckdlV0hTaVc2YzZ4SmVJUFg2NUhZdHRIRE8zbTZTN2dnRnUtU1FvT2xhT2pRamdGaUlzWWVIY1E?oc=5",
+    "date": "2026-12-11T14:52:29Z"
+   },
+   {
+    "id": "bayern-ad83356581",
+    "title": "Neppe avant le derby parisien : \"Je n'ai regardé le PSG contre le Bayern qu'au stade\"",
+    "source": "Kicker",
+    "site": "kicker.de",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQREJKcndYLWc3TlhVcExMQUdEaTBaWE1HTUlfdDBBbnRycWJBSGswbGdjeUtfa25aam1jQl9XS29qZllmOFhHaE9ZT1otVzVKbDJINE44VTVLdzQzVWEybVUtdXdHRTI0aEhSdWNIeGRGbVR0bWZoX3RaQXVnWWZKTkJuWmxWLWJwX0JMNG5HalpoVHE4cTJkRmdieWZVcGduQkJ5MUkwb05PSC15V1hLNGtSUHZwT3B0?oc=5",
+    "date": "2026-12-11T18:18:39Z"
+   },
+   {
+    "id": "bayern-4fa1037415",
+    "title": "Mercato PSG : Le Bayern envoie un message clair pour Olise",
+    "source": "Foot Sur 7",
+    "site": "foot-sur7.fr",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX283MDJPSUpSSXJPYVJOYV9TeWliS1Z1OUxuVjI4cXdKRmE0bzIwU2xxb3NJSFM3VGpQQmYwa3ZFYjd2aDJVUm9mVnNfN0R1Q2IwS3V0bnNEN010UWh3ZjVoRnY5T2tNZmN1QjhybnhYbmt3RHdHTHVCX1VsdlNtbVljeXdtcHJ2aEhieXpZN3ZQZw?oc=5",
+    "date": "2026-12-12T00:18:00Z"
    }
   ],
   "dchk": 1,
@@ -570,7 +638,7 @@
  {
   "id": "bayern-8a805bf522",
   "team": "bayern",
-  "title": "L'anecdote de Kompany sur la malchance avec les blessures : \"Je n'ai pas vu Toni depuis Luca\"",
+  "title": "La malchance des blessures continue de hanter le FC Bayern",
   "source": "Kicker",
   "site": "kicker.de",
   "url": "https://www.kicker.de/kompanys-anekdote-zum-verletzungspech-seit-luca-toni-nicht-mehr-gesehen-1280357/video#omrss",
@@ -586,12 +654,56 @@
   "from": "de",
   "cv": 2,
   "dchk": 1,
-  "summary": "La malchance des blessures continue de hanter le FC Bayern. Michael Olise risque également de passer à côté contre Hoffenheim. L'entraîneur Vincent Kompany le décrit comme « un peu du destin ».",
-  "mix": 1,
+  "summary": "Matouš Srb s'entraîne sous la direction de Vincent Kompany avec les professionnels du Bayern. Michael Olise risque également de passer à côté contre Hoffenheim. L’entraîneur veut renverser la situation avec son style de football. En interne, cependant, il y a maintenant eu un examen, comme l'a rapporté l'entraîneur à la demande de SPORT1. Il n'a déménagé du Slavia Prague à Munich qu'au cours de l'été. Samedi, Christoph Freund a été interrogé sur Srb lors de la conférence de presse avant le match de Bundesliga au TSG Hoffenheim : « C'est un gars très talentueux qui a encore du chemin à parcourir, mais nous sommes très heureux qu'il soit avec nous.",
+  "mix": 5,
   "sumsrc": [
-   "bayern-8a805bf522"
+   "bayern-21fe840f59",
+   "bayern-3a316c13c2",
+   "bayern-74c40c4d7b",
+   "bayern-8a805bf522",
+   "bayern-ff439bf921"
   ],
-  "sv": 4
+  "sv": 4,
+  "more": [
+   {
+    "id": "bayern-ff439bf921",
+    "title": "La réaction du FC Bayern ? Voici comment Kompany a géré la défaite contre Prague",
+    "source": "SPORT1",
+    "site": "sport1.de",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLTdqMjZ3Q2hMRGM5bmt0VjdFclMzc2xUVUVmajJNYWRJQ016VU1CX0FBVFZoZEJVdlNpcFB6QmJRZzN4OUhaYjVVdmJhaFdhOHBZNFBfQi1jaENqVktLdWdFNEhyRmdERVVDNlV6YW5ueHJtVFlibElyTTV2bXE2RTNobEtkVVVQRjlfMm1XamdDcHFXcUVuWTlR?oc=5",
+    "date": "2026-12-12T10:14:04Z",
+    "link": "https://www.sport1.de/news/fussball/bundesliga/2026/12/fc-bayern-in-hoffenheim-wohl-ohne-olise"
+   },
+   {
+    "id": "bayern-3a316c13c2",
+    "title": "Surprise à l'entraînement du Bayern : Kompany teste les anciens talents du Slavia",
+    "source": "FCBinside",
+    "site": "fcbinside.de",
+    "url": "https://fcbinside.de/2026/12/12/ueberraschung-im-bayern-training-kompany-testet-ex-slavia-talent/",
+    "link": "https://fcbinside.de/2026/12/12/ueberraschung-im-bayern-training-kompany-testet-ex-slavia-talent/",
+    "date": "2026-12-12T15:30:00Z",
+    "desc": "Vincent Kompany hat vor dem Hoffenheim-Spiel ein Campus-Talent bei den Profis mittrainieren lassen. Christoph Freund erklärt, wie er den 17-Jährigen einschätzt. Matouš Srb hat am Freitag mit den Profis des FC Bayern trainiert. Vincent Kompany nahm sich während der Einheit mehrfach Zeit für Gespräche mit dem 17-jährigen Mittelfeldspieler, wie die BILD beobachtete. Für Srb fiel […] Der Beitrag Überraschung im Bayern-Training: Kompany testet Ex-Slavia-Talent erschien zuerst auf FCBinside - Aktuelle FC Bayern News ."
+   },
+   {
+    "id": "bayern-21fe840f59",
+    "title": "Bundesliga - Kompany ressent « une pression sur le ballon » et reste fidèle à lui-même - Bayern - SZ.de",
+    "source": "SZ.de",
+    "site": "sueddeutsche.de",
+    "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNNm1zQ19TN1VOa0ZRUUlFYXJtOFNMMThrUnpuc1BNTVlscFBabjJsNWdzQVRxVUpfRjVFUGQ3eFd4Ym9WVXpTbTR6RW1uSEZxZVZBcGc1djFOY1c1NkNOQWZhZ2k5REJrWlR5ZXhqNHlwUWhpQ0NES1MwdFRTWmltdFdpYW5rNFlMdUZsT0ZoTEhKejJEbl9YdndNaldydjdwdG4tRmtXMVgzb2Y4VXExeHRWYlpOSXY4NGwzTzJXbjEwYUVfaXFGWmg5TGsxYXR5Vl9LS0EzYUVCYjlhN0NoQnVMaDMxemoweGZHRS1aSldPZ0E?oc=5",
+    "date": "2026-12-12T11:35:24Z",
+    "link": "https://www.sueddeutsche.de/bayern/fussball-bundesliga-kompany-spuert-druck-auf-dem-kessel-und-bleibt-sich-treu-dpa.urn-newsml-dpa-com-20090101-261212-930-137523"
+   },
+   {
+    "id": "bayern-74c40c4d7b",
+    "title": "Mercato Bayern : faut-il croire un futur limogeage de Vincent Kompany ?",
+    "source": "TOP Mercato",
+    "site": "topmercato.com",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUlBLbjdRRW92b1VtZWo4dUNwWDd4M29GMlY5UlE2bk9mZjF5Q3pWb2ZxeGVZX1NsUWgwbExiamYzNmhNeFJIT0xYYW9IenF0V1FSdFUxdVlRXzI5ZGNmbWRFdVh4dUdmekRpZlllZVFQVU9qblBueWdLYnhITC01eVpaV0NHLWZFOVNWQXV6cTY1TUVYY1VyMWVmU2haT0g0c213S3pB?oc=5",
+    "date": "2026-12-11T20:47:30Z",
+    "link": "https://www.topmercato.com/2161916-mercato-bayern-faut-il-croire-un-futur-limogeage-de-vincent-kompany/"
+   }
+  ],
+  "title0": "L'anecdote de Kompany sur la malchance avec les blessures : \"Je n'ai pas vu Toni depuis Luca\""
  },
  {
   "id": "nl-4b21e1f934",
@@ -734,6 +846,24 @@
    "benfica-d3b902075f"
   ],
   "sv": 4
+ },
+ {
+  "id": "bayern-d0540edd00",
+  "team": "bayern",
+  "title": "Le président du Real Madrid, Pérez, admire toujours Olise, mais un transfert dépend de la position du Bayern – Romano",
+  "source": "Tribuna.com",
+  "site": "tribuna.com",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPX3RGUkxOSHI2aTJfaWtvWWJGNXVYcW4wTWR0amlYSnpIZDNjQklrNUtBNmFVTGV1a0hxSFFSYkhYbXdHVHRBbVFLM1pQX082WF9zeWJfdG5scWd3ZmhsMHRHTzNiMnZBODVEWUd0M0kxSUtuclc3VW80NERNYU95WXFyVW1ON1JIZXVUTFlkdzlNS21rVUhVaWxPb0NhUHVuT2JLQ1IzUGo4R2VVZjN3WFQtSVUxWnVDMklsYUEyWEZfNlVUTFJ5QdIBzgFBVV95cUxOZ3JtSmpLanVGX2FHbEg1aEc2RDVQOC12TFBLR3RZNjZLSWRPVzRadEJJeWE4ZkRzZnBxMFhPcW9aZEJFblYzaFloZUtseHhGTHpTSGowQzBqcmRFR0lwR3FWX09uYzdONWQwSnNSQ0w3UkpxZ1JTNXZTWVliMHdJZF9yM0lDYnI1UVJwSjFlRGdSaVB1MnQtdWtTY3pwNUlIZ1AyZmJlcEZxQzBlOTNVWU1SQk1iWE4taDBVLVRkdk5GZ2I0Z1VuZTV3YVJKdw?oc=5",
+  "date": "2026-12-12T08:58:13Z",
+  "added": 1797102961121,
+  "cat": "transfert",
+  "lang": "fr",
+  "rumeur": true,
+  "tr": 1,
+  "cv": 2,
+  "link": "https://tribuna.com/fr/news/2026-12-12-le-president-du-real-madrid-perez-admire-toujours-olise-mais-un-transfert-depend-de-la-po/",
+  "dchk": 1,
+  "noread": 1
  },
  {
   "id": "ski-d446498d64",
@@ -929,41 +1059,6 @@
   "link": "https://tribuna.com/fr/news/2026-12-12-benfica-pret-a-recruter-le-jeune-echeverri-de-manchester-city-pour-21-m/",
   "dchk": 1,
   "noread": 1
- },
- {
-  "id": "bayern-cdad92fbbf",
-  "team": "bayern",
-  "title": "Bayern : nouvelles inquiétantes pour Jamal Musiala",
-  "source": "Foot Mercato",
-  "site": "footmercato.net",
-  "url": "https://www.footmercato.net/a1461338253123145474-bayern-nouvelles-inquietantes-pour-jamal-musiala",
-  "date": "2026-12-12T07:32:41Z",
-  "added": 1797065489494,
-  "cat": "club",
-  "lang": "fr",
-  "link": "https://www.footmercato.net/a1461338253123145474-bayern-nouvelles-inquietantes-pour-jamal-musiala",
-  "desc": "La situation de Jamal Musiala continue de susciter des inquiétudes au Bayern Munich. Dans un entretien accordé à Welt am Sonntag, Max Eberl est revenu sur les derniers mois particulièrement éprouvants (…)",
-  "tr": 1,
-  "cv": 2,
-  "dchk": 1,
-  "summary": "La situation de Jamal Musiala continue de susciter des inquiétudes au Bayern Munich. Vincent Kompany a donné des nouvelles de Michael Olise à l’approche du prochain match du Bayern Munich. L’ailier français est « probablement indisponible », après avoir disputé les deux dernières rencontres malgré d’importantes douleurs au pied. À cela s’ajoute désormais une blessure musculaire qui retarde encore son retour. L’entraîneur bavarois a également appelé à la patience envers les joueurs de retour de blessure, tout en saluant l’état d’esprit de son groupe. «Il n’y a aucune date précise pour son retour, il a simplement besoin de repos», a expliqué Eberl, qui assure que le club reste pleinement convaincu de la capacité de son joueur à retrouver son meilleur niveau.",
-  "mix": 2,
-  "sumsrc": [
-   "bayern-cdad92fbbf",
-   "bayern-dd404d622a"
-  ],
-  "sv": 4,
-  "more": [
-   {
-    "id": "bayern-dd404d622a",
-    "title": "Bayern Munich : Kompany donne des nouvelles inquiétantes d’Olise",
-    "source": "AfricaFootUnited",
-    "site": "africafootunited.com",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVWJWX2lwd3FCcS1OYk1yQk5GN2tMd3c5eDFMX0Z0aU8xcXcyck5yYUlRbUpaalVRVmp2TkRuMjY3bzNrbHB0UjBvS2xJUDdGLVNkVGFTSHlWNlVFZEtyTEE5Yk9icjFOMnp6eDlaUnlvb3RXTjM4RlViaWFoUW9uRlItd2VXU2wzVVRBWDV3QzRwYXFoU1E?oc=5",
-    "date": "2026-12-12T12:54:37Z",
-    "link": "https://africafootunited.com/bayern-munich-kompany-donne-des-nouvelles-inquietantes-dolise/"
-   }
-  ]
  },
  {
   "id": "nl-9b3b863793",
@@ -1382,6 +1477,95 @@
   "sv": 4
  },
  {
+  "id": "bayern-4495976963",
+  "team": "bayern",
+  "title": "Mercato : la nouvelle grosse sortie du Bayern sur l'avenir d'Olise",
+  "source": "Onze Mondial",
+  "site": "onzemondial.com",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTWdiNXFzazFleDMzSS1KX2NoOEtCQmxYLWMxc05ZQnZ2MnBjX2o3dzRJTWJ1MzVaWDlqekZHMEV0YzZsbUp5Q01WRUo5d1Vfeld4YTY5aHZsSWJQQ3J3QWRya3BNZkR5UkJaOTR4dU96cFJ3TDN4SHZ5N1hENGRjeENzam91TmtGNEE4a3Itck1ob0lDakFiU2VoMEJNQ01PUHVuYTNLVlZ3UkNFV0E?oc=5",
+  "date": "2026-12-11T20:31:00Z",
+  "added": 1797102961118,
+  "cat": "transfert",
+  "lang": "fr",
+  "rumeur": true,
+  "tr": 1,
+  "cv": 2,
+  "link": "https://www.onzemondial.com/transferts/mercato-la-nouvelle-grosse-sortie-du-bayern-sur-lavenir-dolise-1014847",
+  "dchk": 1,
+  "summary": "Malgré les intérêts du Real Madrid et du PSG, le Bayern Munich compte bien verrouiller l'avenir de l'indispensable Michael Olise. Alors que le Real Madrid et le Paris Saint-Germain seraient attentifs à la situation de l'international français pour l'été 2027, le club bavarois affiche clairement ses ambitions concernant son ailier. Recruté à l'été 2024 en provenance de Crystal Palace, le joueur de 24 ans n'a toujours pas prolongé son contrat, qui court actuellement jusqu'au 30 juin 2029. C'est un joueur avec lequel nous aimerions travailler encore plus longtemps. » Pour dire, l'international français réalise une nouvelle fois un excellent début de saison avec le Bayern. Retrouvez tous les soirs une sélection d'articles dans votre boite mail.",
+  "mix": 2,
+  "sumsrc": [
+   "bayern-4495976963"
+  ],
+  "sv": 4,
+  "more": [
+   {
+    "id": "bayern-8286646a8b",
+    "title": "La réponse cash du Bayern aux rumeurs envoyant Michael Olise au PSG",
+    "source": "Foot Mercato",
+    "site": "footmercato.net",
+    "url": "https://www.footmercato.net/a7390292915732654926-la-reponse-cash-du-bayern-aux-rumeurs-envoyant-michael-olise-au-psg",
+    "link": "https://www.footmercato.net/a7390292915732654926-la-reponse-cash-du-bayern-aux-rumeurs-envoyant-michael-olise-au-psg",
+    "date": "2026-12-11T17:53:56Z",
+    "desc": "Annoncé comme une cible de choix du PSG, Michael Olise pourrait devenir l’un des grands feuilletons du prochain mercato estival mais le Bayern Munich n’entend pas laisser filer son joyau. Dernière (…)",
+    "summary": "Considéré comme l’un des meilleurs joueurs du monde, Michael Olise suscite l’intérêt de plusieurs grands clubs européens, dont le Paris Saint-Germain et le Real Madrid. Face à ces convoitises, le Bayern Munich entend conserver son ailier français. Son directeur général, Max Eberl, a clairement affiché sa volonté de poursuivre l’aventure avec le joueur, sous contrat jusqu’en juin 2029. Forcément, cette perspective n’est pas de nature à rassurer les dirigeants bavarois. Nous avons bon espoir et sommes convaincus que nous pourrons le garder. Selon « Bild », la direction du club cherche à connaître la position du joueur concernant une prolongation de contrat et attend de sa part un premier signal sur ses intentions d'ici l'été prochain, afin de sécuriser son avenir au sein du projet de l'équipe."
+   },
+   {
+    "id": "bayern-a0e0128f57",
+    "title": "Mercato PSG - Michael Olise intéressé par le PSG, le Bayern Munich ferme la porte à double tour !",
+    "source": "MadeInFoot",
+    "site": "madeinfoot.ouest-france.fr",
+    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSDltX25UNWFiZS1tWU1XdXJna3BCWnR1VXFFUlRxOXUwTXNGVzJoakNTcVlpV1FzczItR3k0ZE5uTTZWT0RXdF80UmRhSXBrVGlMQXRMTTczNTRKVXNYM2N6MEFVQmJjdXZxSjM1Z0tkSW8ta0VabFEyaUs5bEFSaTVadlpBc3ROZlR3UlhaTkpidmN2X1oweE1NeUxZY05ub01hTk5NSkpqa3VkVlQwWVBXNjJOLW5CbGYwbDFacmNMOW96U0FMbTFISTRCaVpkbFRkYzBkWUw1dmJOcnpiNVlDbU8ycm9r?oc=5",
+    "date": "2026-12-11T19:45:00Z",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-michael-olise-interesse-par-le-psg-le-bayern-munich-ferme-la-porte-a-double-tour-548850.html"
+   },
+   {
+    "id": "bayern-d97d167564",
+    "title": "Mercato - Le Bayern Munich réagit à l'intérêt de Michael Olise pour le PSG",
+    "source": "MadeInParisiens",
+    "site": "madeinparisiens.ouest-france.fr",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNVJzQmZVdGVvNHpIZjRuZjhCb21Fa3FmNi1CZlo4NWVNVmVoWkt4TFNtUmVaMnBxVVhQR011bVVlWWlOdTNkY0hGXzVBaTBzZGpoZHRHcUV3OXZvel81ZlQ2czNKNXF1eDQ2N011RmtreFFWZjd5R2JrZlRrcVR5MmMwVFNQZFprTEdraDN2NFptUGtOWGt1X0dCS2dLdTBZS09DMHRnallpSTZKdWpNVzZfbFN5TUhRdVF5dnY2bVNlWDJfakhSeDRlT1FMOWp0d0lweg?oc=5",
+    "date": "2026-12-11T19:45:00Z",
+    "link": "https://madeinparisiens.ouest-france.fr/infos/article-mercato-le-bayern-munich-reagit-a-l-interet-de-michael-olise-pour-le-psg-548850.html"
+   },
+   {
+    "id": "bayern-10dbac8fd2",
+    "title": "Bayern Munich : Max Eberl envoie un message clair au PSG et au Real pour Olise",
+    "source": "AfricaFootUnited",
+    "site": "africafootunited.com",
+    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOamFBNUJPTG5YNzR2Snl5NFR5RnpoUUxUNXJoaGNYNnV3Mk81RlZqUFVQc2hLYjJHTDBIWW1qOGh5dlhPYkxVdVIzRllxNlNMTzU2SVJKUnI3c0RRWGEwOVRDNUxyS051SEFkS1FzaWRaS3g5Y25FSEliT2V0dTVVdFdZRzNlS2lITlFId1dEM0NQSzRLZjRkUTc0d0RIMVQ5bXcyT3VHVnhwUQ?oc=5",
+    "date": "2026-12-11T21:31:00Z",
+    "link": "https://africafootunited.com/bayern-munich-max-eberl-envoie-un-message-clair-au-psg-et-au-real-pour-olise/"
+   },
+   {
+    "id": "bayern-cae4c6d144",
+    "title": "Le Bayern brandit le drapeau rouge : une réponse ferme aux convoitises du PSG et du Real pour Olise",
+    "source": "Goal.com",
+    "site": "goal.com",
+    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdUxFVmRBSEhwQXl1dmJFNjhfN0pIWUxiME1iMXZiWjBuMjFiM1JGV3Y3LWdULXdReDRBVzZESW5yOWNoNFNwdjg3ZUpmSGlzS2l6Z0tFVTBKbmdncDU3eWh1cjNJSW9zUWxQS24yYWFDYTJqay1VTTlscFJtLUg2UzQ4QTZqekFQUkh2Nkl6dnBYTHhwdWljclBEN0g4d0hUb3g0ZmhhT2J0YUFOeFhZMktPeUd6emtRaWx1aVFtMkdfSTJqdUdrSXZfRV9VOXRkTUdCaTduM004Um5wc09v?oc=5",
+    "date": "2026-12-11T20:57:12Z",
+    "link": "https://www.goal.com/fr/news/le-bayern-brandit-le-drapeau-rouge-une-reponse-ferme-aux-convoitises-du-psg-et-du-real-pour-olise/blt8246e0538e5ab34f"
+   },
+   {
+    "id": "bayern-7729fca340",
+    "title": "️[News-Pros] Le Bayern Munich réagit à l'intérêt de Michael Olise pour le PSG (Welt am Sonntag)",
+    "source": "Les Titis du PSG",
+    "site": "lestitisdupsg.fr",
+    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPc3J5VUhJMlp6QkRnVzlkX1JBWlQwVGx1WlNhNUNDUWcwSk1zSnJsa2xkeXFYbjhiRktrME1ORkJiUEhmbnBSOV9vM2thWEh2N0ZMZWxKMEhXNy1Gc04yNFpIOFZpZ3dwdEI0X2l6N3lvTlVfendEMFd3MzVqVjczS1RLX1QtSFpjWk84ajJKSmhiWVpZMVE0MTgyYXhpdVVDcnVTaTB3anZ1YWkxeElfc2txQ1FqV0UzVWdTWk5DSUdhcm9kZU5CVHZCVE9mWDhtdWo4Y0loMmp1Vy1HNVBPX0d0VQ?oc=5",
+    "date": "2026-12-12T00:55:00Z"
+   },
+   {
+    "id": "bayern-3406d0c7a6",
+    "title": "Transferts : le PSG attire Michael Olise (Bayern Munich)",
+    "source": "https://www.433foot.fr/",
+    "site": "433foot.fr",
+    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcTE3UkJkaHh3d1pQa2JKakhTSVk4Qlk3WTJGaWtVcjlWWWxWalZFOGVxVmxuZkJndTlSVENQLUJtY1NpVjBPNTZEeHpZbENaa1hTRDZ1dHJYTjVyMVpZSnE5akY1ekVUR1pyaW9UbFNuU1RPNDFHX1VBM1RWYnY1TVhn?oc=5",
+    "date": "2026-12-11T21:52:56Z"
+   }
+  ],
+  "summary1": "Malgré les intérêts du Real Madrid et du PSG, le Bayern Munich compte bien verrouiller l'avenir de l'indispensable Michael Olise. Alors que le Real Madrid et le Paris Saint-Germain seraient attentifs à la situation de l'international français pour l'été 2027, le club bavarois affiche clairement ses ambitions concernant son ailier. Recruté à l'été 2024 en provenance de Crystal Palace, le joueur de 24 ans n'a toujours pas prolongé son contrat, qui court actuellement jusqu'au 30 juin 2029. C'est un joueur avec lequel nous aimerions travailler encore plus longtemps. » Pour dire, l'international français réalise une nouvelle fois un excellent début de saison avec le Bayern. Retrouvez tous les soirs une sélection d'articles dans votre boite mail."
+ },
+ {
   "id": "spurs-bea9f2e4e1",
   "team": "spurs",
   "title": "Tottenham Hotspur de Roberto De Zerbi affronte Mansfield Town dans un rare affrontement en FA Cup pour la première fois depuis 1977",
@@ -1453,33 +1637,6 @@
     "date": "2026-12-12T07:36:23Z"
    }
   ]
- },
- {
-  "id": "bayern-5cce5b58ba",
-  "team": "bayern",
-  "title": "Prolongation au FC Bayern ? Il y a évidemment des doutes légitimes sur Olise",
-  "source": "FCBinside",
-  "site": "fcbinside.de",
-  "url": "https://fcbinside.de/2026/12/11/verlaengerung-beim-fc-bayern-bei-olise-gibt-es-offenbar-berechtigte-zweifel/",
-  "date": "2026-12-11T20:00:00Z",
-  "added": 1797021073366,
-  "cat": "transfert",
-  "lang": "de",
-  "link": "https://fcbinside.de/2026/12/11/verlaengerung-beim-fc-bayern-bei-olise-gibt-es-offenbar-berechtigte-zweifel/",
-  "desc": "Der FC Bayern würde Michael Olise gerne langfristig zum Gesicht des Vereins machen. Ob der französische Nationalspieler ähnliche Karrierepläne verfolgt, ist allerdings offen. Zwei Experten haben jedoch Zweifel daran geäußert, dass sich der Offensivstar langfristig an die Münchner bindet. Mit seiner rasanten sportlichen Entwicklung hat sich Michael Olise innerhalb kürzester Zeit in die absolute Weltklasse […] Der Beitrag Verlängerung beim FC Bayern? Bei Olise gibt es offenbar berechtigte Zweifel erschien zuerst auf FCBinside - Aktuelle FC Bayern News .",
-  "feed_all": 1,
-  "tr": 1,
-  "orig": "Verlängerung beim FC Bayern? Bei Olise gibt es offenbar berechtigte Zweifel",
-  "from": "de",
-  "rumeur": true,
-  "cv": 2,
-  "dchk": 1,
-  "summary": "Le FC Bayern souhaite prolonger le contrat de Michael Olise. Deux journalistes de BILD doutent d’un avenir à long terme. Avec une valeur marchande de 200 millions d'euros, le joueur de 24 ans est désormais le joueur le plus précieux de l'histoire du FC Bayern. Bien que l’ailier droit soit sous contrat jusqu’en 2029 et ne dispose pas de clause de sortie, l’équipe munichoise souhaite poser le plus tôt possible les bases d’un avenir commun. Le Paris Saint-Germain en particulier aurait une grande attirance pour l’international français. Le journaliste de BILD Heiko Niedderer a également du mal à imaginer qu'Olise, comme Arjen Robben ou Franck Ribéry, façonne le visage du FC Bayern pendant de nombreuses années encore.",
-  "mix": 1,
-  "sumsrc": [
-   "bayern-5cce5b58ba"
-  ],
-  "sv": 4
  },
  {
   "id": "lhc-07779f2005",
@@ -1719,86 +1876,6 @@
     "site": "publico.pt",
     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSk5ORzBWcUUtVFp4T09lNDM5ZGEwOEJFVUlMNC1QLWFwUFlfTDFQSWZFV2t1UlpzQXBtRUxFUDNCUjJVZlJBLUE0a3RrMU1OTXBsVzZlazc4R1FneFBZVTZoSFpzWWQ0OWFrTlN1cVNpajNjc2lvS044Ym1aWDZyOFNoUkFqTlhSWm9yai1ZbXEwWXBtZk95YjdoSkFpNW9vdmlxUkhJaDc1WWpFU1lUdEpSbWVhR1FWZU9OZ0hNcmRPZw?oc=5",
     "date": "2026-12-11T14:55:19Z"
-   }
-  ]
- },
- {
-  "id": "bayern-8286646a8b",
-  "team": "bayern",
-  "title": "La réponse cash du Bayern aux rumeurs envoyant Michael Olise au PSG",
-  "source": "Foot Mercato",
-  "site": "footmercato.net",
-  "url": "https://www.footmercato.net/a7390292915732654926-la-reponse-cash-du-bayern-aux-rumeurs-envoyant-michael-olise-au-psg",
-  "date": "2026-12-11T17:53:56Z",
-  "added": 1797013625680,
-  "cat": "transfert",
-  "lang": "fr",
-  "rumeur": true,
-  "link": "https://www.footmercato.net/a7390292915732654926-la-reponse-cash-du-bayern-aux-rumeurs-envoyant-michael-olise-au-psg",
-  "desc": "Annoncé comme une cible de choix du PSG, Michael Olise pourrait devenir l’un des grands feuilletons du prochain mercato estival mais le Bayern Munich n’entend pas laisser filer son joyau. Dernière (…)",
-  "tr": 1,
-  "cv": 2,
-  "dchk": 1,
-  "summary": "Considéré comme l’un des meilleurs joueurs du monde, Michael Olise suscite l’intérêt de plusieurs grands clubs européens, dont le Paris Saint-Germain et le Real Madrid. Face à ces convoitises, le Bayern Munich entend conserver son ailier français. Son directeur général, Max Eberl, a clairement affiché sa volonté de poursuivre l’aventure avec le joueur, sous contrat jusqu’en juin 2029. Forcément, cette perspective n’est pas de nature à rassurer les dirigeants bavarois. Nous avons bon espoir et sommes convaincus que nous pourrons le garder. Selon « Bild », la direction du club cherche à connaître la position du joueur concernant une prolongation de contrat et attend de sa part un premier signal sur ses intentions d'ici l'été prochain, afin de sécuriser son avenir au sein du projet de l'équipe.",
-  "mix": 3,
-  "sumsrc": [
-   "bayern-10dbac8fd2",
-   "bayern-8286646a8b",
-   "bayern-cae4c6d144"
-  ],
-  "sv": 4,
-  "more": [
-   {
-    "id": "bayern-a0e0128f57",
-    "title": "Mercato PSG - Michael Olise intéressé par le PSG, le Bayern Munich ferme la porte à double tour !",
-    "source": "MadeInFoot",
-    "site": "madeinfoot.ouest-france.fr",
-    "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNSDltX25UNWFiZS1tWU1XdXJna3BCWnR1VXFFUlRxOXUwTXNGVzJoakNTcVlpV1FzczItR3k0ZE5uTTZWT0RXdF80UmRhSXBrVGlMQXRMTTczNTRKVXNYM2N6MEFVQmJjdXZxSjM1Z0tkSW8ta0VabFEyaUs5bEFSaTVadlpBc3ROZlR3UlhaTkpidmN2X1oweE1NeUxZY05ub01hTk5NSkpqa3VkVlQwWVBXNjJOLW5CbGYwbDFacmNMOW96U0FMbTFISTRCaVpkbFRkYzBkWUw1dmJOcnpiNVlDbU8ycm9r?oc=5",
-    "date": "2026-12-11T19:45:00Z",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-michael-olise-interesse-par-le-psg-le-bayern-munich-ferme-la-porte-a-double-tour-548850.html"
-   },
-   {
-    "id": "bayern-d97d167564",
-    "title": "Mercato - Le Bayern Munich réagit à l'intérêt de Michael Olise pour le PSG",
-    "source": "MadeInParisiens",
-    "site": "madeinparisiens.ouest-france.fr",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPNVJzQmZVdGVvNHpIZjRuZjhCb21Fa3FmNi1CZlo4NWVNVmVoWkt4TFNtUmVaMnBxVVhQR011bVVlWWlOdTNkY0hGXzVBaTBzZGpoZHRHcUV3OXZvel81ZlQ2czNKNXF1eDQ2N011RmtreFFWZjd5R2JrZlRrcVR5MmMwVFNQZFprTEdraDN2NFptUGtOWGt1X0dCS2dLdTBZS09DMHRnallpSTZKdWpNVzZfbFN5TUhRdVF5dnY2bVNlWDJfakhSeDRlT1FMOWp0d0lweg?oc=5",
-    "date": "2026-12-11T19:45:00Z",
-    "link": "https://madeinparisiens.ouest-france.fr/infos/article-mercato-le-bayern-munich-reagit-a-l-interet-de-michael-olise-pour-le-psg-548850.html"
-   },
-   {
-    "id": "bayern-10dbac8fd2",
-    "title": "Bayern Munich : Max Eberl envoie un message clair au PSG et au Real pour Olise",
-    "source": "AfricaFootUnited",
-    "site": "africafootunited.com",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOamFBNUJPTG5YNzR2Snl5NFR5RnpoUUxUNXJoaGNYNnV3Mk81RlZqUFVQc2hLYjJHTDBIWW1qOGh5dlhPYkxVdVIzRllxNlNMTzU2SVJKUnI3c0RRWGEwOVRDNUxyS051SEFkS1FzaWRaS3g5Y25FSEliT2V0dTVVdFdZRzNlS2lITlFId1dEM0NQSzRLZjRkUTc0d0RIMVQ5bXcyT3VHVnhwUQ?oc=5",
-    "date": "2026-12-11T21:31:00Z",
-    "link": "https://africafootunited.com/bayern-munich-max-eberl-envoie-un-message-clair-au-psg-et-au-real-pour-olise/"
-   },
-   {
-    "id": "bayern-cae4c6d144",
-    "title": "Le Bayern brandit le drapeau rouge : une réponse ferme aux convoitises du PSG et du Real pour Olise",
-    "source": "Goal.com",
-    "site": "goal.com",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdUxFVmRBSEhwQXl1dmJFNjhfN0pIWUxiME1iMXZiWjBuMjFiM1JGV3Y3LWdULXdReDRBVzZESW5yOWNoNFNwdjg3ZUpmSGlzS2l6Z0tFVTBKbmdncDU3eWh1cjNJSW9zUWxQS24yYWFDYTJqay1VTTlscFJtLUg2UzQ4QTZqekFQUkh2Nkl6dnBYTHhwdWljclBEN0g4d0hUb3g0ZmhhT2J0YUFOeFhZMktPeUd6emtRaWx1aVFtMkdfSTJqdUdrSXZfRV9VOXRkTUdCaTduM004Um5wc09v?oc=5",
-    "date": "2026-12-11T20:57:12Z",
-    "link": "https://www.goal.com/fr/news/le-bayern-brandit-le-drapeau-rouge-une-reponse-ferme-aux-convoitises-du-psg-et-du-real-pour-olise/blt8246e0538e5ab34f"
-   },
-   {
-    "id": "bayern-7729fca340",
-    "title": "️[News-Pros] Le Bayern Munich réagit à l'intérêt de Michael Olise pour le PSG (Welt am Sonntag)",
-    "source": "Les Titis du PSG",
-    "site": "lestitisdupsg.fr",
-    "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPc3J5VUhJMlp6QkRnVzlkX1JBWlQwVGx1WlNhNUNDUWcwSk1zSnJsa2xkeXFYbjhiRktrME1ORkJiUEhmbnBSOV9vM2thWEh2N0ZMZWxKMEhXNy1Gc04yNFpIOFZpZ3dwdEI0X2l6N3lvTlVfendEMFd3MzVqVjczS1RLX1QtSFpjWk84ajJKSmhiWVpZMVE0MTgyYXhpdVVDcnVTaTB3anZ1YWkxeElfc2txQ1FqV0UzVWdTWk5DSUdhcm9kZU5CVHZCVE9mWDhtdWo4Y0loMmp1Vy1HNVBPX0d0VQ?oc=5",
-    "date": "2026-12-12T00:55:00Z"
-   },
-   {
-    "id": "bayern-3406d0c7a6",
-    "title": "Transferts : le PSG attire Michael Olise (Bayern Munich)",
-    "source": "https://www.433foot.fr/",
-    "site": "433foot.fr",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcTE3UkJkaHh3d1pQa2JKakhTSVk4Qlk3WTJGaWtVcjlWWWxWalZFOGVxVmxuZkJndTlSVENQLUJtY1NpVjBPNTZEeHpZbENaa1hTRDZ1dHJYTjVyMVpZSnE5akY1ekVUR1pyaW9UbFNuU1RPNDFHX1VBM1RWYnY1TVhn?oc=5",
-    "date": "2026-12-11T21:52:56Z"
    }
   ]
  },
@@ -2238,6 +2315,22 @@
     "site": "sportauto.fr",
     "url": "https://news.google.com/rss/articles/CBMivAJBVV95cUxQMFFnMjc3UC13bll0RUVEeEJ6dkczdU9oSVduYmhKZGNGZzhuMjI1R1FKNG1UNC1XcnctOWpuWEJJZlo5UFM0cDVsNVdhaWRfaEpSUnVQVDFUV0tDUzJlUmJJNmMxNFgybDNPZmRrMEV0TmZnQmVNdHJTQmREVkYzSjhIOXI2QXd2QXRkZHB0RjM0OEhzVFNuLVNiSXhuZXdYeTZ3OG1uWkdKRU96SmY4RFQ3cm53eGVxbHdxUzRfS0R0S09vOVNORUg3dE9DUmZaU0UzOWVoUVdnYjZ3VW90MEFwWi1BRlJEZVVlc0JVUy1aX1FsWHZtaGZkWHVvNjg5MjZfeE5mVXpVX0lKTnhiWE9mRjFZY2lmem9xNlp5cEZWdWMzeUh0YV9rYmV6UFBCRmdzTnV3SEFvbUQ2?oc=5",
     "date": "2026-12-12T15:00:00Z"
+   },
+   {
+    "id": "bayern-f358291a09",
+    "title": "Bayern Munich - Vincent Kompany annonce le forfait de Michael Olise qui \"a joué en souffrant énormément\" dernièrement",
+    "source": "MadeInFoot",
+    "site": "madeinfoot.ouest-france.fr",
+    "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNR2tYRHhMaHNXaWt2Z1hoMkZfeWJmQ3FubVRSWWozb2dQcXdqeXlPNW5zSzVoUmllelIyQURDcjJJdWU2NndHeFhzZWtDYVNYNGRZUWp2Q3J2SzVZb3ZDSXNFZ2F2Z09oNktPcHItY3BKWjBuVU9PWHhHM2tZTUJhLWp6aTBaUVZQV25rYTRZVE1FTnBJUDB0OFhvbFotSGp4eGVka05xRkFkdEJYM1hETnJFMUVDWHdybUdfRW5SRFZpOGFZbEdtbmFaNEllTjc1TUttNUJBQ2R4S2hWTHQzTUxnQ21iWjJNY3R2WDFCMmlxTmpaTGNWc3FDUjVEOHNNZjNNbg?oc=5",
+    "date": "2026-12-12T18:05:00Z"
+   },
+   {
+    "id": "bayern-57a60e5545",
+    "title": "FC Bayern sans Michael Olise : le prochain blessé pour Kompany - Sport - SZ.de",
+    "source": "SZ.de",
+    "site": "sueddeutsche.de",
+    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQWotV3Rsclh2MlhxTThCdnViVWc4SzBMR3FQb2lLdXBEOVB5U1NMbjFnbVpYRjBOcXVXYTJ0XzdrSnlUSzlnR0ZUVEJ4eUlvVUZQTTZuMEctX3p5dWhhZFl0bVBBbzY1Q3BfczJRaV9lTGUwZlJZa3I4N1pwc2JYcFRPRUJELWNOLWZmS0Q1YlNKZw?oc=5",
+    "date": "2026-12-12T10:25:34Z"
    }
   ],
   "dchk": 1,
@@ -4444,67 +4537,6 @@
    "zsc-b25a72e8d9"
   ],
   "sv": 4
- },
- {
-  "id": "stuttgart-7eea8214c0",
-  "team": "stuttgart",
-  "title": "Le VfB Stuttgart a prolongé le contrat avec Yanik Spalt jusqu'en 2031",
-  "source": "Kicker",
-  "site": "kicker.de",
-  "url": "https://www.kicker.de/noch-viel-potenzial-vfb-verlaengert-langfristig-mit-spalt-1279586/artikel#omrss",
-  "date": "2026-12-09T16:43:38Z",
-  "added": 1796837082282,
-  "cat": "transfert",
-  "lang": "de",
-  "link": "https://www.kicker.de/noch-viel-potenzial-vfb-verlaengert-langfristig-mit-spalt-1279586/artikel#omrss",
-  "desc": "Der VfB Stuttgart hat den Vertrag mit Yanik Spalt vorzeitig bis 2031 verlängert. Für den 19-Jährigen ist es der krönende Abschluss eines besonderen Jahres.",
-  "feed_all": 1,
-  "tr": 1,
-  "orig": "\"Noch viel Potenzial\": VfB verlängert langfristig mit Spalt",
-  "from": "de",
-  "rumeur": true,
-  "cv": 2,
-  "dchk": 1,
-  "summary": "Der VfB Stuttgart hat den Vertrag mit Yanik Spalt vorzeitig bis 2031 verlängert. Der VfB-Transferticker bildet alle News, Wechsel, Gerüchte und aktuellen Entwicklungen rund um den VfB Stuttgart auf dem Transfermarkt ab: Wer ist neu? Le milieu autrichien de 19 ans s'est imposé dans l'équipe première ces derniers mois, et le club récompense ses performances par une prolongation de trois ans de son contrat actuel. Une heure avant chaque match, on t’envoie l’horaire et où le regarder, et au coup de sifflet final, le résultat. Zusätzlich behalten für Sie auch die Entwicklungen im Nachwuchsbereich von der U21 bis zur U17 im Blick. Réalisée à partir d’une information publiée par Bulinews ; les scores des matchs sont vérifiés dans notre base de données.",
-  "mix": 4,
-  "sumsrc": [
-   "stuttgart-04f4033362",
-   "stuttgart-7eea8214c0",
-   "stuttgart-ab24cf8d37",
-   "stuttgart-e5e33467d7"
-  ],
-  "sv": 4,
-  "title0": "\"Encore beaucoup de potentiel\" : le VfB prolonge son contrat à long terme avec un écart",
-  "more": [
-   {
-    "id": "stuttgart-e5e33467d7",
-    "title": "Yanik Spalt prolonge avec le VfB Stuttgart jusqu'en 2031",
-    "source": "Tu Futbolero",
-    "site": "tufutbolero.com",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQzVQVGs0M1lKa1RsYVF5SFVwRHNLMjBfaW9VYzV4dEV1bFVpNFlfVEhxM1ZMOExqZTdjWlVvVXlaUW1naURCbV9XUzRESi1pSFpVWEFkclRueUQ2V3dnZk1uN2Y0Qk9ZNzZFZ09jb2w0YWhDZmQ3U0J4M250SFVPWXB2MF9FTUpNRUxLaXFFVk5qb0RNOE0wOG1DRmhLQXVJZVFWemxoVlk?oc=5",
-    "link": "https://www.tufutbolero.com/fr/actualites/yanik-spalt-prolonge-avec-le-vfb-stuttgart-jusqu-en-2031-b66040",
-    "date": "2026-12-09T16:45:05Z"
-   },
-   {
-    "id": "stuttgart-04f4033362",
-    "title": "Le VfB Stuttgart prolonge le contrat avec le futur espoir Yanik Spalt",
-    "source": "Transfermarkt",
-    "site": "transfermarkt.de",
-    "url": "https://www.transfermarkt.de/vfb-bindet-zukunftshoffnung-spalt-langste-vertragslaufzeit-in-stuttgart/view/news/492070",
-    "link": "https://www.transfermarkt.de/vfb-bindet-zukunftshoffnung-spalt-langste-vertragslaufzeit-in-stuttgart/view/news/492070",
-    "date": "2026-12-09T16:41:26Z",
-    "desc": "Beim VfB Stuttgart hat sich Yanik Spalt längst zur Zukunftshoffnung im Mittelfeld gemausert. Jetzt verlängerten die Schwaben den bis 2028 laufenden Vertrag mit dem 19-jährigen..."
-   },
-   {
-    "id": "stuttgart-ab24cf8d37",
-    "title": "VfB Stuttgart Transfermarkt : le VfB prolonge le contrat avec Yanik Spalt jusqu'en 2031",
-    "source": "Stuttgarter Zeitung",
-    "site": "stuttgarter-zeitung.de",
-    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNR2hYNjBkT1BKOEVObkJldG0wcHNsX0FEdDU3S084bnU5ZmcxZDBTTzFHVC1MR3Awel9IeXV0Ymo5dXZQRC1MNVA5X0YzSXF3OU55a0JrZkZvcWw2YUNiLVc1ZHNmUUFZUG1lUVlTbnZmZGRLZmNLZmxRb2VSZ0NhbGN4b3Nwc1d0ancyUVplWC0xeTRjRWpUQXF4bWhVVFNfQzRqbFN3ZlY3Um5xWlpIelYzTUFuMnpjWVNScUhrXzlpZ3lNcXRGa3gwcmNERXVjUjU3d3FoZzA2NndKbVE?oc=5",
-    "date": "2026-12-09T16:18:21Z",
-    "link": "https://www.stuttgarter-zeitung.de/sport/vfb-stuttgart/vfb-stuttgart-transfermarkt-vfb-verlaengert-vertrag-mit-yanik-spalt-bis-2031-79190929.html"
-   }
-  ]
  },
  {
   "id": "lhc-54ca432b6f",
