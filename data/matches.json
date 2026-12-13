@@ -127,12 +127,6 @@
  "ski": {
   "races": [
    {
-    "date": "2026-12-12",
-    "label": "Géant · Val d'Isère",
-    "who": "Hommes",
-    "tv": "RTS 2"
-   },
-   {
     "date": "2026-12-13",
     "label": "Slalom · Val d'Isère",
     "who": "Hommes",
@@ -163,9 +157,9 @@
     "tv": "RTS 2"
    },
    {
-    "date": "2026-12-12",
-    "label": "Beaver Creek",
-    "who": "Femmes",
+    "date": "2026-12-23",
+    "label": "Slalom · Madonna di Campiglio",
+    "who": "Hommes",
     "tv": "RTS 2"
    },
    {
@@ -195,6 +189,12 @@
    {
     "date": "2026-12-22",
     "label": "Slalom · Courchevel",
+    "who": "Femmes",
+    "tv": "RTS 2"
+   },
+   {
+    "date": "2026-12-28",
+    "label": "Géant · Gosau",
     "who": "Femmes",
     "tv": "RTS 2"
    }
