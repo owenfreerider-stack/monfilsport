@@ -1622,9 +1622,8 @@ def fis_standings(g):
     h = get(url, timeout=30).decode("utf-8", "replace")
     after = re.search(r'note_text">\s*([^<]+)<', h)
     disc = {}
-    for blk in h.split('<a class="table-row  reset-padding"')[1:]:
-        blk = blk[:blk.find("</a>")]
-        nm = re.search(r'align-xs-top">\s*([^<]+?)\s*<', blk)
+    for blk in re.split(r'class="table-row\s+reset-padding"', h)[1:]:  # lignes en <a> ou en <div> (ex. la 1re)
+        nm = re.search(r'align-xs-top">\s*(?:<a[^>]*>)?\s*([^<]+?)\s*<', blk)
         nat = re.search(r'country__name-short">(\w+)<', blk)
         if not nm:
             continue
