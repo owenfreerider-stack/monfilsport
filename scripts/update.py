@@ -1488,17 +1488,18 @@ def fis_races():
                     timeout=30).decode("utf-8", "replace")
             fetched += 1
             races = []
+            ev_place = (re.findall(r'justify-left gray">\s*([^<]+?\([A-Z]{3}\))\s*</div>', h) or [""])[0]
             for row in h.split('class="table-row reset-padding ')[1:]:
                 iso = re.search(r'data-iso-date="([^"]+)"', row)
                 disc = re.search(r'<div class="clip">\s*([^<]+?)\s*</div>', row)
                 g = re.search(r"gender__item_([mw])", row)
-                place = re.search(r'justify-left gray">([^<]+)</div>', row)
+                place = re.search(r'justify-left gray">\s*([^<]+?\([A-Z]{3}\))\s*</div>', row)  # "Lieu (PAYS)", pas le TCM
                 if not (iso and disc and g) or "training" in disc.group(1).lower() or ">TRA<" in row:
                     continue
                 if re.search(r">\s*Cancelled\s*<", row):
                     continue
                 dt = datetime.fromisoformat(iso.group(1)).astimezone(timezone.utc)
-                pl = re.sub(r"\s*\([A-Z]{3}\)\s*$", "", (place.group(1) if place else "").strip())
+                pl = re.sub(r"\s*\([A-Z]{3}\)\s*$", "", (place.group(1) if place else ev_place).strip())
                 pl = FIS_PLACE.get(pl.lower(), pl)
                 nm = FIS_DISC.get(disc.group(1).lower(), disc.group(1))
                 races.append({"date": dt.strftime("%Y-%m-%dT%H:%M:%SZ"), "label": f"{nm} · {pl}" if pl else nm,
