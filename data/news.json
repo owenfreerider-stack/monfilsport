@@ -1,34 +1,59 @@
 [
  {
-  "id": "bayern-1c9ce486f3",
-  "team": "bayern",
-  "title": "Kompany : « Qui se lève, qui soutient cet argument ? »",
+  "id": "stuttgart-256ccaf3fb",
+  "team": "stuttgart",
+  "title": "Un joueur de Schalke, trois joueurs de Cologne et Matanovic : l'équipe de kicker pour la 13e journée",
   "source": "Kicker",
   "site": "kicker.de",
-  "url": "https://www.kicker.de/kompany-wer-steht-auf-wer-hat-bock-auf-diesen-streit-1280914/video#omrss",
-  "date": "2026-12-13T21:35:31Z",
-  "added": 1797199812280,
+  "url": "https://www.kicker.de/ein-schalker-drei-koelner-und-matanovic-die-kicker-elf-des-13-spieltags-1280927/slideshow#omrss",
+  "date": "2026-12-13T22:43:43Z",
+  "added": 1797206567974,
   "cat": "club",
   "lang": "de",
-  "link": "https://www.kicker.de/kompany-wer-steht-auf-wer-hat-bock-auf-diesen-streit-1280914/video#omrss",
-  "desc": "Die Bayern gewannen nur eines ihrer letzten vier Bundesligaspiele und rutschen auf Rang vier ab. FCB-Trainer Vincent Kompany ist nicht zufrieden mit der Leistung seiner Mannschaft und möchte sie aus dieser schlechten Phase herausholen.",
+  "link": "https://www.kicker.de/ein-schalker-drei-koelner-und-matanovic-die-kicker-elf-des-13-spieltags-1280927/slideshow#omrss",
+  "desc": "Eine Woche vor der Winterpause hat vor allem der 1. FC Köln seine Chance genutzt und sich gleich mit drei Spielern in der Elf des Tages verewigt. Außerdem mit von der Partie: bekannte Gesichter aus Dortmund, Freiburg und Hoffenheim.",
   "feed_all": 1,
   "tr": 1,
-  "orig": "Kompany: \"Wer steht auf, wer hat Bock auf diesen Streit?\"",
+  "orig": "Ein Schalker, drei Kölner und Matanovic: Die kicker-Elf des 13. Spieltags",
   "from": "de",
   "cv": 2,
   "dchk": 1,
-  "summary": "Le Bayern n'a remporté qu'un seul de ses quatre derniers matches de Bundesliga et a glissé à la quatrième place. L'entraîneur du FCB, Vincent Kompany, n'est pas satisfait de la prestation de son équipe et souhaite la sortir de cette mauvaise période.",
+  "summary": "Une semaine avant les vacances d'hiver, surtout la 1ère. Le FC Köln a profité de son opportunité et a inclus trois joueurs dans l'équipe du jour. Également présents : des visages connus de Dortmund, Fribourg et Hoffenheim.",
   "mix": 1,
   "sumsrc": [
-   "bayern-1c9ce486f3"
+   "stuttgart-256ccaf3fb"
+  ],
+  "sv": 4
+ },
+ {
+  "id": "spurs-b408439050",
+  "team": "spurs",
+  "title": "Tottenham intéressé par la signature du défenseur du Trabzonspor Chibuike Nwaiwu",
+  "source": "To The Lane And Back",
+  "site": "tothelaneandback.com",
+  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaC1nYWtzTHA2VlM3YTE5b1NXOTdrU1ZHSURrLXlsbi1NdTFuNmFZN0VwQXlvWE50VFQtYjdYc191NGdORnJYUmdvMHNxbTd2VnNxODlfcVBmVXVia1Zqd1RIS3RJSXB1WlM2TnZsOWxQVDFEU0NTNldwbklZZGVsajdCSEt5Zzlfd3RWZmlDR0dyUVYtT1M1VHpR?oc=5",
+  "date": "2026-12-13T22:30:00Z",
+  "added": 1797206534643,
+  "cat": "transfert",
+  "lang": "en",
+  "rumeur": true,
+  "tr": 1,
+  "orig": "Tottenham interested in signing Trabzonspor defender Chibuike Nwaiwu",
+  "from": "en",
+  "cv": 2,
+  "link": "https://tothelaneandback.com/2026/12/13/tottenham-linked-trabzonspor-defender-chibuike-nwaiwu/",
+  "dchk": 1,
+  "summary": "Tottenham fait partie d’une multitude de clubs de Premier League qui suivent de près le défenseur du Trabzonspor Chibuike Nwaiwu avant le mercato hivernal. Les Spurs ont continué sur leur bonne forme avec un match nul 1-1 contre Arsenal le week-end dernier. De Zerbi dispose d'une multitude d'options parmi lesquelles choisir après avoir réorganisé sa défense cet été. Pourtant, les Londoniens du nord ont été associés à des défenseurs plus centraux. Crystal Palace, Fulham, Brighton et Bournemouth souhaitent également le signer. \"Chibuike Nwaiwu continue d'attirer l'attention non seulement des clubs de Premier League, mais aussi des principales équipes d'Europe et de la Süper Lig grâce à ses performances impressionnantes\", a déclaré en exclusivité le journaliste turc Ekrem Konur dans une interview accordée à Football Muse.",
+  "mix": 1,
+  "sumsrc": [
+   "spurs-b408439050"
   ],
   "sv": 4
  },
  {
   "id": "stuttgart-a7cf301f99",
   "team": "stuttgart",
-  "title": "Silent Zagadou se fait un nom : « C’est l’histoire du jeu »",
+  "title": "Dan-Axel Zagadou ne devait effectivement pas revenir au VfB Stuttgart avant janvier",
   "source": "Kicker",
   "site": "kicker.de",
   "url": "https://www.kicker.de/schweiger-zagadou-macht-von-sich-reden-das-ist-die-geschichte-des-spiels-1280720/artikel#omrss",
@@ -49,7 +74,8 @@
   "sumsrc": [
    "stuttgart-a7cf301f99"
   ],
-  "sv": 4
+  "sv": 4,
+  "title0": "Silent Zagadou se fait un nom : « C’est l’histoire du jeu »"
  },
  {
   "id": "bayern-964b03f48d",
@@ -479,26 +505,6 @@
   "sv": 4
  },
  {
-  "id": "stuttgart-07cf4bbb3c",
-  "team": "stuttgart",
-  "title": "Informations sur le jeu | VfB Stuttgart - Eintracht Francfort",
-  "source": "Kicker",
-  "site": "kicker.de",
-  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVWtrN3QwS1VhdzJnanRPeXdsV1J0UWZwUzFZQk5IdEY2YXhNRk5WdWQ4dXpXQWczNlVQWkV4WVE0STBoM1RXVU4tRnB0QUdyYS0yMlVoSW13VUttT3d1YzJCQ3d5NmJwWm1xa1FvN25fckpHeXlEc3BxbVZFcWtUMHFNR3loeDV2M3JVRFg2eGk?oc=5",
-  "date": "2026-12-13T17:30:19Z",
-  "added": 1797189885211,
-  "cat": "club",
-  "lang": "de",
-  "tr": 1,
-  "orig": "Spielinfo | VfB Stuttgart - Eintracht Frankfurt : | Viertelfinale",
-  "from": "de",
-  "cv": 2,
-  "more": [],
-  "link": "https://www.kicker.de/stuttgart-gegen-frankfurt-2027-frauen-dfb-pokal-5278710/spielinfo",
-  "dchk": 1,
-  "noread": 1
- },
- {
   "id": "palace-4fed361ff1",
   "team": "palace",
   "title": "Crystal Palace-Manchester United : Pochettino retrouve une équipe qui lui réussit particulièrement bien",
@@ -665,10 +671,11 @@
   "cv": 2,
   "link": "https://eplindex.com/153412/spurs-and-manchester-united-may-move-for-premier-league-defender.html",
   "dchk": 1,
-  "summary": "Tottenham Hotspur’s admiration for Adrien Truffert has added another layer to a developing Premier League transfer story, with Manchester United now facing the possibility of stronger domestic competition for one of Bournemouth’s most impressive performers. According to GiveMeSport, Spurs are monitoring the Bournemouth left-back as they assess how that position could evolve over the next two windows. Âgé de 23 ans, le défenseur polyvalent réalise des prestations remarquées en Ligue 1 depuis son arrivée sur le Rocher, ce qui lui vaut désormais l’attention de plusieurs formations européennes. Selon The Daily Briefing, des recruteurs des deux clubs anglais, ainsi que de Fulham, ont observé le joueur lors de plusieurs rencontres. Sa valeur marchande est actuellement estimée à 15 millions d’euros.",
-  "mix": 2,
+  "summary": "Manchester United et Tottenham Hotspur s’intéressent de près à Nazinho, le latéral portugais de l’AS Monaco. According to GiveMeSport, Spurs are monitoring the Bournemouth left-back as they assess how that position could evolve over the next two windows. His ability to operate in more than one defensive position has added to his appeal, with a number of clubs now assessing his progress. Ils étaient notamment présents à l’occasion du match de Ligue Europa Conférence contre Brighton, ainsi que lors des confrontations de championnat face à Lyon et Angers. Avant cet intérêt venu de Premier League, son nom avait déjà été associé à plusieurs clubs, dont le VfB Stuttgart, le Paris Saint-Germain, Trabzonspor, le Celtic, le Real Betis, la Real Sociedad et l’AS Roma. Toutes les réponses sont en détail sur notre site.",
+  "mix": 3,
   "sumsrc": [
    "spurs-09c1d37fad",
+   "spurs-e435d078a0",
    "spurs-eb6d669c9f"
   ],
   "sv": 4,
@@ -681,33 +688,17 @@
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5PMTB1ajF6R2ZvcVNqVTVuLTNpdmZXOEdIa3lmbW42cDBqcmVJUWJJTVc0OVZCNUNGSE1CdDk1RkNYV2pBZjZtRl9WMmxZc0tUVXhqT081OGNHXzA0djZCOUU4bUNBcDAxQm92R19VTnZ5bDcwejRCV1lhU3JtaUE?oc=5",
     "date": "2026-12-13T19:43:13Z",
     "link": "https://africafoot.com/manchester-united-et-tottenham-surveillent-nazinho/"
+   },
+   {
+    "id": "spurs-e435d078a0",
+    "title": "Manchester United et Tottenham Hotspur surveillent le défenseur monégasque Nazinho",
+    "source": "AfricaSoccer.com",
+    "site": "africasoccer.com",
+    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaElKbkZNNng0aEVaeHBDU1NvaHZhSklCTk80UUZTSkJrekUwRXR2YzNtaVZjeDVHZGlrQXVjdkJ2SGhwc0hCNE85MGV1WUJERGJxZFBaUGdKVjdGeEdGaE5iU1JRRjFTTjdqOTViNHNqZm1LVjNibkZuYU9peW5KN3pDb0FFVHBaTEFPNkM3RXNaZ1BjWGVzbDAwNzBOTE5vQmc?oc=5",
+    "date": "2026-12-13T22:27:20Z",
+    "link": "https://africasoccer.com/manchester-united-and-tottenham-hotspur-monitoring-monaco-defender-nazinho/"
    }
   ]
- },
- {
-  "id": "spurs-644d5a58ce",
-  "team": "spurs",
-  "title": "De Zerbi utilise la comparaison PlayStation pour expliquer les projets de transfert de Tottenham",
-  "source": "CaughtOffside",
-  "site": "caughtoffside.com",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQejJDcG1MSVlMQlh6WGs1Zy01Z3hXeG1WWklaZG9NVkNxOFB3LVVZNGVNMldtWnJQckM1Ty11NTJGU2FhSkJZOU5sZ0o1UkhYUDd3eEJFMXdBNDU2VS1vYVBMZFZLMTBicFR5YVE4ZFY0ZFkzcVBTeUNOMmpXS2RXUkVFMHFVa0VLM0JmOC1MNTZGUGNoOTVTZ2p30gGfAUFVX3lxTFBlV3ZqVVNueXFnd0EwYlFXTGIyTl9Cd3BwYU1DbGQ3N3NER0gzOF9WbWtWOTR0SWtxY0J1YUxkQUgxYlJ0VXVMM3ppc2YtRU5pZm1YS3ZMLV9XRENwODN3azBPRmwtY3o1Q18tNUxYOXNXTVZBOFVrV0d2ckpDdEdncDhfdDJEMnJuazkwdmdJTHB3bktQdlRyTkVWcDMtdw?oc=5",
-  "date": "2026-12-13T14:52:27Z",
-  "added": 1797178152795,
-  "cat": "transfert",
-  "lang": "en",
-  "rumeur": true,
-  "tr": 1,
-  "orig": "De Zerbi uses PlayStation comparison to explain Tottenham transfer plans",
-  "from": "en",
-  "cv": 2,
-  "link": "https://www.caughtoffside.com/2026/12/13/de-zerbi-uses-playstation-comparison-tottenham-plans/",
-  "dchk": 1,
-  "summary": "Roberto De Zerbi a expliqué ce que Tottenham envisage de faire lors du prochain mercato de janvier 2027. L'entraîneur-chef des Spurs a utilisé une comparaison entre Football Manager et PlayStation pour expliquer pourquoi identifier un poste à renforcer et trouver un joueur approprié sont deux choses différentes. Si nous trouvons une bonne solution, une opportunité, je pense que nous devons y aller fort, sans problèmes, sans doutes\", a déclaré De Zerbi dans des propos partagés par Fabrizio Romano. Son point de vue était que Tottenham devrait être prêt à agir rapidement sans laisser la date limite de janvier dicter qui signer. Lors de sa conférence de presse d'avant-match, il a déclaré que les blessures avaient affecté la confiance et la forme physique de Solanke, mais a clairement indiqué qu'il considérait toujours l'international anglais comme un bon candidat pour son attaque lorsqu'il était en pleine forme.",
-  "mix": 1,
-  "sumsrc": [
-   "spurs-644d5a58ce"
-  ],
-  "sv": 4
  },
  {
   "id": "spurs-3a6ca64fb9",
@@ -794,6 +785,42 @@
     "link": "https://fcbinside.de/2026/12/13/werde-wieder-angreifen-harry-kane-kuendigt-grosses-bayern-comeback-an/"
    }
   ]
+ },
+ {
+  "id": "bayern-d0ed1d551a",
+  "team": "bayern",
+  "title": "Eintracht Francfort : Cette ex-star du Bayern inquiète l'Eintracht",
+  "source": "BILD",
+  "site": "bild.de",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOXzZPSGZpdElMSWt6QjF2VlhDaDdWS0dQQ0Rua2tCWURfd3dna09KcUdzWDlOV3k2SENTaVBGeDJVUTU0X0ZTblpiSEQ3Y3h5aEo1aDBmUTZDMFV4U2ZuaTFycjFkdDJUVXRkMmRiOVFZV3h1U0tLLWFpM0pWWk02WW1nRXpYTjRyaXpnYjJ4TkkxWDZsZFp1bmdDX3NzUzZVUXBqRVk4bjBuWEhSY3k5YXI3MldCQ2NUeE9Oc1Bic0F1Zw?oc=5",
+  "date": "2026-12-13T13:27:06Z",
+  "added": 1797206525868,
+  "cat": "club",
+  "lang": "de",
+  "tr": 1,
+  "orig": "Eintracht Frankfurt: Dieser Ex-Bayern-Star macht Eintracht Sorgen",
+  "from": "de",
+  "cv": 2,
+  "more": [
+   {
+    "id": "bayern-0b3add791c",
+    "title": "Un joueur du Bayern Munich après la lourde chute : « Cette performance ne nous ressemble pas",
+    "source": "Yahoo Actualités",
+    "site": "fr.news.yahoo.com",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQUlVNbUtTZzZtSWtQaUxVZzlBM1RNRW1NVHhlM2JicFJqYmU5MExOVWkweUktUHJmTFVlODd0ZFhyclFrSzJmeFV4NWJORnhjMTZOMmdhZlNDOGVIMVFsREJYc2g4MkRqdTk2bmxPdEI2WVp2UDJHd2FaTzZRTm9iWkNIN2R5SVY2ZGJsQnBB?oc=5",
+    "date": "2026-12-13T22:11:17Z",
+    "link": "https://fr.news.yahoo.com/sport/joueur-bayern-munich-apr%C3%A8s-lourde-221117247.html"
+   }
+  ],
+  "link": "https://www.bild.de/sport/fussball/eintracht-frankfurt-dieser-ex-bayern-star-macht-eintracht-sorgen-6b1e6647ab23a283f86b3fd0",
+  "dchk": 1,
+  "summary": "Nathaniel Brown, joueur du Bayern Munich, a reconnu la difficulté de la situation que traverse son équipe après la défaite 3-1 sur la pelouse de Hoffenheim, ce dimanche, lors de la 13e journée de Bundesliga. Il a toutefois insisté sur la nécessité pour les joueurs de rester soudés et de travailler ensemble pour sortir de la crise. Noël Aséko erwischte beim 2:2 in Gladbach einen seiner schwächsten Auftritte im Eintracht-Trikot. Hamidić sur ses différends avec Flick : « Je ne comprends toujours pas ce qui s'est passé ! » Lesen Sie jetzt exklusiv mit BILDplus, warum der Sechser Eintracht Sorgen macht und was ihm aktuell im Spiel der Frankfurter fehlt. Nous devons simplement continuer à travailler. »",
+  "mix": 2,
+  "sumsrc": [
+   "bayern-0b3add791c",
+   "bayern-d0ed1d551a"
+  ],
+  "sv": 4
  },
  {
   "id": "bayern-bea602083e",
@@ -5015,6 +5042,31 @@
   "sv": 4
  },
  {
+  "id": "ski-1f1d464af9",
+  "team": "ski",
+  "title": "Actualité ski du jour – Willi assure la prochaine victoire à domicile en Coupe d'Europe à Saint-Moritz",
+  "source": "SRF",
+  "site": "srf.ch",
+  "url": "https://www.srf.ch/sport/ski-alpin/ski-alpin-allgemein/ski-news-des-tages-willi-sorgt-in-st-moritz-fuer-naechsten-europacup-heimsieg",
+  "date": "2026-12-10T14:16:06Z",
+  "added": 1797206561745,
+  "cat": "match",
+  "lang": "de",
+  "link": "https://www.srf.ch/sport/ski-alpin/ski-alpin-allgemein/ski-news-des-tages-willi-sorgt-in-st-moritz-fuer-naechsten-europacup-heimsieg",
+  "desc": "Hier finden Sie kompakt zusammengefasst die wichtigsten Nachrichten des Tages aus dem alpinen Skirennsport.",
+  "tr": 1,
+  "orig": "Ski-News des Tages – Willi sorgt in St. Moritz für nächsten Europacup-Heimsieg",
+  "from": "de",
+  "cv": 2,
+  "dchk": 1,
+  "summary": "Vous trouverez ici un résumé compact des nouvelles les plus importantes de la journée en matière de ski alpin. Les jeunes stars suisses du ski resteront aux courses de la Coupe d'Europe à St. Derrière les autres podiums Erika Pykalainen (FIN) et Emy Charbonnier (FRA), Dania Allenbach, quatrième, et Sina Fausch, cinquième étaient les deuxièmes meilleures Suissesses. Gallerin Willi fête sa première victoire en Coupe d'Europe. C'est Sandro Manser qui a pris le dessus avec une faible marge de 9 centièmes sur Max Perathoner (ITA). Manser venait tout juste de marquer ses premiers points en Coupe du monde il y a quelques jours à Beaver Creek lorsqu'il avait terminé 27e en descente.",
+  "mix": 1,
+  "sumsrc": [
+   "ski-1f1d464af9"
+  ],
+  "sv": 4
+ },
+ {
   "id": "lhc-9ed04650ca",
   "team": "lhc",
   "title": "Genève-Servette peut-il vraiment faire tomber les Zurich Lions?",
@@ -5757,6 +5809,29 @@
   "sv": 4
  },
  {
+  "id": "ski-9060345403",
+  "team": "ski",
+  "title": "Odermatt a un atout majeur dans la course au gros globe",
+  "source": "watson",
+  "site": "watson.ch",
+  "url": "https://www.watson.ch/fr/sport/etats-unis/207559894-odermatt-a-un-atout-majeur-dans-la-course-au-gros-globe",
+  "date": "2026-12-07T18:00:57Z",
+  "added": 1797206562757,
+  "cat": "club",
+  "lang": "fr",
+  "link": "https://www.watson.ch/fr/sport/etats-unis/207559894-odermatt-a-un-atout-majeur-dans-la-course-au-gros-globe",
+  "desc": "Avec deux victoires et une deuxième place à Beaver Creek, le Nidwaldien a fait taire les critiques et revient à huit points de Lucas Pinheiro Braathen. Sa régularité pourrait faire la différence. Une fois encore, on l’avait enterré trop vite. Après une 3e place pour lancer sa saison à Sölden, puis un 8e rang en géant à Copper Mountain, où deux grosses erreurs lui avaient coûté cher, les premiers doutes n’avaient pas tardé à surgir autour de Marco Odermatt. Le Nidwaldien avait-il encore suffisamment faim de victoires et de mordant pour s’imposer au plus haut niveau? La concurrence avait-elle désormais les armes pour rivaliser avec lui, voire le dépasser? «Odi» allait-il perdre le classement général de la Coupe du monde au profit de Lucas Pinheiro Braathen? Cette dernière interrogation tenait peut-être moins aux doutes suscités par Odermatt qu’à l’état de grâce de son rival brésilo-norvégi",
+  "tr": 1,
+  "cv": 2,
+  "dchk": 1,
+  "summary": "Le Nidwaldien a fait taire les critiques et revient à huit points de Lucas Pinheiro Braathen. Sa régularité pourrait faire la différence. Une fois encore, on l’avait enterré trop vite. Après une 3e place pour lancer sa saison à Sölden, puis un 8e rang en géant à Copper Mountain, où deux grosses erreurs lui avaient coûté cher, les premiers doutes n’avaient pas tardé à surgir autour de Marco Odermatt. À cela s’ajoute un calendrier de la FIS particulièrement favorable à Pinheiro Braathen: cet hiver, les slaloms et les géants sont nettement plus nombreux que les descentes et les super-G. Mais ce week-end à Beaver Creek a rappelé une vérité que l’on aurait tort d’oublier: miser contre Marco Odermatt, c’est souvent prendre le risque de perdre.",
+  "mix": 1,
+  "sumsrc": [
+   "ski-9060345403"
+  ],
+  "sv": 4
+ },
+ {
   "id": "lhc-f34434f065",
   "team": "lhc",
   "title": "Antti Suomela prolonge pour deux saisons supplémentaires à Lausanne, soit jusqu'en 2029, annonce le LHC",
@@ -5917,6 +5992,29 @@
   ],
   "sv": 4,
   "dchk": 1
+ },
+ {
+  "id": "ski-1431360f11",
+  "team": "ski",
+  "title": "Odermatt gagne la première descente et égale un record",
+  "source": "watson",
+  "site": "watson.ch",
+  "url": "https://www.watson.ch/fr/sport/ski-alpin/642575308-ski-alpin-odermatt-gagne-la-descente-de-beaver-creek",
+  "date": "2026-12-04T20:10:00Z",
+  "added": 1797206562761,
+  "cat": "match",
+  "lang": "fr",
+  "link": "https://www.watson.ch/fr/sport/ski-alpin/642575308-ski-alpin-odermatt-gagne-la-descente-de-beaver-creek",
+  "desc": "Le Nidwaldien a remporté vendredi la première descente de la saison, à Beaver Creek. Un 55e succès en Coupe du monde, qui lui permet d'égaler le record suisse de Vreni Schneider. Marco Odermatt a survolé les débats lors de la première épreuve de vitesse de la saison. Le Nidwaldien a remporté vendredi la descente de Beaver Creek en devançant de 0''45 son étonnant dauphin Marco Schwarz, le Grison Stefan Rogentin terminant 3e à 0''46. Battu dans les deux premiers géants de l'hiver avec un 3e rang à Sölden et un 8e à Copper Mountain, Marco Odermatt a cueilli son 55e succès en Coupe du monde pour égaler la légende Vreni Schneider, no 1 helvétique chez les dames. Seuls l'Autrichien Marcel Hirscher (67) et le Suédois Ingemar Stenmark (86) ont fait mieux chez les messieurs. Le Nidwaldien a déclaré après sa course: Loin d'être le plus rapide sur le haut du parcours, «Odi» s'est fait une petite fr",
+  "tr": 1,
+  "cv": 2,
+  "dchk": 1,
+  "summary": "Marco Odermatt a gagné la descente de Beaver Creek. Avec ce 55e succès en Coupe du monde, il égale Vreni Schneider. Seuls l'Autrichien Marcel Hirscher (67) et le Suédois Ingemar Stenmark (86) ont fait mieux chez les messieurs. Le vainqueur des trois derniers globes de descente a fait la différence dans les longues courbes typées super-G, triomphant ainsi pour la sixième fois déjà sur la piste des «Birds of Prey», la deuxième d'affilée en descente. Porteur du dossard 17, Stefan Rogentin a pour sa part décroché son quatrième podium dans une descente de Coupe du monde, devançant de 0''31 le vice-champion olympique Giovanni Franzoni (4e). Tous deux disputaient leur première épreuve officielle de la saison.",
+  "mix": 1,
+  "sumsrc": [
+   "ski-1431360f11"
+  ],
+  "sv": 4
  },
  {
   "id": "lhc-004f6a6656",

@@ -114,16 +114,18 @@
    "score": "1-3",
    "result": "D",
    "comp": "Bundesliga"
+  },
+  "next": {
+   "date": "2026-12-18T19:30:00Z",
+   "opp": "Werder Bremen",
+   "home": true,
+   "comp": "Bundesliga",
+   "id": "2508846",
+   "tv": "Sky Sport"
   }
  },
  "ski": {
   "races": [
-   {
-    "date": "2026-12-13",
-    "label": "Slalom · Val d'Isère",
-    "who": "Hommes",
-    "tv": "RTS 2"
-   },
    {
     "date": "2026-12-18",
     "label": "Descente · Val Gardena",
@@ -155,9 +157,9 @@
     "tv": "RTS 2"
    },
    {
-    "date": "2026-12-13",
-    "label": "Beaver Creek",
-    "who": "Femmes",
+    "date": "2026-12-28",
+    "label": "Bormio",
+    "who": "Hommes",
     "tv": "RTS 2"
    },
    {
@@ -187,6 +189,12 @@
    {
     "date": "2026-12-28",
     "label": "Géant · Gosau",
+    "who": "Femmes",
+    "tv": "RTS 2"
+   },
+   {
+    "date": "2026-12-29",
+    "label": "Slalom · Gosau",
     "who": "Femmes",
     "tv": "RTS 2"
    }
