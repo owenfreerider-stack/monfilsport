@@ -1484,7 +1484,7 @@ def fis_races():
     fetched = 0
     for eid in todo:
         c = cache.get(eid) or {}
-        if c.get("at", 0) > time.time() - 8 * 3600 or fetched >= 8:
+        if c.get("at", 0) > time.time() - 8 * 3600 or fetched >= 14:
             continue
         try:
             h = get(f"https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid={eid}&seasoncode={season}",
