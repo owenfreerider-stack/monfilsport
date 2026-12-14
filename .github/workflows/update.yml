@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: update
@@ -23,6 +24,9 @@ jobs:
         with:
           python-version: "3.12"
       - name: Chercher les news et les matchs
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
         run: python scripts/update.py
       - name: Enregistrer
         run: |
