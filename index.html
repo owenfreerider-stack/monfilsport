@@ -482,6 +482,18 @@ body{overscroll-behavior-y:none}
 .h-two.p2 .h-box{padding:7px 9px}
 .h-two.p2 .h-box>i{font-size:10px;margin-bottom:3px}
 .h-two.p2 .podium li{padding:1px 0;font-size:12px}
+/* classement : mes clubs bien visibles, logos lisibles */
+.tbl tr.me td{background:color-mix(in srgb,var(--acc) 22%,transparent)!important;color:var(--ink);font-weight:800}
+.tbl tr.me td.rk{box-shadow:inset 5px 0 0 var(--cc);color:var(--ink)}
+.tbl tr.me td.tm em{font-weight:800}
+.tbl td.tm img{background:#fff;border-radius:50%;padding:2px;box-sizing:border-box;width:22px;height:22px}
+.tbl tr.gap td{text-align:center;color:var(--soft);padding:2px;letter-spacing:3px}
+.cups{padding-bottom:6px}
+.cup{padding:8px 14px;border-top:1px solid var(--line);display:flex;flex-direction:column;gap:3px;font-size:14px}
+.cup b{font:800 17px/1.1 "Barlow Condensed",sans-serif}
+.cup .rs{font-style:normal;font:800 11px/1 "Barlow Condensed",sans-serif;padding:2px 5px;border-radius:4px;background:var(--chip);margin-right:3px}
+.cup .rs.V{background:#5fd068;color:#0e1512}.cup .rs.D{background:#ff7b6b;color:#0e1512}.cup .rs.N{background:#d7dbe0;color:#0e1512}
+.cup .out{color:var(--soft);font-style:italic}
 </style>
 </head>
 <body>
@@ -826,24 +838,31 @@ function renderEss(){const now=Date.now();const ok=i=>known(i)&&inSel(i)&&!ESS_N
 const TBL_OF={yverdon:['challenge'],bayern:['bundesliga'],stuttgart:['bundesliga'],spurs:['premier'],palace:['premier'],benfica:['liga_pt'],lhc:['nl'],zsc:['nl'],nl:['nl']};
 let skG='M',skD='ALL';
 const DISC=[['ALL','Général'],['DH','Descente'],['SG','Super-G'],['GS','Géant'],['SL','Slalom']];
+const EURO=['ucl','uel','uecl'];
+function euroRows(rows){const mine=rows.filter(r=>r.club).map(r=>r.rank);const keep=rows.filter(r=>r.rank<=3||mine.some(m=>Math.abs(m-r.rank)<=2));const out=[];let prev=0;
+ for(const r of keep){if(r.rank>prev+1)out.push({gap:1});out.push(r);prev=r.rank}if(prev<rows.length)out.push({gap:1});return out}
+function cupsCard(id){const m=matches[id]||{};const CUP=/coupe|cup|pokal|ta[cç]a/i;const all=[...(m.results||[]).map(x=>Object.assign({res:1},x)),...(m.fixtures||[])].filter(x=>CUP.test(x.comp||''));if(!all.length)return '';
+ const comps=[...new Set(all.map(x=>x.comp))];return `<div class="tbl cups"><h3>Coupes</h3>${comps.map(c=>{const l=all.filter(x=>x.comp===c&&x.res).sort((a,b)=>String(b.date).localeCompare(String(a.date)))[0];const n=all.filter(x=>x.comp===c&&!x.res&&upcoming(x.date,'foot')).sort((a,b)=>String(a.date).localeCompare(String(b.date)))[0];
+  return `<div class="cup"><b>${esc(c)}</b>${l?`<span>Dernier : <em class="rs ${esc(l.result)}">${esc(l.result)}</em> ${esc(String(l.score).split(' ')[0])} ${l.home===false?'à':'vs'} ${esc(l.opp)}</span>`:''}${n?`<span>Prochain : ${esc(until(toD(n.date),hasTime(n.date)))} ${n.home===false?'à':'vs'} ${esc(n.opp)}${n.tv?' · 📺 '+esc(n.tv):''}</span>`:l&&l.result==='D'?'<span class="out">Éliminé</span>':''}</div>`}).join('')}</div>`}
 function renderTables(){if(view!=='table'){return}
  if(sport==='ski'){const T=tables['ski_'+skG];const favs=skiers.map(x=>norm(String(x.name||'').split(' ').slice(-1)[0])).filter(Boolean);
   const tog=`<div class="sktgl">${[['M','Hommes'],['W','Femmes']].map(([k,l])=>`<button class="chip" data-skg="${k}" aria-pressed="${skG===k}">${l}</button>`).join('')}</div><div class="sktgl">${DISC.map(([k,l])=>`<button class="chip" data-skd="${k}" aria-pressed="${skD===k}">${l}</button>`).join('')}</div>`;
   const rows=T&&T.disc&&Array.isArray(T.disc[skD])?T.disc[skD]:[];
   $('tbls').innerHTML=tog+(rows.length?`<div class="tbl ski-t"><h3>${esc(DISC.find(d=>d[0]===skD)[1])} · ${skG==='M'?'Hommes':'Femmes'}<small>${esc(T.info||'')}</small></h3><table><thead><tr><th class="c-rk">#</th><th>Skieur</th><th class="c-x">Points</th></tr></thead><tbody>${rows.map(r=>{const f=favs.some(x=>x&&norm(r.name).split(' ').includes(x));return `<tr class="${f?'fav':''}"><td class="rk">${esc(r.rank)}</td><td class="tm"><span><em>${esc(r.name)}</em><b class="${esc(r.nat)}">${esc(r.nat)}</b></span></td><td class="pt">${esc(r.pts)}</td></tr>`}).join('')}</tbody></table><p>★ = tes skieurs et skieuses. Les 15 premiers.</p></div>`:'<p class="empty">Pas encore de classement pour cette discipline.</p>');return}
  let keys=Object.keys(tables).filter(k=>tables[k]&&Array.isArray(tables[k].rows)&&(sport==='all'||tables[k].sport===sport));
- if(team){const ids=team.startsWith('g:')?teams.filter(t=>t.group===team.slice(2)&&okSport(t)).map(t=>t.id):[team];const want=[...new Set(ids.flatMap(id=>TBL_OF[id]||[]))];if(want.length)keys=want.filter(k=>keys.includes(k))}
- const order=['nl','bundesliga','premier','liga_pt','challenge'];keys.sort((a,b)=>order.indexOf(a)-order.indexOf(b));
- if(!keys.length){$('tbls').innerHTML='<p class="empty">Le classement arrive avec la prochaine mise à jour.</p>';return}
+ if(team){const ids=team.startsWith('g:')?teams.filter(t=>t.group===team.slice(2)&&okSport(t)).map(t=>t.id):[team];const want=[...new Set(ids.flatMap(id=>(TBL_OF[id]||[]).concat(Object.keys(tables).filter(k=>tables[k]&&Array.isArray(tables[k].rows)&&tables[k].rows.some(r=>r.club===id)))))];if(want.length)keys=want.filter(k=>keys.includes(k))}
+ const order=['nl','bundesliga','premier','liga_pt','challenge','ucl','uel','uecl'];keys.sort((a,b)=>order.indexOf(a)-order.indexOf(b));
+ const cupH=team&&!team.startsWith('g:')?cupsCard(team):'';
+ if(!keys.length){$('tbls').innerHTML=cupH||'<p class="empty">Le classement arrive avec la prochaine mise à jour.</p>';return}
  $('tbls').innerHTML=keys.map(k=>{const T=tables[k];const hk=T.sport==='hockey';const u=toD(T.updated);
-  return `<div class="tbl"><h3>${esc(T.name)}<small>${u?'à jour '+esc(dayLabel(u).toLowerCase())+' à '+hm(u):''}</small></h3><div style="overflow-x:auto"><table><thead><tr><th class="c-rk">#</th><th>Équipe</th><th class="c-n">J</th>${hk?'<th class="hide-s c-x">Forme</th>':'<th class="hide-s c-x">G-N-P</th>'}<th class="c-d">Diff</th><th class="c-p">Pts</th></tr></thead><tbody>${T.rows.map(r=>{const me=r.club&&tOf(r.club);const cut=hk&&(r.rank===6||r.rank===10);
-   return `<tr class="${me?'me':''}${cut?' cut':''}"${me?` style="--cc:${col(me.col)}"`:''}><td class="rk">${esc(r.rank)}</td><td class="tm"><span>${safeUrl(r.logo)?`<img src="${esc(r.logo)}" alt="" loading="lazy" onerror="this.remove()">`:''}<em>${esc(r.team)}</em></span></td><td>${esc(r.gp)}</td>${hk?`<td class="hide-s"><span class="fm">${(r.form||[]).slice(0,5).map(f=>`<i class="${/W/.test(f)?'w':''}${/O/.test(f)?' o':''}" title="${esc(f)}"></i>`).join('')}</span></td>`:`<td class="hide-s">${esc(r.w)}-${esc(r.d)}-${esc(r.l)}</td>`}<td>${r.gd>0?'+':''}${esc(r.gd)}</td><td class="pt">${esc(r.pts)}</td></tr>`}).join('')}</tbody></table></div>${hk?'<p>Les 6 premiers vont en play-off, du 7e au 10e en play-in.</p>':''}</div>`}).join('')}
+  return `<div class="tbl"><h3>${esc(T.name)}<small>${u?'à jour '+esc(dayLabel(u).toLowerCase())+' à '+hm(u):''}</small></h3><div style="overflow-x:auto"><table><thead><tr><th class="c-rk">#</th><th>Équipe</th><th class="c-n">J</th>${hk?'<th class="hide-s c-x">Forme</th>':'<th class="hide-s c-x">G-N-P</th>'}<th class="c-d">Diff</th><th class="c-p">Pts</th></tr></thead><tbody>${(EURO.includes(k)?euroRows(T.rows):T.rows).map(r=>{if(r.gap)return `<tr class="gap"><td class="rk">···</td><td></td><td></td><td class="hide-s"></td><td></td><td></td></tr>`;const me=r.club&&tOf(r.club);const cut=hk?(r.rank===6||r.rank===10):EURO.includes(k)?(r.rank===8||r.rank===24):false;
+   return `<tr class="${me?'me':''}${cut?' cut':''}"${me?` style="--cc:${col(me.col)}"`:''}><td class="rk">${esc(r.rank)}</td><td class="tm"><span>${safeUrl(r.logo)?`<img src="${esc(r.logo)}" alt="" loading="lazy" onerror="this.remove()">`:''}<em>${esc(r.team)}</em></span></td><td>${esc(r.gp)}</td>${hk?`<td class="hide-s"><span class="fm">${(r.form||[]).slice(0,5).map(f=>`<i class="${/W/.test(f)?'w':''}${/O/.test(f)?' o':''}" title="${esc(f)}"></i>`).join('')}</span></td>`:`<td class="hide-s">${esc(r.w)}-${esc(r.d)}-${esc(r.l)}</td>`}<td>${r.gd>0?'+':''}${esc(r.gd)}</td><td class="pt">${esc(r.pts)}</td></tr>`}).join('')}</tbody></table></div>${hk?'<p>Les 6 premiers vont en play-off, du 7e au 10e en play-in.</p>':EURO.includes(k)?'<p>Les 8 premiers vont en 8es de finale, du 9e au 24e en barrages.</p>':''}</div>`}).join('')+cupH}
 // matchs (dernier resultat, prochain match et chaine TV) ou courses de ski
 function renderGames(){if(view!=='games')return;
  if(sport==='ski'){const m=matches.ski||{};const rs=(Array.isArray(m.races)?m.races:[]).filter(r=>upcoming(r.date)).sort((a,b)=>String(a.date).localeCompare(String(b.date))).slice(0,12);const t=tOf('ski')||{col:'#555',name:'Ski'};
   $('gms').innerHTML=`<div class="gm" style="--c:${col(t.col)};grid-column:1/-1"><div class="club-band"><span>Prochaines courses · Coupe du monde</span><small>⛷️</small></div><div class="gb">${rs.length?rs.map(r=>{const d=toD(r.date);const H=r.who==='Hommes';return `<div class="race"><div class="dt">${d?(()=>{const l=dayLabel(d);return esc(/^(Aujourd|Demain|Hier)/.test(l)?l:wd(d,{weekday:'short'}))+`<small>${esc(wd(d,{day:'numeric',month:'short'}))}${hasTime(r.date)?' · '+hm(d):''}</small>`})():''}</div><div><b>${esc(r.label)}</b><div class="who"><span class="${H?'H':'F'}">${H?'Hommes':'Femmes'}</span>${r.tv?`<span>📺 ${esc(r.tv)}</span>`:''}</div></div></div>`}).join(''):'<div class="none">Pas de course prévue pour le moment</div>'}</div></div>`+(m.last&&m.last.winner?`<div class="gm" style="--c:${col(t.col)}"><div class="club-band"><span>Dernière course</span><small>🏆</small></div><div class="gb"><div class="row"><i>Vainqueur</i><div>${esc(m.last.winner)}${m.last.label?`<br><small>${esc(m.last.label)}</small>`:''}</div></div></div></div>`:'');return}
  const one=team&&!team.startsWith('g:')&&tOf(team);const mm=one&&matches[one.id]||{};
- if(one&&(Array.isArray(mm.fixtures)||Array.isArray(mm.results))){const fx=(mm.fixtures||[]).filter(f=>upcoming(f.date,one.sport));const rs=mm.results||[];
+ if(one&&(Array.isArray(mm.fixtures)||Array.isArray(mm.results))){const fx=(mm.fixtures||[]).filter(f=>upcoming(f.date,one.sport)).slice(0,5);const rs=(mm.results||[]).slice(0,6);
   const row=(f,res)=>{const d=toD(f.date);const lg=logoOf(f.opp);return `<div class="fx"><div class="fx-d">${d?`<b>${esc(res?wd(d,{day:'numeric',month:'short'}):until(d,hasTime(f.date)))}</b><small>${esc(res?(f.comp||''):(hasTime(f.date)?'':'')+(f.comp||''))}</small>`:''}</div>
    <div class="fx-o">${lg?`<img src="${esc(lg)}" alt="" onerror="this.remove()">`:''}<span>${f.home===false?'à':'vs'} <b>${esc(f.opp)}</b></span></div>
    <div class="fx-r">${res?`<span class="rs ${esc(f.result)}">${esc(f.result)}</span><b>${esc(String(f.score).split(' ')[0])}</b>${/\(/.test(f.score)?`<small>${esc(f.score.replace(/^\S+\s*/,''))}</small>`:''}`:(f.tv?`<span class="tvb">📺 ${esc(f.tv)}</span>`:'')}</div></div>`};

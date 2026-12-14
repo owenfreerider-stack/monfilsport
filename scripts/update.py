@@ -1757,7 +1757,7 @@ def espn_matches(out):
             if form:
                 m["form"] = form
             res5 = []
-            for g in past[-5:]:
+            for g in past[-12:]:
                 try:
                     a2, b2 = int(float(g["a"])), int(float(g["b"]))
                 except Exception:
@@ -1767,7 +1767,7 @@ def espn_matches(out):
             m["results"] = res5[::-1]
             fut = [g for g in games if not g["done"] and g["dt"] > now - timedelta(minutes=115) and g["comp"] != "Amical"]
             m["fixtures"] = [{"date": g["dt"].strftime("%Y-%m-%dT%H:%M:%SZ"), "opp": g["opp"], "home": g["home"], "comp": g["comp"],
-                              "tv": TV_CH.get(g["comp"], "")} for g in fut[:5]]
+                              "tv": TV_CH.get(g["comp"], "")} for g in fut[:8]]
             if m.get("fixtures") and m.get("next") and m["fixtures"][0]["date"] == m["next"].get("date") and m["next"].get("tv"):
                 m["fixtures"][0]["tv"] = m["next"]["tv"]
             if fut:
@@ -1846,7 +1846,11 @@ TABLES = [
     ("bundesliga", "Bundesliga", "foot", "ger.1", {"bayern": "bayern", "stuttgart": "stuttgart"}),
     ("premier", "Premier League", "foot", "eng.1", {"spurs": "tottenham", "palace": "crystal palace"}),
     ("liga_pt", "Liga Portugal", "foot", "por.1", {"benfica": "benfica"}),
+    ("ucl", "Ligue des champions", "foot", "uefa.champions", None),
+    ("uel", "Ligue Europa", "foot", "uefa.europa", None),
+    ("uecl", "Ligue Conférence", "foot", "uefa.europa.conf", None),
 ]
+EURO_CLUBS = {"bayern": "bayern", "stuttgart": "stuttgart", "spurs": "tottenham", "palace": "crystal palace", "benfica": "benfica"}
 
 def wiki_table(page, clubs):
     """Classement d'une page Wikipedia (modele 'Sports table', style football)."""
@@ -1902,6 +1906,7 @@ def update_tables(old):
     out = dict(old or {})
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     for key, name, sport, code, clubs in TABLES:
+        clubs = clubs or EURO_CLUBS
         try:
             j = json.loads(get(f"https://site.api.espn.com/apis/v2/sports/soccer/{code}/standings", timeout=20).decode("utf-8"))
             ent = j["children"][0]["standings"]["entries"]
@@ -1916,8 +1921,10 @@ def update_tables(old):
                              "logo": logo if logo.startswith("https://") else "",
                              "club": next((cid for cid, k in clubs.items() if k in norm(tn)), "")})
             rows.sort(key=lambda r: r["rank"] or 99)
-            if len(rows) >= 10:
+            if len(rows) >= 10 and (key not in ("ucl", "uel", "uecl") or any(r["club"] for r in rows)):
                 out[key] = {"name": name, "sport": sport, "updated": now, "rows": rows}
+            elif key in ("ucl", "uel", "uecl"):
+                out.pop(key, None)  # aucun de mes clubs dans cette coupe d'Europe
         except Exception as e:
             print(f"  ! classement {name}: {e}", file=sys.stderr)
     # Challenge League (Yverdon) : tableau Wikipedia, mis a jour apres chaque journee
