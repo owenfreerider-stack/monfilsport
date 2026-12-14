@@ -314,22 +314,6 @@
   ]
  },
  {
-  "id": "bayern-6fece82873",
-  "team": "bayern",
-  "title": "FC Bayern : Paul Breitner fait pleurer Uli Hoeneß",
-  "source": "BILD",
-  "site": "bild.de",
-  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbkpUZ3l5VkhkSmNsUGdTUmhtdEdiRFhDVWZlVEtxVzhnUDBYMlhjcmNYOFFqQWM3Z29QOVM3LXRwMW1JZU94ZjZRbWVSS0xtVmJVUzJ6c1diM1IxMERUbXZYUUY4dm9vTG45dXFUNkFGMXQ5cHhiaGVxQWV6VlhKQ3BxR3RPQjRBMG51U1NEVlVDdkxIeGRQX3F0bWJXNWZwbVpKQXlnM2EwQllQVU15UWQwYw?oc=5",
-  "date": "2026-12-14T19:35:05Z",
-  "added": 1797288565737,
-  "cat": "club",
-  "lang": "de",
-  "tr": 1,
-  "orig": "FC Bayern: Paul Breitner rührt Uli Hoeneß zu Tränen",
-  "from": "de",
-  "cv": 2
- },
- {
   "id": "bayern-8fb5b9b191",
   "team": "bayern",
   "title": "Mercato : le Bayern Munich prépare un gros coup à 60 M€",
@@ -542,6 +526,41 @@
   "cv": 2
  },
  {
+  "id": "bayern-e7d294d08a",
+  "team": "bayern",
+  "title": "Kai Havertz dans le viseur du Bayern : Arsenal voudrait 65 millions",
+  "source": "Tu Futbolero",
+  "site": "tufutbolero.com",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeFFDeEp6SFQ4aU1CcHJnQVNyLXYtZGdYNkpDZ1U3d21IZXNDMm1fWXV6cGhMenoyTDA5bkxhbDk5T1NtTmZhVGt0Y1RSN3Rodzh4Vmlvc1E3eFNqeXlNVnJ2UGxZLUNmTEU1OEJDNTdwNXhEV2UxSkU1Um01UE5rVlNLOUtEdDRuZjBHU3k2UTBKVEdXZnNkVGxIZG14NENnb3ZUcXM5M0M?oc=5",
+  "date": "2026-12-14T17:42:00Z",
+  "added": 1797288882279,
+  "cat": "transfert",
+  "lang": "fr",
+  "rumeur": true,
+  "tr": 1,
+  "cv": 2,
+  "more": [
+   {
+    "id": "bayern-2162bd7404",
+    "title": "Le dilemme à 85 millions d'euros d'Arsenal : le Bayern Munich vise Kai Havertz à prix réduit pour l'été 2027",
+    "source": "Goal.com",
+    "site": "goal.com",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQLVFMTmwzd1JUeTJla3NsUGg4ZmhVM1V3ZFA5aTJCcEhPS3ZUd0xLN3pxT1ppYmZaZUZqdnRUVS1BcjI3RXp1eE9uMEdDRW1HQjZNNUFlNkx5cXpSSVBGd0xnaE9ZTUJkNy1zYjM3clpKMXFQUEF6aG5mMmhSOG9mOE5rZFpaTk9rb2lmc3ZfcUxSOHZSVXFXVWFHZTNsTGJieDJLY2M4NUtOakJ2Yjk2RHRxRUhNa1prdmdiSUl6b0dXenQ1VHdDc2M2bGhHYnUzT3pvWDJzOGpQVjVqT0tYSjl2MXlBbW9jU2I4?oc=5",
+    "date": "2026-12-14T16:01:27Z",
+    "link": "https://www.goal.com/fr/news/le-dilemme-a-85-millions-d-euros-d-arsenal-le-bayern-munich-vise-kai-havertz-a-prix-reduit-pour-l-ete-2027/blt5de9d515b36a4786"
+   }
+  ],
+  "link": "https://www.tufutbolero.com/fr/actualites/kai-havertz-dans-le-viseur-du-bayern-arsenal-voudrait-65-2e1608",
+  "dchk": 1,
+  "summary": "Le Bayern discute en interne de l'opération ; le contrat de l'Allemand avec Arsenal court jusqu'en 2028 et la presse allemande l'évalue à environ 60 millions d'euros. Le Bayern Munich suivrait l'attaquant d'Arsenal Kai Havertz en vue d'un transfert à 60 millions d'euros à l'été 2027, lorsqu'il entrera dans sa dernière année de contrat. Vous allez être redirigé vers la page d'accueil. Selon BILD, le Bayern suit de près la situation de Havertz dans le nord de Londres. À 27 ans, le joueur n'a pas encore engagé son avenir à long terme avec Arsenal. Cette situation contractuelle délicate devrait considérablement affaiblir la position d'Arsenal dans les négociations et pourrait permettre au Bayern de recruter le joueur pour une somme bien inférieure à sa véritable valeur marchande.",
+  "mix": 2,
+  "sumsrc": [
+   "bayern-2162bd7404",
+   "bayern-e7d294d08a"
+  ],
+  "sv": 4
+ },
+ {
   "id": "stuttgart-61319f2524",
   "team": "stuttgart",
   "title": "Le VfB Stuttgart surveille Ole Werner, Ralf Kettemann et Vincent Wagner en tant qu'entraîneurs principaux",
@@ -575,9 +594,10 @@
   "cv": 2,
   "link": "https://planetehockey.com/coupe-spengler-chris-baltisberger-zsc-retrouve-son-frere-sous-les-couleurs-de-langnau/",
   "dchk": 1,
-  "summary": "Die SCL Tigers haben ihre Verstärkungen für den Spengler Cup komplett. Neu wird auch ZSC-Stürmer Chris Baltisberger für die Emmentaler auflaufen. L’attaquant de 35 ans des ZSC Lions retrouvera ainsi son frère cadet Phil, le temps de cette parenthèse grisonne. nLangnau pourra compter sur l’expérience et le tempérament d’un joueur au palmarès étoffé. Chris Baltisberger a notamment remporté cinq titres de champion de Suisse, une Champions Hockey League et décroché la médaille d’argent mondiale avec la sélection helvétique. Il sera le troisième renfort des Tigers pour cette édition, après les arrivées de Harri Pesonen et Lassi Thomson. In Davos kommts damit zu einem Familientreffen.",
-  "mix": 2,
+  "summary": "L’attaquant de 35 ans des ZSC Lions retrouvera ainsi son frère cadet Phil, le temps de cette parenthèse grisonne. nLangnau pourra compter sur l’expérience et le tempérament d’un joueur au palmarès étoffé. Chris Baltisberger wird die SCL Tigers am Spengler Cup 2026 verstärken. Der 35-jährige Stürmer der ZSC Lions ergänzt das Kader der Emmentaler für das internationale Traditionsturnier in Davos. Mit den Zürchern gewann Baltisberger fünf Schweizer Meistertitel und die Champions Hockey League. Neben ihm werden auch Harri Pesonen und Lassi Thomson für die Emmentaler auflaufen. Du folgst bereits deinem Lieblingsverein aus der National League?",
+  "mix": 3,
   "sumsrc": [
+   "zsc-23af7780b5",
    "zsc-541816fb06",
    "zsc-b7f0fa91eb"
   ],
@@ -591,6 +611,15 @@
     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbnN2U0dzbF8tTXE3SEwyek9EWlh4dGFZa1NySW1PazQ3RERzZG1xR25Sbng2UzlyWVI0ZkVjSVVSR29hU0VLUHdsWFVwMzJrVnBlNGxURXlhZVQ2SXVqak1EMTh5QzNhUXFodHd1eUw4ZEFmSGZuYU9sYTBhSzZzWERDOXhwSU5sbVZJ?oc=5",
     "link": "https://www.blick.ch/sport/eishockey/nl/klub-news-neuigkeiten-zu-scl-tigers/y46g7nn",
     "date": "2026-12-14T14:19:32Z"
+   },
+   {
+    "id": "zsc-23af7780b5",
+    "title": "Coupe Spengler 2026 - Les frères Baltisberger unis chez les SCL Tigers",
+    "source": "Plattform J",
+    "site": "plattformj.ch",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBTSkg0LUdKYThRX0pQMHh6SjFWd3poM1lfNjlOX0RYdk80VWw0b0RRQkpFa3ZnRXc3bzJJaHRDZ0NQMGliVi01MGRHbTQzd3AtTVFF?oc=5",
+    "link": "https://www.plattformj.ch/artikel/249487/",
+    "date": "2026-12-14T15:28:00Z"
    }
   ]
  },
@@ -614,30 +643,6 @@
   "mix": 1,
   "sumsrc": [
    "palace-b7e1f1ed89"
-  ],
-  "sv": 4
- },
- {
-  "id": "stuttgart-77d93ee17d",
-  "team": "stuttgart",
-  "title": "Commando Cannstatt : Graffitis sur le vignoble : les Ultras du VfB pulvérisent à nouveau",
-  "source": "Stuttgarter Zeitung",
-  "site": "stuttgarter-zeitung.de",
-  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMlhXN3p6dVItS0RQQUNwMjV3eUJyZl9BdkRwZGkzelFQR1pHeTVPeXAxN2dFalJUQ2dhV1Jtd3NQUHhZT1Zra2ctZXFQajNCR0sxYnpCaERnZVdHY3hTUUtTSTVMSnN6QVN3bEhCWGRpTlF0Ti1BV2hWaEdOYVJrWnZJWWVmemhCbS1HQkNQSnlQZTNKelRGN09FS041LTdqcXdRMDRuSWwtblJWN1VGMEFHZlNEbVYwaURpWEF2T01DTlg0RTNVSEhlZ2k?oc=5",
-  "date": "2026-12-14T17:01:05Z",
-  "added": 1797268160602,
-  "cat": "club",
-  "lang": "de",
-  "tr": 1,
-  "orig": "Commando Cannstatt: Graffiti am Weinberg: VfB-Ultras sprayen wieder",
-  "from": "de",
-  "cv": 2,
-  "link": "https://www.stuttgarter-zeitung.de/lokales/stuttgart/commando-cannstatt-graffiti-am-weinberg-vfb-ultras-sprayen-wieder-79856500.html",
-  "dchk": 1,
-  "summary": "La police enquête sur des dommages matériels dans la région de Steinhalden et Muckensturm qui nuisent à la communauté. Le résumé a été créé par une intelligence artificielle générative. Rouge sur blanc, haut de 1,80 mètres et large de 53 mètres, le message des Ultras du VfB est inscrit au-dessus du Zuckerleweg. Selon la police, les enquêteurs de la Youth Crime Unit n'ont pas encore parlé au propriétaire. Toutefois, les pulvérisateurs auraient frappé en deux temps. \"L'ampleur des dégâts\", explique le porte-parole de la police Widmann, \"dépend probablement de l'effort nécessaire pour enlever la peinture\". Lors de la recherche des propriétaires concernés, les responsables du district ont d'abord interrogé le Weinfactum Bad Cannstatt sur la Rommelstrasse, comme cela a été confirmé à la demande de notre journal.",
-  "mix": 1,
-  "sumsrc": [
-   "stuttgart-77d93ee17d"
   ],
   "sv": 4
  },
@@ -733,6 +738,40 @@
   "mix": 1,
   "sumsrc": [
    "benfica-ff3640c05c"
+  ],
+  "sv": 4
+ },
+ {
+  "id": "spurs-8b06eb7fa1",
+  "team": "spurs",
+  "title": "La Fiorentina a dit de ne pas garder Tottenham Loanee Dragusin",
+  "source": "Inside Futbol",
+  "site": "insidefutbol.com",
+  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPay1RRXNsVmtCQTZFekx5VXFqZENiTDBoZHNiSDhrLU5lcFFFZUtRWDg1VnV3RDhNX1lRaGw2QTdVUjBNNi1zTVR0eVJ0STRqZUd3REFUOGdCeWdrbVVYZ0ZCdjNPbTlzX05laEdWcEFOMGtkLUdWaHRhaWtTT0lKck1SNEtlc05NSE5RLWRUbTVtS19WN0Q2VTItU2lnSU90RTdhMVNfLXZvVU9JYWxWZjhMWDhiUUU?oc=5",
+  "date": "2026-12-14T15:30:00Z",
+  "added": 1797288893739,
+  "cat": "transfert",
+  "lang": "en",
+  "rumeur": true,
+  "tr": 1,
+  "orig": "Fiorentina Told Not To Keep Tottenham Loanee Dragusin",
+  "from": "en",
+  "cv": 2,
+  "more": [
+   {
+    "id": "spurs-3e35d92cc1",
+    "title": "Radu Dragusin, prêté par Tottenham, de retour dans de mauvais livres après la défaite de la Fiorentina – \"Coupable\"",
+    "source": "Tottenham Hotspur News",
+    "site": "tottenhamhotspurnews.com",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNa2QxLVM2UVlyZTMtUmthMnJJMVVDZUlzbUtDc04xeWdVNGprVGpSNmx0ZjBKbUZSXzRlOVFXcE4yTGthckNqNFJVN2JMSF9xSnk3bXlKUGY5NTBYbmd3bzVjUEN0SVVCWE5zekxRQUltTHFSNFZtSkg3WTBGX25taG1UZmZKb2RSZjBRbkduZ3ExbDFyXy1TTDhidjJ4TmdvbFlqaEdvaklmYjJjZENNZk9CcXZUaWpJd3hneQ?oc=5",
+    "date": "2026-12-14T16:00:00Z",
+    "link": "https://www.tottenhamhotspurnews.com/match/tottenham-loanee-radu-dragusin-back-in-bad-books-after-fiorentina-loss-guilty"
+   }
+  ],
+  "summary": "Radu Dragusin, prêté par Tottenham Hotspur, ne s'est pas encore couvert de gloire pour la Fiorentina. FOCUS Analyse statistique et opinion détaillée sur l'ensemble du réseau Breaking Media. Clairement pas dans les projets de Roberto De Zerbi à Tottenham, le joueur de 24 ans se dirige vers les premières années de sa carrière. Cependant, il semble qu'il se bat toujours pour gagner la confiance et le cœur des habitants de Florence. Les deux équipes se dirigent vers le pied de l'élite italienne, faisant du match un véritable match de relégation à six points. En effet, c'est Parme qui s'est imposée 1-0 grâce à un but de Nesta Elphege à la 38e minute.",
+  "mix": 1,
+  "sumsrc": [
+   "spurs-3e35d92cc1"
   ],
   "sv": 4
  },
@@ -1736,6 +1775,32 @@
   "sv": 4
  },
  {
+  "id": "stuttgart-037d4080b2",
+  "team": "stuttgart",
+  "title": "VfB Stuttgart : Alexander Wehrle sur la question de l’entraîneur : « Alors nous serions fous »",
+  "source": "Stuttgarter Nachrichten",
+  "site": "stuttgarter-nachrichten.de",
+  "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMzRmTHdhemhDcDR5N2NGUlhwbVYwSUJpUHhjM3l3YjBUZWdYWHB6M0k3TFN1b3IyLW5vYjZEbzRqbmw5dzZDdUZiQURHQXhyOFVYVmdGTVFBQmdzX1RMMHREVVloQXowRVpZU3RRWGVjQUNqS3owRjRrMW5KdUg5M0cydUMxNFJLZldlSlpoaEVKSk1jM1BRZElMbzc1QnFiSmZCZkNSMEJsTW0zY2ZodVJyVUNubHhCcERDTlNHb1pNS1l2SUQyR0sxTjNhdGxJdTd3X2xieFVueDZIaDJPbw?oc=5",
+  "date": "2026-12-14T10:17:31Z",
+  "added": 1797288962317,
+  "cat": "club",
+  "lang": "de",
+  "tr": 1,
+  "orig": "VfB Stuttgart: Alexander Wehrle zur Trainer-Frage: „Dann wären wir ja wahnsinnig“",
+  "from": "de",
+  "cv": 2,
+  "more": [
+   {
+    "id": "stuttgart-bc559d0a31",
+    "title": "Sebastian Hoeneß doit-il quitter le VfB ? Wehrle : « Alors nous serions fous »",
+    "source": "Nacionale",
+    "site": "nacionale.com",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQek5KYjh3ZFJPYS1lRTNNUnBZOGFGVE9BQU90TUNYeEtJYjhOQURxb1dHT1JOTTVBOThSYmN6TkE0cW5LajNkTkNmVm9jMW5id2JtX21IQ3JNWGxfMmRlRW9xR1FsUVFfNE91c1pvd3NoMDl6blJXLW83VE5LcFNZY0Z5T25QYXFUMjQ5QXM4UDNNNlhMT01rSjNzay1CTHIxTzV3aUlNWTBraFBS?oc=5",
+    "date": "2026-12-13T20:26:00Z"
+   }
+  ]
+ },
+ {
   "id": "spurs-d214fe933c",
   "team": "spurs",
   "title": "Tottenham s'efforce d'obtenir un superbe coup d'attaquant en janvier devant les poids lourds de la Bundesliga",
@@ -1941,33 +2006,6 @@
    "bayern-602ea41c88"
   ],
   "sv": 4
- },
- {
-  "id": "zsc-8c5dba6298",
-  "team": "zsc",
-  "title": "Cependant, Müller a été impliqué dans les deux buts marqués par les stars du ZSC lors du match contre la Suède",
-  "source": "Blick",
-  "site": "blick.ch",
-  "url": "https://www.blick.ch/sport/eishockey/nati/sieger-und-verlierer-der-nati-einem-stuermer-wachsen-fluegel/synz5wk",
-  "date": "2026-12-14T08:34:36Z",
-  "added": 1797287417164,
-  "cat": "club",
-  "lang": "de",
-  "link": "https://www.blick.ch/sport/eishockey/nati/sieger-und-verlierer-der-nati-einem-stuermer-wachsen-fluegel/synz5wk",
-  "desc": "Die Nati verspielt gegen Finnland den Sieg beim Heimturnier der Euro Hockey Tour. Dennoch sammeln einige Spieler Punkte.",
-  "body_ok": 1,
-  "tr": 1,
-  "orig": "Einem Stürmer wachsen Flügel – ein WM-Pechvogel ist im Boss-Modus",
-  "from": "de",
-  "cv": 2,
-  "dchk": 1,
-  "summary": "L'équipe nationale a perdu sa victoire contre la Finlande lors du tournoi à domicile de l'Euro Hockey Tour. Le double finaliste de la Coupe du monde en équipe nationale montre qu'il ne doit pas seulement cette explosion de buts - la saison dernière à Davos, il n'y en avait que sept dans l'ensemble des qualifications - non seulement à ses excellents partenaires de ligne Denis Malgin et Sven Andrighetto. Cependant, Müller a été impliqué dans les deux buts marqués par les stars du ZSC lors du match contre la Suède. Contre la Finlande, il a encore brillé comme passeur dimanche lorsqu'il a rendu la rondelle à Nicolas Baechler, qui n'a eu qu'à marquer pour porter le score à 1-0. Le Seeländer, dont la mère est originaire du Canada, fait également pousser des ailes d'autres manières. Il est provocant, se lance dans les duels, court beaucoup et prend toujours l'initiative.",
-  "mix": 1,
-  "sumsrc": [
-   "zsc-8c5dba6298"
-  ],
-  "sv": 4,
-  "title0": "Un attaquant a des ailes – un joueur malchanceux de la Coupe du monde est en mode patron"
  },
  {
   "id": "bayern-fb44ff4b11",
@@ -3585,30 +3623,6 @@
    "ski-6e607185d6",
    "ski-a1202f9fda",
    "ski-a829a14ab0"
-  ],
-  "sv": 4
- },
- {
-  "id": "spurs-a247f4ea17",
-  "team": "spurs",
-  "title": "Tottenham est assuré d'être privé de neuf joueurs pour le choc contre Hull, comme l'a confirmé l'équipe.",
-  "source": "Football London",
-  "site": "football.london",
-  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSzZWSkE4UXVDNzF5MzFnVkE5M1ZEUGdpS3hvTUxBdlVfeVJlb244WXJ3TmptZnI1MDlVX1E3c3JmSW5qd3VwNXItOGdlcFgtUnRLQkpZLXdRQVBNU3NJQW9kR1VRNG50N0hWRUM2MElxSFhMM3k0MG96Y2t2ZC1waEN3RzVqbFpGbENTUGdVNkJnclFVYS1UMkJLTHJzcmM2dnZYVVdrOA?oc=5",
-  "date": "2026-12-12T17:16:33Z",
-  "added": 1797288574092,
-  "cat": "coulisses",
-  "lang": "en",
-  "tr": 1,
-  "orig": "Tottenham guaranteed to be without nine players for Hull clash as squad confirmed",
-  "from": "en",
-  "cv": 2,
-  "link": "https://www.football.london/tottenham-hotspur-fc/news/tottenham-guaranteed-without-nine-players-35048153",
-  "dchk": 1,
-  "summary": "Les Spurs ont été impressionnants contre Arsenal le week-end dernier et l’équipe s’est beaucoup reposée alors qu’elle se prépare à affronter les Tigers. De Zerbi sait qu'il n'y a pas de matchs faciles en Premier League, Hull se lançant dans l'affrontement après une victoire 2-0 à Bournemouth. \"Nous devons très bien nous préparer car c'est un match difficile\", a déclaré l'Italien lors de sa conférence de presse d'avant-match. Assurez-vous de ne jamais manquer les dernières nouvelles et opinions de Tottenham en faisant de football.london l'une de vos sources Google préférées. Le Français s'est blessé contre Leeds début novembre mais a repris l'entraînement et pourrait jouer un rôle. De Zerbi a fourni des mises à jour sur Tel ainsi que Micky van de Ven, Luca Williams-Barnett, James Maddison, Sandro Tonali et Destiny Udogie avant le match.",
-  "mix": 1,
-  "sumsrc": [
-   "spurs-a247f4ea17"
   ],
   "sv": 4
  },
