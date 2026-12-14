@@ -1,5 +1,32 @@
 [
  {
+  "id": "bayern-b3a492a6a6",
+  "team": "bayern",
+  "title": "Le contrat expire cet été : le Bayern fera-t-il venir le prochain gardien de Cologne ?",
+  "source": "FCBinside",
+  "site": "fcbinside.de",
+  "url": "https://fcbinside.de/2026/12/14/vertrag-laeuft-im-sommer-aus-holt-bayern-den-naechsten-torwart-aus-koeln/",
+  "date": "2026-12-14T17:30:13Z",
+  "added": 1797270475041,
+  "cat": "transfert",
+  "lang": "de",
+  "rumeur": true,
+  "link": "https://fcbinside.de/2026/12/14/vertrag-laeuft-im-sommer-aus-holt-bayern-den-naechsten-torwart-aus-koeln/",
+  "desc": "Der FC Bayern prüft seine Optionen für die Zeit nach Manuel Neuer. Ein Bundesliga-Torwart bleibt im Blick. Ob er im Sommer wechseln kann, ist noch offen. Der FC Bayern hat Marvin Schwäbe weiterhin als mögliche Nummer zwei auf der Liste. Das berichtet Sky. Der Kapitän des 1. FC Köln hat demnach PAOK Thessaloniki abgesagt. Damit […] Der Beitrag Vertrag läuft im Sommer aus: Holt Bayern den nächsten Torwart aus Köln? erschien zuerst auf FCBinside - Aktuelle FC Bayern News .",
+  "feed_all": 1,
+  "tr": 1,
+  "orig": "Vertrag läuft im Sommer aus: Holt Bayern den nächsten Torwart aus Köln?",
+  "from": "de",
+  "cv": 2,
+  "dchk": 1,
+  "summary": "Marvin Schwäbe reste en vue au FC Bayern comme possible numéro deux. On ne sait pas s’il sera libre cet été. Le FC Bayern examine ses options pour le moment après Manuel Neuer. Cela signifie qu’une option pour le joueur de 31 ans n’est pas envisagée. Le contrat de Schwäbe à Cologne court jusqu'au 30 juin. Il manque actuellement toute autre apparition en raison de problèmes de dos.",
+  "mix": 1,
+  "sumsrc": [
+   "bayern-b3a492a6a6"
+  ],
+  "sv": 4
+ },
+ {
   "id": "stuttgart-77d93ee17d",
   "team": "stuttgart",
   "title": "Commando Cannstatt : Graffitis sur le vignoble : les Ultras du VfB pulvérisent à nouveau",
@@ -16,9 +43,43 @@
   "cv": 2
  },
  {
+  "id": "stuttgart-759774c6e9",
+  "team": "stuttgart",
+  "title": "VfB Stuttgart : Inapte ? Rolls-Royce ? : Cela est vraiment dû aux vives critiques de Deniz Undav",
+  "source": "BILD",
+  "site": "bild.de",
+  "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPSk50a20xVGF1QS1VaEhaUDVlaG9VTUxsRXJBTlI1bHFZc1hscnVLcklQY2JQNmxNNWlKV21iRk53a3ZOQzZmWG90ZUxrYkhKVW5nZ2FGSThsbXVxSXE4WTZxNGJ1eS1ZZnFGVEJZQVk0a2FUbWZTRktxUjhzVVVNdklCWUxjVVYxdXlfWjM5OThhQTAxLVRXRWJxajlaMFVNaUM0bVZjNllTV0diMGpad2Q3TlJOcHBtVEhaMkVHYWt4QWFSWXN5VDlVMkJZTlVORndkaGN4dmZXSm9JYmtvUkZwbF93QQ?oc=5",
+  "date": "2026-12-14T16:30:09Z",
+  "added": 1797270912921,
+  "cat": "club",
+  "lang": "de",
+  "tr": 1,
+  "orig": "VfB Stuttgart: Unfit? Rolls-Royce?: Das ist wirklich an der heftigen Kritik an Deniz Undav dran",
+  "from": "de",
+  "cv": 2,
+  "more": [
+   {
+    "id": "stuttgart-fba5d8c325",
+    "title": "De chouchou de tout un pays à bouc émissaire du VfB Stuttgart : la chute amère de Deniz Undav",
+    "source": "Goal.com",
+    "site": "goal.com",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPY2txNThldXBDVVJraTA5Sl8yb2RfeU9sWm5Ja09VTUlMdG5POHg4aFpwSGlWY2h4aDM4Z2xxT0h4Ymd0QWZtQWE1WkMxM2d5WnpXaW5ya2VPVnBscE9Ba1A2UmhmYW5lc0NNSEp6ZWtqQVVua2ViVmZwVWx0WEFsYVdOMktmWlFsU1Atb1RVZndQVms3elZSUTJaRkV0Q0NMT3RUeTdMalNkcTU1RDcxaFEyaWROR28tMGFhRTA5c3V5cHBsSGNvODJTQXY5b25KSktlNXpDVQ?oc=5",
+    "date": "2026-12-14T12:59:52Z"
+   },
+   {
+    "id": "stuttgart-d8d598fe3c",
+    "title": "Dietmar Hamann en remplacement de Deniz Undav au VfB Stuttgart",
+    "source": "Sky.de",
+    "site": "sport.sky.de",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbkhXWVR0TlhCVnFmeEVMa3VSanFsRHRVZFFzUFZ3djNZWUFpQTladFNQdkZNaFY4cEJvS09ucjQyTzZtRUY4Y3JUamR6a2xvdFJnd2RjSWtRUDlmTTdsVlZyTHpIN2lBSEYwbGI4WFFXZmRDNnVfeE93bVlXYTN5NGZpLU51dE9PaUJtN0xBcnl0RzdLTndvX1lLVHhQQUdrMEx1ZVNOSmVyLTVIYlVIWXh4dw?oc=5",
+    "date": "2026-12-13T21:08:00Z"
+   }
+  ]
+ },
+ {
   "id": "nl-541816fb06",
   "team": "nl",
-  "title": "Actualités du club : Actualités sur les Tigres de SCL",
+  "title": "L'attaquant du ZSC Chris Baltisberger jouera également pour l'Emmental",
   "source": "Blick",
   "site": "blick.ch",
   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbnN2U0dzbF8tTXE3SEwyek9EWlh4dGFZa1NySW1PazQ3RERzZG1xR25Sbng2UzlyWVI0ZkVjSVVSR29hU0VLUHdsWFVwMzJrVnBlNGxURXlhZVQ2SXVqak1EMTh5QzNhUXFodHd1eUw4ZEFmSGZuYU9sYTBhSzZzWERDOXhwSU5sbVZJ?oc=5",
@@ -39,8 +100,7 @@
     "url": "https://www.blick.ch/sport/eishockey/nl/klub-news-neuigkeiten-zu-scl-tigers/y46g7nn",
     "link": "https://www.blick.ch/sport/eishockey/nl/klub-news-neuigkeiten-zu-scl-tigers/y46g7nn",
     "date": "2026-12-14T13:18:44Z",
-    "desc": "Die SCL Tigers haben ihre Verstärkungen für den Spengler Cup komplett. Neu wird auch ZSC-Stürmer Chris Baltisberger für die Emmentaler auflaufen.",
-    "summary": "Les Tigers SCL ont complété leurs renforts pour la Coupe Spengler. L'attaquant du ZSC Chris Baltisberger jouera également pour l'Emmental. En 2018, il faisait également partie de l'équipe nationale suisse qui a remporté l'argent à la Coupe du monde. A Davos, il y a une réunion de famille. L'effectif du tournoi comprend donc un total de 27 joueurs. Suivez-vous déjà votre club de League Nationale préféré ?"
+    "desc": "Die SCL Tigers haben ihre Verstärkungen für den Spengler Cup komplett. Neu wird auch ZSC-Stürmer Chris Baltisberger für die Emmentaler auflaufen."
    },
    {
     "id": "nl-ce5b3eb037",
@@ -56,10 +116,11 @@
   "summary": "Les Tigres SCL ont complété leurs renforts pour la Coupe Spengler. L'attaquant du ZSC Chris Baltisberger jouera également pour l'Emmental. En 2018, il faisait également partie de l'équipe nationale suisse qui a remporté l'argent à la Coupe du monde. A Davos, il y a une réunion de famille. L'effectif du tournoi comprend donc un total de 27 joueurs. Suivez-vous déjà votre club de Ligue Nationale préféré ?",
   "mix": 2,
   "sumsrc": [
+   "nl-1626d30bfe",
    "nl-541816fb06"
   ],
   "sv": 4,
-  "summary1": "Les Tigres SCL ont complété leurs renforts pour la Coupe Spengler. L'attaquant du ZSC Chris Baltisberger jouera également pour l'Emmental. En 2018, il faisait également partie de l'équipe nationale suisse qui a remporté l'argent à la Coupe du monde. A Davos, il y a une réunion de famille. L'effectif du tournoi comprend donc un total de 27 joueurs. Suivez-vous déjà votre club de Ligue Nationale préféré ?"
+  "title0": "Actualités du club : Actualités sur les Tigres de SCL"
  },
  {
   "id": "bayern-9049279d21",
@@ -171,7 +232,16 @@
    "bayern-1f7157ff62"
   ],
   "sv": 4,
-  "more": []
+  "more": [
+   {
+    "id": "bayern-c7b89ffaac",
+    "title": "FC Bayern : Eberl fait le point sur Michael Olise et Jonas Urbig",
+    "source": "SPORT1",
+    "site": "sport1.de",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTjNRazljRTA2Vld0LTRUd1Y4REJyNnZ6YWtBb2Z2VGJVQVBSbXVvYUFrNEc1UDFCazBPcktuRHpNV3A3VUxHd1hpN0Q3MzZrUU1MWGUweURrNWFXQXZrQ3VJN0VCR2hSakE5YlBheS1qT3R1aTBxQ0dYMHduWDdDNl9JZk1EOEloU3lNY29CRHFzdEhiSjJJVF84M0xFMzJMUDlnREZsTEphX3JRTFZoZC1hNS1zdw?oc=5",
+    "date": "2026-12-14T06:53:00Z"
+   }
+  ]
  },
  {
   "id": "bayern-381769dbef",
@@ -367,32 +437,16 @@
     "site": "goal.com",
     "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQLVFMTmwzd1JUeTJla3NsUGg4ZmhVM1V3ZFA5aTJCcEhPS3ZUd0xLN3pxT1ppYmZaZUZqdnRUVS1BcjI3RXp1eE9uMEdDRW1HQjZNNUFlNkx5cXpSSVBGd0xnaE9ZTUJkNy1zYjM3clpKMXFQUEF6aG5mMmhSOG9mOE5rZFpaTk9rb2lmc3ZfcUxSOHZSVXFXVWFHZTNsTGJieDJLY2M4NUtOakJ2Yjk2RHRxRUhNa1prdmdiSUl6b0dXenQ1VHdDc2M2bGhHYnUzT3pvWDJzOGpQVjVqT0tYSjl2MXlBbW9jU2I4?oc=5",
     "date": "2026-12-14T16:34:16Z"
+   },
+   {
+    "id": "bayern-e7d294d08a",
+    "title": "Kai Havertz dans le viseur du Bayern : Arsenal voudrait 65 millions",
+    "source": "Tu Futbolero",
+    "site": "tufutbolero.com",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeFFDeEp6SFQ4aU1CcHJnQVNyLXYtZGdYNkpDZ1U3d21IZXNDMm1fWXV6cGhMenoyTDA5bkxhbDk5T1NtTmZhVGt0Y1RSN3Rodzh4Vmlvc1E3eFNqeXlNVnJ2UGxZLUNmTEU1OEJDNTdwNXhEV2UxSkU1Um01UE5rVlNLOUtEdDRuZjBHU3k2UTBKVEdXZnNkVGxIZG14NENnb3ZUcXM5M0M?oc=5",
+    "date": "2026-12-14T17:42:00Z"
    }
   ]
- },
- {
-  "id": "stuttgart-0131adc2b2",
-  "team": "stuttgart",
-  "title": "Chance du tirage au sort de la Coupe DFB : le VfB a le prochain million de bonus",
-  "source": "Stuttgarter Zeitung",
-  "site": "stuttgarter-zeitung.de",
-  "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQenFTOTlEaGxrcVI0WXB0eGt3al9CWEFFVk1heF9iSXByX3hMUkxENHAtUndTRGZtUmZDcDk4aVpJa1pfQWNyYmhLNGlmTWxveWVFMF9Sa1FVbnpHcDVRS3R1WWVoNXREdF9BaTZIamd2d3V6STVEaG1uSGo2MHc0RGk3b2pDSS1EN2wzeDJNWHR3XzFzTUFkekl1VGV3X0VZNkNiT29ZMXRCa3dQSjR3NEFwUmYtdWxKdG9VM241QQ?oc=5",
-  "date": "2026-12-14T14:16:08Z",
-  "added": 1797260453577,
-  "cat": "club",
-  "lang": "de",
-  "tr": 1,
-  "orig": "Losglück im DFB-Pokal: Dem VfB winkt die nächste Millionen-Prämie",
-  "from": "de",
-  "cv": 2,
-  "link": "https://www.stuttgarter-zeitung.de/sport/losglueck-im-dfb-pokal-dem-vfb-winkt-die-naechste-millionen-praemie-79855056.html",
-  "dchk": 1,
-  "summary": "En quarts de finale, le VfB Stuttgart est clairement favori contre le club de deuxième division Holstein Kiel. Quelle somme sera attribuée au VfB en cas de qualification ? Le résumé a été créé par une intelligence artificielle générative. Des adversaires de premier plan tels que le FC Bayern, le RB Leipzig, le SC Freiburg et l'Eintracht Francfort étaient menaçants. Cette saison, y compris les quarts de finale à Kiel, il y a déjà 3,422 millions d'euros de bonus de la cagnotte de la Coupe DFB. À cela s’ajoutent les recettes des billets des quatre premiers tours (45 pour cent des recettes par match).",
-  "mix": 1,
-  "sumsrc": [
-   "stuttgart-0131adc2b2"
-  ],
-  "sv": 4
  },
  {
   "id": "nl-e1042c7ba1",
@@ -1516,6 +1570,22 @@
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMC1vVjd5d3BrMUtSLVJScTdOTUxNTWVwdjd2QXFVaHdPOXRXTnFLYVdDTllsQmUyZDVmR19acDVtVGx5dEJUQk9UVjBGZFBrQTQwVnpGX2RqWWZuUVVDX2xzaXJIVmVfXzQxUmxDS1ozTDQzYTlaSUZKUGxfcm5hemtTNFI3MDIt?oc=5",
     "date": "2026-12-14T10:50:18Z",
     "link": "https://eplindex.com/153436/report-crystal-palace-set-to-confirm-25m-signing.html"
+   },
+   {
+    "id": "palace-d07465a07b",
+    "title": "Crystal Palace va déclencher une clause de 25 millions de livres sterling pour sceller la première signature de Thomas Frank",
+    "source": "GiveMeSport",
+    "site": "givemesport.com",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPS0dmdUp1eVZkZEZrLUNBOGZHc2RGRW42emFIZFhHSGZVMXNmVzFPMGQxU1lzU0hzcUV6NTV5WVNDNG5kcmlDM2QzMWxZOVV3TEE5SHowVE1xRjVrdEdJdk00NlJUZkt1cEZRY01EYjZfcGgyT0Z2dHRCWVlETEdLUnNXVUJXSXJBd2dxbg?oc=5",
+    "date": "2026-12-14T17:35:13Z"
+   },
+   {
+    "id": "palace-e1f8cf04a0",
+    "title": "Thomas Frank salue la victoire de Crystal Palace sur Man Utd après la sécheresse",
+    "source": "Read Crystal Palace",
+    "site": "readcrystalpalace.com",
+    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWFZ0aGlQd2U3YjNucVhGbjh4R3RtMlJESGFfNjlhMlZkb1ZfRWQtVTMwc3FaUUMyLWpzXy0weWYyYVM2N0hReFR3ZDItTjlCMll3bUtaVzRiYVluYnBSVGN0VFdzamNLdGk0Vmxqc1Boa3d5bFE2dGRXV2swbzl0QzBPX1RhbDBZTUNSaTJlR1JiZUctN0NLd1BPRQ?oc=5",
+    "date": "2026-12-14T16:40:38Z"
    }
   ],
   "link": "https://www.standard.co.uk/sport/football/crystal-palace-transfer-news-osorio-contract-b1308860.html",
@@ -3345,85 +3415,6 @@
   ]
  },
  {
-  "id": "bayern-fd60b7adb7",
-  "team": "bayern",
-  "title": "Luis Díaz au FC Bayern ? L'ancien entraîneur de Liverpool, Slot, admet une erreur de transfert",
-  "source": "Sport Bild",
-  "site": "sportbild.bild.de",
-  "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNcUlWeS1USHhGeW5lQkhabmFfOXJYRno0akttU2VUNC1RMFpaLWZ4alM3QlZsZkFvR1BOSGdqZkxsYkFyT2RrSWVzYk9uZHNmVFZuTzZjdmIyRlRqQ2trWjVZUmVRRTRoSlNnWFU1LWFqcFNVeENJeHlzQXJKTldVZG5ReDZPZElXcWlVV3hacGFHb0xPc2JZQ3pTLVNJaDV2eDVadXE5UjJyczVRSkJNTGtFaE9leS01MExDTUVpWjZZcFhvdGZ0bnhRTjFNV3N2eEJZdkUyQUpSRnNmN1FJU0dzYXN5dE5EekJhVA?oc=5",
-  "date": "2026-12-12T17:27:07Z",
-  "added": 1797098680816,
-  "cat": "transfert",
-  "lang": "de",
-  "rumeur": true,
-  "tr": 1,
-  "orig": "Luis Diaz zum FC Bayern? Ex-Liverpool-Coach Slot gesteht Transfer-Patzer",
-  "from": "de",
-  "cv": 2,
-  "more": [
-   {
-    "id": "bayern-d347198e4c",
-    "title": "Le début des ennuis de Liverpool ? Arne Slot regrette le transfert de Luis Diaz au Bayern Munich",
-    "source": "Goal.com",
-    "site": "goal.com",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZzRYNXpnaDZjeUFrWUgtVU9XeEZvXzcycnBZRGxSTG93Z1VUeFQybkhQYXl0VTdRMmUxVW5oVjBrRi1qdmUtVXhkTHpsTndKYVFWUWJaRWRnOW4tX2oyTTEwUTJYR0NnX0JvdzBQLU5WbEVCV0pJdkNXNDJ3a1BKd3hUSGpnSmNBRkwxMWIxMVVEOHVWOENjZVJycHpIWlNwTXlhSHI3MmtQcGFUNGN5V0RaeGQ3c2hNMV8yT1FkQ2s5YWcwa245X0l1RmdxM0VHRDRMOFFZbHFkaUU?oc=5",
-    "date": "2026-12-12T08:12:44Z",
-    "link": "https://www.goal.com/fr/news/le-debut-des-ennuis-de-liverpool-arne-slot-regrette-le-transfert-de-luis-diaz-au-bayern-munich/blt491cda768b1da666"
-   },
-   {
-    "id": "bayern-38369fff84",
-    "title": "Liverpool : le mea culpa brutal d’Arne Slot sur le départ de Luis Díaz au Bayern",
-    "source": "Foot Mercato",
-    "site": "footmercato.net",
-    "url": "https://www.footmercato.net/a2049867057342373704-liverpool-le-mea-culpa-brutal-darne-slot-sur-le-depart-de-luis-diaz-au-bayern",
-    "link": "https://www.footmercato.net/a2049867057342373704-liverpool-le-mea-culpa-brutal-darne-slot-sur-le-depart-de-luis-diaz-au-bayern",
-    "date": "2026-12-12T19:32:33Z",
-    "desc": "Passé sur le banc de Liverpool avant d’être remercié au terme d’un exercice particulièrement éprouvant, malgré un titre de champion de Premier League décroché la saison précédente, Arne Slot a livré (…)"
-   },
-   {
-    "id": "bayern-6de8734f72",
-    "title": "« J’ai fait une erreur » : l’ancien entraîneur présente le transfert de Diaz du Bayern sous un tout nouveau jour",
-    "source": "tz",
-    "site": "tz.de",
-    "url": "https://www.tz.de/sport/fc-bayern/luis-diaz-zum-fc-bayern-arne-slot-bereut-transfer-patzer-94635958.html",
-    "link": "https://www.tz.de/sport/fc-bayern/luis-diaz-zum-fc-bayern-arne-slot-bereut-transfer-patzer-94635958.html",
-    "date": "2026-12-13T05:19:00Z",
-    "desc": "Der Wechsel von Luis Diaz zum FC Bayern entpuppte sich als Volltreffer. Nun räumt Liverpools Ex-Coach Arne Slot ein: Der Verkauf des Stürmers war ein Fehler."
-   },
-   {
-    "id": "bayern-f138f99c04",
-    "title": "L'ancien entraîneur de Liverpool Slot porte des accusations contre la star du Bayern Díaz",
-    "source": "SPORT1",
-    "site": "sport1.de",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORVFVbHRpVG51ZTRQc2tCdDNpX25PMDZDV2NIM1lHX0RwTGViYVBicG55Snc0ME1LamstXzZCLW03dFk2dmZIT2xTU3h2LVVOWmg0cVRZeHRTX1RndXBwN0NqejA3Q2FibGNPOGtPNnMtTDVRWmRZdmtHOW1KRFFyTzBSeGhEYkpxZ3UweW9TVWNiX3hJcEZSWU9JcnJQMWtORXNuMTBxdVdEbnMwR21CYk9MZWhTdEMtdHdKckswTlFzcDg?oc=5",
-    "date": "2026-12-13T07:32:00Z",
-    "link": "https://www.sport1.de/news/internationaler-fussball/premier-league/2026/12/arne-slot-bedauert-verkauf-von-luis-diaz-an-bayern"
-   },
-   {
-    "id": "bayern-c31c2a8899",
-    "title": "Problèmes à Liverpool : l'ancien entraîneur accuse la vente de Diaz au Bayern",
-    "source": "FCBinside",
-    "site": "fcbinside.de",
-    "url": "https://fcbinside.de/2026/12/13/probleme-in-liverpool-ex-coach-macht-diaz-verkauf-an-bayern-verantwortlich/",
-    "link": "https://fcbinside.de/2026/12/13/probleme-in-liverpool-ex-coach-macht-diaz-verkauf-an-bayern-verantwortlich/",
-    "date": "2026-12-13T07:30:10Z",
-    "desc": "Arne Slot blickt auf seine zweite Saison beim FC Liverpool zurück. Der frühere Trainer erklärt, welche Folgen der Wechsel von Luis Díaz nach München hatte. Arne Slot hält den Verkauf von Luis Díaz an den FC Bayern rückblickend für einen Fehler des FC Liverpool. In seiner zweiten Saison fehlte ihm auf der linken Seite ein […] Der Beitrag Probleme in Liverpool: Ex-Coach macht Diaz-Verkauf an Bayern verantwortlich erschien zuerst auf FCBinside - Aktuelle FC Bayern News ."
-   }
-  ],
-  "link": "https://sportbild.bild.de/fussball/internationaler-fussball/luis-diaz-zum-fc-bayern-ex-liverpool-coach-slot-gesteht-transfer-patzer-6b1d3379c406446a2f003df3",
-  "dchk": 1,
-  "summary": "Arne Slot admet une grave erreur de transfert : Liverpool a laissé Luis Díaz rejoindre le Bayern. L'ancien entraîneur du Liverpool FC considère ce transfert comme l'une des raisons des problèmes de son équipe lors de la saison 2025/26. Je comprends la stratégie du club : les propriétaires des ventes, la disponibilité est de 28 ans et il n'y a pas d'options dans le pneu et un bon prix. \"À cet égard, nous avons commis une erreur en tant que club en laissant Luis Díaz rejoindre le FC Bayern\", a déclaré Slot au magazine spécialisé néerlandais De VoetbalTrainer, faisant référence aux matchs contre des adversaires profonds. Cependant, sur le plan sportif, l'attaquant (auparavant 41 buts et 23 passes décisives en 148 matchs pour Liverpool) a laissé un écart qui n'a pu être comblé. Mais les choses ont empiré : au lieu d'absorber le départ de Díaz, la direction du club a trouvé un remplaçant.",
-  "mix": 5,
-  "sumsrc": [
-   "bayern-38369fff84",
-   "bayern-6de8734f72",
-   "bayern-d347198e4c",
-   "bayern-f138f99c04",
-   "bayern-fd60b7adb7"
-  ],
-  "sv": 4
- },
- {
   "id": "spurs-a247f4ea17",
   "team": "spurs",
   "title": "Tottenham est assuré d'être privé de neuf joueurs pour le choc contre Hull, comme l'a confirmé l'équipe.",
@@ -4176,6 +4167,25 @@
   "cv": 2,
   "more": [],
   "link": "https://www.24heures.ch/derby-lhc-gotteron-quatorze-ultras-fribourgeois-interpelles-161297629419",
+  "dchk": 1,
+  "noread": 1
+ },
+ {
+  "id": "nl-64cd0d4e3a",
+  "team": "nl",
+  "title": "Ambri perd son joueur de différence – et maintenant ?",
+  "source": "Blick",
+  "site": "blick.ch",
+  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTFlqc3NHSGN1eENqYTJoWlBOTExkb05MRlhyUi13ZjRkZFRvTElNT0tnVTdpVEFFU0J6OHBHOTFRTjZfLTN0LUhuV1NFUTVSR0pSeXpQbUZxcnRHZ0loMW1ndEpUdmN6VnRhTlo5ZWV5VkNEems0RWZacmp6bWVURlJqTS1tbDdlSWZEUEJiekd3bTExa1VmaVp5SlBLSVZNQWpKUGhReWU?oc=5",
+  "date": "2026-12-11T16:11:00Z",
+  "added": 1797270727554,
+  "cat": "club",
+  "lang": "de",
+  "tr": 1,
+  "orig": "Ambri verliert seinen Unterschiedsspieler – was nun?",
+  "from": "de",
+  "cv": 2,
+  "link": "https://www.blick.ch/sport/eishockey/nl/schliifts-wie-schwer-wiegt-jaerventies-ausfall-fuer-ambri/72dxcyh",
   "dchk": 1,
   "noread": 1
  },

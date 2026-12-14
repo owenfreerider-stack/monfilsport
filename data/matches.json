@@ -37,38 +37,35 @@
  },
  "stuttgart": {
   "last": {
-   "date": "2026-12-09",
-   "opp": "Lille",
+   "date": "2026-12-12",
+   "opp": "1. FC Union Berlin",
    "home": true,
-   "score": "0-1",
-   "result": "D",
-   "comp": "Ligue des champions"
+   "score": "2-1",
+   "result": "V",
+   "comp": "Bundesliga"
   },
   "next": {
-   "date": "2026-12-12T14:30:00Z",
-   "opp": "Union Berlin",
-   "home": true,
+   "date": "2026-12-20T14:30:00Z",
+   "opp": "SC Freiburg",
+   "home": false,
    "comp": "Bundesliga",
-   "id": "2508842",
    "tv": "Sky Sport"
   }
  },
  "palace": {
   "last": {
-   "date": "2026-12-10",
-   "opp": "Jagiellonia Białystok",
-   "home": false,
-   "score": "2-2",
-   "result": "N",
-   "comp": "Ligue Europa"
-  },
-  "next": {
-   "date": "2026-12-13T19:00:00Z",
+   "date": "2026-12-13",
    "opp": "Manchester United",
    "home": true,
-   "comp": "Premier League",
-   "id": "2494145",
-   "tv": "Sky Sport"
+   "score": "2-1",
+   "result": "V",
+   "comp": "Premier League"
+  },
+  "next": {
+   "date": "2026-12-16T19:30:00Z",
+   "opp": "Sunderland",
+   "home": true,
+   "comp": "Coupe de la Ligue"
   }
  },
  "spurs": {
@@ -85,14 +82,14 @@
    "opp": "Hull City",
    "home": false,
    "comp": "Premier League",
-   "id": "2494147",
-   "tv": "Sky Sport"
+   "tv": "Sky Sport",
+   "id": "2494147"
   }
  },
  "benfica": {
   "last": {
    "date": "2026-12-10",
-   "opp": "OFI",
+   "opp": "OFI Crete",
    "home": true,
    "score": "6-1",
    "result": "V",
@@ -120,8 +117,8 @@
    "opp": "Werder Bremen",
    "home": true,
    "comp": "Bundesliga",
-   "id": "2508846",
-   "tv": "Sky Sport"
+   "tv": "Sky Sport",
+   "id": "2508846"
   }
  },
  "ski": {
@@ -140,13 +137,13 @@
    },
    {
     "date": "2026-12-20",
-    "label": "Alta Badia",
+    "label": "Géant · Alta Badia",
     "who": "Hommes",
     "tv": "RTS 2"
    },
    {
     "date": "2026-12-21",
-    "label": "Alta Badia",
+    "label": "Slalom · Alta Badia",
     "who": "Hommes",
     "tv": "RTS 2"
    },
@@ -158,25 +155,25 @@
    },
    {
     "date": "2026-12-28",
-    "label": "Bormio",
+    "label": "Descente · Bormio",
     "who": "Hommes",
     "tv": "RTS 2"
    },
    {
     "date": "2026-12-18",
-    "label": "Saint-Moritz",
+    "label": "Super-G · Saint-Moritz",
     "who": "Femmes",
     "tv": "RTS 2"
    },
    {
     "date": "2026-12-19",
-    "label": "Saint-Moritz",
+    "label": "Super-G · Saint-Moritz",
     "who": "Femmes",
     "tv": "RTS 2"
    },
    {
     "date": "2026-12-20",
-    "label": "Saint-Moritz",
+    "label": "Géant · Saint-Moritz",
     "who": "Femmes",
     "tv": "RTS 2"
    },
@@ -199,5 +196,23 @@
     "tv": "RTS 2"
    }
   ]
+ },
+ "yverdon": {
+  "last": {
+   "date": "2026-12-13",
+   "opp": "Rapperswil-Jona",
+   "home": true,
+   "score": "1-1",
+   "result": "N",
+   "comp": "Challenge League"
+  },
+  "next": {
+   "date": "2026-12-18T18:30:00Z",
+   "opp": "Stade Nyonnais",
+   "home": false,
+   "comp": "Challenge League",
+   "id": "2493547",
+   "tv": "blue Sport"
+  }
  }
 }
