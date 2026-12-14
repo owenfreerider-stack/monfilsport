@@ -1658,7 +1658,18 @@ def espn_matches(out):
                     pass
             if form:
                 m["form"] = form
+            res5 = []
+            for g in past[-5:]:
+                try:
+                    a2, b2 = int(float(g["a"])), int(float(g["b"]))
+                except Exception:
+                    continue
+                res5.append({"date": g["dt"].strftime("%Y-%m-%dT%H:%M:%SZ"), "opp": g["opp"], "home": g["home"], "comp": g["comp"],
+                             "score": f"{a2}-{b2}", "result": "V" if a2 > b2 else "D" if a2 < b2 else "N"})
+            m["results"] = res5[::-1]
             fut = [g for g in games if not g["done"] and g["dt"] > now - timedelta(minutes=115) and g["comp"] != "Amical"]
+            m["fixtures"] = [{"date": g["dt"].strftime("%Y-%m-%dT%H:%M:%SZ"), "opp": g["opp"], "home": g["home"], "comp": g["comp"],
+                              "tv": TV_CH.get(g["comp"], "")} for g in fut[:5]]
             if fut:
                 g = fut[0]
                 old_n = m.get("next") or {}
@@ -1673,6 +1684,59 @@ def espn_matches(out):
             out[tid_] = m
         except Exception as e:
             print(f"  ! matchs ESPN {tid_}: {e}", file=sys.stderr)
+    return out
+
+NL_IDS = {"lhc": "lausanne", "zsc": "zsc"}
+
+def nl_matches(out):
+    try:
+        games = json.loads(get("https://www.nationalleague.ch/api/games?lang=fr-CH", timeout=25).decode("utf-8"))
+    except Exception as e:
+        print(f"  ! matchs National League: {e}", file=sys.stderr)
+        return out
+    if isinstance(games, dict):
+        games = games.get("games") or []
+    now = datetime.now(timezone.utc)
+    for tid_, key in NL_IDS.items():
+        mine = []
+        for g in games:
+            h, a = g.get("homeTeamName", ""), g.get("awayTeamName", "")
+            home = key in norm(h)
+            if not home and key not in norm(a):
+                continue
+            try:
+                dt = datetime.fromisoformat(g["date"]).astimezone(timezone.utc)
+            except Exception:
+                continue
+            mine.append({"dt": dt, "home": home, "opp": a if home else h, "st": g.get("status", ""),
+                         "me": g.get("homeTeamResult") if home else g.get("awayTeamResult"),
+                         "op": g.get("awayTeamResult") if home else g.get("homeTeamResult"),
+                         "ot": bool(g.get("isOvertime")), "so": bool(g.get("isShootout")), "my": g.get("hasMySports")})
+        if not mine:
+            continue
+        mine.sort(key=lambda x: x["dt"])
+        m = dict(out.get(tid_) or {})
+        past = [x for x in mine if x["st"] == "finished"]
+        fut = [x for x in mine if x["st"] != "finished" and x["dt"] > now - timedelta(hours=3)]
+        res = []
+        for x in past[-5:]:
+            a2, b2 = int(x["me"] or 0), int(x["op"] or 0)
+            res.append({"date": x["dt"].strftime("%Y-%m-%dT%H:%M:%SZ"), "opp": x["opp"], "home": x["home"], "comp": "National League",
+                        "score": f"{a2}-{b2}" + (" (t.a.b.)" if x["so"] else " (a.p.)" if x["ot"] else ""),
+                        "result": "V" if a2 > b2 else "D"})
+        if res:
+            L = res[-1]
+            m["last"] = {"date": L["date"][:10], "opp": L["opp"], "home": L["home"], "score": L["score"].split(" ")[0],
+                         "result": L["result"], "comp": "National League"}
+            m["form"] = [r["result"] for r in res]
+            m["results"] = res[::-1]
+        if fut:
+            n = fut[0]
+            m["next"] = {"date": n["dt"].strftime("%Y-%m-%dT%H:%M:%SZ"), "opp": n["opp"], "home": n["home"],
+                         "comp": "National League", "tv": "MySports"}
+            m["fixtures"] = [{"date": x["dt"].strftime("%Y-%m-%dT%H:%M:%SZ"), "opp": x["opp"], "home": x["home"],
+                              "comp": "National League", "tv": "MySports"} for x in fut[:5]]
+        out[tid_] = m
     return out
 
 # ---------- classements (foot : ESPN ; hockey : site officiel de la National League) ----------
@@ -1775,7 +1839,9 @@ def update_tables(old):
         for t in j:
             tn = t.get("name", "")
             n = norm(tn)
+            tid = str(t.get("teamId") or "")
             rows.append({"rank": int(t.get("rank") or 0), "team": tn, "short": t.get("shortName", ""), "gp": int(t.get("gp") or 0),
+                         "logo": f"https://www.nationalleague.ch/api/teams/{tid}/logo" if tid.isdigit() else "",
                          "pts": int(t.get("po") or 0), "gd": int(t.get("g") or 0) - int(t.get("ga") or 0),
                          "form": [x for x in (t.get("streak") or [])[:5] if isinstance(x, str)],
                          "club": "lhc" if "lausanne" in n else "zsc" if "zsc" in n else ""})
@@ -1876,7 +1942,7 @@ def main():
         save("news.json", news)
     if os.environ.get("ONLY") != "news":
         ids = load("tsdb_ids.json", {})
-        save("matches.json", espn_matches(update_matches(teams, load("matches.json", {}), ids)))
+        save("matches.json", nl_matches(espn_matches(update_matches(teams, load("matches.json", {}), ids))))
         save("tables.json", update_tables(load("tables.json", {})))
         save("tsdb_ids.json", ids)
     save_caches()
