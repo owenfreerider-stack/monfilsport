@@ -80,12 +80,11 @@
    "comp": "Premier League"
   },
   "next": {
-   "date": "2026-12-14T20:00:00Z",
-   "opp": "Hull City",
+   "date": "2026-12-19T17:30:00Z",
+   "opp": "Liverpool",
    "home": false,
    "comp": "Premier League",
-   "tv": "Sky Sport",
-   "id": "2494147"
+   "tv": "Sky Sport"
   }
  },
  "benfica": {
@@ -93,16 +92,15 @@
    "date": "2026-12-14",
    "opp": "Braga",
    "home": true,
-   "score": "0-0",
+   "score": "2-2",
    "result": "N",
    "comp": "Liga Portugal"
   },
   "next": {
-   "date": "2026-12-14T20:15:00Z",
-   "opp": "Braga",
+   "date": "2026-12-17T20:45:00Z",
+   "opp": "Tondela",
    "home": true,
-   "comp": "Liga Portugal",
-   "id": "2514051"
+   "comp": "Coupe du Portugal"
   }
  },
  "bayern": {

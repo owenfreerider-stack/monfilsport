@@ -2,7 +2,7 @@
  "bundesliga": {
   "name": "Bundesliga",
   "sport": "foot",
-  "updated": "2026-12-14T20:30:47Z",
+  "updated": "2026-12-14T22:12:19Z",
   "rows": [
    {
     "rank": 1,
@@ -243,7 +243,7 @@
  "premier": {
   "name": "Premier League",
   "sport": "foot",
-  "updated": "2026-12-14T20:30:47Z",
+  "updated": "2026-12-14T22:12:19Z",
   "rows": [
    {
     "rank": 1,
@@ -312,6 +312,19 @@
    },
    {
     "rank": 6,
+    "team": "Hull City",
+    "short": "HUL",
+    "gp": 15,
+    "w": 6,
+    "d": 6,
+    "l": 3,
+    "gd": 7,
+    "pts": 24,
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+    "club": ""
+   },
+   {
+    "rank": 7,
     "team": "Leeds United",
     "short": "LEE",
     "gp": 15,
@@ -324,7 +337,7 @@
     "club": ""
    },
    {
-    "rank": 7,
+    "rank": 8,
     "team": "Chelsea",
     "short": "CHE",
     "gp": 15,
@@ -337,7 +350,7 @@
     "club": ""
    },
    {
-    "rank": 8,
+    "rank": 9,
     "team": "Aston Villa",
     "short": "AVL",
     "gp": 15,
@@ -350,7 +363,7 @@
     "club": ""
    },
    {
-    "rank": 9,
+    "rank": 10,
     "team": "Newcastle United",
     "short": "NEW",
     "gp": 15,
@@ -363,7 +376,7 @@
     "club": ""
    },
    {
-    "rank": 10,
+    "rank": 11,
     "team": "AFC Bournemouth",
     "short": "BOU",
     "gp": 15,
@@ -376,27 +389,14 @@
     "club": ""
    },
    {
-    "rank": 11,
-    "team": "Hull City",
-    "short": "HUL",
-    "gp": 14,
-    "w": 5,
-    "d": 6,
-    "l": 3,
-    "gd": 5,
-    "pts": 21,
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-    "club": ""
-   },
-   {
     "rank": 12,
     "team": "Tottenham Hotspur",
     "short": "TOT",
-    "gp": 14,
+    "gp": 15,
     "w": 5,
     "d": 5,
-    "l": 4,
-    "gd": 3,
+    "l": 5,
+    "gd": 1,
     "pts": 20,
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "club": "spurs"
@@ -510,7 +510,7 @@
  "liga_pt": {
   "name": "Liga Portugal",
   "sport": "foot",
-  "updated": "2026-12-14T20:30:47Z",
+  "updated": "2026-12-14T22:12:19Z",
   "rows": [
    {
     "rank": 1,
@@ -751,7 +751,7 @@
  "nl": {
   "name": "National League",
   "sport": "hockey",
-  "updated": "2026-12-14T20:30:47Z",
+  "updated": "2026-12-14T22:12:19Z",
   "rows": [
    {
     "rank": 1,
@@ -982,7 +982,7 @@
  "challenge": {
   "name": "Challenge League",
   "sport": "foot",
-  "updated": "2026-12-14T20:30:47Z",
+  "updated": "2026-12-14T22:12:19Z",
   "rows": [
    {
     "team": "Lausanne Ouchy",
@@ -1582,7 +1582,7 @@
   "info": "Après 9 courses sur 42 (dernière le 13.12.)",
   "name": "Coupe du monde · Hommes",
   "sport": "ski",
-  "updated": "2026-12-14T20:30:47Z"
+  "updated": "2026-12-14T22:12:19Z"
  },
  "ski_W": {
   "disc": {
@@ -2050,6 +2050,6 @@
   "info": "Après 8 courses sur 38 (dernière le 13.12.)",
   "name": "Coupe du monde · Femmes",
   "sport": "ski",
-  "updated": "2026-12-14T20:30:47Z"
+  "updated": "2026-12-14T22:12:19Z"
  }
 }
