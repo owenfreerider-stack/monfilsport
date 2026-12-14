@@ -626,7 +626,7 @@ def _caches():
 
 def save_caches():
     if NAMES is not None:
-        save("names2.json", sorted(NAMES)[-2000:])
+        save("names3.json", sorted(NAMES)[-2000:])
     if TRC is not None:
         save("tr_cache.json", dict(list(TRC.items())[-3000:]))
         save("links.json", dict(list(LINKS.items())[-3000:]))
@@ -647,7 +647,7 @@ NOT_NAME = {"league", "cup", "liga", "tour", "arena", "coach", "news", "star", "
 def _names():
     global NAMES
     if NAMES is None:
-        NAMES = {n for n in load("names2.json", []) if norm(n) not in NOT_NAME}
+        NAMES = {n for n in load("names3.json", []) if norm(n) not in NOT_NAME}
     return NAMES
 
 def learn_names(text):
@@ -661,7 +661,13 @@ def learn_names(text):
         except Exception:
             return
         if t_first == first and t_last != last and " " not in t_last and t_last[:1].isupper():
-            names.add(last)
+            # vrai nom propre (ville) : meme ecrit en minuscules, Google le traduit avec une majuscule (zaragoza -> Saragosse)
+            try:
+                low = _raw_tr(last.lower())[0].strip(" .")
+            except Exception:
+                return
+            if low[:1].isupper() and low != last:
+                names.add(last)
 
 def _raw_tr(text):
     key = text.strip()
