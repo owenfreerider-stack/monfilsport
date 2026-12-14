@@ -25,14 +25,14 @@ a{color:inherit}
 .band{padding-block:clamp(18px,3vw,36px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
 .wrap{max-width:1180px;margin:0 auto}
 h1,h2,h3.d2{font-family:"Barlow Condensed",sans-serif;font-weight:800;line-height:1.05;margin:0;letter-spacing:-.01em}
-h1{font-size:clamp(40px,6vw,58px)}
+h1{font-size:clamp(30px,5vw,46px)}
 h2{font-size:28px;margin-bottom:14px}
-.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:8px 24px;margin-bottom:20px}
-.today{font-family:"Barlow Condensed",sans-serif;font-weight:600;font-size:20px;color:var(--soft)}
+.top{display:flex;flex-wrap:nowrap;justify-content:space-between;align-items:center;gap:8px 16px;margin-bottom:14px}
+.today{font-family:"Barlow Condensed",sans-serif;font-weight:600;font-size:16px;color:var(--soft)}
 .today::first-letter,.day::first-letter{text-transform:uppercase}
-.upd{color:var(--soft);font-size:14px}
+.upd{color:var(--soft);font-size:12px;text-align:right;line-height:1.3}
 .tright{display:flex;align-items:center;gap:10px}
-.gear{all:unset;cursor:pointer;width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--card);border:1px solid var(--line);color:var(--ink)}
+.gear{all:unset;cursor:pointer;width:38px;height:38px;flex:none;border-radius:50%;display:grid;place-items:center;background:var(--card);border:1px solid var(--line);color:var(--ink)}
 /* fond d'ecran */
 #wall{position:fixed;inset:0;z-index:-1;pointer-events:none;display:none;overflow:hidden}
 html.has-wall #wall{display:block}
@@ -134,6 +134,8 @@ html.has-wall .day,html.has-wall .band h2,html.has-wall h1{text-shadow:0 1px 10p
 .cn{margin-left:7px;display:inline-block;min-width:21px;height:21px;padding:0 6px;border-radius:99px;background:var(--lime);color:#0e1512;font:800 13px/21px "Barlow Condensed",sans-serif;text-align:center}
 .chip[aria-pressed=true] .cn{background:var(--accInk);color:var(--acc)}
 .srch{display:flex;gap:8px;align-items:center;flex:1 1 260px;max-width:380px}
+.srch.closed{flex:0 0 auto}.srch.closed input{display:none}
+.loupe{all:unset;cursor:pointer;width:38px;height:38px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--line);background:var(--card);flex:none}
 input{font:16px Barlow,system-ui,sans-serif;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:9px 12px;width:100%}
 input:focus{outline:2px solid var(--acc);outline-offset:1px}
 /* feed */
@@ -351,7 +353,7 @@ input:focus{outline:2px solid var(--acc);outline-offset:1px}
   <div class="ess" id="ess" hidden></div>
   <div class="tools" id="tools">
     <div class="chips" id="cats"></div>
-    <div class="srch"><input id="q" type="search" placeholder="Chercher un joueur, un skieur…" aria-label="Chercher dans les news"><button class="btn" id="allread" hidden>Tout lu</button></div>
+    <div class="srch closed" id="srch"><button class="loupe" id="loupe" aria-label="Chercher">🔍</button><input id="q" type="search" placeholder="Chercher un joueur, un skieur…" aria-label="Chercher dans les news"><button class="btn" id="allread" hidden>Tout lu</button></div>
   </div>
   <div id="feed" aria-live="polite"></div>
   <div class="more"><button class="btn" id="morebtn" hidden>Voir plus</button></div>
@@ -363,11 +365,7 @@ input:focus{outline:2px solid var(--acc);outline-offset:1px}
   <div class="skgrid" id="skgrid"></div>
 </div></div>
 
-<div class="band"><div class="wrap">
-  <h2>Les journaux</h2>
-  <div class="srcs" id="srcs"></div>
-  <p class="note">Mis à jour automatiquement toutes les heures, de 6h à minuit. Chaque news a un résumé et, en dessous, les liens vers les articles.</p>
-</div></div>
+
 
 <div id="wall" aria-hidden="true"></div>
 <div class="set" id="set" hidden role="dialog" aria-modal="true" aria-label="Réglages"><div class="set-back" data-sclose></div><div class="set-card">
@@ -386,6 +384,9 @@ input:focus{outline:2px solid var(--acc);outline-offset:1px}
   </div></div>
   <p class="set-note">Enregistre d'abord l'image du logo sur ton téléphone (par exemple depuis le site du club), puis choisis-la ici.</p>
   <p class="set-note" id="wnote">Le fond reste sur ce téléphone.</p>
+  <h3 class="set-t">Les journaux</h3>
+  <div class="srcs" id="srcs"></div>
+  <p class="set-note">Mis à jour automatiquement toutes les heures, de 6h à minuit.</p>
 </div></div>
 <div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-label="Détail de la news"><div class="sh-back" data-close></div><article class="sh-card" id="shCard"><div class="sh-bar" id="shBar"><button class="sh-x" data-close aria-label="Fermer">✕</button></div><div class="sh-body" id="shBody"></div><div class="sh-foot"><a class="sh-go" id="shGo" target="_blank" rel="noopener"></a><div class="sh-nav"><button id="shPrev">‹ Précédente</button><button id="shNext">Suivante ›</button></div></div></article></div>
 <script>
@@ -667,11 +668,12 @@ $('views').addEventListener('click',e=>{const b=e.target.closest('[data-vw]');if
 $('ess').addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(b)openNews(b.dataset.open)});
 $('cats').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;cat=b.dataset.c;shown=PAGE;all()});
 $('feed').addEventListener('click',e=>{if(e.target.closest('#clrTeam')){team=null;shown=PAGE;all();return}const b=e.target.closest('[data-open]');if(b)openNews(b.dataset.open)});
+$('loupe').addEventListener('click',()=>{const el=$('srch');const c=el.classList.toggle('closed');if(!c)$('q').focus();else if(q){q='';$('q').value='';shown=PAGE;renderFeed()}});
 $('q').addEventListener('input',e=>{q=e.target.value;shown=PAGE;renderFeed()});
 $('morebtn').addEventListener('click',()=>{shown+=PAGE;renderFeed()});
 $('allread').addEventListener('click',()=>{const now=Date.now();items.forEach(i=>{if(known(i)&&isNew(i)&&inSel(i))read[i.id]=now});saveRead();all()});
 $('sktabs').addEventListener('click',e=>{const b=e.target.closest('[data-sx]');if(!b)return;skSex=b.dataset.sx;renderSkiers()});
-$('skgrid').addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(!b)return;q=b.dataset.q;$('q').value=q;team=null;cat='all';view='news';shown=PAGE;all();$('q').scrollIntoView({behavior:'smooth',block:'center'})});
+$('skgrid').addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(!b)return;q=b.dataset.q;$('q').value=q;$('srch').classList.remove('closed');team=null;cat='all';view='news';shown=PAGE;all();$('q').scrollIntoView({behavior:'smooth',block:'center'})});
 const upd=$('upd');
 const getJ=async f=>{const r=await fetch('data/'+f+'?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error(f);return r.json()};
 async function load(){
@@ -679,7 +681,7 @@ async function load(){
   const [tm,nw,mt,st,sk,tb]=await Promise.all([getJ('teams.json'),getJ('news.json').catch(()=>[]),getJ('matches.json').catch(()=>({})),getJ('status.json').catch(()=>null),getJ('skiers.json').catch(()=>[]),getJ('tables.json').catch(()=>({}))]);
   tables=tb&&typeof tb==='object'?tb:{};teams=Array.isArray(tm)?tm:[];items=Array.isArray(nw)?nw:[];matches=mt||{};skiers=Array.isArray(sk)?sk:[];
   const d=st&&st.updatedAt&&new Date(st.updatedAt);
-  if(d&&!isNaN(d)){upd.innerHTML='Mis à jour <b></b>';upd.querySelector('b').textContent=`${dayLabel(d).toLowerCase()} à ${hm(d)}`}else upd.textContent='Première mise à jour en cours';
+  if(d&&!isNaN(d)){upd.innerHTML='À jour<br><b></b>';upd.querySelector('b').textContent=ymd(d)===ymd(new Date())?hm(d):`${dayLabel(d).toLowerCase()} ${hm(d)}`}else upd.textContent='Première mise à jour en cours';
   all();
  }catch(e){upd.textContent='Impossible de charger les news pour le moment.'}
 }
