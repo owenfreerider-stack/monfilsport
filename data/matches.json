@@ -269,6 +269,62 @@
     "comp": "Bundesliga",
     "score": "2-2",
     "result": "N"
+   },
+   {
+    "date": "2026-11-25T20:00:00Z",
+    "opp": "Internazionale",
+    "home": false,
+    "comp": "Ligue des champions",
+    "score": "0-2",
+    "result": "D"
+   },
+   {
+    "date": "2026-11-21T17:30:00Z",
+    "opp": "Schalke 04",
+    "home": false,
+    "comp": "Bundesliga",
+    "score": "0-0",
+    "result": "N"
+   },
+   {
+    "date": "2026-11-07T17:30:00Z",
+    "opp": "Werder Bremen",
+    "home": true,
+    "comp": "Bundesliga",
+    "score": "1-0",
+    "result": "V"
+   },
+   {
+    "date": "2026-11-03T17:45:00Z",
+    "opp": "Galatasaray",
+    "home": false,
+    "comp": "Ligue des champions",
+    "score": "0-2",
+    "result": "D"
+   },
+   {
+    "date": "2026-10-31T14:30:00Z",
+    "opp": "Bayer Leverkusen",
+    "home": false,
+    "comp": "Bundesliga",
+    "score": "4-2",
+    "result": "V"
+   },
+   {
+    "date": "2026-10-28T17:00:00Z",
+    "opp": "SC Paderborn 07",
+    "home": false,
+    "comp": "Coupe d'Allemagne",
+    "score": "1-0",
+    "result": "V"
+   },
+   {
+    "date": "2026-10-23T18:30:00Z",
+    "opp": "Borussia Mönchengladbach",
+    "home": true,
+    "comp": "Bundesliga",
+    "score": "2-3",
+    "result": "D"
    }
   ],
   "fixtures": [
@@ -306,6 +362,27 @@
     "home": true,
     "comp": "Ligue des champions",
     "tv": "Canal+"
+   },
+   {
+    "date": "2027-01-23T14:30:00Z",
+    "opp": "Bayern Munich",
+    "home": true,
+    "comp": "Bundesliga",
+    "tv": "beIN SPORTS"
+   },
+   {
+    "date": "2027-01-27T20:00:00Z",
+    "opp": "PSV Eindhoven",
+    "home": false,
+    "comp": "Ligue des champions",
+    "tv": "Canal+"
+   },
+   {
+    "date": "2027-01-30T20:00:00Z",
+    "opp": "FC Cologne",
+    "home": false,
+    "comp": "Bundesliga",
+    "tv": "beIN SPORTS"
    }
   ]
  },
@@ -372,6 +449,62 @@
     "comp": "Premier League",
     "score": "2-3",
     "result": "D"
+   },
+   {
+    "date": "2026-11-26T20:00:00Z",
+    "opp": "Real Sociedad",
+    "home": true,
+    "comp": "Ligue Europa",
+    "score": "2-1",
+    "result": "V"
+   },
+   {
+    "date": "2026-11-21T15:00:00Z",
+    "opp": "Coventry City",
+    "home": false,
+    "comp": "Premier League",
+    "score": "2-3",
+    "result": "D"
+   },
+   {
+    "date": "2026-11-08T14:00:00Z",
+    "opp": "Liverpool",
+    "home": true,
+    "comp": "Premier League",
+    "score": "1-3",
+    "result": "D"
+   },
+   {
+    "date": "2026-11-05T17:45:00Z",
+    "opp": "TSG Hoffenheim",
+    "home": true,
+    "comp": "Ligue Europa",
+    "score": "1-1",
+    "result": "N"
+   },
+   {
+    "date": "2026-10-31T17:30:00Z",
+    "opp": "Tottenham Hotspur",
+    "home": false,
+    "comp": "Premier League",
+    "score": "0-2",
+    "result": "D"
+   },
+   {
+    "date": "2026-10-28T19:45:00Z",
+    "opp": "Fulham",
+    "home": false,
+    "comp": "Coupe de la Ligue",
+    "score": "1-0",
+    "result": "V"
+   },
+   {
+    "date": "2026-10-25T14:00:00Z",
+    "opp": "Newcastle United",
+    "home": true,
+    "comp": "Premier League",
+    "score": "0-2",
+    "result": "D"
    }
   ],
   "fixtures": [
@@ -406,6 +539,27 @@
    {
     "date": "2027-01-02T15:00:00Z",
     "opp": "Brentford",
+    "home": false,
+    "comp": "Premier League",
+    "tv": "Canal+"
+   },
+   {
+    "date": "2027-01-06T19:30:00Z",
+    "opp": "Chelsea",
+    "home": true,
+    "comp": "Premier League",
+    "tv": "Canal+"
+   },
+   {
+    "date": "2027-01-09T15:00:00Z",
+    "opp": "Leeds United",
+    "home": false,
+    "comp": "FA Cup",
+    "tv": ""
+   },
+   {
+    "date": "2027-01-16T15:00:00Z",
+    "opp": "Liverpool",
     "home": false,
     "comp": "Premier League",
     "tv": "Canal+"
@@ -468,6 +622,62 @@
     "comp": "Premier League",
     "score": "2-0",
     "result": "V"
+   },
+   {
+    "date": "2026-11-07T12:30:00Z",
+    "opp": "Leeds United",
+    "home": false,
+    "comp": "Premier League",
+    "score": "0-1",
+    "result": "D"
+   },
+   {
+    "date": "2026-10-31T17:30:00Z",
+    "opp": "Crystal Palace",
+    "home": true,
+    "comp": "Premier League",
+    "score": "2-0",
+    "result": "V"
+   },
+   {
+    "date": "2026-10-24T16:30:00Z",
+    "opp": "Chelsea",
+    "home": false,
+    "comp": "Premier League",
+    "score": "2-0",
+    "result": "V"
+   },
+   {
+    "date": "2026-10-19T19:00:00Z",
+    "opp": "Coventry City",
+    "home": true,
+    "comp": "Premier League",
+    "score": "3-1",
+    "result": "V"
+   },
+   {
+    "date": "2026-10-10T16:30:00Z",
+    "opp": "Manchester United",
+    "home": false,
+    "comp": "Premier League",
+    "score": "1-1",
+    "result": "N"
+   },
+   {
+    "date": "2026-09-19T11:30:00Z",
+    "opp": "Aston Villa",
+    "home": true,
+    "comp": "Premier League",
+    "score": "2-3",
+    "result": "D"
+   },
+   {
+    "date": "2026-09-15T19:00:00Z",
+    "opp": "Liverpool",
+    "home": false,
+    "comp": "Coupe de la Ligue",
+    "score": "1-3",
+    "result": "D"
    }
   ],
   "fixtures": [
@@ -502,6 +712,27 @@
    {
     "date": "2027-01-06T19:30:00Z",
     "opp": "Fulham",
+    "home": false,
+    "comp": "Premier League",
+    "tv": "Canal+"
+   },
+   {
+    "date": "2027-01-10T13:30:00Z",
+    "opp": "Mansfield Town",
+    "home": false,
+    "comp": "FA Cup",
+    "tv": ""
+   },
+   {
+    "date": "2027-01-17T16:30:00Z",
+    "opp": "Leeds United",
+    "home": true,
+    "comp": "Premier League",
+    "tv": "Canal+"
+   },
+   {
+    "date": "2027-01-24T14:00:00Z",
+    "opp": "Crystal Palace",
     "home": false,
     "comp": "Premier League",
     "tv": "Canal+"
@@ -571,6 +802,62 @@
     "comp": "Ligue Europa",
     "score": "0-4",
     "result": "D"
+   },
+   {
+    "date": "2026-11-22T20:45:00Z",
+    "opp": "Torreense",
+    "home": false,
+    "comp": "Coupe du Portugal",
+    "score": "3-1",
+    "result": "V"
+   },
+   {
+    "date": "2026-11-08T20:30:00Z",
+    "opp": "Estrela",
+    "home": false,
+    "comp": "Liga Portugal",
+    "score": "3-2",
+    "result": "V"
+   },
+   {
+    "date": "2026-11-05T20:00:00Z",
+    "opp": "Lech Poznan",
+    "home": true,
+    "comp": "Ligue Europa",
+    "score": "3-1",
+    "result": "V"
+   },
+   {
+    "date": "2026-11-02T20:15:00Z",
+    "opp": "Alverca",
+    "home": true,
+    "comp": "Liga Portugal",
+    "score": "1-0",
+    "result": "V"
+   },
+   {
+    "date": "2026-10-26T18:45:00Z",
+    "opp": "Santa Clara",
+    "home": false,
+    "comp": "Liga Portugal",
+    "score": "2-1",
+    "result": "V"
+   },
+   {
+    "date": "2026-10-22T19:00:00Z",
+    "opp": "Omonia Nicosia",
+    "home": false,
+    "comp": "Ligue Europa",
+    "score": "4-1",
+    "result": "V"
+   },
+   {
+    "date": "2026-10-15T19:00:00Z",
+    "opp": "Celtic",
+    "home": true,
+    "comp": "Ligue Europa",
+    "score": "4-1",
+    "result": "V"
    }
   ],
   "fixtures": [
@@ -608,6 +895,27 @@
     "home": false,
     "comp": "Liga Portugal",
     "tv": "Sport TV / BTV"
+   },
+   {
+    "date": "2027-01-21T17:45:00Z",
+    "opp": "NEC Nijmegen",
+    "home": false,
+    "comp": "Ligue Europa",
+    "tv": "Canal+"
+   },
+   {
+    "date": "2027-01-24T20:00:00Z",
+    "opp": "Casa Pia",
+    "home": true,
+    "comp": "Liga Portugal",
+    "tv": "Sport TV / BTV"
+   },
+   {
+    "date": "2027-01-28T20:00:00Z",
+    "opp": "AZ Alkmaar",
+    "home": true,
+    "comp": "Ligue Europa",
+    "tv": "Canal+"
    }
   ],
   "next": {
@@ -682,6 +990,62 @@
     "comp": "Bundesliga",
     "score": "0-0",
     "result": "N"
+   },
+   {
+    "date": "2026-11-25T20:00:00Z",
+    "opp": "Lille",
+    "home": false,
+    "comp": "Ligue des champions",
+    "score": "1-2",
+    "result": "D"
+   },
+   {
+    "date": "2026-11-20T19:30:00Z",
+    "opp": "FC Cologne",
+    "home": true,
+    "comp": "Bundesliga",
+    "score": "1-1",
+    "result": "N"
+   },
+   {
+    "date": "2026-11-07T14:30:00Z",
+    "opp": "Mainz",
+    "home": false,
+    "comp": "Bundesliga",
+    "score": "2-1",
+    "result": "V"
+   },
+   {
+    "date": "2026-11-03T20:00:00Z",
+    "opp": "Atlético Madrid",
+    "home": false,
+    "comp": "Ligue des champions",
+    "score": "2-0",
+    "result": "V"
+   },
+   {
+    "date": "2026-10-31T17:30:00Z",
+    "opp": "Borussia Dortmund",
+    "home": true,
+    "comp": "Bundesliga",
+    "score": "2-2",
+    "result": "N"
+   },
+   {
+    "date": "2026-10-28T19:45:00Z",
+    "opp": "1. FC Magdeburg",
+    "home": true,
+    "comp": "Coupe d'Allemagne",
+    "score": "6-1",
+    "result": "V"
+   },
+   {
+    "date": "2026-10-25T16:30:00Z",
+    "opp": "SC Freiburg",
+    "home": false,
+    "comp": "Bundesliga",
+    "score": "3-1",
+    "result": "V"
    }
   ],
   "fixtures": [
@@ -719,6 +1083,27 @@
     "home": false,
     "comp": "Ligue des champions",
     "tv": "Canal+"
+   },
+   {
+    "date": "2027-01-23T14:30:00Z",
+    "opp": "VfB Stuttgart",
+    "home": false,
+    "comp": "Bundesliga",
+    "tv": "beIN SPORTS"
+   },
+   {
+    "date": "2027-01-27T20:00:00Z",
+    "opp": "Real Betis",
+    "home": true,
+    "comp": "Ligue des champions",
+    "tv": "Canal+"
+   },
+   {
+    "date": "2027-01-30T20:00:00Z",
+    "opp": "Schalke 04",
+    "home": true,
+    "comp": "Bundesliga",
+    "tv": "beIN SPORTS"
    }
   ]
  },
