@@ -69,7 +69,8 @@ NOISE = ["pronostic", "prognostico", "vorhersage", "prediction", "tipp ", "palpi
          "youth league", "juniors", "espoirs", "feminin", "women", "frauen", "wsl", "quiz", "fantasy", "fpl ",
          "ea fc", "replay", "highlights", "compos probables", "compo probable", "predicted lineup", "predicted xi",
          "probable lineup", "voraussichtliche aufstellung", "ticker", "liveblog", "noten", "player ratings",
-         "notes des joueurs", "les notes", "resume et buts", "video :", "en images", "photos :", "photo :", "foto:", "fotos:", "▶", "📺", "horaire", "programme tv"]
+         "notes des joueurs", "les notes", "resume et buts", "video :", "en images", "photos :", "photo :", "foto:", "fotos:", "▶", "📺", "horaire", "programme tv",
+         "emprego", "offre d'emploi", "oferta de emprego", "telepizza", "apartamento", "moradia", "imobiliario"]
 BAD_SOURCES = ["facebook", "youtube", "instagram", "tiktok", "twitter", "reddit", "pinterest", "sportskeeda",
                "newsnow", "dailymotion", "bettingexpert", "oddschecker", "flashscore", "sofascore", "livescore"]
 TRUSTED = ["equipe", "rmc", "eurosport", "footmercato", "foot mercato", "le parisien", "20 minutes", "24 heures", "blick",
@@ -625,7 +626,7 @@ def _caches():
 
 def save_caches():
     if NAMES is not None:
-        save("names.json", sorted(NAMES)[-2000:])
+        save("names2.json", sorted(NAMES)[-2000:])
     if TRC is not None:
         save("tr_cache.json", dict(list(TRC.items())[-3000:]))
         save("links.json", dict(list(LINKS.items())[-3000:]))
@@ -633,16 +634,34 @@ def save_caches():
 NAMES = None  # noms de famille de joueurs vus ("Bryan Zaragoza" -> Zaragoza), a ne jamais traduire
 PAIR = re.compile(r"(?<![.!?:]\s)(?<!^)\b([A-Z][a-zà-ÿ]{2,})\s+([A-ZÀ-Ý][a-zà-ÿ]{2,}(?:-[A-Z][a-zà-ÿ]+)?)\b")
 
+# mots qui ne sont jamais des noms de joueurs (clubs, villes, competitions...)
+NOT_FIRST = {"Bayern", "Borussia", "Real", "Crystal", "Hertha", "Eintracht", "Union", "Werder", "Sporting", "Inter", "Manchester",
+             "Aston", "West", "Nottingham", "Paris", "Olympique", "Champions", "Europa", "Conference", "Premier", "National",
+             "Swiss", "Zsc", "Hc", "Ev", "Sc", "Fc", "Vfb", "Afc", "Sl", "Ehc", "Hcd", "Lhc", "Coupe", "Ligue", "Liga"}
+NOT_NAME = {"league", "cup", "liga", "tour", "arena", "coach", "news", "star", "united", "city", "lions", "tigers", "club",
+            "transfer", "january", "february", "march", "april", "may", "june", "july", "august", "september", "october",
+            "november", "december", "munchen", "munich", "stuttgart", "bern", "zug", "lugano", "davos", "lausanne", "zurich",
+            "lisboa", "lisbon", "london", "brugge", "porto", "geneve", "genf", "fribourg", "freiburg", "basel", "for",
+            "whispers", "nationale", "hotspur", "palace", "gotteron", "spurs", "benfica", "bayern", "stadium", "park"}
+
 def _names():
     global NAMES
     if NAMES is None:
-        NAMES = set(load("names.json", []))
-        for t in load("teams.json", []):
-            for k in t.get("kw", []):
-                w = k.split()
-                if len(w) >= 2 and all(x[:1].isalpha() for x in w):
-                    NAMES.add(" ".join(x.capitalize() for x in w[1:]))
+        NAMES = {n for n in load("names2.json", []) if norm(n) not in NOT_NAME}
     return NAMES
+
+def learn_names(text):
+    """Apprend les noms de famille ("Bryan Zaragoza" -> Zaragoza) que Google traduirait comme une ville."""
+    names = _names()
+    for first, last in PAIR.findall(text or "")[:6]:
+        if last in names or first in NOT_FIRST or norm(last) in NOT_NAME or "-" in last:
+            continue
+        try:
+            t_first, t_last = _raw_tr(first)[0].strip(" ."), _raw_tr(last)[0].strip(" .")
+        except Exception:
+            return
+        if t_first == first and t_last != last and " " not in t_last and t_last[:1].isupper():
+            names.add(last)
 
 def _raw_tr(text):
     key = text.strip()
@@ -655,15 +674,8 @@ def _raw_tr(text):
 
 def fix_names(src_text, out):
     """Remet les noms de joueurs que Google a traduits comme des villes (Zaragoza -> Saragosse)."""
+    learn_names(src_text)
     names = _names()
-    for first, last in PAIR.findall(src_text)[:4]:  # "Prenom Nom" dans le texte d'origine
-        if last in names or last.lower() in ("bayern", "munich", "fc", "sc"):
-            continue
-        try:
-            if _raw_tr(first)[0].strip(" .") == first and _raw_tr(last)[0].strip(" .") != last:
-                names.add(last)
-        except Exception:
-            break
     for n in names:
         if not out or n in out or not re.search(r"\b" + re.escape(n) + r"\b", src_text):
             continue
@@ -1572,6 +1584,7 @@ def main():
         for d in news:  # titres traduits avant qu'on connaisse le nom du joueur (Zaragoza -> Saragosse) : on corrige
             if d.get("orig") and not TR["blocked"]:
                 try:
+                    learn_names(d.get("summary", ""))  # le resume cite souvent le prenom + nom du joueur
                     d["title"] = fix_names(d["orig"], d["title"])
                 except Exception as e:
                     print(f"  ! noms titre: {e}", file=sys.stderr)
