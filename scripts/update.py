@@ -1604,6 +1604,14 @@ def save(name, obj):
 
 # ---------- matchs de foot : ESPN donne aussi les matchs a l'exterieur et toutes les coupes ----------
 ESPN_IDS = {"bayern": 132, "stuttgart": 134, "spurs": 367, "palace": 384, "benfica": 1929}
+# "all" oublie parfois les matchs joues : on lit aussi chaque competition
+ESPN_LG = {"bayern": ["ger.1", "ger.dfb_pokal", "uefa.champions"], "stuttgart": ["ger.1", "ger.dfb_pokal", "uefa.champions", "uefa.europa"],
+           "spurs": ["eng.1", "eng.fa", "eng.league_cup", "uefa.champions", "uefa.europa"],
+           "palace": ["eng.1", "eng.fa", "eng.league_cup", "uefa.europa", "uefa.europa.conf"],
+           "benfica": ["por.1", "por.taca", "uefa.champions", "uefa.europa"]}
+CODE_COMP = {"ger.1": "Bundesliga", "ger.dfb_pokal": "Coupe d'Allemagne", "eng.1": "Premier League", "eng.fa": "FA Cup",
+             "eng.league_cup": "Coupe de la Ligue", "por.1": "Liga Portugal", "por.taca": "Coupe du Portugal",
+             "uefa.champions": "Ligue des champions", "uefa.europa": "Ligue Europa", "uefa.europa.conf": "Ligue Conférence"}
 ESPN_COMP = {"German Cup": "Coupe d'Allemagne", "Carabao Cup": "Coupe de la Ligue", "English Carabao Cup": "Coupe de la Ligue",
              "Portuguese Primeira Liga": "Liga Portugal", "Liga Portugal": "Liga Portugal", "Taca de Portugal": "Coupe du Portugal",
              "Portuguese League Cup": "Coupe de la Ligue (Portugal)", "English FA Cup": "FA Cup", "FA Cup": "FA Cup",
@@ -1614,9 +1622,15 @@ def espn_matches(out):
     for tid_, eid in ESPN_IDS.items():
         try:
             evs = []
-            for extra in ("", "?fixture=true"):
-                j = json.loads(get(f"https://site.api.espn.com/apis/site/v2/sports/soccer/all/teams/{eid}/schedule{extra}", timeout=20).decode("utf-8"))
-                evs += j.get("events") or []
+            for lg_code in ["all"] + ESPN_LG.get(tid_, []):
+                for extra in ("", "?fixture=true"):
+                    try:
+                        j = json.loads(get(f"https://site.api.espn.com/apis/site/v2/sports/soccer/{lg_code}/teams/{eid}/schedule{extra}", timeout=20).decode("utf-8"))
+                    except Exception:
+                        continue
+                    for e in j.get("events") or []:
+                        e.setdefault("_code", lg_code)
+                        evs.append(e)
             seen, games = set(), []
             for e in evs:
                 if e.get("id") in seen:
@@ -1631,7 +1645,7 @@ def espn_matches(out):
                     dt = datetime.fromisoformat(e["date"].replace("Z", "+00:00"))
                 except Exception:
                     continue
-                lg = (e.get("league") or {}).get("name") or (e.get("league") or {}).get("abbreviation") or ""
+                lg = (e.get("league") or {}).get("name") or (e.get("league") or {}).get("abbreviation") or CODE_COMP.get(e.get("_code"), "")
                 lg = COMP.get(lg, ESPN_COMP.get(lg, lg))
                 sc = lambda x: (x.get("score") or {}).get("displayValue") if isinstance(x.get("score"), dict) else x.get("score")
                 games.append({"dt": dt, "home": me.get("homeAway") == "home", "opp": op.get("team", {}).get("displayName", ""),
