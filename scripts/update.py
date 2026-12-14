@@ -1428,8 +1428,9 @@ COMP = {"German Bundesliga": "Bundesliga", "English Premier League": "Premier Le
         "Portuguese Taca de Portugal": "Coupe du Portugal", "Swiss Challenge League": "Challenge League", "Swiss Cup": "Coupe de Suisse", "Champions Hockey League": "Champions Hockey League"}
 
 # chaine TV en Suisse selon la competition (saison 2026/27)
-TV_CH = {"Bundesliga": "Sky Sport", "Coupe d'Allemagne": "Sky Sport", "Premier League": "Sky Sport",
-         "Ligue des champions": "blue Sport", "Ligue Europa": "blue Sport", "Ligue Conférence": "blue Sport",
+TV_CH = {"Bundesliga": "beIN SPORTS", "Coupe d'Allemagne": "beIN SPORTS", "Premier League": "Canal+",
+         "Ligue des champions": "Canal+", "Ligue Europa": "Canal+", "Ligue Conférence": "Canal+",
+         "Liga Portugal": "Sport TV / BTV", "Coupe du Portugal": "Sport TV",
          "National League": "MySports", "Challenge League": "blue Sport", "Coupe de Suisse": "blue Sport / SRF"}
 
 def last_of(e, tid):

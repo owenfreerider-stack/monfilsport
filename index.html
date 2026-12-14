@@ -104,7 +104,7 @@ html.has-wall .day,html.has-wall .band h2,html.has-wall h1{text-shadow:0 1px 10p
 .compact .ev .vs{font-size:12.5px}
 .compact .ev .tv{font-size:11.5px;margin-top:4px;padding:0 6px}
 .compact .clubs{display:none}
-body:not(.compact) .agenda{display:none}
+#todayBox{display:none}
 .compact .views{margin-top:8px}
 /* club cards */
 .clubs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
@@ -436,6 +436,33 @@ body{overscroll-behavior-y:none}
 /* page d'un club : plus besoin du bandeau du club sur chaque news */
 .one .item .club-band,.compact.one .fband{display:none}
 .one .item{border-left:4px solid var(--c)}
+/* Tout = seulement les news */
+.allv .agenda,.allv .views,.allv .subs,.allv #hero{display:none!important}
+/* fiche club plus compacte */
+.hero{padding:12px 14px}
+.hero h2{font-size:24px}
+.h-top .crest{width:44px;height:44px;font-size:15px}
+.hero p{font-size:13px;margin-top:2px}
+.h-two.sm{grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.h-two.sm .h-box{padding:8px 8px 9px}
+.h-two.sm .h-box>i{font-size:10.5px;margin-bottom:4px}
+.h-two.sm .vs3{gap:4px}
+.h-two.sm .tt{font-size:10.5px}
+.h-two.sm .tt img,.h-two.sm .tt i{width:26px;height:26px;font-size:13px}
+.h-two.sm .vs3 .sc{font-size:22px}.h-two.sm .vs3 .sc.t{font-size:17px}
+.h-two.sm .h-meta{font-size:11px;margin-top:5px}
+.h-two.sm .res{font-size:10.5px;padding:1px 4px;margin-right:3px}
+.h-two.sm .tvb{font-size:11px;margin-top:4px;padding:2px 7px}
+.h-nav{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:8px}
+.h-nav button{all:unset;cursor:pointer;width:28px;height:24px;display:grid;place-items:center;font:700 20px/1 Barlow,sans-serif;opacity:.8}
+.h-nav span{display:flex;gap:6px}
+.h-nav i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.4)}
+.h-nav i.on{background:#fff;width:18px;border-radius:4px}
+.hero.sl{animation:inR .28s ease}.hero.sr{animation:inL .28s ease}
+#hero.sl .hero{animation:inR .28s ease}#hero.sr .hero{animation:inL .28s ease}
+@keyframes inR{from{opacity:.2;transform:translateX(40px)}to{opacity:1;transform:none}}
+@keyframes inL{from{opacity:.2;transform:translateX(-40px)}to{opacity:1;transform:none}}
+#hero{touch-action:pan-y}
 </style>
 </head>
 <body>
@@ -583,11 +610,13 @@ function renderHero(){const el=$('hero');const done=()=>{$('agenda').classList.t
  const ld=L&&toD(L.date),nd=N&&toD(N.date);const live=N&&phase(N.date,t.sport)==='live';const me={name:t.name,logo:(x&&x.r.logo)||'',col:col(t.col)};
  const pair=(home,opp,oppLogo)=>home===false?[teamTile(opp,oppLogo,'#555'),teamTile(me.name,me.logo,me.col)]:[teamTile(me.name,me.logo,me.col),teamTile(opp,oppLogo,'#555')];
  let lastH='<span class="none">—</span>';if(L){const sc=String(L.score||'').split('-');const [a,b]=L.home===false?[sc[1],sc[0]]:[sc[0],sc[1]];const p=pair(L.home,L.opp,logoOf(L.opp));
-  lastH=`<div class="vs3">${p[0]}<b class="sc">${esc(a||'')}<small>-</small>${esc(b||'')}</b>${p[1]}</div><span class="h-meta">${L.result?`<em class="res ${esc(L.result)}">${L.result==='V'?'Victoire':L.result==='N'?'Nul':'Défaite'}</em>`:''}${ld?esc(dayLabel(ld)):''}${L.comp?' · '+esc(L.comp):''}</span>`}
+  lastH=`<div class="vs3">${p[0]}<b class="sc">${esc(a||'')}<small>-</small>${esc(b||'')}</b>${p[1]}</div><span class="h-meta">${L.result?`<em class="res ${esc(L.result)}">${L.result==='V'?'Victoire':L.result==='N'?'Nul':'Défaite'}</em>`:''}${ld?esc(dayLabel(ld)):''}</span>`}
  let nextH='<span class="none">Pas encore annoncé</span>';if(N&&nd){const p=pair(N.home,N.opp,logoOf(N.opp));
-  nextH=`<div class="vs3">${p[0]}<b class="sc t">${live?'<em class="liv">EN DIRECT</em>':hasTime(N.date)?hm(nd):'—'}</b>${p[1]}</div><span class="h-meta"><strong>${esc(until(nd,hasTime(N.date)))}</strong>${N.comp?' · '+esc(N.comp):''}</span>${N.tv?`<span class="tvb">📺 ${esc(N.tv)}</span>`:''}`}
+  nextH=`<div class="vs3">${p[0]}<b class="sc t">${live?'<em class="liv">EN DIRECT</em>':hasTime(N.date)?hm(nd):'—'}</b>${p[1]}</div><span class="h-meta"><strong>${esc(until(nd,false))}</strong></span>${N.tv?`<span class="tvb">📺 ${esc(N.tv)}</span>`:''}`}
+ const sl=swipeList();const si=sl.findIndex(z=>z.id===t.id);
+ const nav=sl.length>1?`<div class="h-nav"><button data-step="-1" aria-label="Club précédent">‹</button><span>${sl.map((z,k)=>`<i class="${k===si?'on':''}" style="--d:${col(z.col)}"></i>`).join('')}</span><button data-step="1" aria-label="Club suivant">›</button></div>`:'';
  el.innerHTML=`<section class="hero" style="--c:${col(t.col)};--c2:${col(t.col2||t.col)}"><div class="h-top"><span class="crest${(t.ab||'').length>3?' sm':''}">${esc(t.ab||t.name.slice(0,3).toUpperCase())}</span><div><h2>${esc(t.name)}</h2><p>${esc(t.league||'')}${x?` · <b>${ord(x.r.rank)}</b> · ${esc(x.r.pts)} pts`:''}</p>${f.length?`<p class="h-frm">Forme ${formHTML(f)}</p>`:''}</div></div>
- <div class="h-two"><div class="h-box"><i>Dernier match</i>${lastH}</div><div class="h-box"><i>Prochain match</i>${nextH}</div></div></section>`}
+ <div class="h-two sm"><div class="h-box"><i>Dernier</i>${lastH}</div><div class="h-box"><i>Prochain</i>${nextH}</div></div>${nav}</section>`}
 function bubble(n){return n?`<span class="n">${n>99?'99+':n}</span>`:''}
 // ---------- photo sur la carte d'un club (gardee sur ce telephone) ----------
 const CARDOK=/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/;
@@ -747,7 +776,7 @@ $('wlogo').addEventListener('change',async e=>{const f=e.target.files&&e.target.
   mk.logo=data;mkSave();$('wnote').textContent="Logo enregistré sur ce téléphone."}catch(err){$('wnote').textContent="Impossible de lire cette image."}
  e.target.value=''});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('set').hidden)$('set').hidden=true});
-function all(){document.body.classList.toggle('compact',sport!=='all');document.body.classList.toggle('one',!!team&&!team.startsWith('g:'));applyWall();renderSports();renderAgenda();renderToday();renderClubs();renderHero();renderViews();renderSubs();renderCats();renderEss();renderFeed();renderTables();renderGames();renderSkiers();renderSrcs()}
+function all(){document.body.classList.toggle('compact',true);if(!window._boot&&teams.length){window._boot=1;if(!team&&(sport==='foot'||sport==='hockey')){const l=swipeList();if(l.length)team=l[0].id}}document.body.classList.toggle('allv',sport==='all');if(sport==='all')view='news';document.body.classList.toggle('one',!!team&&!team.startsWith('g:'));applyWall();renderSports();renderAgenda();renderToday();renderClubs();renderHero();renderViews();renderSubs();renderCats();renderEss();renderFeed();renderTables();renderGames();renderSkiers();renderSrcs()}
 // ---------- onglets : sport puis rubrique ----------
 function renderSports(){$('sports').innerHTML=SPORTS.map(([id,l,ic])=>{const n=items.filter(i=>known(i)&&isNew(i)&&(id==='all'||(tOf(i.team)||{}).sport===id)).length;
  return `<button class="sp" data-sp="${id}" aria-pressed="${sport===id}"><b>${ic}</b>${l}${n&&id!=='all'?`<span class="cn">${n>99?'99+':n}</span>`:''}</button>`}).join('')}
@@ -814,7 +843,17 @@ $('clubs').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(
  if(!id.startsWith('g:')){const t=tOf(id);if(t){sport=t.sport;try{localStorage.setItem('sport',sport)}catch(x){}team=t.sport==='ski'?null:id}}else team=team===id?null:id;
  view='news';cat='all';shown=PAGE;all();window.scrollTo({top:0,behavior:'smooth'})});
 $('sports').addEventListener('click',e=>{const b=e.target.closest('[data-sp]');if(!b)return;sport=b.dataset.sp;try{localStorage.setItem('sport',sport)}catch(x){}
- if(team){const t=team.startsWith('g:')?teams.find(x=>x.group===team.slice(2)&&okSport(x)):tOf(team);if(!okSport(t))team=null}cat='all';shown=PAGE;all()});
+ if(team){const t=team.startsWith('g:')?teams.find(x=>x.group===team.slice(2)&&okSport(x)):tOf(team);if(!okSport(t))team=null}
+ if(!team&&(sport==='foot'||sport==='hockey')){const l=swipeList();if(l.length)team=l[0].id}cat='all';shown=PAGE;all();window.scrollTo({top:0})});
+// glisser la fiche du club vers la gauche ou la droite : club suivant / precedent
+function swipeList(){return teams.filter(t=>okSport(t)&&t.sport!=='ski'&&t.id!=='nl')}
+function stepClub(d){const l=swipeList();if(!l.length)return;let i=l.findIndex(t=>t.id===team);i=i<0?0:(i+d+l.length)%l.length;team=l[i].id;cat='all';shown=PAGE;
+ const h=$('hero');h.classList.remove('sl','sr');void h.offsetWidth;all();h.classList.add(d>0?'sl':'sr')}
+(()=>{let x0=null,y0=null;const h=$('hero');
+ h.addEventListener('touchstart',e=>{const t=e.touches[0];x0=t.clientX;y0=t.clientY},{passive:true});
+ h.addEventListener('touchend',e=>{if(x0===null)return;const t=e.changedTouches[0];const dx=t.clientX-x0,dy=t.clientY-y0;x0=null;
+  if(Math.abs(dx)>50&&Math.abs(dx)>1.5*Math.abs(dy)&&sport!=='ski')stepClub(dx<0?1:-1)},{passive:true});
+ h.addEventListener('click',e=>{const b=e.target.closest('[data-step]');if(b)stepClub(+b.dataset.step)})})();
 $('subs').addEventListener('click',e=>{const b=e.target.closest('[data-sub]');if(!b)return;team=b.dataset.sub||null;cat='all';shown=PAGE;all()});
 $('tbls').addEventListener('click',e=>{const g=e.target.closest('[data-skg]'),d=e.target.closest('[data-skd]');if(g)skG=g.dataset.skg;if(d)skD=d.dataset.skd;if(g||d)renderTables()});
 $('views').addEventListener('click',e=>{const b=e.target.closest('[data-vw]');if(!b)return;view=b.dataset.vw;all()});

@@ -219,7 +219,7 @@
    "opp": "SC Freiburg",
    "home": false,
    "comp": "Bundesliga",
-   "tv": "Sky Sport",
+   "tv": "beIN SPORTS",
    "id": "2508847"
   },
   "form": [
@@ -277,35 +277,35 @@
     "opp": "SC Freiburg",
     "home": false,
     "comp": "Bundesliga",
-    "tv": "Sky Sport"
+    "tv": "beIN SPORTS"
    },
    {
     "date": "2027-01-09T14:30:00Z",
     "opp": "FC Augsburg",
     "home": true,
     "comp": "Bundesliga",
-    "tv": "Sky Sport"
+    "tv": "beIN SPORTS"
    },
    {
     "date": "2027-01-12T17:30:00Z",
     "opp": "RB Leipzig",
     "home": false,
     "comp": "Bundesliga",
-    "tv": "Sky Sport"
+    "tv": "beIN SPORTS"
    },
    {
     "date": "2027-01-15T19:30:00Z",
     "opp": "Mainz",
     "home": true,
     "comp": "Bundesliga",
-    "tv": "Sky Sport"
+    "tv": "beIN SPORTS"
    },
    {
     "date": "2027-01-19T20:00:00Z",
     "opp": "Club Brugge",
     "home": true,
     "comp": "Ligue des champions",
-    "tv": "blue Sport"
+    "tv": "Canal+"
    }
   ]
  },
@@ -387,28 +387,28 @@
     "opp": "Sunderland",
     "home": false,
     "comp": "Premier League",
-    "tv": "Sky Sport"
+    "tv": "Canal+"
    },
    {
     "date": "2026-12-27T19:00:00Z",
     "opp": "Arsenal",
     "home": true,
     "comp": "Premier League",
-    "tv": "Sky Sport"
+    "tv": "Canal+"
    },
    {
     "date": "2026-12-30T19:30:00Z",
     "opp": "AFC Bournemouth",
     "home": true,
     "comp": "Premier League",
-    "tv": "Sky Sport"
+    "tv": "Canal+"
    },
    {
     "date": "2027-01-02T15:00:00Z",
     "opp": "Brentford",
     "home": false,
     "comp": "Premier League",
-    "tv": "Sky Sport"
+    "tv": "Canal+"
    }
   ]
  },
@@ -476,35 +476,35 @@
     "opp": "Liverpool",
     "home": false,
     "comp": "Premier League",
-    "tv": "Sky Sport"
+    "tv": "Canal+"
    },
    {
     "date": "2026-12-26T15:00:00Z",
     "opp": "AFC Bournemouth",
     "home": true,
     "comp": "Premier League",
-    "tv": "Sky Sport"
+    "tv": "Canal+"
    },
    {
     "date": "2026-12-29T19:30:00Z",
     "opp": "Brighton & Hove Albion",
     "home": true,
     "comp": "Premier League",
-    "tv": "Sky Sport"
+    "tv": "Canal+"
    },
    {
     "date": "2027-01-03T16:30:00Z",
     "opp": "Manchester City",
     "home": false,
     "comp": "Premier League",
-    "tv": "Sky Sport"
+    "tv": "Canal+"
    },
    {
     "date": "2027-01-06T19:30:00Z",
     "opp": "Fulham",
     "home": false,
     "comp": "Premier League",
-    "tv": "Sky Sport"
+    "tv": "Canal+"
    }
   ],
   "next": {
@@ -512,7 +512,7 @@
    "opp": "Liverpool",
    "home": false,
    "comp": "Premier League",
-   "tv": "Sky Sport"
+   "tv": "Canal+"
   }
  },
  "benfica": {
@@ -579,42 +579,43 @@
     "opp": "Tondela",
     "home": true,
     "comp": "Coupe du Portugal",
-    "tv": ""
+    "tv": "Sport TV"
    },
    {
     "date": "2026-12-21T18:45:00Z",
     "opp": "Rio Ave",
     "home": false,
     "comp": "Liga Portugal",
-    "tv": ""
+    "tv": "Sport TV / BTV"
    },
    {
     "date": "2026-12-29T20:45:00Z",
     "opp": "Sporting CP",
     "home": true,
     "comp": "Liga Portugal",
-    "tv": ""
+    "tv": "Sport TV / BTV"
    },
    {
     "date": "2027-01-10T20:00:00Z",
     "opp": "Arouca",
     "home": false,
     "comp": "Liga Portugal",
-    "tv": ""
+    "tv": "Sport TV / BTV"
    },
    {
     "date": "2027-01-17T18:00:00Z",
     "opp": "Académico de Viseu",
     "home": false,
     "comp": "Liga Portugal",
-    "tv": ""
+    "tv": "Sport TV / BTV"
    }
   ],
   "next": {
    "date": "2026-12-17T20:45:00Z",
    "opp": "Tondela",
    "home": true,
-   "comp": "Coupe du Portugal"
+   "comp": "Coupe du Portugal",
+   "tv": "Sport TV"
   }
  },
  "bayern": {
@@ -631,7 +632,7 @@
    "opp": "Werder Bremen",
    "home": true,
    "comp": "Bundesliga",
-   "tv": "Sky Sport",
+   "tv": "beIN SPORTS",
    "id": "2508846"
   },
   "form": [
@@ -689,35 +690,35 @@
     "opp": "Werder Bremen",
     "home": true,
     "comp": "Bundesliga",
-    "tv": "Sky Sport"
+    "tv": "beIN SPORTS"
    },
    {
     "date": "2027-01-09T17:30:00Z",
     "opp": "Borussia Mönchengladbach",
     "home": false,
     "comp": "Bundesliga",
-    "tv": "Sky Sport"
+    "tv": "beIN SPORTS"
    },
    {
     "date": "2027-01-13T19:30:00Z",
     "opp": "Bayer Leverkusen",
     "home": true,
     "comp": "Bundesliga",
-    "tv": "Sky Sport"
+    "tv": "beIN SPORTS"
    },
    {
     "date": "2027-01-16T17:30:00Z",
     "opp": "Eintracht Frankfurt",
     "home": false,
     "comp": "Bundesliga",
-    "tv": "Sky Sport"
+    "tv": "beIN SPORTS"
    },
    {
     "date": "2027-01-20T20:00:00Z",
     "opp": "Manchester United",
     "home": false,
     "comp": "Ligue des champions",
-    "tv": "blue Sport"
+    "tv": "Canal+"
    }
   ]
  },
