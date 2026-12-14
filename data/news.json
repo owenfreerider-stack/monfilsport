@@ -1,5 +1,33 @@
 [
  {
+  "id": "spurs-6ba9c381f1",
+  "team": "spurs",
+  "title": "Imprenable à domicile, Hull City croque Tottenham et intègre le top 6 du Championnat",
+  "source": "L'Équipe",
+  "site": "lequipe.fr",
+  "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNM3pMa01HQmVhbUk2Ylg0djlfTlNQMXV2cWQtcnM0TWVzUEJpRS1TLTcwQ0dSeWdDTVlELVlDVmtpSlVvS25lc1JvRUduT2lXc3JNLVIyVllILUtiSXBMcG55a1kzVG5YYndvWGp4eTI1SVcyS04zVnZONlc3TUtOck1pTWRMVVRDcE1rSENSYzgzWUFudnBTSFVGM2xRRjFxNnNwLWJVd2Z3U0RYTE1LSGk1RGlDRVdPQTdRT0ItOWdCcFZ6LXBfSTRBTENiWGc?oc=5",
+  "date": "2026-12-14T22:34:58Z",
+  "added": 1797288572595,
+  "cat": "club",
+  "lang": "fr",
+  "tr": 1,
+  "cv": 2
+ },
+ {
+  "id": "spurs-b94a82d6e1",
+  "team": "spurs",
+  "title": "Ang. : Tottenham retombe dans ses travers",
+  "source": "Maxifoot",
+  "site": "news.maxifoot.fr",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ0E1MjZIOTVGSWYwSnlVU09NUHZpbDhhOVFtRFpCenA2eHBBZEx5UTd0TlJBa0NOR0RwN3Y2TjN2Vk9vXzBmejJoMXF3VWswZHZFT3BYcUVvNUp2OHpzX3Z5eUxtODhDb2RQeGYtbnNETWM0UmxFdnhPbXl4NjVuVlZuVE9qLUJ2OGNiUlhIQQ?oc=5",
+  "date": "2026-12-14T22:27:00Z",
+  "added": 1797288572604,
+  "cat": "club",
+  "lang": "fr",
+  "tr": 1,
+  "cv": 2
+ },
+ {
   "id": "benfica-40c77f3d69",
   "team": "benfica",
   "title": "Palhinha était le héros à Benfica quand les artistes étaient fatigués",
@@ -16,7 +44,8 @@
   "cv": 2,
   "link": "https://www.publico.pt/2026/12/14/desporto/cronica_de_jogo/quandos-artistas-cansaram-palhinha-heroi-2198312",
   "dchk": 1,
-  "noread": 1
+  "noread": 1,
+  "more": []
  },
  {
   "id": "spurs-c0048799f7",
@@ -131,26 +160,44 @@
   "noread": 1
  },
  {
-  "id": "spurs-7068f61eb8",
-  "team": "spurs",
-  "title": "Antonin Kinsky déchiré en lambeaux pour « puant absolu » lors du choc de Tottenham contre Hull City",
-  "source": "Tottenham Hotspur News",
-  "site": "tottenhamhotspurnews.com",
-  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSTlhS3lIc2gxcWlJa2c0MTRBWWZqblJxSGU4NEhTOHFXT3kxT01ZQnNDbXlHTGlGRzBTQkFRdVBMTHVVTk1odjgtRm41dFFGNmY4djM2MmdYM1AwSDdqTUpRcnQ1QmtFZHRya25jTVcwQXNOaFN5dDhtQ1phRjRlS21LdURnclhGSm1oS243bWxaNkxKb2dqTHZPUHJZSUN0Tmg4VXd0WnhuYmk5NzV5djMyN0p4THNvM0hyeXFSQzdCenM?oc=5",
-  "date": "2026-12-14T20:42:45Z",
-  "added": 1797286061711,
-  "cat": "coulisses",
-  "lang": "en",
+  "id": "bayern-5022c329d5",
+  "team": "bayern",
+  "title": "Combat de championnat de Bundesliga : quatre équipes, un titre ! Qui peut battre le FC Bayern ?",
+  "source": "Sky.de",
+  "site": "sport.sky.de",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOcDk4REN5MDB3OWZLS3JIMnBkcjY1akhSY202VDF4RVFHT0VDZklJZmgyNk82SHlFamJDVnRBTlhYd0VGTzNvN1BIM2xNbFJaNjZIbE1TVGtSUW5INjZ2MnNpMXp0alVNOTJVTkZUZ2tnZzVpOHZya3R5WGN0dldXdldLaC1WcVJJTVc4bzc2dVAtcHZIVTN6YjV1UkdkWHNrLVljS2gxXzlLbEgyZ2lHOU5PNjFjcmdNME9ZZUdQYmJWdnJlejFiQg?oc=5",
+  "date": "2026-12-14T21:09:00Z",
+  "added": 1797288568920,
+  "cat": "match",
+  "lang": "de",
   "tr": 1,
-  "orig": "Antonin Kinsky torn to shreds for 'absolute stinker' in Tottenham clash vs Hull City",
-  "from": "en",
+  "orig": "Bundesliga-Meisterkampf: Vier Teams, ein Titel! Wer kann den FC Bayern schlagen?",
+  "from": "de",
+  "cv": 2
+ },
+ {
+  "id": "bayern-47768fdea2",
+  "team": "bayern",
+  "title": "Mario Basler porte plainte contre le FC Bayern : « Il joue absolument à la merde »",
+  "source": "tz",
+  "site": "tz.de",
+  "url": "https://www.tz.de/sport/fc-bayern/mario-basler-kritisiert-den-kriselnden-fc-bayern-heftig-94639248.html",
+  "date": "2026-12-14T20:48:20Z",
+  "added": 1797288561446,
+  "cat": "club",
+  "lang": "de",
+  "link": "https://www.tz.de/sport/fc-bayern/mario-basler-kritisiert-den-kriselnden-fc-bayern-heftig-94639248.html",
+  "desc": "Der FC Bayern steckt in einer schweren Krise. Mario Basler hat wenig Mitleid mit dem Roten. Stattdessen holt er zu einer harschen Kritik aus.",
+  "feed_all": 1,
+  "tr": 1,
+  "orig": "Mario Basler poltert gegen den FC Bayern: „Spielen absolut scheiße“",
+  "from": "de",
   "cv": 2,
-  "link": "https://www.tottenhamhotspurnews.com/match/antonin-kinsky-torn-to-shreds-for-absolute-stinker-in-tottenham-clash-vs-hull-city",
   "dchk": 1,
-  "summary": "Antonin Kinsky fait face à de vives critiques après une performance désastreuse lors du choc de Tottenham contre Hull City, marquée par un but contre son camp et un mauvais positionnement qui a conduit à un déficit de 2-0 à la mi-temps. Daniel supervise les correspondants et la production des experts spécialisés. LE BREF L'ancien correspondant Daniel a gravi les échelons de la rédaction de Breaking Media pour diriger la salle de rédaction quotidienne, coordonnant les articles depuis le reportage en direct jusqu'à la publication finale. Il veille à ce que chaque rapport rédigé par un expert soit exécuté avec une précision et une rapidité totales. Il a ensuite décoché un tir sur Kinsky sous un angle extrêmement étroit, mais l'international tchèque de 23 ans n'a pu que le dévier dans son propre filet au premier poteau. S'exprimant après que Crooks se soit éloigné pour célébrer le but, Hinchcliffe de Sky Sports a déclaré : \"C'est une puanteur absolue.",
+  "summary": "Mario Basler a peu de pitié pour les Rouges. Au lieu de cela, il recourt à des critiques sévères. Alors qu'il semblait au départ que les champions allemands du record pourraient compenser les nombreuses superstars blessées, il ne reste plus grand-chose de leur ancienne confiance en eux. Avant la défaite contre Hoffenheim, le FCB avait subi une défaite 3:5 contre le Slavia Prague en Ligue des Champions, à laquelle les supporters ont également réagi avec choc. « Que vous restiez avec le Bayern ou contre le Bayern : la vérité est qu'ils jouent à la merde. Le natif de Munich joue « le même football original que Kimmich.",
   "mix": 1,
   "sumsrc": [
-   "spurs-7068f61eb8"
+   "bayern-47768fdea2"
   ],
   "sv": 4
  },
@@ -217,33 +264,6 @@
   ]
  },
  {
-  "id": "bayern-a434cf718d",
-  "team": "bayern",
-  "title": "Le Bayern a besoin de transferts : pourquoi Codjo-Evora ne résout pas le problème de la tempête",
-  "source": "FCBinside",
-  "site": "fcbinside.de",
-  "url": "https://fcbinside.de/2026/12/14/bayern-braucht-transfers-warum-codjo-evora-das-sturmproblem-nicht-loest/",
-  "date": "2026-12-14T20:00:00Z",
-  "added": 1797279932235,
-  "cat": "transfert",
-  "lang": "de",
-  "rumeur": true,
-  "link": "https://fcbinside.de/2026/12/14/bayern-braucht-transfers-warum-codjo-evora-das-sturmproblem-nicht-loest/",
-  "desc": "Der FC Bayern hat Noah Codjo-Evora nach dem Ausfall von Harry Kane viel Spielzeit gegeben. Seine bisherigen Einsätze zeigen, warum der Klub im Winter handeln muss. Vincent Kompany hat Noah Codjo-Evora seit Harry Kanes Verletzung viermal von Beginn an gebracht. Beim 1:3 in Hoffenheim bekam der 19-Jährige erneut die Gelegenheit, sich im Sturmzentrum zu empfehlen. […] Der Beitrag Bayern braucht Transfers: Warum Codjo-Evora das Sturmproblem nicht löst erschien zuerst auf FCBinside - Aktuelle FC Bayern News .",
-  "feed_all": 1,
-  "tr": 1,
-  "orig": "Bayern braucht Transfers: Warum Codjo-Evora das Sturmproblem nicht löst",
-  "from": "de",
-  "cv": 2,
-  "dchk": 1,
-  "summary": "Noah Codjo-Evora n'a pas encore résolu le problème de tempête du Bayern. Pourquoi le FC Bayern a besoin d'un attaquant en hiver. Lors de la défaite 3-1 à Hoffenheim, le joueur de 19 ans a eu une nouvelle occasion de se faire un nom au centre de l'attaque. Il a terminé une fois, mais son tir a été bloqué. À la mi-temps, Kompany l'a fait sortir du terrain et a placé Luis Díaz devant. Ses meilleurs mouvements sont survenus en début de match.",
-  "mix": 1,
-  "sumsrc": [
-   "bayern-a434cf718d"
-  ],
-  "sv": 4
- },
- {
   "id": "nl-a39082d350",
   "team": "nl",
   "title": "Nouvelles de la Ligue nationale – Le Wingerli de Zoug est absent",
@@ -294,24 +314,35 @@
   ]
  },
  {
-  "id": "bayern-0c9e7611ed",
+  "id": "bayern-6fece82873",
   "team": "bayern",
-  "title": "Le FC Bayern et d'autres grands clubs surveillent probablement le professionnel du PSG Senny Mayulu, mais un changement est considéré comme peu…",
-  "source": "Tribuna.com",
-  "site": "tribuna.com",
-  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPd1o4SmR5d1Y2OEQxMUx5THVoX1h3bk1RU0R5Mk5xMk9tU2ZhVE9BS0dwTnZwOWZqX0FibHc5U1BMSkZZTnVYTlppQjF6U0dzemFwLVV6S2Via0JvMjNLM0t3MnBERlotTU9fVkoyQTNrSk40NjlzOHN5UnB4a0NMc1B6aTF5TUFnN1djSFZNRThsZFV6UkYzSHR4MFg1eTlQaU9QRkxoUm8xQ3A3RFVkYjZyUzd5eG1mRGFYcVZMa2k5RmhoWHNUctIBzgFBVV95cUxNM29hN2dDNThBczd0bkp4Mkd1Mm54empmQ0pCa29OWC1rZkVpX3dXa2VXcTZydFNNY0RINzhFODVQTjBTRWwxQXI4SWNGTzVuUEF2MWtOTVFjcmhlamlWY3dMaTkyZ2NEcUoxMXhIbndSMDM0WkRKNmFkTFdIT2k5ZU43Ty1PaHJtdDBiSmtwWGRrRmJKQmNicEZmSGl5U3hWSTFVcVBaNTN3REZ1XzdIdmJxX00zZ1dPUy1tb1ZlMGRya1ZoczY3bENwNHFNUQ?oc=5",
-  "date": "2026-12-14T19:28:00Z",
-  "added": 1797279940045,
-  "cat": "transfert",
+  "title": "FC Bayern : Paul Breitner fait pleurer Uli Hoeneß",
+  "source": "BILD",
+  "site": "bild.de",
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPbkpUZ3l5VkhkSmNsUGdTUmhtdEdiRFhDVWZlVEtxVzhnUDBYMlhjcmNYOFFqQWM3Z29QOVM3LXRwMW1JZU94ZjZRbWVSS0xtVmJVUzJ6c1diM1IxMERUbXZYUUY4dm9vTG45dXFUNkFGMXQ5cHhiaGVxQWV6VlhKQ3BxR3RPQjRBMG51U1NEVlVDdkxIeGRQX3F0bWJXNWZwbVpKQXlnM2EwQllQVU15UWQwYw?oc=5",
+  "date": "2026-12-14T19:35:05Z",
+  "added": 1797288565737,
+  "cat": "club",
   "lang": "de",
+  "tr": 1,
+  "orig": "FC Bayern: Paul Breitner rührt Uli Hoeneß zu Tränen",
+  "from": "de",
+  "cv": 2
+ },
+ {
+  "id": "bayern-8fb5b9b191",
+  "team": "bayern",
+  "title": "Mercato : le Bayern Munich prépare un gros coup à 60 M€",
+  "source": "Sport.fr",
+  "site": "sport.fr",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZlFEUUpVOU9uVlFnamo4OTBXRlJBSmZUY3hyWFZnTGQtQkJXSWhXcS1tdGVfanotZmhNd0NhQ2k0b3U3MVd3UWJFZmtJWGtXdXBYZ0VmS1RyTDdTSm5vbkc2dTczTERNRGxuOERfa3g5NVRYVjlYMWxydHJ5c1J0emRJRWRxVGlxYlRsMDNKMDNTZnV6UXhFTDBnMmI?oc=5",
+  "date": "2026-12-14T19:15:00Z",
+  "added": 1797288562950,
+  "cat": "transfert",
+  "lang": "fr",
   "rumeur": true,
   "tr": 1,
-  "orig": "FC Bayern und weitere Topklubs beobachten wohl PSG-Profi Senny Mayulu, doch ein Wechsel gilt als unwahrscheinlich - Bericht",
-  "from": "de",
-  "cv": 2,
-  "link": "https://tribuna.com/de/news/2026-12-14-fc-bayern-und-weitere-topklubs-beobachten-wohl-psgprofi-senny-mayulu-doch-ein-wechsel-gil/",
-  "dchk": 1,
-  "noread": 1
+  "cv": 2
  },
  {
   "id": "spurs-76d743e454",
@@ -356,31 +387,20 @@
   "noread": 1
  },
  {
-  "id": "bayern-c43aabbe6c",
-  "team": "bayern",
-  "title": "Joueur offensif polyvalent : le Bayern vise la star du PSG",
-  "source": "FCBinside",
-  "site": "fcbinside.de",
-  "url": "https://fcbinside.de/2026/12/14/vielseitiger-offensivspieler-bayern-nimmt-psg-star-ins-visier/",
-  "date": "2026-12-14T19:00:00Z",
-  "added": 1797279932237,
-  "cat": "transfert",
-  "lang": "de",
-  "link": "https://fcbinside.de/2026/12/14/vielseitiger-offensivspieler-bayern-nimmt-psg-star-ins-visier/",
-  "desc": "Beim FC Bayern wird derzeit über Wintertransfers diskutiert, aber die Verantwortlichen des Rekordmeisters haben auch für die Zukunft einige Spieler auf der Liste. Der Kader soll sich nämlich sukzessive verbessern. Aktuell werden zahlreiche Spieler mit dem FC Bayern in Verbindung gebracht. Ein neuer Name, der nun auftaucht, ist Senny Mayulu. Der Mittelfeldspieler ist aktuell noch […] Der Beitrag Vielseitiger Offensivspieler: Bayern nimmt PSG-Star ins Visier erschien zuerst auf FCBinside - Aktuelle FC Bayern News .",
-  "feed_all": 1,
+  "id": "benfica-dc4b1eb4a0",
+  "team": "benfica",
+  "title": "Sérgio Krithinas: \"L'effet de l'entrée de Bruno Lage est clairement perceptible dans l'équipe de Benfica\"",
+  "source": "Correio da Manhã",
+  "site": "cmjornal.pt",
+  "url": "https://news.google.com/rss/articles/CBMiuwJBVV95cUxQMDNPeEZNVVVKXzc3RFg0STBxYnVmLTdBVDNQTlVCSkJSR3FkeF9JVEhuaF9JX3lILXRNalVhMm15MGo5Z1gxUXE5Q2hkYV9uOThKbTMyZ2hmQ1NRdlJacE00bzd6YktZMHpYN2RfaWlKUU9mLWxSS3hlZDZFTTc2VmY1LV90QWhGX2NlNnBhTTNlUTdXelFpa3NrYWtsRlRHbUZMODBUZFZYYzQ4cmQ4aGZ0cjZROVhzZHhOUDQxSkhId2VyMXNKdnFkbE11aXAzdUpneTJLRGg5ZTl2R0ZnYTg0Njh1WmlmUFBOZU15bWVZYkFtaXBBOVdJTjhRU01hcFFNV2llc1lUdGZPVjNZS1J1V1pRT0F0UXRGREZoTXI2Zm5NaWk4UGxhQmF2MzFXT0w0NE51aHNLbVk?oc=5",
+  "date": "2026-12-14T18:47:13Z",
+  "added": 1797288594793,
+  "cat": "club",
+  "lang": "pt",
   "tr": 1,
-  "orig": "Vielseitiger Offensivspieler: Bayern nimmt PSG-Star ins Visier",
-  "from": "de",
-  "rumeur": true,
-  "cv": 2,
-  "dchk": 1,
-  "summary": "Les transferts hivernaux sont actuellement en discussion au FC Bayern, mais les responsables du record de champions ont également quelques joueurs sur la liste pour l'avenir. Un nouveau nom qui émerge maintenant est Senny Mayulu. Le milieu de terrain est actuellement lié au PSG sur le long terme, mais n'y est pas le premier choix. Selon les informations de fussball-news.de, le Bayern a déjà observé le joueur et est considéré comme l'un des nombreux clubs intéressés par le Français. Si Mayulu continue de jouer un rôle de soutien au PSG, le joueur pourra certainement se tourner vers le marché cet été. Ce serait certainement cher. Selon certaines informations, 80 à 90 millions d'euros seraient nécessaires pour signer Mayulu.",
-  "mix": 1,
-  "sumsrc": [
-   "bayern-c43aabbe6c"
-  ],
-  "sv": 4
+  "orig": "Sérgio Krithinas: \"O efeito da entrada do Bruno Lage nota-se claramente na equipa do Benfica\"",
+  "from": "pt-PT",
+  "cv": 2
  },
  {
   "id": "benfica-9ddebf8c70",
@@ -440,6 +460,22 @@
   ]
  },
  {
+  "id": "benfica-212355b7e6",
+  "team": "benfica",
+  "title": "Nuno Saraiva: \"Il est inacceptable que l'entraîneur du Benfica secoue l'eau de son manteau comme s'il n'en était pas responsable\"",
+  "source": "Correio da Manhã",
+  "site": "cmjornal.pt",
+  "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxNcllaN3BzZjh5Mi1xWk81Z0dxa04tVVNib0VwMk1rRmFNUjBwTGdCNmE3a3NRdVp6dkF3dkRrS1JjdDFCcENNNFpVWDFobU0waTlrZ1ZtLV9rY3BPY0ZlX0NGblhjU20yT3pMX0VaSTQ0OFd0VGdUNGV3dG8xSDltRC1PSTRub1pBN05nZnhpNjRhTzlRMEhRNUt0WXEtN2xsYTU5LUxxbmFLWDAtZlZic1dqMXFSQ0ctUjlsck1MRWUwd2ItV0tMa1JQVzN5SGp2MW1wNFRsWHJNNmoyNXVDdVBJUXVWa3lYV1hDZzVYX0c1eEdUMVFwa1FuQ1RUYXdYZWw4Y3dlQlNfOElIVVlleEozazUtQllyRXRlOXo2QVpPSzcyVFhyTnhYQm5URzd2WkFVSk94ekRlQW9qTWZCNGduNTFGQmtURzJSNUtiU0M?oc=5",
+  "date": "2026-12-14T18:06:37Z",
+  "added": 1797288594788,
+  "cat": "club",
+  "lang": "pt",
+  "tr": 1,
+  "orig": "Nuno Saraiva: “É inadmissível que o treinador do Benfica sacuda a água do capote como se não fosse o responsável”",
+  "from": "pt-PT",
+  "cv": 2
+ },
+ {
   "id": "bayern-6bab78f4ea",
   "team": "bayern",
   "title": "Le pire départ depuis 2020 : c'est quoi le problème au Bayern Munich ?",
@@ -459,6 +495,53 @@
   "more": []
  },
  {
+  "id": "benfica-74565e2d3a",
+  "team": "benfica",
+  "title": "Benfica retire son appel pour Durán pour éviter de traîner le processus",
+  "source": "Correio da Manhã",
+  "site": "cmjornal.pt",
+  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOREl1aHd2QUxpQ0txLVFmN0FBWXhmMmN0cWF1aWQyRzFLMnY3UGJWb2RDNmVIWHduLWhmN280NnRQQTIzRGRiYkZXNVVFdDBoNWdsSlEwVDZYckM3VTEzWHNTWUl2X2d2US1kQVNVSkFRRVpnRXZQb2FJMjlVOUpPanFkM2FVeXhhZU9wRXZsalptUmsyN2ZvZ2E2TnIyNVZBY0Z3UHBCeHlzRDdy0gGsAUFVX3lxTE5ESXVod3ZBTGlDS3EtUWY3QUFZeGYyY3RxYXVpZDJHMUsydjdQYlZvZEM2ZUhYd24taGY3bzQ2dFBBMjNEZGJiRlc1VUV0MGg1Z2xKUTBUNlhyQzdVMTNYc1NZSXZfZ3ZRLWRBU1VKQVFFWmdFdlBvYUkyOVU5Sk9qcWQzYVV5eGFlT3BFdmxqWm1SazI3Zm9nYTZOcjI1VkFjRndQcEJ4eXNEN3I?oc=5",
+  "date": "2026-12-14T17:58:00Z",
+  "added": 1797288591984,
+  "cat": "club",
+  "lang": "pt",
+  "tr": 1,
+  "orig": "Benfica desiste de recurso por Durán para não arrastar processo",
+  "from": "pt-PT",
+  "cv": 2
+ },
+ {
+  "id": "benfica-f248fd33b2",
+  "team": "benfica",
+  "title": "Jorge Amaral à propos des joueurs de Benfica : \"Ce sont des petits agneaux\"",
+  "source": "Correio da Manhã",
+  "site": "cmjornal.pt",
+  "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxOMk9wdVROZEV1R3B4eE03aGJ6Q3puMGdUM3d0bjFHNjhBcUVDZmJOVHhHcG01QlNsckdtbEttenRrNWdsUmU4ODItcWw4cW1SVGw1U1NsUy0wWHBTVkJFUW5JYU02UndWWElBQWtjQWE5TmJtWWZ1RHU4YjBfd2twYWNBSEVWOC1vM3o5VEFyS2lVemo5bTFHc0RPbzBSUHBucnRNNzBPRDdtMjJTbVBsUkFDM01QLXdOaFlUd04tSUV2SWFranVoZjkyOFB5Zmk2VE5vcHRSdEVfM29uWVd4Z3g1QVNTMEJKd3VyX3g0V0pfTllfdWs3T1VDOGJTZ2lFWXBXcHFFRVFyc3o3bVBoMVRnbUh0a01SOHlHTlNlbC0xWnRuZEZDM2RpMURMTU4tNVNpNjZxRDd0M2dTSjN0bzQwQTNkMkt3ZmtraTVsM1c5dzVIazdrcXFKdDVTWWhjTURpeGtud0VFWFlJbmpORTZB?oc=5",
+  "date": "2026-12-14T17:52:09Z",
+  "added": 1797288594786,
+  "cat": "club",
+  "lang": "pt",
+  "tr": 1,
+  "orig": "Jorge Amaral sobre jogadores do Benfica: “São uns cordeirinhos”",
+  "from": "pt",
+  "cv": 2
+ },
+ {
+  "id": "bayern-395d8035aa",
+  "team": "bayern",
+  "title": "Marvin Schwäbe dans le viseur du Bayern pour l'après-Neuer",
+  "source": "Tu Futbolero",
+  "site": "tufutbolero.com",
+  "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdWNDaGh0QnFpMU1TTzBFM1VMOGZaYTltTjQ4UjVaRi1QZ3NPbGlMNkpwdkwxMDRySVF4b0pHNi1HVWZrRTRFSHltNnl2UHNmMTFGNkU4ckxYcXZmN0ZuMWRGRWRjTDVJU0FSV2oxd2VFQW5FTkd3bEt4MTUyd1g0SVdhVGUyd0l3aW1DOXJFUkpIV1FFUndMV0MyN0FMSmhZbGxKaGRwbGpOX2c?oc=5",
+  "date": "2026-12-14T17:43:37Z",
+  "added": 1797288562963,
+  "cat": "transfert",
+  "lang": "fr",
+  "rumeur": true,
+  "tr": 1,
+  "cv": 2
+ },
+ {
   "id": "stuttgart-61319f2524",
   "team": "stuttgart",
   "title": "Le VfB Stuttgart surveille Ole Werner, Ralf Kettemann et Vincent Wagner en tant qu'entraîneurs principaux",
@@ -476,33 +559,6 @@
   "link": "https://sport.sky.de/fussball/artikel/vfb-stuttgart-beobachtet-ole-werner-ralf-kettemann-und-vincent-wagner-als-cheftrainer/13623860/34886",
   "dchk": 1,
   "noread": 1
- },
- {
-  "id": "bayern-b3a492a6a6",
-  "team": "bayern",
-  "title": "Le contrat expire cet été : le Bayern fera-t-il venir le prochain gardien de Cologne ?",
-  "source": "FCBinside",
-  "site": "fcbinside.de",
-  "url": "https://fcbinside.de/2026/12/14/vertrag-laeuft-im-sommer-aus-holt-bayern-den-naechsten-torwart-aus-koeln/",
-  "date": "2026-12-14T17:30:13Z",
-  "added": 1797270475041,
-  "cat": "transfert",
-  "lang": "de",
-  "rumeur": true,
-  "link": "https://fcbinside.de/2026/12/14/vertrag-laeuft-im-sommer-aus-holt-bayern-den-naechsten-torwart-aus-koeln/",
-  "desc": "Der FC Bayern prüft seine Optionen für die Zeit nach Manuel Neuer. Ein Bundesliga-Torwart bleibt im Blick. Ob er im Sommer wechseln kann, ist noch offen. Der FC Bayern hat Marvin Schwäbe weiterhin als mögliche Nummer zwei auf der Liste. Das berichtet Sky. Der Kapitän des 1. FC Köln hat demnach PAOK Thessaloniki abgesagt. Damit […] Der Beitrag Vertrag läuft im Sommer aus: Holt Bayern den nächsten Torwart aus Köln? erschien zuerst auf FCBinside - Aktuelle FC Bayern News .",
-  "feed_all": 1,
-  "tr": 1,
-  "orig": "Vertrag läuft im Sommer aus: Holt Bayern den nächsten Torwart aus Köln?",
-  "from": "de",
-  "cv": 2,
-  "dchk": 1,
-  "summary": "Marvin Schwäbe reste en vue au FC Bayern comme possible numéro deux. On ne sait pas s’il sera libre cet été. Le FC Bayern examine ses options pour le moment après Manuel Neuer. Cela signifie qu’une option pour le joueur de 31 ans n’est pas envisagée. Le contrat de Schwäbe à Cologne court jusqu'au 30 juin. Il manque actuellement toute autre apparition en raison de problèmes de dos.",
-  "mix": 1,
-  "sumsrc": [
-   "bayern-b3a492a6a6"
-  ],
-  "sv": 4
  },
  {
   "id": "zsc-b7f0fa91eb",
@@ -656,93 +712,6 @@
   "title0": "Actualités du club : Actualités sur les Tigres de SCL"
  },
  {
-  "id": "bayern-9049279d21",
-  "team": "bayern",
-  "title": "Coup de transfert en été ? Le Bayern a une nouvelle opportunité avec la star de la DFB",
-  "source": "FCBinside",
-  "site": "fcbinside.de",
-  "url": "https://fcbinside.de/2026/12/14/transfer-coup-im-sommer-bayern-winkt-neue-chance-bei-dfb-star/",
-  "date": "2026-12-14T16:00:34Z",
-  "added": 1797266524810,
-  "cat": "transfert",
-  "lang": "de",
-  "rumeur": true,
-  "link": "https://fcbinside.de/2026/12/14/transfer-coup-im-sommer-bayern-winkt-neue-chance-bei-dfb-star/",
-  "desc": "Der FC Bayern wird erneut mit Kai Havertz in Verbindung gebracht. Beim FC Arsenal ist seine Zukunft offen, doch ein Wechsel hängt an einer Entscheidung. Kai Havertz könnte für den FC Bayern im kommenden Sommer eine Option werden. Wie die BILD berichtet, hätten die Münchner eine Chance, den deutschen Nationalspieler vom FC Arsenal zu verpflichten. […] Der Beitrag Transfer-Coup im Sommer? Bayern winkt neue Chance bei DFB-Star erschien zuerst auf FCBinside - Aktuelle FC Bayern News .",
-  "feed_all": 1,
-  "tr": 1,
-  "orig": "Transfer-Coup im Sommer? Bayern winkt neue Chance bei DFB-Star",
-  "from": "de",
-  "cv": 2,
-  "dchk": 1,
-  "summary": "Ce qui compte, c'est de savoir s'il souhaite quitter Arsenal cet été. Le FC Bayern est à nouveau lié à Kai Havertz. Selon des informations antérieures sur les transferts de football, les discussions sur une prolongation ne sont pas encore concrétisées. Ceci explique pourquoi il pourrait y avoir un moment plus favorable pour une partie intéressée. Il a débuté la victoire 4-1 contre l'AFC Bournemouth dimanche et a marqué l'avantage. Cela le porte à cinq buts en 15 apparitions cette saison de Premier League.",
-  "mix": 1,
-  "sumsrc": [
-   "bayern-9049279d21"
-  ],
-  "sv": 4
- },
- {
-  "id": "spurs-3e35d92cc1",
-  "team": "spurs",
-  "title": "Radu Dragusin, prêté par Tottenham, de retour dans de mauvais livres après la défaite de la Fiorentina – \"Coupable\"",
-  "source": "Tottenham Hotspur News",
-  "site": "tottenhamhotspurnews.com",
-  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNa2QxLVM2UVlyZTMtUmthMnJJMVVDZUlzbUtDc04xeWdVNGprVGpSNmx0ZjBKbUZSXzRlOVFXcE4yTGthckNqNFJVN2JMSF9xSnk3bXlKUGY5NTBYbmd3bzVjUEN0SVVCWE5zekxRQUltTHFSNFZtSkg3WTBGX25taG1UZmZKb2RSZjBRbkduZ3ExbDFyXy1TTDhidjJ4TmdvbFlqaEdvaklmYjJjZENNZk9CcXZUaWpJd3hneQ?oc=5",
-  "date": "2026-12-14T16:00:00Z",
-  "added": 1797287040036,
-  "cat": "transfert",
-  "lang": "en",
-  "rumeur": true,
-  "tr": 1,
-  "orig": "Tottenham loanee Radu Dragusin back in bad books after Fiorentina loss - 'Guilty'",
-  "from": "en",
-  "cv": 2,
-  "more": [
-   {
-    "id": "spurs-8b06eb7fa1",
-    "title": "La Fiorentina a dit de ne pas garder Tottenham Loanee Dragusin",
-    "source": "Inside Futbol",
-    "site": "insidefutbol.com",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPay1RRXNsVmtCQTZFekx5VXFqZENiTDBoZHNiSDhrLU5lcFFFZUtRWDg1VnV3RDhNX1lRaGw2QTdVUjBNNi1zTVR0eVJ0STRqZUd3REFUOGdCeWdrbVVYZ0ZCdjNPbTlzX05laEdWcEFOMGtkLUdWaHRhaWtTT0lKck1SNEtlc05NSE5RLWRUbTVtS19WN0Q2VTItU2lnSU90RTdhMVNfLXZvVU9JYWxWZjhMWDhiUUU?oc=5",
-    "date": "2026-12-14T15:30:00Z"
-   }
-  ],
-  "link": "https://www.tottenhamhotspurnews.com/match/tottenham-loanee-radu-dragusin-back-in-bad-books-after-fiorentina-loss-guilty",
-  "dchk": 1,
-  "summary": "Radu Dragusin, prêté par Tottenham Hotspur, ne s'est pas encore couvert de gloire pour la Fiorentina. FOCUS Analyse statistique et opinion détaillée sur l'ensemble du réseau Breaking Media. Dragusin saura que cette saison 2026-27 est jusqu’à présent l’une des plus importantes de sa carrière. Les deux équipes se dirigent vers le pied de l'élite italienne, faisant du match un véritable match de relégation à six points. En effet, ce serait Parme qui s'en sortirait vainqueur, s'imposant 1-0 grâce à un but de Nesta Elphege à la 38e minute. Viola News a écrit : \"Il rejoint à nouveau le coupable aujourd'hui : il perd complètement Elphege dans la préparation pour porter le score à 1-0.",
-  "mix": 1,
-  "sumsrc": [
-   "spurs-3e35d92cc1"
-  ],
-  "sv": 4
- },
- {
-  "id": "palace-7057f8ea3c",
-  "team": "palace",
-  "title": "Crystal Palace prêt à déclencher la clause de Tyrick Mitchell – Sources",
-  "source": "Football Insider",
-  "site": "footballinsider247.com",
-  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZWhTaThOVUF3UFoybW5OaTNmOVlFNS1uZmtLSVlzNTYxUEFhNTRaMHhfMnRzZ3phU2l6ZXZPWVdBV0pRNk9GM2k1U1ZPNjN2OWJvaDQ1TmZOMDBpQkJRNGV0b3c3YmFPYzNYanAzWnNZM2hlWThTNThDSXlmQWJOak9jVDZIUnUtdEFNcHpVWUpUSVAwVEdiNjMwZk5IdXpuejkzeGJzS0M0WWd3QjZFSjVJdTU3ZGFINHNVV3lWZkdna2s?oc=5",
-  "date": "2026-12-14T16:00:00Z",
-  "added": 1797268167582,
-  "cat": "transfert",
-  "lang": "en",
-  "rumeur": true,
-  "tr": 1,
-  "orig": "Crystal Palace ready to trigger Tyrick Mitchell clause - Sources",
-  "from": "en",
-  "cv": 2,
-  "link": "https://www.footballinsider247.com/crystal-palace-fc/transfers/sources-crystal-palace-ready-to-trigger-tyrick-mitchell-clause",
-  "dchk": 1,
-  "summary": "Au milieu des rumeurs d'un transfert à la Juventus, Crystal Palace devrait prolonger d'un an le contrat de Tyrick Mitchell. Correspondant de transfert AUTORITÉ Ancien correspondant de Sky Sports et d'ESPN FC spécialisé dans le recrutement mondial, les négociations de contrats et les dernières nouvelles sur les transferts à grande vitesse. FOCUS Reporting exclusif, marchés de transfert nationaux et internationaux et informations de niveau élite. L'INSIGHT Pete utilise un réseau mondial de sources industrielles pour fournir des rapports vérifiés, les premiers sur le marché. Le contrat actuel du joueur de 27 ans expirera en juin 2027, mais le club détient une clause de prolongation en sa faveur, qu'il envisage de déclencher. Mitchell a été un élément précieux du projet de Palace depuis qu’il a fait son entrée dans l’équipe première en 2019-2020, et il est peu probable que cela change de si tôt.",
-  "mix": 1,
-  "sumsrc": [
-   "palace-7057f8ea3c"
-  ],
-  "sv": 4
- },
- {
   "id": "benfica-ff3640c05c",
   "team": "benfica",
   "title": "La Ligue a raison. Benfica aussi. Et maintenant ?",
@@ -766,6 +735,23 @@
    "benfica-ff3640c05c"
   ],
   "sv": 4
+ },
+ {
+  "id": "bayern-964b03f48d",
+  "team": "bayern",
+  "title": "\"Ce n’est pas digne du Bayern\" : Munich, grosse tempête",
+  "source": "Eurosport",
+  "site": "eurosport.fr",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcGlCUmJKX3F1YjhxaFFfbnBMVHpnRzJsZXd6QjRUc0VhRndobTBmSGFqdWpwNE9YLVp1Y0FELTBCR2NfVVFrWmxmOUVqVXctNHdKQnRsdnNaZXA4ZWF2SW1BSGVTNWhlb0hwaFBweTZzd21jeDJ4SVJ1SmdnZm1FN040bzlKc1pud1p0SXZBMkdyejdrdG1jcjMtcFBVeVhKV0cxaGhhcEhBVG5EVHJDZkx3cjdPS3RIUnpxazMxbVdRU1BaS2lF?oc=5",
+  "date": "2026-12-14T14:56:00Z",
+  "added": 1797288562941,
+  "cat": "club",
+  "lang": "fr",
+  "tr": 1,
+  "cv": 2,
+  "link": "https://www.eurosport.fr/football/bundesliga/2026-2027/ce-nest-pas-digne-du-bayern-munich-grosse-tempete_sto23364397/story.shtml",
+  "dchk": 1,
+  "noread": 1
  },
  {
   "id": "bayern-381769dbef",
@@ -878,6 +864,20 @@
   "sv": 4
  },
  {
+  "id": "bayern-725f493d7b",
+  "team": "bayern",
+  "title": "Le Bayern Munich s’effondre totalement !",
+  "source": "Foot Mercato",
+  "site": "footmercato.net",
+  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ1JEaVF5MkpSSTVsbDA3V1l6XzBfdHc2QXA3S1VaWXlKSjA3Vm9NaGJsTXlkSVZSeW1Xc01KOTktd1RnUFNQVFlmeTRfU0JvbzNLc3dQM3BCblZiTGdmOC1lR29GLUdCRFYzdUh2eURwRVd5aFJUakRnWDN2blVKNW9YNWVUamltUVh2MEkyaw?oc=5",
+  "date": "2026-12-14T14:38:32Z",
+  "added": 1797288562942,
+  "cat": "club",
+  "lang": "fr",
+  "tr": 1,
+  "cv": 2
+ },
+ {
   "id": "zsc-73e10f569d",
   "team": "zsc",
   "title": "Cependant, Müller a été impliqué dans les deux buts marqués par les stars du ZSC lors du match contre la Suède",
@@ -923,49 +923,6 @@
     "date": "2026-12-13T16:45:16Z"
    }
   ]
- },
- {
-  "id": "bayern-b5c74ad934",
-  "team": "bayern",
-  "title": "Le Bayern Munich pourrait recruter Kai Havertz alors que les négociations de contrat avec Arsenal n’ont pas encore progressé – Bild",
-  "source": "Tribuna.com",
-  "site": "tribuna.com",
-  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQzJOZEpuMEh4SkQ2REY1c1l5UUNvTkVVWmNkVlNPZlZMY291U0EzaXpKeHNDazl1ZWRlaVBLVWRUaTdHdmROY0JKYThwMTVSUXhoUUN1UUJyTW9weFlZNHozV1FmYXVoOWNXU0xPQUsta0JheGx4TjRzR1ZaeFBSWVFKUUJTVXdjQTd2NlI4T2VZNU9OWGozaEFDSWExRFd3bkRlRXcyRnczTzliQlFURkVkaE9yXzI1VW5XT2FjcTZILVlaaWFoSS1Ucm0zd9IBzgFBVV95cUxPQzJOZEpuMEh4SkQ2REY1c1l5UUNvTkVVWmNkVlNPZlZMY291U0EzaXpKeHNDazl1ZWRlaVBLVWRUaTdHdmROY0JKYThwMTVSUXhoUUN1UUJyTW9weFlZNHozV1FmYXVoOWNXU0xPQUsta0JheGx4TjRzR1ZaeFBSWVFKUUJTVXdjQTd2NlI4T2VZNU9OWGozaEFDSWExRFd3bkRlRXcyRnczTzliQlFURkVkaE9yXzI1VW5XT2FjcTZILVlaaWFoSS1Ucm0zdw?oc=5",
-  "date": "2026-12-14T14:16:18Z",
-  "added": 1797268080829,
-  "cat": "club",
-  "lang": "fr",
-  "tr": 1,
-  "cv": 2,
-  "more": [
-   {
-    "id": "bayern-2162bd7404",
-    "title": "Le dilemme à 85 millions d'euros d'Arsenal : le Bayern Munich vise Kai Havertz à prix réduit pour l'été 2027",
-    "source": "Goal.com",
-    "site": "goal.com",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQLVFMTmwzd1JUeTJla3NsUGg4ZmhVM1V3ZFA5aTJCcEhPS3ZUd0xLN3pxT1ppYmZaZUZqdnRUVS1BcjI3RXp1eE9uMEdDRW1HQjZNNUFlNkx5cXpSSVBGd0xnaE9ZTUJkNy1zYjM3clpKMXFQUEF6aG5mMmhSOG9mOE5rZFpaTk9rb2lmc3ZfcUxSOHZSVXFXVWFHZTNsTGJieDJLY2M4NUtOakJ2Yjk2RHRxRUhNa1prdmdiSUl6b0dXenQ1VHdDc2M2bGhHYnUzT3pvWDJzOGpQVjVqT0tYSjl2MXlBbW9jU2I4?oc=5",
-    "date": "2026-12-14T16:34:16Z",
-    "link": "https://www.goal.com/fr/news/le-dilemme-a-85-millions-d-euros-d-arsenal-le-bayern-munich-vise-kai-havertz-a-prix-reduit-pour-l-ete-2027/blt5de9d515b36a4786"
-   },
-   {
-    "id": "bayern-e7d294d08a",
-    "title": "Kai Havertz dans le viseur du Bayern : Arsenal voudrait 65 millions",
-    "source": "Tu Futbolero",
-    "site": "tufutbolero.com",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeFFDeEp6SFQ4aU1CcHJnQVNyLXYtZGdYNkpDZ1U3d21IZXNDMm1fWXV6cGhMenoyTDA5bkxhbDk5T1NtTmZhVGt0Y1RSN3Rodzh4Vmlvc1E3eFNqeXlNVnJ2UGxZLUNmTEU1OEJDNTdwNXhEV2UxSkU1Um01UE5rVlNLOUtEdDRuZjBHU3k2UTBKVEdXZnNkVGxIZG14NENnb3ZUcXM5M0M?oc=5",
-    "date": "2026-12-14T17:42:00Z",
-    "link": "https://www.tufutbolero.com/fr/actualites/kai-havertz-dans-le-viseur-du-bayern-arsenal-voudrait-65-2e1608"
-   }
-  ],
-  "link": "https://tribuna.com/amp/fr/news/2026-12-14-le-bayern-munich-pourrait-recruter-kai-havertz-alors-que-les-negociations-de-contrat-avec/",
-  "dchk": 1,
-  "summary": "Le Bayern Munich suivrait l'attaquant d'Arsenal Kai Havertz en vue d'un transfert à 60 millions d'euros à l'été 2027, lorsqu'il entrera dans sa dernière année de contrat. L'international allemand reste l'un des joueurs de confiance de Mikel Arteta et est aujourd'hui le premier attaquant de titre des Gunners, malgré la présence de Viktor Gyokeres, alors qu'il était arrivé comme milieu offensif. Selon BILD, le Bayern suit de près la situation de Havertz dans le nord de Londres. À 27 ans, le joueur n'a pas encore engagé son avenir à long terme avec Arsenal. Cette situation contractuelle délicate devrait considérablement affaiblir la position d'Arsenal dans les négociations et pourrait permettre au Bayern de recruter le joueur pour une somme bien inférieure à sa véritable valeur marchande.",
-  "mix": 2,
-  "sumsrc": [
-   "bayern-2162bd7404",
-   "bayern-e7d294d08a"
-  ],
-  "sv": 4
  },
  {
   "id": "nl-e1042c7ba1",
@@ -1068,33 +1025,6 @@
   "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/vale-apresenta-accao-contra-benfica?ref=Saber%20Mais_BlocoSaberMais",
   "dchk": 1,
   "noread": 1
- },
- {
-  "id": "bayern-d8224bcf59",
-  "team": "bayern",
-  "title": "Quatre nouvelles pistes : le Bayern explore intensivement le marché des transferts",
-  "source": "FCBinside",
-  "site": "fcbinside.de",
-  "url": "https://fcbinside.de/2026/12/14/vier-neue-spuren-bayern-sondiert-intensiv-den-transfermarkt/",
-  "date": "2026-12-14T13:00:33Z",
-  "added": 1797257592643,
-  "cat": "transfert",
-  "lang": "de",
-  "rumeur": true,
-  "link": "https://fcbinside.de/2026/12/14/vier-neue-spuren-bayern-sondiert-intensiv-den-transfermarkt/",
-  "desc": "Ob der FC Bayern im Winter auf dem Transfermarkt zuschlägt, ist weiterhin offen. Während sich die Verantwortlichen mit öffentlichen Aussagen zurückhalten, kursieren zahlreiche Gerüchte rund um potenzielle Neuzugänge. Zuletzt führten vier neue Transfer-Spuren nach München. Die Bayern-Bosse wollen erst nach dem letzten Pflichtspiel des Jahres, kommenden Freitag gegen Werder Bremen, über mögliche Wintertransfers entscheiden. An […] Der Beitrag Vier neue Spuren: Bayern sondiert intensiv den Transfermarkt erschien zuerst auf FCBinside - Aktuelle FC Bayern News .",
-  "feed_all": 1,
-  "tr": 1,
-  "orig": "Vier neue Spuren: Bayern sondiert intensiv den Transfermarkt",
-  "from": "de",
-  "cv": 2,
-  "dchk": 1,
-  "summary": "Quatre nouvelles rumeurs de transfert circulent au FC Bayern. Les Munichois sont apparemment préoccupés par plusieurs positions. Reste à savoir si le FC Bayern arrivera sur le marché des transferts cet hiver. Selon Herbert Hainer, cela ne devrait pas échouer en raison des possibilités financières. Une chose est claire : après la défaite 3-1 contre Hoffenheim, la pression a nettement augmenté. Les supporters du FCB, en particulier, réclament de toute urgence des renforts en personnel en janvier.",
-  "mix": 1,
-  "sumsrc": [
-   "bayern-d8224bcf59"
-  ],
-  "sv": 4
  },
  {
   "id": "palace-600b54cb0a",
@@ -1640,33 +1570,6 @@
   "sv": 4
  },
  {
-  "id": "bayern-603d44bb9b",
-  "team": "bayern",
-  "title": "Kompany comme moteur ? Romelu Lukaku est transféré au FC Bayern",
-  "source": "FCBinside",
-  "site": "fcbinside.de",
-  "url": "https://fcbinside.de/2026/12/14/kompany-als-treibende-kraft-bayern-nimmt-romelu-lukaku-ins-visier/",
-  "date": "2026-12-14T11:00:48Z",
-  "added": 1797252377138,
-  "cat": "transfert",
-  "lang": "de",
-  "link": "https://fcbinside.de/2026/12/14/kompany-als-treibende-kraft-bayern-nimmt-romelu-lukaku-ins-visier/",
-  "desc": "Auf der Suche nach einem möglichen Ersatz für den verletzten Harry Kane wird der FC Bayern mit einem überraschenden Namen in Verbindung gebracht. Aktuellen Medienberichten zufolge beschäftigen sich die Münchner mit Romelu Lukaku. Ausgerechnet Vincent Kompany soll eine treibende Kraft hinter dem möglichen Wintertransfer sein. Die anhaltenden Offensivprobleme des FC Bayern haben die Diskussionen um […] Der Beitrag Kompany als treibende Kraft? Romelu Lukaku wird beim FC Bayern gehandelt erschien zuerst auf FCBinside - Aktuelle FC Bayern News .",
-  "feed_all": 1,
-  "tr": 1,
-  "orig": "Kompany als treibende Kraft? Romelu Lukaku wird beim FC Bayern gehandelt",
-  "from": "de",
-  "rumeur": true,
-  "cv": 2,
-  "dchk": 1,
-  "summary": "Le FC Bayern devrait s’occuper de Romelu Lukaku. Kompany est considéré comme le moteur d’un éventuel transfert. Dans la recherche d'un éventuel remplaçant pour Harry Kane, blessé, le FC Bayern est associé à un nom surprenant. Si de jeunes joueurs comme Nicolò Tresoldi et Younes Ebnoutalib ont récemment été échangés, une solution intérimaire expérimentée pourrait également être intéressante. En 19 matchs de compétition, il n'a marqué qu'un seul but. L'entraîneur du Bayern connaît très bien Lukaku depuis leur passage en équipe nationale belge et est conscient de ses qualités.",
-  "mix": 1,
-  "sumsrc": [
-   "bayern-603d44bb9b"
-  ],
-  "sv": 4
- },
- {
   "id": "ski-b7cdc34964",
   "team": "ski",
   "title": "Ski alpin - Lindsey Vonn opérée d'un cancer de la peau à l'œil : « Le cache-oeil de pirate, c'est un accessoire très séduisant ! » - Sports Infos",
@@ -1807,33 +1710,6 @@
    "benfica-47b40a5f7b",
    "benfica-5d5c3f2374",
    "benfica-979893b8d3"
-  ],
-  "sv": 4
- },
- {
-  "id": "bayern-6d58ca4c98",
-  "team": "bayern",
-  "title": "Peur du prochain flop à un million de dollars : pourquoi le Bayern hésite à propos des transferts hivernaux",
-  "source": "FCBinside",
-  "site": "fcbinside.de",
-  "url": "https://fcbinside.de/2026/12/14/angst-vor-dem-naechsten-millionen-flop-warum-bayern-bei-wintertransfers-zoegert/",
-  "date": "2026-12-14T10:30:33Z",
-  "added": 1797252377138,
-  "cat": "transfert",
-  "lang": "de",
-  "rumeur": true,
-  "link": "https://fcbinside.de/2026/12/14/angst-vor-dem-naechsten-millionen-flop-warum-bayern-bei-wintertransfers-zoegert/",
-  "desc": "Der FC Bayern muss noch monatelang auf Harry Kane verzichten, verfügt über keinen etablierten Ersatz für den Engländer und droht seine ambitionierten Saisonziele aus den Augen zu verlieren. Dennoch stehen die Verantwortlichen Wintertransfers äußerst skeptisch gegenüber. Ein Blick in die jüngere Vergangenheit erklärt, warum – und weshalb genau das zum Problem werden könnte. Konrad Laimer, […] Der Beitrag Angst vor dem nächsten Millionen-Flop: Warum Bayern bei Wintertransfers zögert erschien zuerst auf FCBinside - Aktuelle FC Bayern News .",
-  "feed_all": 1,
-  "tr": 1,
-  "orig": "Angst vor dem nächsten Millionen-Flop: Warum Bayern bei Wintertransfers zögert",
-  "from": "de",
-  "cv": 2,
-  "dchk": 1,
-  "summary": "Le Bayern hésite quant aux transferts hivernaux malgré ses problèmes de personnel. Les expériences passées jouent également un rôle. Le FC Bayern devra se passer d'Harry Kane pendant des mois, n'a pas de remplaçant prévu pour l'Anglais et risque de perdre de vue ses objectifs ambitieux pour la saison. Konrad Laimer, Lennart Karl et Noah Codjo-Evora : Vincent Kompany a déjà essayé différentes solutions au centre de l'attaque depuis l'absence d'Harry Kane sur blessure. Signer un nouvel avant-centre en janvier serait une mesure évidente compte tenu de la situation actuelle du personnel. Sacha Boey et Bryan Zaragoza sont deux exemples marquants de la raison pour laquelle l'équipe munichoise a désormais développé un certain scepticisme à l'égard des transferts hivernaux.",
-  "mix": 1,
-  "sumsrc": [
-   "bayern-6d58ca4c98"
   ],
   "sv": 4
  },
@@ -2044,9 +1920,32 @@
   ]
  },
  {
+  "id": "bayern-602ea41c88",
+  "team": "bayern",
+  "title": "Manchester United inquiète fortement l’Angleterre, le Bayern s’enfonce dans la crise",
+  "source": "Foot Mercato",
+  "site": "footmercato.net",
+  "url": "https://www.footmercato.net/a5198229075607456096-manchester-united-inquiete-fortement-langleterre-le-bayern-senfonce-dans-la-crise",
+  "date": "2026-12-14T09:21:43Z",
+  "added": 1797288558065,
+  "cat": "club",
+  "lang": "fr",
+  "link": "https://www.footmercato.net/a5198229075607456096-manchester-united-inquiete-fortement-langleterre-le-bayern-senfonce-dans-la-crise",
+  "desc": "Manchester United continue de sombrer, c’est la crise totale à Munich, La Roma crie au scandale après la défaite dans le derby, retrouvez dans votre revue de presse Foot Mercato les dernières (…)",
+  "tr": 1,
+  "cv": 2,
+  "dchk": 1,
+  "summary": "Comme c’est souvent le cas depuis le début de saison, Manchester United fait beaucoup parler de lui et pas en bien. C’était le match de la peur entre les 2 derniers du championnat hier, et il a tourné en faveur de Crystal Palace, vainqueur 2-1. Une défaite de plus pour Pochettino et sa bande et surtout de plus en plus d’inquiétude côté tabloïd anglais. Seulement 11 points après 15 journées et 32 buts encaissés, voici le triste bilan des avants derniers de Premier League, à égalité de points avec son bourreau du jour. Défaits 3-1, les hommes de Vincent Kompany poursuivent leur spirale négative après la défaite de cette semaine en Ligue des Champions face à Prague. « Au bout du rouleau, c’est la crise totale » s’exclame même Abendzeitung tandis que pour Bild, le Bayern s’écrase.",
+  "mix": 1,
+  "sumsrc": [
+   "bayern-602ea41c88"
+  ],
+  "sv": 4
+ },
+ {
   "id": "zsc-8c5dba6298",
   "team": "zsc",
-  "title": "Un attaquant a des ailes – un joueur malchanceux de la Coupe du monde est en mode patron",
+  "title": "Cependant, Müller a été impliqué dans les deux buts marqués par les stars du ZSC lors du match contre la Suède",
   "source": "Blick",
   "site": "blick.ch",
   "url": "https://www.blick.ch/sport/eishockey/nati/sieger-und-verlierer-der-nati-einem-stuermer-wachsen-fluegel/synz5wk",
@@ -2067,7 +1966,8 @@
   "sumsrc": [
    "zsc-8c5dba6298"
   ],
-  "sv": 4
+  "sv": 4,
+  "title0": "Un attaquant a des ailes – un joueur malchanceux de la Coupe du monde est en mode patron"
  },
  {
   "id": "bayern-fb44ff4b11",
@@ -2174,6 +2074,44 @@
     "link": "https://madeinfoot.ouest-france.fr/infos/article-bayern-munich-vincent-kompany-annonce-le-forfait-de-michael-olise-qui-a-joue-en-souffrant-enormement-dernierement-548941.html"
    }
   ]
+ },
+ {
+  "id": "bayern-38649f9433",
+  "team": "bayern",
+  "title": "Amer revers de blessure pour l’ancienne star du Bayern Goretzka à Aston Villa",
+  "source": "tz",
+  "site": "tz.de",
+  "url": "https://www.tz.de/sport/fc-bayern/leon-goretzka-verletzung-bei-aston-villa-nach-sieben-minuten-94637245.html",
+  "date": "2026-12-14T08:29:06Z",
+  "added": 1797288561452,
+  "cat": "blessure",
+  "lang": "de",
+  "link": "https://www.tz.de/sport/fc-bayern/leon-goretzka-verletzung-bei-aston-villa-nach-sieben-minuten-94637245.html",
+  "desc": "Leon Goretzka fand bei Aston Villa zuletzt immer besser in die Spur. Nun droht dem Ex-Bayern-Profi womöglich eine längere Zwangspause.",
+  "feed_all": 1,
+  "tr": 1,
+  "orig": "Bitterer Verletzungs-Rückschlag für Ex-Bayern-Star Goretzka bei Aston Villa",
+  "from": "de",
+  "cv": 2,
+  "more": [
+   {
+    "id": "bayern-07aea095ef",
+    "title": "Football : Amer revers pour l’ex-star du Bayern Goretzka",
+    "source": "Sport Bild",
+    "site": "sportbild.bild.de",
+    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNd3NRM0l3RkluMF9wcDZ6Tk91Y2dqWTZRaGdiZUN3eVgyTnI1OWJjc1pwbzFneVZDdXhPVF9yUzNhVE02VUFfbERmeTRPOENfd01MeUJ0QzlyVklqZWYtRllMb185c1F6eVJCS3B1UzVialQ5NEotQVNhV1Qtb2N4SlFKbkEyeFY4c0JSeXlLZmNwWm9Yc1RkWGtPZU1SOUpmTGRQQjFjbEo5TTlyaGFMZ0tvcmdCclhkMDdGWERKYTNaN3U1U05oakNQNmpfRWotT2h2QU01UmttQk0?oc=5",
+    "date": "2026-12-14T09:32:21Z",
+    "link": "https://sportbild.bild.de/fussball/internationaler-fussball/fussball-bitterer-rueckschlag-fuer-ex-bayern-star-goretzka-6b1faf7bf68742fe093ee117"
+   }
+  ],
+  "dchk": 1,
+  "summary": "Désormais, l'ancien professionnel du Bayern pourrait être confronté à une pause forcée plus longue. Leon Goretzka (31 ans) a dû quitter le terrain blessé après seulement sept minutes lors de la victoire 6-0 d'Aston Villa contre le nouveau promu Coventry City. L’ex-star du Bayern commençait tout juste. Dans un calendrier chargé, l'entraîneur Unai Emery s'est récemment appuyé à plusieurs reprises sur le joueur national allemand, 73 fois, qui s'est fait remarquer avec de solides performances au milieu de terrain des Villans et s'est frayé un chemin sous les projecteurs. Goretzka n'était dans la formation de départ d'Emery que pour la quatrième fois au cours de la saison de championnat en cours. Dans la semaine, il a fait sensation en Ligue des Champions contre le PSG, champion en titre (1-1), avec un but de rêve : une-deux avec l'ex-Freiburger Johan Manzambi (21 ans), feinte de tir contre Vitinha, tir dans la lucarne proche.",
+  "mix": 2,
+  "sumsrc": [
+   "bayern-07aea095ef",
+   "bayern-38649f9433"
+  ],
+  "sv": 4
  },
  {
   "id": "benfica-88f4b6dbd9",
@@ -2490,49 +2428,6 @@
    "spurs-7b6eade9f3",
    "spurs-c98f1100f5",
    "spurs-d1ed776f9d"
-  ],
-  "sv": 4
- },
- {
-  "id": "benfica-5a78fe6690",
-  "team": "benfica",
-  "title": "Benfica – Braga : heure, chaîne et où regarder le match",
-  "source": "AfricaFoot",
-  "site": "africafoot.com",
-  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pV3hPVlVQNE1qUWs0eF9zSVQyMVJYOXhKQ1Y5QkdLRXFVanFpWGc2M3JEUENMYjlaTFllS09fZnZJQWs2T2RHam42MEQ5akI3Snk3Vlkyc1ItbUpLRFNPaFVSTHpNeHQtMXBaWThONDNvZDZBRzZ3OVF5ZVN0Z00?oc=5",
-  "date": "2026-12-13T23:30:54Z",
-  "added": 1797232070313,
-  "cat": "club",
-  "lang": "fr",
-  "tr": 1,
-  "cv": 2,
-  "more": [
-   {
-    "id": "benfica-ca6eeb5268",
-    "title": "SL Benfica x SC Braga : heure, où regarder à la télévision et avant-première du match",
-    "source": "CA Notícias",
-    "site": "canoticias.pt",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1oNnhzbWFIdFhJRlJ1RGdWUWR0UnJaeFJWMEVENExnUWk2SUdkOG13S1JSeXZQTmpiQkxPS0ZIajdSUDM1Nkw5Nmh4X0wycDluV3V4UEkxRW4zTlFaanV3b0JtTmlTaHNOQ2ttbENEbm9CZkY4THZFMDQ2RWc?oc=5",
-    "link": "https://canoticias.pt/sl-benfica-vs-sc-braga-horario-onde-ver-antevisao/",
-    "date": "2026-12-13T18:30:00Z"
-   },
-   {
-    "id": "benfica-4d45a7bf23",
-    "title": "Benfica x SC Braga : où et à quelle heure voir le match de Ligue portugaise ?",
-    "source": "4gnews",
-    "site": "4gnews.pt",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRXgyNW9oV3lzOGY4cUwzRURnUVJxcVIyMGZPSTBTUEE0QmNYSXJoa1VVWkRIRHkxYWtFaFBYVk14YnQzMDl3TG9FeFVRWmNTSTkzMnVMUElucTZMa1BNTFlhS25MZVpPVGdwc2p2OHpOQjRuWnF4c1RnQjMtYW1ESzJsQ0RwQzFrNXByLU1rQi0?oc=5",
-    "date": "2026-12-13T22:35:01Z",
-    "link": "https://4gnews.pt/benfica-vs-sc-braga-onde-e-a-que-horas-ver-o-jogo-da-liga-portuguesa/"
-   }
-  ],
-  "link": "https://africafoot.com/benfica-braga-heure-chaine-et-ou-regarder-le-match/",
-  "dchk": 1,
-  "summary": "É já na segunda que se joga o jogo grande da jornada, entre Benfica e SC Braga, na Luz. En avant-match, Africafoot vous présente l’essentiel à savoir sur ce choc. O jogo tem hora marcada para as 20h15 no Estádio da Luz. Ils restent toutefois sur un revers 1-0 sur la pelouse du SK Brann jeudi en Ligue Conférence, même s’ils sortent en championnat d’une victoire spectaculaire à domicile contre Arouca (3-2) le 5 décembre. Depois de ver o FC Porto venceu frente ao Estrela da Amadora, o Benfica vê-se obrigado a vencer a equipa bracarense, de forma a manter-se na perseguição à liderança dos azuis e brancos, que levam mais 5 pontos à condição. Face à une équipe de Braga capable de coups d’éclat mais moins régulière, les Lisboètes devraient faire la différence et enchaîner un 6e succès consécutif en championnat.",
-  "mix": 2,
-  "sumsrc": [
-   "benfica-4d45a7bf23",
-   "benfica-5a78fe6690"
   ],
   "sv": 4
  },
@@ -2953,64 +2848,6 @@
     "date": "2026-12-14T05:25:26Z"
    }
   ]
- },
- {
-  "id": "benfica-3d88d66e6c",
-  "team": "benfica",
-  "title": "Benfica s'intéresse à nouveau à l'élève d'Amorim, mais le Sporting est également dans la course",
-  "source": "Glorioso 1904",
-  "site": "glorioso1904.pt",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTTg4aEhBcWZ5SjFDQ2ZuM25WWTJ6eDhlbk9SZ09hWm1aUGF1Z3lZeWUyY1Z2WU1WVHRoTGxZSUpEMnFDODZyMmR0YVQzZ19hWVgzd08xVTRWbUpUOVVYM0IxdThLRklxdjMxcmV2SW9mcjJwSmV6NTFFek4yeGdqeDVTSWpBODFaU052WWw3bHlCdUJwQlVfZkV1ZElZQ1Y4ZGFaLWUxZFJmc09NZjNN?oc=5",
-  "date": "2026-12-13T13:10:24Z",
-  "added": 1797252403529,
-  "cat": "transfert",
-  "lang": "pt",
-  "tr": 1,
-  "orig": "Benfica volta a interessar-se por pupilo de Amorim, mas Sporting também está na corrida",
-  "from": "pt-PT",
-  "rumeur": true,
-  "cv": 2,
-  "more": [
-   {
-    "id": "benfica-0ae2ec74ba",
-    "title": "\"Chaque fois que nous y sommes allés, c'était un but\": Fernando Mendes se souvient de la défaite du Sporting contre Benfica",
-    "source": "Correio da Manhã",
-    "site": "cmjornal.pt",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOakxkdXZ3R2JKUjJRT1RYOGRiSWVZZF9UQW83UDZFMUh2Yjk3c25pU2wtSGRmNEN0blBXT0ZBNWc5bzlfek92OFlRUHVwdy1udVRwWm9GbWphd21mQ1NjZlc4Y2JDam1xcktBLW9KaTVQa2t0d2JwUkIwTGxSejFISHVDa1ozMU1OYU1MTGZvUF9oVlYxalNtWkJHYThsVDlxNW4zRXE1VHR1LWRKLWdncDdNVVVGcEhEWTZuekcyUndQR0kzdTBlM0FDc0hWN2s?oc=5",
-    "date": "2026-12-12T08:30:00Z",
-    "link": "https://www.cmjornal.pt/desporto/futebol/detalhe/cada-vez-que-la-iamos-era-golo-fernando-mendes-recorda-goleada-do-sporting-ao-benfica"
-   },
-   {
-    "id": "benfica-7a2ed0c750",
-    "title": "40 ans de Sporting-Benfica (7-1) : \"Sans être vaine, l'étude a été bien faite\"",
-    "source": "Maisfutebol",
-    "site": "maisfutebol.iol.pt",
-    "url": "https://maisfutebol.iol.pt/efemeride/sporting/40-anos-do-sporting-benfica-7-1-sem-estar-armado-em-vaidoso-o-estudo-foi-bem-feito",
-    "link": "https://maisfutebol.iol.pt/efemeride/sporting/40-anos-do-sporting-benfica-7-1-sem-estar-armado-em-vaidoso-o-estudo-foi-bem-feito",
-    "date": "2026-12-14T15:51:00Z",
-    "desc": "Manuel José comandou os leões na tarde que fez de Manuel Fernandes uma figura imortal na história dos dérbis. Acabaria despedido dois meses depois: \"Aquilo não era o Sporting e também não era o Benfica, nem pouco mais ou menos\""
-   },
-   {
-    "id": "benfica-83c5ffc7e9",
-    "title": "Fernando Mendes se souvient de la défaite 7-1 du Sporting face à Benfica : \"Brûler les drapeaux et les cartes de membre\"",
-    "source": "Leonino",
-    "site": "leonino.pt",
-    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMkZhd01TX3lYUHlXWVFDWWlpX0lUOWo1X01DcnZZbWtOWkpqaVhvSlVpMzZsQXhJcnI5cEdRZFZiSW42bE5kNi0xOHUyb0xWQWRPZldZVGV5V0FHeWI1SmlhaTV5TmNpWHRoZGp6MHZ3ZjA2WnZZYjU5YnhKR3hTWWFYNHNBd0dFZEphZDZuRno0RF9NSHNua2I4UW9vRF9tdkwxR3lTMVhxUE9vd2tGVlRENVY?oc=5",
-    "date": "2026-12-12T16:49:38Z",
-    "link": "https://leonino.pt/fernando-mendes-recorda-7-1-do-sporting-ao-benfica-a-queimar-as-bandeiras-e-os-cartoes-de-socio"
-   }
-  ],
-  "link": "https://glorioso1904.pt/benfica-volta-a-interessar-se-por-pupilo-de-amorim-mas-sporting-tambem-esta-na-corrida",
-  "dchk": 1,
-  "summary": "Ce dont je me souviens le plus, c'est qu'à chaque fois que nous cherchions un but, nous marquions, même si notre début de match n'a pas été facile. Manuel José a commandé les lions cet après-midi qui a fait de Manuel Fernandes une figure immortelle de l'histoire des derbys. Ensuite, nous avons porté le score à 2-0, Benfica a réduit et à partir de là, nous avons commencé à marquer buts après buts. Il a été licencié deux mois plus tard : \"Ce n'était pas le Sporting et ce n'était pas Benfica non plus, même pas un tout petit peu\" Selon les informations fournies par Ekrem Konur, le Clube da Luz surveille à nouveau l'athlète sud-américain. Fernando Mendes: \"Les supporters du Benfica brûlaient des drapeaux et des cartes de membre\"",
-  "mix": 4,
-  "sumsrc": [
-   "benfica-0ae2ec74ba",
-   "benfica-3d88d66e6c",
-   "benfica-7a2ed0c750",
-   "benfica-83c5ffc7e9"
-  ],
-  "sv": 4
  },
  {
   "id": "lhc-5b323201ba",
@@ -3752,105 +3589,28 @@
   "sv": 4
  },
  {
-  "id": "spurs-3ab7f0b25d",
+  "id": "spurs-a247f4ea17",
   "team": "spurs",
-  "title": "Liverpool et Tottenham ciblent Koni De Winter, estimé à 40 M€, pour le mercato hivernal",
-  "source": "Tribuna.com",
-  "site": "tribuna.com",
-  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNU1nOFU3elFhM0Q2c3k3Q1NKSldKOTd1TnBxSEltOWpTaDYxVlZMTlZCa29abGJzZ0N4NjRmeTdjMDlNdGpwajY5OUU4VFFsM1FZNTYtZ193VW1WUmJLQ2I2S0NsWEhxdmRobVVPSnFkc19Jckdpbl9pUUprYmFvYWdvc2wtVnB0VjliYzl5dHhCdnRMN0NPYWdmVzVNakJ1SC1hVllCazhEWHVXRGtncm8zX254TTFMV3BnamsyZ1NlUdIBxwFBVV95cUxOQ2h3Z3I5cW9iSWJTZ3FtY1pUWUhRMjR3b2RZOFZScTY2Q2UyLVdHa0FKLUxQUzBKTE1UTDJwSVFKdC1WZ2N6bS0yemVpRFVFZEJaT3hjMVc5OWRrajZERWRCMkZlWWtpQ2Y1WGVWVjFWN1ZQNmQ4SUttMEoyV0VZNnlZc25Uc1dxMVRNVWFWZUJhbGY3Q2didzZ3aVFhdExRblV0TTNwY3pQMmJuRzNGVTlTYnRZN2JlaWgwRHMzcGZGNjZpTEFR?oc=5",
-  "date": "2026-12-12T20:24:02Z",
-  "added": 1797109590733,
-  "cat": "transfert",
-  "lang": "fr",
-  "rumeur": true,
+  "title": "Tottenham est assuré d'être privé de neuf joueurs pour le choc contre Hull, comme l'a confirmé l'équipe.",
+  "source": "Football London",
+  "site": "football.london",
+  "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSzZWSkE4UXVDNzF5MzFnVkE5M1ZEUGdpS3hvTUxBdlVfeVJlb244WXJ3TmptZnI1MDlVX1E3c3JmSW5qd3VwNXItOGdlcFgtUnRLQkpZLXdRQVBNU3NJQW9kR1VRNG50N0hWRUM2MElxSFhMM3k0MG96Y2t2ZC1waEN3RzVqbFpGbENTUGdVNkJnclFVYS1UMkJLTHJzcmM2dnZYVVdrOA?oc=5",
+  "date": "2026-12-12T17:16:33Z",
+  "added": 1797288574092,
+  "cat": "coulisses",
+  "lang": "en",
   "tr": 1,
+  "orig": "Tottenham guaranteed to be without nine players for Hull clash as squad confirmed",
+  "from": "en",
   "cv": 2,
-  "link": "https://tribuna.com/fr/news/2026-12-12-liverpool-et-tottenham-ciblent-koni-de-winter-estime-a-40-m-pour-le-mercato-hivernal/",
+  "link": "https://www.football.london/tottenham-hotspur-fc/news/tottenham-guaranteed-without-nine-players-35048153",
   "dchk": 1,
-  "noread": 1,
-  "more": [
-   {
-    "id": "spurs-d2265939dd",
-    "title": "Liverpool vise Koni De Winter pour 40 M€ en janvier, Tottenham a aussi contacté son entourage",
-    "source": "Yahoo Actualités",
-    "site": "fr.news.yahoo.com",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWjhsZmJrVEVNcXlBSzk2dndFOWN1dEtxdUlvQ3MycnF6Nk5PTEJqbXREem5sSFZzOFdkMDFKTUlJT2tzWUZoeDd3T3p0Ym5RQng2djJSNFVzeDRzeHNvS3dHRWMxN2RNYkpDZ0h2MzBMWFk3eGh6SmRTU08yWE1xUy1R?oc=5",
-    "date": "2026-12-12T16:01:21Z",
-    "link": "https://fr.news.yahoo.com/sport/liverpool-vise-koni-winter-40-160121615.html"
-   },
-   {
-    "id": "spurs-373abad7be",
-    "title": "Liverpool et Tottenham manifestent leur intérêt pour le prix de Koni De Winter révélé",
-    "source": "TheHardTackle.com",
-    "site": "thehardtackle.com",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQT1B1bjNyNnMwR3ZheFIxZE9UZkVTQVQ1NDVXMzg2VlJKWW5qZVFFOE5PU0htZHJVSGVORjc0eFB6ZjJJMGZsTEIxbzhHdkw4UlFWTWMwbGpVVzIzeml1UnNiX1M1NEcyZEZYVnVIaDFpaVllTDZTZ19kVW9fdmdsLXNSNVE0MFVNYnhUU25CWlljM2tkeFc1SjZWSEdnWDI5NUw0Y0hjemtDLTMzd3AyZ0JSVndYUnRCamgtWUtJWdIBxAFBVV95cUxOM0lsZTZreDZ5MWxzckdUTHlDNUdnNzN0OGpMSVJkREczMS1xeml1bWEtaVhOX1JXbXFJOWxiVkZhTHhYRzVVX0hLdl9EOWw2cF9wWC1EcGNhX1Ffa1lqbEU4ZGVTM0daWG1MdVhRcDJzbnRWcGpKX3ktaEU4SzlOY0U4Q1M4VW5CNnoyV3ZhV2VxRXppbEJwS19VNE9XdXpPSklOcmpGanhmV3JLRlVqNUUtcjRDWVotTFpOMjc4azFxcjFj?oc=5",
-    "date": "2026-12-13T12:11:52Z",
-    "link": "https://thehardtackle.com/transfer-news/2026/12/13/liverpool-tottenham-register-interest-in-koni-de-winter-price-revealed/"
-   },
-   {
-    "id": "spurs-54268dbf06",
-    "title": "Rapport De Winter ciblé par Liverpool et Tottenham Hotspur avec un prix de 40 millions d'euros",
-    "source": "Football Italia",
-    "site": "football-italia.net",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sQ0NpelkzSG5UWDBmdmZIdDIxNUdybFBhMDhkTk9MWnV6enJDWHNSVVhFaEc5UGx4dVMwR1RPaVhaQ0kwT3ZBQ05YRFhIZHJBc3lxejQtWGdzS0YzVmxwdEpCbko4SEhaWm84TzRtNXlTLVFpeTZET0Q3QU1BQ2PSAYQBQVVfeXFMUHJkMWdNNlgyX1ZkbTRXRHBtSmtpbkx3VkFOdDMxblhHMW5DSDZDbmlxcWtXQmk4QWp5bUtVOG9HaG1XT0dadktWTTVaY3BGWWNHNG5BemF2WlJtSUtMUm1HV29mNWJpWEhhekNTOHliZk5fb0puZ2xxWUVIMVNBajFiSlJY?oc=5",
-    "date": "2026-12-12T16:44:52Z",
-    "link": "https://football-italia.net/report-de-winter-targeted-liverpool-tottenham/"
-   }
-  ],
-  "summary": "Liverpool et Tottenham s'intéressent au prix de Koni De Winter révélé alors que son avenir avec l'AC Milan est en jeu. Le joueur de 24 ans est devenu un habitué du onze de départ cette saison, après le transfert de 20 millions d'euros plus bonus de Gênes à l'été 2025. Le club milanais devrait réclamer au moins 40 millions d'euros pour le joueur de 24 ans, sous contrat jusqu'en 2030, alors qu'Andoni Iraola cherche à renforcer sa défense dans une période difficile. Selon Nieuwsblad en Belgique, De Winter a attiré l'attention de deux clubs de Premier League, qui envisagent un potentiel coup d'envoi en janvier sur le marché des transferts. Le profil du défenseur belge est considéré comme un attrait majeur. Échangez-le avec le jeune Italien de Liverpool, talent fraîchement revenu d'une blessure, Leani.",
-  "mix": 3,
+  "summary": "Les Spurs ont été impressionnants contre Arsenal le week-end dernier et l’équipe s’est beaucoup reposée alors qu’elle se prépare à affronter les Tigers. De Zerbi sait qu'il n'y a pas de matchs faciles en Premier League, Hull se lançant dans l'affrontement après une victoire 2-0 à Bournemouth. \"Nous devons très bien nous préparer car c'est un match difficile\", a déclaré l'Italien lors de sa conférence de presse d'avant-match. Assurez-vous de ne jamais manquer les dernières nouvelles et opinions de Tottenham en faisant de football.london l'une de vos sources Google préférées. Le Français s'est blessé contre Leeds début novembre mais a repris l'entraînement et pourrait jouer un rôle. De Zerbi a fourni des mises à jour sur Tel ainsi que Micky van de Ven, Luca Williams-Barnett, James Maddison, Sandro Tonali et Destiny Udogie avant le match.",
+  "mix": 1,
   "sumsrc": [
-   "spurs-373abad7be",
-   "spurs-54268dbf06",
-   "spurs-d2265939dd"
+   "spurs-a247f4ea17"
   ],
   "sv": 4
- },
- {
-  "id": "benfica-9ce64ce5d7",
-  "team": "benfica",
-  "title": "Jhon Durán absent Benfica-Braga : sanction confirmée et amende",
-  "source": "CA Notícias",
-  "site": "canoticias.pt",
-  "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB5SjNQWWNwb0s1MnRuUWpwV0dJNm1HbXFzaE4zLVpvNF9jZlNrSXNJY2pJZ2sxQmprUnRWZm5OUW42YXBEREZrVkFRSGlidEQ3Qk1MVUo2ZS1MbGV3azBDUWh2UkZZMElVSHpLWDRBaWo?oc=5",
-  "date": "2026-12-12T18:00:00Z",
-  "added": 1797120450796,
-  "cat": "coulisses",
-  "lang": "pt",
-  "tr": 1,
-  "orig": "Jhon Durán falha Benfica–Braga: castigo confirmado e multa",
-  "from": "pt-PT",
-  "cv": 2,
-  "link": "https://canoticias.pt/jhon-duran-castigado-falha-benfica-braga/",
-  "dchk": 1,
-  "summary": "Jhon Durán, suspendu pour un match, manquera Benfica-Braga lundi à 20h15. Appel refusé, amende de 765 euros et Benfica parle de persécution. Le Colombien a été suspendu un match après son expulsion contre Santa Clara. Durán s'est déjà remis de sa blessure à la jambe droite et s'entraînait sans limites, mais ce ne sera pas une option, tandis que Vangelis Pavlidis exige également une direction. Le problème est que, comme le CM le sait, Marco Silva appréhende le fait qu'il aura très probablement une défense boiteuse pour affronter l'équipe du Minho. Pour plus de sports et d'actualités, suivez les couvertures des journaux d'aujourd'hui au Portugal et le reste de la couverture de CA Notícias.",
-  "mix": 3,
-  "sumsrc": [
-   "benfica-9ce64ce5d7",
-   "benfica-aae0009537",
-   "benfica-c1de827c23"
-  ],
-  "sv": 4,
-  "more": [
-   {
-    "id": "benfica-aae0009537",
-    "title": "Pérola do Benfica pourrait remporter une occasion en or contre Braga",
-    "source": "Glorioso 1904",
-    "site": "glorioso1904.pt",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOX2RuT25BMzJHcXJvSkF3NlYtVmdxM3cwbUtGRDBEMktCLWlsbTFSZjFUclFLLTd4OEc2QkVaZ1FrQndCbFl4ajQ3R09Cc20za3lURnVMWWRRd1pjOFZGa3FOSTg1VkVHM1V1RjZlLXp6Mkdnd0JPWFBNOFBqNUxnR0RoMlJkUGZlanEtd1UtTzNQekk?oc=5",
-    "date": "2026-12-13T13:35:29Z",
-    "link": "https://glorioso1904.pt/perola-do-benfica-pode-ganhar-oportunidade-de-ouro-contra-o-braga"
-   },
-   {
-    "id": "benfica-c1de827c23",
-    "title": "Le défenseur boiteux de Benfica contre le Sp. Braga inquiète Marco Silva",
-    "source": "Correio da Manhã",
-    "site": "cmjornal.pt",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOVjlidTV4U09yc2g5OElpNUpvR0ZnaGxLeDZPOW5pSFIyUDlpbWZ0aVM2c2VSSUlFVngwNXlCMVI1N2pFNXBCMXFOM1RrTEdpOVN6NXNiWXd2QVFKMW16ZkkwdUUyRTladFFUVXBJWm1XNkc1SEZoV2JEVkpPSmw5WUJqbTNpZ1lhc2oxbVNpMmRFVGk4LUd0aGs0NXhYaVhzMnhuTnJkeVpTMDNkMEZuaFdR?oc=5",
-    "date": "2026-12-13T00:30:00Z",
-    "link": "https://www.cmjornal.pt/desporto/futebol/detalhe/defesa-manca-do-benfica-frente-ao-sp-braga-preocupa-marco-silva"
-   }
-  ]
  },
  {
   "id": "bayern-4ced6e17ba",
@@ -4213,22 +3973,19 @@
   "cv": 2
  },
  {
-  "id": "benfica-6b41d3308c",
-  "team": "benfica",
-  "title": "Benfica prêt à recruter le jeune Echeverri de Manchester City pour 21 M€",
-  "source": "Tribuna.com",
-  "site": "tribuna.com",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObXpOMm5fT0RoSFViR0lfUS1IUXdvNjRWUnlSXzhvTy14aEpQXzJudTBLbFBDcENyLVdDSlpfMnlodUM0SGxaRW80ZXk2S3hNLS1jbVpWTUJhZEtEc2lfRTZUREVIZmltZ000MWwxT3JZYmU0cW02LU0ycDNNMThudC1kcUJGcVhSQmlMTTNJQnp0Q1VIeV9vM0F4RHFsZXRSS0pMd0ZnQ3Q5MTlaeVFpN9IBtgFBVV95cUxQNTdzellZN2tIbXJDQTdYNXl3MzdlQjZmWGZOV3NuTTdtczJBdVBoSGJ6QXVLTDhlTkFmSnFSTWdWRHI4ZGlGZmdZYllKTl9rd0Flb1UtYUhzc1V5VHY4cmtORnlUNWEyTmRzT3FZM2RISUFVeFlkYmRyak9nYXd5VHNjX0o5aVBXekQwOFd4aXNhRFBVU25sTDI0eTlEbkNkOEdvU24ySGs1STJDS3BkVnVfVEdBdw?oc=5",
-  "date": "2026-12-12T07:37:41Z",
-  "added": 1797091805430,
+  "id": "palace-ca3d86eab9",
+  "team": "palace",
+  "title": "Le montant XXL que Pierre Sage va toucher après son départ de Crystal Palace",
+  "source": "Onze Mondial",
+  "site": "onzemondial.com",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQelZHT0FtUXA2RHRnZWxFRjdydVMzbXhVWnFOaVFuVEdhczM0VkNmUENBOE5wZjJySFpPTjQyQ3RfcE42TFBMdXNuNWNoWEU0Q3hIdnNOUDVQNjlsQXA1SWVjSUhZVGhVRW9WcFhRYW9PQVpXTUN0enhtRVByM3h5bEE5dk1zOWh2dHI5WUVYUklKTVAtWkxQbXd4TjFVWXV5QXpfMklCN3JpeWtOSFJJLVNkWl9wVDZ3SUNxLWsxVVNPb0RSbVE?oc=5",
+  "date": "2026-12-12T07:33:21Z",
+  "added": 1797288658939,
   "cat": "transfert",
   "lang": "fr",
   "rumeur": true,
   "tr": 1,
-  "cv": 2,
-  "link": "https://tribuna.com/fr/news/2026-12-12-benfica-pret-a-recruter-le-jeune-echeverri-de-manchester-city-pour-21-m/",
-  "dchk": 1,
-  "noread": 1
+  "cv": 2
  },
  {
   "id": "nl-9b3b863793",

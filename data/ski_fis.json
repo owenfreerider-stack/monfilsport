@@ -1,1 +1,300 @@
-{}
+{
+ "62939": {
+  "at": 1797288775.722537,
+  "races": [
+   {
+    "date": "2026-12-04T18:00:00Z",
+    "label": "Descente · Beaver Creek",
+    "who": "Hommes",
+    "tv": "RTS 2",
+    "rid": "131703"
+   },
+   {
+    "date": "2026-12-05T17:30:00Z",
+    "label": "Super-G · Beaver Creek",
+    "who": "Hommes",
+    "tv": "RTS 2",
+    "rid": "131704"
+   },
+   {
+    "date": "2026-12-06T17:00:00Z",
+    "label": "Géant · Beaver Creek",
+    "who": "Hommes",
+    "tv": "RTS 2",
+    "rid": "131705"
+   }
+  ]
+ },
+ "62810": {
+  "at": 1797288779.553297,
+  "races": []
+ },
+ "62811": {
+  "at": 1797288783.3973174,
+  "races": [
+   {
+    "date": "2026-12-11T18:00:00Z",
+    "label": "Descente · Beaver Creek",
+    "who": "Femmes",
+    "tv": "RTS 2",
+    "rid": "131601"
+   },
+   {
+    "date": "2026-12-12T18:30:00Z",
+    "label": "Descente · Beaver Creek",
+    "who": "Femmes",
+    "tv": "RTS 2",
+    "rid": "131602"
+   },
+   {
+    "date": "2026-12-13T18:00:00Z",
+    "label": "Super-G · Beaver Creek",
+    "who": "Femmes",
+    "tv": "RTS 2",
+    "rid": "131603"
+   }
+  ]
+ },
+ "62940": {
+  "at": 1797288787.3209884,
+  "races": [
+   {
+    "date": "2026-12-12T09:00:00Z",
+    "label": "Géant · Val d'Isère",
+    "who": "Hommes",
+    "tv": "RTS 2",
+    "rid": "131706"
+   },
+   {
+    "date": "2026-12-13T09:00:00Z",
+    "label": "Slalom · Val d'Isère",
+    "who": "Hommes",
+    "tv": "RTS 2",
+    "rid": "131707"
+   }
+  ]
+ },
+ "62941": {
+  "at": 1797288791.2697318,
+  "races": [
+   {
+    "date": "2026-12-17T11:00:00Z",
+    "label": "Descente · Val Gardena",
+    "who": "Hommes",
+    "tv": "RTS 2",
+    "rid": "135921"
+   },
+   {
+    "date": "2026-12-18T11:00:00Z",
+    "label": "Super-G · Val Gardena",
+    "who": "Hommes",
+    "tv": "RTS 2",
+    "rid": "131711"
+   },
+   {
+    "date": "2026-12-19T11:00:00Z",
+    "label": "Descente · Val Gardena",
+    "who": "Hommes",
+    "tv": "RTS 2",
+    "rid": "131712"
+   }
+  ]
+ },
+ "62812": {
+  "at": 1797288795.1907308,
+  "races": [
+   {
+    "date": "2026-12-18T09:30:00Z",
+    "label": "Super-G · Saint-Moritz",
+    "who": "Femmes",
+    "tv": "RTS 2",
+    "rid": "131604"
+   },
+   {
+    "date": "2026-12-19T09:30:00Z",
+    "label": "Super-G · Saint-Moritz",
+    "who": "Femmes",
+    "tv": "RTS 2",
+    "rid": "131605"
+   },
+   {
+    "date": "2026-12-20T08:30:00Z",
+    "label": "Géant · Saint-Moritz",
+    "who": "Femmes",
+    "tv": "RTS 2",
+    "rid": "131606"
+   }
+  ]
+ },
+ "62942": {
+  "at": 1797288799.0821931,
+  "races": [
+   {
+    "date": "2026-12-20T09:30:00Z",
+    "label": "Géant · Alta Badia",
+    "who": "Hommes",
+    "tv": "RTS 2",
+    "rid": "131713"
+   },
+   {
+    "date": "2026-12-21T16:45:00Z",
+    "label": "Slalom · Alta Badia",
+    "who": "Hommes",
+    "tv": "RTS 2",
+    "rid": "131714"
+   }
+  ]
+ },
+ "62813": {
+  "at": 1797288802.939248,
+  "races": [
+   {
+    "date": "2026-12-22T16:45:00Z",
+    "label": "Slalom · Courchevel",
+    "who": "Femmes",
+    "tv": "RTS 2",
+    "rid": "131607"
+   }
+  ]
+ },
+ "62943": {
+  "at": 1797288806.804581,
+  "races": [
+   {
+    "date": "2026-12-23T16:45:00Z",
+    "label": "Slalom · Madonna di Campiglio",
+    "who": "Hommes",
+    "tv": "RTS 2",
+    "rid": "131715"
+   }
+  ]
+ },
+ "62997": {
+  "at": 1797288810.6901934,
+  "races": [
+   {
+    "date": "2026-12-28T10:30:00Z",
+    "label": "Descente · Bormio",
+    "who": "Hommes",
+    "tv": "RTS 2",
+    "rid": "131838"
+   },
+   {
+    "date": "2026-12-29T10:30:00Z",
+    "label": "Super-G · Bormio",
+    "who": "Hommes",
+    "tv": "RTS 2",
+    "rid": "131839"
+   }
+  ]
+ },
+ "62814": {
+  "at": 1797288814.5301394,
+  "races": [
+   {
+    "date": "2026-12-28T09:00:00Z",
+    "label": "Géant · Gosau",
+    "who": "Femmes",
+    "tv": "RTS 2",
+    "rid": "131608"
+   },
+   {
+    "date": "2026-12-29T09:00:00Z",
+    "label": "Slalom · Gosau",
+    "who": "Femmes",
+    "tv": "RTS 2",
+    "rid": "131609"
+   }
+  ]
+ },
+ "62944": {
+  "at": 1797288818.316308,
+  "races": [
+   {
+    "date": "2027-01-02T09:00:00Z",
+    "label": "Géant · Kranjska Gora",
+    "who": "Hommes",
+    "tv": "RTS 2",
+    "rid": "131716"
+   },
+   {
+    "date": "2027-01-03T09:00:00Z",
+    "label": "Slalom · Kranjska Gora",
+    "who": "Hommes",
+    "tv": "RTS 2",
+    "rid": "131717"
+   }
+  ]
+ },
+ "62877": {
+  "at": 1797288822.1839738,
+  "races": [
+   {
+    "date": "2027-01-04T16:45:00Z",
+    "label": "Géant · Flachau",
+    "who": "Femmes",
+    "tv": "RTS 2",
+    "rid": "131654"
+   },
+   {
+    "date": "2027-01-05T17:00:00Z",
+    "label": "Slalom · Flachau",
+    "who": "Femmes",
+    "tv": "RTS 2",
+    "rid": "131655"
+   }
+  ]
+ },
+ "_podium": {
+  "Hommes": {
+   "rid": "131707",
+   "date": "2026-12-13T09:00:00Z",
+   "label": "Slalom · Val d'Isère",
+   "podium": [
+    {
+     "rank": 1,
+     "name": "Lucas Pinheiro Braathen",
+     "nat": "BRA",
+     "time": "1:35.95"
+    },
+    {
+     "rank": 2,
+     "name": "Antoine Azzolin",
+     "nat": "FRA",
+     "time": "+0.80"
+    },
+    {
+     "rank": 3,
+     "name": "Victor Muffat-jeandet",
+     "nat": "FRA",
+     "time": "+0.97"
+    }
+   ]
+  },
+  "Femmes": {
+   "rid": "131603",
+   "date": "2026-12-13T18:00:00Z",
+   "label": "Super-G · Beaver Creek",
+   "podium": [
+    {
+     "rank": 1,
+     "name": "Sofia Goggia",
+     "nat": "ITA",
+     "time": "1:17.32"
+    },
+    {
+     "rank": 2,
+     "name": "Marta Bassino",
+     "nat": "ITA",
+     "time": "+0.15"
+    },
+    {
+     "rank": 3,
+     "name": "Ariane Raedler",
+     "nat": "AUT",
+     "time": "+0.19"
+    }
+   ]
+  }
+ }
+}
