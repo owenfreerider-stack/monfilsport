@@ -426,6 +426,13 @@ body{overscroll-behavior-y:none}
 .fx-r .rs.V{background:#5fd068;color:#0e1512}.fx-r .rs.D{background:#ff7b6b;color:#0e1512}.fx-r .rs.N{background:#d7dbe0;color:#0e1512}
 .fx-r .tvb{font-size:12px;padding:2px 7px;border-radius:6px;background:var(--chip);font-weight:600;white-space:nowrap}
 .gm.wide2{grid-column:1/-1}
+.tday{margin:0 0 14px;padding:12px 14px;border-radius:16px;background:var(--card);border:1px solid var(--line)}
+.tday h3{margin:0 0 6px;font:800 20px/1 "Barlow Condensed",sans-serif}
+.td-r{display:grid;grid-template-columns:62px minmax(0,1fr) auto;gap:10px;align-items:center;padding:7px 0 7px 10px;border-left:4px solid var(--c);margin:6px 0;font-size:14.5px}
+.td-r b{font:800 18px/1 "Barlow Condensed",sans-serif}
+.td-r span{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.td-r small{font-size:12px;color:var(--soft);white-space:nowrap}
+.td-r .liv{color:#fff}
 </style>
 </head>
 <body>
@@ -436,6 +443,7 @@ body{overscroll-behavior-y:none}
   </div>
   <nav class="sports" id="sports" aria-label="Choisir un sport"></nav>
   <div class="agenda" id="agenda" aria-label="Prochains matchs et courses"></div>
+  <div id="todayBox"></div>
   <div class="clubs" id="clubs"></div>
   <div id="hero"></div>
   <div class="views" id="views" role="tablist"></div>
@@ -554,6 +562,13 @@ function clubMini(t){const x=rankOf(t.id);const f=formOf(t.id);const m=matches[t
 function skiMini(){const m=matches.ski||{};const r=(Array.isArray(m.races)?m.races:[]).filter(x=>upcoming(x.date,'ski')).sort((a,b)=>String(a.date).localeCompare(String(b.date)))[0];const d=r&&toD(r.date);
  return r&&d?`<span class="nx2">${esc(until(d,hasTime(r.date)))} · ${esc(r.label)}</span>`:''}
 function teamTile(name,logo,col){return `<span class="tt">${logo?`<img src="${esc(logo)}" alt="" onerror="this.remove()">`:`<i style="background:${col||'#888'}">${esc(String(name||'?').replace(/^(FC|SC|AFC|1\. FC|HC|EHC|EV|SV)\s+/,'').slice(0,1))}</i>`}<span>${esc(name||'')}</span></span>`}
+// sur Tout : les matchs et courses du jour, en un coup d'oeil
+function renderToday(){const el=$('todayBox');if(sport!=='all'){el.innerHTML='';return}const ev=[];const td=ymd(new Date());
+ for(const t of teams){const m=matches[t.id];if(!m)continue;
+  if(t.sport==='ski'){(m.races||[]).forEach(r=>{const d=toD(r.date);if(d&&ymd(d)===td&&phase(r.date,'ski')!=='gone')ev.push({t,d,timed:hasTime(r.date),ph:phase(r.date,'ski'),txt:`${r.label} · ${r.who}`,tv:r.tv})})}
+  else{const n=m.next;const d=n&&toD(n.date);if(d&&ymd(d)===td&&n.opp&&phase(n.date,t.sport)!=='gone')ev.push({t,d,timed:hasTime(n.date),ph:phase(n.date,t.sport),txt:`${t.name} ${n.home===false?'à':'vs'} ${n.opp}`,tv:n.tv})}}
+ ev.sort((a,b)=>a.d-b.d);
+ el.innerHTML=ev.length?`<section class="tday"><h3>Aujourd'hui</h3>${ev.map(e=>`<div class="td-r" style="--c:${col(e.t.col)}"><b>${e.ph==='live'?'<em class="liv">EN DIRECT</em>':e.timed?hm(e.d):''}</b><span>${esc(e.txt)}</span>${e.tv?`<small>📺 ${esc(e.tv)}</small>`:''}</div>`).join('')}</section>`:''}
 function renderHero(){const el=$('hero');const done=()=>{$('agenda').classList.toggle('gone',!!el.innerHTML)};setTimeout(done,0);
  if(sport==='ski'&&view!=='skiers'){const m=matches.ski||{};const rs=(Array.isArray(m.races)?m.races:[]).filter(x=>upcoming(x.date,'ski')).sort((a,b)=>String(a.date).localeCompare(String(b.date)));const r=rs[0];const d=r&&toD(r.date);const t=tOf('ski')||{col:'#14508c'};
   const lead=g=>{const T=tables['ski_'+g];const l=T&&T.disc&&T.disc.ALL||[];return l.slice(0,3).map(x=>`<li><b>${esc(x.rank)}</b><span>${esc(String(x.name).replace(/^(\S)\S*\s+/,'$1. '))}</span><em>${esc(x.pts)}</em></li>`).join('')};
@@ -729,7 +744,7 @@ $('wlogo').addEventListener('change',async e=>{const f=e.target.files&&e.target.
   mk.logo=data;mkSave();$('wnote').textContent="Logo enregistré sur ce téléphone."}catch(err){$('wnote').textContent="Impossible de lire cette image."}
  e.target.value=''});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('set').hidden)$('set').hidden=true});
-function all(){document.body.classList.toggle('compact',sport!=='all');applyWall();renderSports();renderAgenda();renderClubs();renderHero();renderViews();renderSubs();renderCats();renderEss();renderFeed();renderTables();renderGames();renderSkiers();renderSrcs()}
+function all(){document.body.classList.toggle('compact',sport!=='all');applyWall();renderSports();renderAgenda();renderToday();renderClubs();renderHero();renderViews();renderSubs();renderCats();renderEss();renderFeed();renderTables();renderGames();renderSkiers();renderSrcs()}
 // ---------- onglets : sport puis rubrique ----------
 function renderSports(){$('sports').innerHTML=SPORTS.map(([id,l,ic])=>{const n=items.filter(i=>known(i)&&isNew(i)&&(id==='all'||(tOf(i.team)||{}).sport===id)).length;
  return `<button class="sp" data-sp="${id}" aria-pressed="${sport===id}"><b>${ic}</b>${l}${n&&id!=='all'?`<span class="cn">${n>99?'99+':n}</span>`:''}</button>`}).join('')}
