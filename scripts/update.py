@@ -1520,6 +1520,116 @@ def save(name, obj):
     with open(os.path.join(DATA, name), "w", encoding="utf-8") as f:
         json.dump(obj, f, ensure_ascii=False, indent=1)
 
+# ---------- matchs de foot : ESPN donne aussi les matchs a l'exterieur et toutes les coupes ----------
+ESPN_IDS = {"bayern": 132, "stuttgart": 134, "spurs": 367, "palace": 384, "benfica": 1929}
+ESPN_COMP = {"German Cup": "Coupe d'Allemagne", "Carabao Cup": "Coupe de la Ligue", "English Carabao Cup": "Coupe de la Ligue",
+             "Portuguese Primeira Liga": "Liga Portugal", "Liga Portugal": "Liga Portugal", "Taca de Portugal": "Coupe du Portugal",
+             "Portuguese League Cup": "Coupe de la Ligue (Portugal)", "English FA Cup": "FA Cup", "FA Cup": "FA Cup",
+             "Club Friendly": "Amical", "German Bundesliga": "Bundesliga", "English Premier League": "Premier League"}
+
+def espn_matches(out):
+    now = datetime.now(timezone.utc)
+    for tid_, eid in ESPN_IDS.items():
+        try:
+            evs = []
+            for extra in ("", "?fixture=true"):
+                j = json.loads(get(f"https://site.api.espn.com/apis/site/v2/sports/soccer/all/teams/{eid}/schedule{extra}", timeout=20).decode("utf-8"))
+                evs += j.get("events") or []
+            seen, games = set(), []
+            for e in evs:
+                if e.get("id") in seen:
+                    continue
+                seen.add(e.get("id"))
+                c = (e.get("competitions") or [{}])[0]
+                me = next((x for x in c.get("competitors", []) if str(x.get("team", {}).get("id")) == str(eid)), None)
+                op = next((x for x in c.get("competitors", []) if x is not me), None)
+                if not me or not op:
+                    continue
+                try:
+                    dt = datetime.fromisoformat(e["date"].replace("Z", "+00:00"))
+                except Exception:
+                    continue
+                lg = (e.get("league") or {}).get("name") or (e.get("league") or {}).get("abbreviation") or ""
+                lg = COMP.get(lg, ESPN_COMP.get(lg, lg))
+                sc = lambda x: (x.get("score") or {}).get("displayValue") if isinstance(x.get("score"), dict) else x.get("score")
+                games.append({"dt": dt, "home": me.get("homeAway") == "home", "opp": op.get("team", {}).get("displayName", ""),
+                              "comp": lg, "done": ((c.get("status") or {}).get("type") or {}).get("completed"),
+                              "a": sc(me), "b": sc(op)})
+            games.sort(key=lambda g: g["dt"])
+            if not games:
+                continue
+            m = dict(out.get(tid_) or {})
+            past = [g for g in games if g["done"] and g["a"] not in (None, "") and g["comp"] != "Amical"]
+            if past:
+                g = past[-1]
+                a, b = int(float(g["a"])), int(float(g["b"]))
+                new = {"date": g["dt"].strftime("%Y-%m-%d"), "opp": g["opp"], "home": g["home"], "score": f"{a}-{b}",
+                       "result": "V" if a > b else "D" if a < b else "N", "comp": g["comp"]}
+                if not m.get("last") or new["date"] >= m["last"].get("date", ""):
+                    m["last"] = new
+            fut = [g for g in games if not g["done"] and g["dt"] > now - timedelta(minutes=115) and g["comp"] != "Amical"]
+            if fut:
+                g = fut[0]
+                old_n = m.get("next") or {}
+                n = {"date": g["dt"].strftime("%Y-%m-%dT%H:%M:%SZ"), "opp": g["opp"], "home": g["home"], "comp": g["comp"]}
+                if TV_CH.get(n["comp"]):
+                    n["tv"] = TV_CH[n["comp"]]
+                elif old_n.get("tv") and old_n.get("date", "")[:10] == n["date"][:10]:
+                    n["tv"] = old_n["tv"]
+                if old_n.get("date", "")[:10] == n["date"][:10] and old_n.get("id"):
+                    n["id"] = old_n["id"]
+                m["next"] = n
+            out[tid_] = m
+        except Exception as e:
+            print(f"  ! matchs ESPN {tid_}: {e}", file=sys.stderr)
+    return out
+
+# ---------- classements (foot : ESPN ; hockey : site officiel de la National League) ----------
+TABLES = [
+    ("bundesliga", "Bundesliga", "foot", "ger.1", {"bayern": "bayern", "stuttgart": "stuttgart"}),
+    ("premier", "Premier League", "foot", "eng.1", {"spurs": "tottenham", "palace": "crystal palace"}),
+    ("liga_pt", "Liga Portugal", "foot", "por.1", {"benfica": "benfica"}),
+]
+
+def update_tables(old):
+    out = dict(old or {})
+    now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    for key, name, sport, code, clubs in TABLES:
+        try:
+            j = json.loads(get(f"https://site.api.espn.com/apis/v2/sports/soccer/{code}/standings", timeout=20).decode("utf-8"))
+            ent = j["children"][0]["standings"]["entries"]
+            rows = []
+            for e in ent:
+                st = {x.get("name"): x.get("value") for x in e.get("stats", [])}
+                tn = e["team"].get("displayName") or e["team"].get("name", "")
+                logo = ((e["team"].get("logos") or [{}])[0].get("href") or "")
+                rows.append({"rank": int(st.get("rank") or 0), "team": tn, "short": e["team"].get("abbreviation", ""),
+                             "gp": int(st.get("gamesPlayed") or 0), "w": int(st.get("wins") or 0), "d": int(st.get("ties") or 0),
+                             "l": int(st.get("losses") or 0), "gd": int(st.get("pointDifferential") or 0), "pts": int(st.get("points") or 0),
+                             "logo": logo if logo.startswith("https://") else "",
+                             "club": next((cid for cid, k in clubs.items() if k in norm(tn)), "")})
+            rows.sort(key=lambda r: r["rank"] or 99)
+            if len(rows) >= 10:
+                out[key] = {"name": name, "sport": sport, "updated": now, "rows": rows}
+        except Exception as e:
+            print(f"  ! classement {name}: {e}", file=sys.stderr)
+    try:
+        j = json.loads(get("https://www.nationalleague.ch/api/teams?lang=fr-CH", timeout=20).decode("utf-8"))
+        rows = []
+        for t in j:
+            tn = t.get("name", "")
+            n = norm(tn)
+            rows.append({"rank": int(t.get("rank") or 0), "team": tn, "short": t.get("shortName", ""), "gp": int(t.get("gp") or 0),
+                         "pts": int(t.get("po") or 0), "gd": int(t.get("g") or 0) - int(t.get("ga") or 0),
+                         "form": [x for x in (t.get("streak") or [])[:5] if isinstance(x, str)],
+                         "club": "lhc" if "lausanne" in n else "zsc" if "zsc" in n else ""})
+        rows.sort(key=lambda r: r["rank"] or 99)
+        if len(rows) >= 10:
+            out["nl"] = {"name": "National League", "sport": "hockey", "updated": now, "rows": rows}
+    except Exception as e:
+        print(f"  ! classement National League: {e}", file=sys.stderr)
+    return out
+
 # ---------- avis laisses sur le site (boutons sous chaque article -> "issues" GitHub) ----------
 def gh_api(path, data=None, method=None):
     tok, repo = os.environ.get("GH_TOKEN"), os.environ.get("GH_REPO")
@@ -1610,7 +1720,8 @@ def main():
         save("news.json", news)
     if os.environ.get("ONLY") != "news":
         ids = load("tsdb_ids.json", {})
-        save("matches.json", update_matches(teams, load("matches.json", {}), ids))
+        save("matches.json", espn_matches(update_matches(teams, load("matches.json", {}), ids)))
+        save("tables.json", update_tables(load("tables.json", {})))
         save("tsdb_ids.json", ids)
     save_caches()
     save("status.json", {"updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")})
