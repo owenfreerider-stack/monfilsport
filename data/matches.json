@@ -124,74 +124,98 @@
  "ski": {
   "races": [
    {
-    "date": "2026-12-18",
-    "label": "Descente · Val Gardena",
+    "date": "2026-12-17T11:00:00Z",
+    "label": "Descente · TCM: 16.12.2026, 17:00 (LOC) at Pitla Sala - Selva Val Gardena",
     "who": "Hommes",
     "tv": "RTS 2"
    },
    {
-    "date": "2026-12-19",
+    "date": "2026-12-18T11:00:00Z",
     "label": "Super-G · Val Gardena",
     "who": "Hommes",
     "tv": "RTS 2"
    },
    {
-    "date": "2026-12-20",
-    "label": "Géant · Alta Badia",
+    "date": "2026-12-19T11:00:00Z",
+    "label": "Descente · Val Gardena",
     "who": "Hommes",
     "tv": "RTS 2"
    },
    {
-    "date": "2026-12-21",
-    "label": "Slalom · Alta Badia",
+    "date": "2026-12-20T09:30:00Z",
+    "label": "Géant · TCM: 19.12.2026, 18:00 (LOC) at Casa della Cultura La Villa - Strada Colz 75B, 39036 La Villa in Badia",
     "who": "Hommes",
     "tv": "RTS 2"
    },
    {
-    "date": "2026-12-23",
-    "label": "Slalom · Madonna di Campiglio",
+    "date": "2026-12-21T16:45:00Z",
+    "label": "Slalom · TCM: 20.12.2026, 17:00 (LOC) at Casa della Cultura La Villa - Strada Colz 75B, 39036 La Villa in Badia",
     "who": "Hommes",
     "tv": "RTS 2"
    },
    {
-    "date": "2026-12-28",
-    "label": "Descente · Bormio",
+    "date": "2026-12-23T16:45:00Z",
+    "label": "Slalom · TCM: 22.12.2026, 17:00 (LOC) at 3Tre House - Via Spinale 41 bis 38086 Madonna di Campiglio (IT)",
     "who": "Hommes",
     "tv": "RTS 2"
    },
    {
-    "date": "2026-12-18",
-    "label": "Super-G · Saint-Moritz",
+    "date": "2026-12-28T10:30:00Z",
+    "label": "Descente · TCM: 27.12.2026, 17:00 (LOC) at Race Office - Via Btg. Morbegno, 2",
+    "who": "Hommes",
+    "tv": "RTS 2"
+   },
+   {
+    "date": "2026-12-29T10:30:00Z",
+    "label": "Super-G · TCM: 28.12.2026, 17:00 (LOC) at Race Office - Via Btg. Morbegno, 2",
+    "who": "Hommes",
+    "tv": "RTS 2"
+   },
+   {
+    "date": "2027-01-04",
+    "label": "Géant · Flachau",
     "who": "Femmes",
     "tv": "RTS 2"
    },
    {
-    "date": "2026-12-19",
-    "label": "Super-G · Saint-Moritz",
+    "date": "2027-01-05",
+    "label": "Slalom · Flachau",
     "who": "Femmes",
     "tv": "RTS 2"
    },
    {
-    "date": "2026-12-20",
-    "label": "Géant · Saint-Moritz",
+    "date": "2027-01-09",
+    "label": "Descente · Val di Fassa",
     "who": "Femmes",
     "tv": "RTS 2"
    },
    {
-    "date": "2026-12-22",
-    "label": "Slalom · Courchevel",
+    "date": "2027-01-10",
+    "label": "Super-G · Val di Fassa",
     "who": "Femmes",
     "tv": "RTS 2"
    },
    {
-    "date": "2026-12-28",
-    "label": "Géant · Gosau",
+    "date": "2027-01-15",
+    "label": "Descente · Cortina d'Ampezzo",
     "who": "Femmes",
     "tv": "RTS 2"
    },
    {
-    "date": "2026-12-29",
-    "label": "Slalom · Gosau",
+    "date": "2027-01-16",
+    "label": "Descente · Cortina d'Ampezzo",
+    "who": "Femmes",
+    "tv": "RTS 2"
+   },
+   {
+    "date": "2027-01-17",
+    "label": "Super-G · Cortina d'Ampezzo",
+    "who": "Femmes",
+    "tv": "RTS 2"
+   },
+   {
+    "date": "2027-01-19",
+    "label": "Géant · Kronplatz",
     "who": "Femmes",
     "tv": "RTS 2"
    }
