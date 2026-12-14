@@ -145,32 +145,68 @@
    },
    {
     "date": "2026-12-20T09:30:00Z",
-    "label": "Géant",
+    "label": "Géant · Alta Badia",
     "who": "Hommes",
     "tv": "RTS 2"
    },
    {
     "date": "2026-12-21T16:45:00Z",
-    "label": "Slalom",
+    "label": "Slalom · Alta Badia",
     "who": "Hommes",
     "tv": "RTS 2"
    },
    {
     "date": "2026-12-23T16:45:00Z",
-    "label": "Slalom",
+    "label": "Slalom · Madonna di Campiglio",
     "who": "Hommes",
     "tv": "RTS 2"
    },
    {
     "date": "2026-12-28T10:30:00Z",
-    "label": "Descente",
+    "label": "Descente · Bormio",
     "who": "Hommes",
     "tv": "RTS 2"
    },
    {
     "date": "2026-12-29T10:30:00Z",
-    "label": "Super-G",
+    "label": "Super-G · Bormio",
     "who": "Hommes",
+    "tv": "RTS 2"
+   },
+   {
+    "date": "2026-12-18",
+    "label": "Super-G · Saint-Moritz",
+    "who": "Femmes",
+    "tv": "RTS 2"
+   },
+   {
+    "date": "2026-12-19",
+    "label": "Super-G · Saint-Moritz",
+    "who": "Femmes",
+    "tv": "RTS 2"
+   },
+   {
+    "date": "2026-12-20",
+    "label": "Géant · Saint-Moritz",
+    "who": "Femmes",
+    "tv": "RTS 2"
+   },
+   {
+    "date": "2026-12-22",
+    "label": "Slalom · Courchevel",
+    "who": "Femmes",
+    "tv": "RTS 2"
+   },
+   {
+    "date": "2026-12-28",
+    "label": "Géant · Gosau",
+    "who": "Femmes",
+    "tv": "RTS 2"
+   },
+   {
+    "date": "2026-12-29",
+    "label": "Slalom · Gosau",
+    "who": "Femmes",
     "tv": "RTS 2"
    },
    {
@@ -182,42 +218,6 @@
    {
     "date": "2027-01-05",
     "label": "Slalom · Flachau",
-    "who": "Femmes",
-    "tv": "RTS 2"
-   },
-   {
-    "date": "2027-01-09",
-    "label": "Descente · Val di Fassa",
-    "who": "Femmes",
-    "tv": "RTS 2"
-   },
-   {
-    "date": "2027-01-10",
-    "label": "Super-G · Val di Fassa",
-    "who": "Femmes",
-    "tv": "RTS 2"
-   },
-   {
-    "date": "2027-01-15",
-    "label": "Descente · Cortina d'Ampezzo",
-    "who": "Femmes",
-    "tv": "RTS 2"
-   },
-   {
-    "date": "2027-01-16",
-    "label": "Descente · Cortina d'Ampezzo",
-    "who": "Femmes",
-    "tv": "RTS 2"
-   },
-   {
-    "date": "2027-01-17",
-    "label": "Super-G · Cortina d'Ampezzo",
-    "who": "Femmes",
-    "tv": "RTS 2"
-   },
-   {
-    "date": "2027-01-19",
-    "label": "Géant · Kronplatz",
     "who": "Femmes",
     "tv": "RTS 2"
    }

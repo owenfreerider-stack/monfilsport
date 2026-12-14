@@ -550,7 +550,7 @@
  {
   "id": "nl-541816fb06",
   "team": "nl",
-  "title": "Actualités du club : Actualités sur les Tigres de SCL",
+  "title": "L'attaquant du ZSC Chris Baltisberger jouera également pour l'Emmental",
   "source": "Blick",
   "site": "blick.ch",
   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbnN2U0dzbF8tTXE3SEwyek9EWlh4dGFZa1NySW1PazQ3RERzZG1xR25Sbng2UzlyWVI0ZkVjSVVSR29hU0VLUHdsWFVwMzJrVnBlNGxURXlhZVQ2SXVqak1EMTh5QzNhUXFodHd1eUw4ZEFmSGZuYU9sYTBhSzZzWERDOXhwSU5sbVZJ?oc=5",
@@ -571,8 +571,7 @@
     "url": "https://www.blick.ch/sport/eishockey/spenglercup/klub-news-neuigkeiten-zu-scl-tigers/m8xjkps",
     "link": "https://www.blick.ch/sport/eishockey/spenglercup/klub-news-neuigkeiten-zu-scl-tigers/m8xjkps",
     "date": "2026-12-14T13:18:44Z",
-    "desc": "Die SCL Tigers haben ihre Verstärkungen für den Spengler Cup komplett. Neu wird auch ZSC-Stürmer Chris Baltisberger für die Emmentaler auflaufen.",
-    "summary": "Les Tigres SCL ont complété leurs renforts pour la Coupe Spengler. L'attaquant du ZSC Chris Baltisberger jouera également pour l'Emmental. En 2018, il faisait également partie de l'équipe nationale suisse qui a remporté l'argent à la Coupe du monde. A Davos, il y a une réunion de famille. L'effectif du tournoi comprend donc un total de 27 joueurs. Suivez-vous déjà votre club de Ligue Nationale préféré ?"
+    "desc": "Die SCL Tigers haben ihre Verstärkungen für den Spengler Cup komplett. Neu wird auch ZSC-Stürmer Chris Baltisberger für die Emmentaler auflaufen."
    },
    {
     "id": "nl-ce5b3eb037",
@@ -588,10 +587,11 @@
   "summary": "Les Tigres SCL ont complété leurs renforts pour la Coupe Spengler. L'attaquant du ZSC Chris Baltisberger jouera également pour l'Emmental. En 2018, il faisait également partie de l'équipe nationale suisse qui a remporté l'argent à la Coupe du monde. A Davos, il y a une réunion de famille. L'effectif du tournoi comprend donc un total de 27 joueurs. Suivez-vous déjà votre club de Ligue Nationale préféré ?",
   "mix": 2,
   "sumsrc": [
+   "nl-1626d30bfe",
    "nl-541816fb06"
   ],
   "sv": 4,
-  "summary1": "Les Tigres SCL ont complété leurs renforts pour la Coupe Spengler. L'attaquant du ZSC Chris Baltisberger jouera également pour l'Emmental. En 2018, il faisait également partie de l'équipe nationale suisse qui a remporté l'argent à la Coupe du monde. A Davos, il y a une réunion de famille. L'effectif du tournoi comprend donc un total de 27 joueurs. Suivez-vous déjà votre club de Ligue Nationale préféré ?"
+  "title0": "Actualités du club : Actualités sur les Tigres de SCL"
  },
  {
   "id": "bayern-d8224bcf59",
@@ -3075,6 +3075,24 @@
     "date": "2026-12-12T10:20:00Z"
    }
   ]
+ },
+ {
+  "id": "nl-a293968e95",
+  "team": "nl",
+  "title": "EHC Biel-Bienne Spirit vs. HC Davos",
+  "source": "HCD",
+  "site": "hcd.ch",
+  "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMDlOYW9CQ0ZLWGY4elljaHAxSElUWTJGX3N0dmdadS1udVpCa3NydW9MZVJjcElLR2IzT1BxaXJLT1NRTzZKVHZHbzJmdUFEcGhabVpOdVktV25BX1hiVmpuejZuZmJtdkxzS2hzMHctSWVkV0FDdUloNkpxZTFDWVB1OEYycTVfSGpEcmtSQWZUbTdEUUtwRA?oc=5",
+  "date": "2026-12-13T06:56:00Z",
+  "added": 1797273549831,
+  "cat": "club",
+  "lang": "de",
+  "tr": 1,
+  "cv": 2,
+  "more": [],
+  "link": "https://www.hcd.ch/de/game/u16-elit/regular-season/2026-12-13_ehc-biel-bienne-spirit_hc-davos",
+  "dchk": 1,
+  "noread": 1
  },
  {
   "id": "palace-01b22d66fd",

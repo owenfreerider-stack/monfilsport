@@ -1,1 +1,99 @@
-{}
+{
+ "62941": {
+  "at": 1797273657.7944386,
+  "races": [
+   {
+    "date": "2026-12-17T11:00:00Z",
+    "label": "Descente · Val Gardena",
+    "who": "Hommes",
+    "tv": "RTS 2"
+   },
+   {
+    "date": "2026-12-18T11:00:00Z",
+    "label": "Super-G · Val Gardena",
+    "who": "Hommes",
+    "tv": "RTS 2"
+   },
+   {
+    "date": "2026-12-19T11:00:00Z",
+    "label": "Descente · Val Gardena",
+    "who": "Hommes",
+    "tv": "RTS 2"
+   }
+  ]
+ },
+ "62812": {
+  "at": 1797273661.788575,
+  "races": []
+ },
+ "62942": {
+  "at": 1797273666.453497,
+  "races": [
+   {
+    "date": "2026-12-20T09:30:00Z",
+    "label": "Géant · Alta Badia",
+    "who": "Hommes",
+    "tv": "RTS 2"
+   },
+   {
+    "date": "2026-12-21T16:45:00Z",
+    "label": "Slalom · Alta Badia",
+    "who": "Hommes",
+    "tv": "RTS 2"
+   }
+  ]
+ },
+ "62813": {
+  "at": 1797273670.1418054,
+  "races": []
+ },
+ "62943": {
+  "at": 1797273674.1069417,
+  "races": [
+   {
+    "date": "2026-12-23T16:45:00Z",
+    "label": "Slalom · Madonna di Campiglio",
+    "who": "Hommes",
+    "tv": "RTS 2"
+   }
+  ]
+ },
+ "62997": {
+  "at": 1797273678.163692,
+  "races": [
+   {
+    "date": "2026-12-28T10:30:00Z",
+    "label": "Descente · Bormio",
+    "who": "Hommes",
+    "tv": "RTS 2"
+   },
+   {
+    "date": "2026-12-29T10:30:00Z",
+    "label": "Super-G · Bormio",
+    "who": "Hommes",
+    "tv": "RTS 2"
+   }
+  ]
+ },
+ "62814": {
+  "at": 1797273682.182492,
+  "races": []
+ },
+ "62944": {
+  "at": 1797273686.1387799,
+  "races": [
+   {
+    "date": "2027-01-02T09:00:00Z",
+    "label": "Géant · Kranjska Gora",
+    "who": "Hommes",
+    "tv": "RTS 2"
+   },
+   {
+    "date": "2027-01-03T09:00:00Z",
+    "label": "Slalom · Kranjska Gora",
+    "who": "Hommes",
+    "tv": "RTS 2"
+   }
+  ]
+ }
+}
