@@ -72,11 +72,11 @@
  },
  "spurs": {
   "last": {
-   "date": "2026-12-06",
-   "opp": "Arsenal",
-   "home": true,
-   "score": "1-1",
-   "result": "N",
+   "date": "2026-12-14",
+   "opp": "Hull City",
+   "home": false,
+   "score": "0-2",
+   "result": "D",
    "comp": "Premier League"
   },
   "next": {
@@ -90,12 +90,12 @@
  },
  "benfica": {
   "last": {
-   "date": "2026-12-10",
-   "opp": "OFI Crete",
+   "date": "2026-12-14",
+   "opp": "Braga",
    "home": true,
-   "score": "6-1",
-   "result": "V",
-   "comp": "Ligue Europa"
+   "score": "0-0",
+   "result": "N",
+   "comp": "Liga Portugal"
   },
   "next": {
    "date": "2026-12-14T20:15:00Z",
