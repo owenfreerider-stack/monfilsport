@@ -15,7 +15,9 @@
    "de:\"FC Bayern\" site:kicker.de",
    "de:\"FC Bayern\" site:sportbild.bild.de OR site:bild.de",
    "de:\"FC Bayern\" site:sport1.de OR site:tz.de OR site:abendzeitung-muenchen.de OR site:sueddeutsche.de",
-   "\"Bayern Munich\" site:lequipe.fr OR site:eurosport.fr OR site:footmercato.net OR site:rmcsport.bfmtv.com"
+   "\"Bayern Munich\" site:lequipe.fr OR site:eurosport.fr OR site:footmercato.net OR site:rmcsport.bfmtv.com",
+   "en:\"Bayern Munich\" Fabrizio Romano OR Plettenberg OR \"here we go\"",
+   "de:\"FC Bayern\" site:sky.de OR site:spox.com OR site:t-online.de OR site:merkur.de"
   ],
   "tsdb": "Bayern Munich",
   "sources": [
@@ -134,7 +136,10 @@
    "Tottenham mercato",
    "en:Tottenham transfer news",
    "en:Tottenham site:bbc.co.uk OR site:theguardian.com OR site:football.london OR site:skysports.com",
-   "Tottenham site:lequipe.fr OR site:eurosport.fr OR site:footmercato.net"
+   "Tottenham site:lequipe.fr OR site:eurosport.fr OR site:footmercato.net",
+   "en:Tottenham site:football.london OR site:standard.co.uk OR site:telegraph.co.uk OR site:dailymail.co.uk",
+   "en:Spurs Fabrizio Romano OR \"here we go\" OR \"medical\"",
+   "en:Tottenham site:nytimes.com OR site:independent.co.uk OR site:mirror.co.uk OR site:thesun.co.uk"
   ],
   "tsdb": "Tottenham Hotspur",
   "sources": [
@@ -216,12 +221,6 @@
     "name": "Foot Mercato",
     "url": "https://www.footmercato.net/flux-rss",
     "lang": "fr"
-   },
-   {
-    "name": "talkSPORT",
-    "url": "https://talksport.com/football/tottenham-hotspur/feed/",
-    "lang": "en",
-    "all": true
    }
   ]
  },
@@ -239,7 +238,9 @@
    "Benfica mercato -hóquei -basquetebol -voleibol -andebol -futsal -feminino",
    "pt:Benfica futebol -hóquei -basquetebol -voleibol -andebol -futsal -feminino",
    "pt:Benfica site:abola.pt OR site:record.pt OR site:ojogo.pt OR site:maisfutebol.iol.pt -hóquei -basquetebol -voleibol -andebol -futsal -feminino",
-   "Benfica site:lequipe.fr OR site:eurosport.fr OR site:footmercato.net -hóquei -basquetebol -voleibol -andebol -futsal -feminino"
+   "Benfica site:lequipe.fr OR site:eurosport.fr OR site:footmercato.net -hóquei -basquetebol -voleibol -andebol -futsal -feminino",
+   "pt:Benfica mercado OR transferência OR reforço -hóquei -basquetebol -voleibol -andebol -futsal -feminino",
+   "pt:Benfica site:cmjornal.pt OR site:zerozero.pt OR site:sapo.pt OR site:observador.pt -hóquei -basquetebol -voleibol -andebol -futsal -feminino"
   ],
   "exclude": [
    "amateure",
@@ -356,7 +357,10 @@
   "queries": [
    "\"Lausanne HC\"",
    "LHC hockey Lausanne",
-   "\"Lausanne HC\" site:24heures.ch OR site:rts.ch OR site:blick.ch OR site:lematin.ch"
+   "\"Lausanne HC\" site:24heures.ch OR site:rts.ch OR site:blick.ch OR site:lematin.ch",
+   "\"Lausanne HC\" transfert OR prolongation OR contrat OR blessé",
+   "\"Lausanne HC\" site:hockeyfans.ch OR site:sport.ch OR site:planetehockey.com OR site:lfm.ch OR site:watson.ch",
+   "de:\"Lausanne HC\" Eishockey"
   ],
   "tsdb": "Lausanne HC",
   "sources": [
@@ -906,7 +910,9 @@
   "group": "Autres clubs",
   "queries": [
    "\"ZSC Lions\"",
-   "de:\"ZSC Lions\" site:nzz.ch OR site:tagesanzeiger.ch OR site:blick.ch OR site:watson.ch"
+   "de:\"ZSC Lions\" site:nzz.ch OR site:tagesanzeiger.ch OR site:blick.ch OR site:watson.ch",
+   "de:\"ZSC Lions\" Transfer OR Vertrag OR verletzt",
+   "\"ZSC Lions\" site:hockeyfans.ch OR site:sport.ch OR site:watson.ch"
   ],
   "tsdb": "ZSC Lions",
   "sources": [
@@ -1075,7 +1081,10 @@
   "group": "Autres clubs",
   "queries": [
    "\"VfB Stuttgart\"",
-   "de:\"VfB Stuttgart\" site:kicker.de OR site:stuttgarter-zeitung.de OR site:stuttgarter-nachrichten.de"
+   "de:\"VfB Stuttgart\" site:kicker.de OR site:stuttgarter-zeitung.de OR site:stuttgarter-nachrichten.de",
+   "de:\"VfB Stuttgart\" Transfer OR Gerücht OR Vertrag",
+   "de:\"VfB Stuttgart\" site:sky.de OR site:bild.de OR site:sport1.de OR site:swr.de",
+   "\"VfB Stuttgart\" mercato"
   ],
   "tsdb": "VfB Stuttgart",
   "sources": [
@@ -1170,7 +1179,11 @@
   "group": "Autres clubs",
   "queries": [
    "\"Crystal Palace\" football",
-   "en:\"Crystal Palace\" site:bbc.co.uk OR site:theguardian.com OR site:skysports.com"
+   "en:\"Crystal Palace\" site:bbc.co.uk OR site:theguardian.com OR site:skysports.com",
+   "en:\"Crystal Palace\" site:football.london OR site:croydonadvertiser.co.uk OR site:standard.co.uk",
+   "en:\"Crystal Palace\" transfer OR \"here we go\" OR medical",
+   "\"Crystal Palace\" mercato",
+   "en:\"Crystal Palace\" site:telegraph.co.uk OR site:dailymail.co.uk OR site:independent.co.uk OR site:mirror.co.uk"
   ],
   "tsdb": "Crystal Palace",
   "sources": [
