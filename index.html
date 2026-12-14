@@ -93,6 +93,17 @@ html.has-wall .day,html.has-wall .band h2,html.has-wall h1{text-shadow:0 1px 10p
 .ev .tv{display:inline-block;margin-top:6px;font-size:13px;font-weight:600;background:var(--chip);border-radius:6px;padding:1px 7px}
 .ev.live .when{color:var(--acc)}
 .ev.done{opacity:.7}
+/* sur un sport : agenda en petit, sans les grandes cartes */
+.compact .agenda{grid-auto-columns:minmax(138px,158px);gap:8px;margin-bottom:12px}
+.compact .ev{padding:8px 10px 8px 12px;border-radius:10px}
+.compact .ev::before{width:4px}
+.compact .ev .when{font-size:15px;white-space:normal}
+.compact .ev .when small{font-size:13px;margin-left:4px}
+.compact .ev .who{font-size:13px;margin-top:3px}
+.compact .ev .vs{font-size:12.5px}
+.compact .ev .tv{font-size:11.5px;margin-top:4px;padding:0 6px}
+.compact .clubs{display:none}
+.compact .views{margin-top:8px}
 /* club cards */
 .clubs{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
 .club{all:unset;cursor:pointer;border-radius:16px;padding:16px 18px 14px;color:#fff;min-height:168px;display:flex;flex-direction:column;justify-content:space-between;gap:12px;position:relative;overflow:hidden;background:linear-gradient(150deg,var(--c),color-mix(in srgb,var(--c) 58%,#000));transition:transform .15s;outline:3px solid transparent;outline-offset:3px}
@@ -458,7 +469,7 @@ function renderClubs(){
 function renderAgenda(){
  const ev=[];const lim=Date.now()+8*864e5;
  for(const t of teams){const m=matches[t.id];if(!m||!okSport(t))continue;
-  if(t.sport==='ski'){(m.races||[]).filter(r=>upcoming(r.date)).forEach(r=>ev.push({t,d:toD(r.date),timed:hasTime(r.date),who:`Ski · ${r.who}`,vs:r.label,tv:r.tv}))}
+  if(t.sport==='ski'){(m.races||[]).filter(r=>upcoming(r.date,'ski')).forEach(r=>ev.push({t,d:toD(r.date),timed:hasTime(r.date),who:`Ski · ${r.who}`,vs:r.label,tv:r.tv}))}
   else if(m.next&&m.next.opp&&phase(m.next.date,t.sport)!=='gone'){const ph=phase(m.next.date,t.sport);const d0=toD(m.next.date);const l=m.last&&d0&&m.last.date===ymd(d0)&&m.last.opp===m.next.opp?m.last:null;
    ev.push({t,d:d0,timed:hasTime(m.next.date),ph,res:l,who:t.name,vs:`${m.next.home===false?'à':'vs'} ${m.next.opp}${m.next.comp?' · '+m.next.comp:''}`,tv:ph==='done'?null:m.next.tv})}}
  const list=ev.filter(e=>e.d&&+e.d<lim).sort((a,b)=>a.d-b.d).slice(0,14);
@@ -592,13 +603,13 @@ $('wlogo').addEventListener('change',async e=>{const f=e.target.files&&e.target.
   mk.logo=data;mkSave();$('wnote').textContent="Logo enregistré sur ce téléphone."}catch(err){$('wnote').textContent="Impossible de lire cette image."}
  e.target.value=''});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('set').hidden)$('set').hidden=true});
-function all(){applyWall();renderSports();renderAgenda();renderClubs();renderViews();renderSubs();renderCats();renderEss();renderFeed();renderTables();renderGames();renderSkiers();renderSrcs()}
+function all(){document.body.classList.toggle('compact',sport!=='all');applyWall();renderSports();renderAgenda();renderClubs();renderViews();renderSubs();renderCats();renderEss();renderFeed();renderTables();renderGames();renderSkiers();renderSrcs()}
 // ---------- onglets : sport puis rubrique ----------
 function renderSports(){$('sports').innerHTML=SPORTS.map(([id,l,ic])=>{const n=items.filter(i=>known(i)&&isNew(i)&&(id==='all'||(tOf(i.team)||{}).sport===id)).length;
  return `<button class="sp" data-sp="${id}" aria-pressed="${sport===id}"><b>${ic}</b>${l}${n&&id!=='all'?`<span class="cn">${n>99?'99+':n}</span>`:''}</button>`}).join('')}
 function viewsFor(){return sport==='ski'?[['news','News'],['games','Courses'],['table','Classement'],['skiers','Skieurs']]:[['news','News'],['table','Classement'],['games','Matchs']]}
 // sous-rubriques : un bouton par club du sport choisi
-function renderSubs(){const el=$('subs');const show=(sport==='foot'||sport==='hockey'||sport==='all')&&view!=='skiers';el.hidden=!show;if(!show)return;
+function renderSubs(){const el=$('subs');const show=(sport==='foot'||sport==='hockey')&&view!=='skiers';el.hidden=!show;if(!show)return;
  const list=teams.filter(t=>okSport(t)&&t.sport!=='ski');
  el.innerHTML=`<button class="sub2 all" data-sub="" aria-pressed="${!team}">Tous</button>`+list.map(t=>`<button class="sub2" data-sub="${esc(t.id)}" style="--cc:${col(t.col)}" aria-pressed="${team===t.id}"><i></i>${esc(t.name)}</button>`).join('')}
 function renderViews(){const vs=viewsFor();if(!vs.some(v=>v[0]===view))view='news';
@@ -635,7 +646,7 @@ function renderTables(){if(view!=='table'){return}
 // matchs (dernier resultat, prochain match et chaine TV) ou courses de ski
 function renderGames(){if(view!=='games')return;
  if(sport==='ski'){const m=matches.ski||{};const rs=(Array.isArray(m.races)?m.races:[]).filter(r=>upcoming(r.date)).sort((a,b)=>String(a.date).localeCompare(String(b.date))).slice(0,12);const t=tOf('ski')||{col:'#555',name:'Ski'};
-  $('gms').innerHTML=`<div class="gm" style="--c:${col(t.col)};grid-column:1/-1"><div class="club-band"><span>Prochaines courses · Coupe du monde</span><small>⛷️</small></div><div class="gb">${rs.length?rs.map(r=>{const d=toD(r.date);const H=r.who==='Hommes';return `<div class="race"><div class="dt">${d?(()=>{const l=dayLabel(d);return esc(/^(Aujourd|Demain|Hier)/.test(l)?l:wd(d,{weekday:'short'}))+`<small>${esc(wd(d,{day:'numeric',month:'short'}))}</small>`})():''}</div><div><b>${esc(r.label)}</b><div class="who"><span class="${H?'H':'F'}">${H?'Hommes':'Femmes'}</span>${r.tv?`<span>📺 ${esc(r.tv)}</span>`:''}</div></div></div>`}).join(''):'<div class="none">Pas de course prévue pour le moment</div>'}</div></div>`+(m.last&&m.last.winner?`<div class="gm" style="--c:${col(t.col)}"><div class="club-band"><span>Dernière course</span><small>🏆</small></div><div class="gb"><div class="row"><i>Vainqueur</i><div>${esc(m.last.winner)}${m.last.label?`<br><small>${esc(m.last.label)}</small>`:''}</div></div></div></div>`:'');return}
+  $('gms').innerHTML=`<div class="gm" style="--c:${col(t.col)};grid-column:1/-1"><div class="club-band"><span>Prochaines courses · Coupe du monde</span><small>⛷️</small></div><div class="gb">${rs.length?rs.map(r=>{const d=toD(r.date);const H=r.who==='Hommes';return `<div class="race"><div class="dt">${d?(()=>{const l=dayLabel(d);return esc(/^(Aujourd|Demain|Hier)/.test(l)?l:wd(d,{weekday:'short'}))+`<small>${esc(wd(d,{day:'numeric',month:'short'}))}${hasTime(r.date)?' · '+hm(d):''}</small>`})():''}</div><div><b>${esc(r.label)}</b><div class="who"><span class="${H?'H':'F'}">${H?'Hommes':'Femmes'}</span>${r.tv?`<span>📺 ${esc(r.tv)}</span>`:''}</div></div></div>`}).join(''):'<div class="none">Pas de course prévue pour le moment</div>'}</div></div>`+(m.last&&m.last.winner?`<div class="gm" style="--c:${col(t.col)}"><div class="club-band"><span>Dernière course</span><small>🏆</small></div><div class="gb"><div class="row"><i>Vainqueur</i><div>${esc(m.last.winner)}${m.last.label?`<br><small>${esc(m.last.label)}</small>`:''}</div></div></div></div>`:'');return}
  let list=teams.filter(t=>t.sport!=='ski'&&okSport(t)&&t.id!=='nl');
  if(team)list=list.filter(t=>team.startsWith('g:')?t.group===team.slice(2):t.id===team);
  $('gms').innerHTML=list.map(t=>{const m=matches[t.id]||{};const L=m.last,N=m.next;const nd=N&&N.opp&&upcoming(N.date,t.sport)?toD(N.date):null;const ld=L&&toD(L.date);

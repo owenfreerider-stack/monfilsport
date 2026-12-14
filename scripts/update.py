@@ -1448,13 +1448,89 @@ def comp(e):
 def side(e, tid):
     return str(e.get("idHomeTeam")) == str(tid)
 
+# ---------- ski : programme officiel FIS (discipline, lieu et heure exacte de chaque course) ----------
+FIS_DISC = {"downhill": "Descente", "super g": "Super-G", "giant slalom": "Géant", "slalom": "Slalom",
+            "alpine combined": "Combiné", "team combined": "Combiné par équipe", "parallel": "Parallèle"}
+FIS_PLACE = {"val gardena-groeden": "Val Gardena", "val gardena-groeden suedtirol": "Val Gardena", "st. moritz": "Saint-Moritz",
+             "kitzbuehel": "Kitzbühel", "are": "Åre", "val d'isere": "Val d'Isère", "dachstein west / gosau": "Gosau",
+             "copper mountain, co": "Copper Mountain", "jasna": "Jasná", "soelden": "Sölden", "garmisch-partenkirchen": "Garmisch",
+             "cortina d'ampezzo": "Cortina", "madonna di campiglio": "Madonna di Campiglio", "kronplatz": "Kronplatz"}
+MON = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
+
+def fis_races():
+    now = datetime.now(timezone.utc)
+    season = now.year + 1 if now.month >= 7 else now.year
+    cache = load("ski_fis.json", {})
+    cal = get(f"https://www.fis-ski.com/DB/alpine-skiing/calendar-results.html?sectorcode=AL&seasoncode={season}"
+              f"&categorycode=WC&seasonmonth=X-{season}", timeout=30).decode("utf-8", "replace")
+    todo = []
+    for eid, rest in re.findall(r'<div class="table-row[^"]*"[^>]*\bid="(\d+)"(.*?)(?=<div class="table-row|$)', cal, re.S):
+        dates = re.findall(r"(\d{1,2})(?:-\d{1,2})? (\w{3}) (\d{4})", rest[:3000])
+        if not dates:
+            continue
+        d, mo, y = dates[0]
+        try:
+            end = datetime(int(y), MON[mo.lower()], int(d), tzinfo=timezone.utc)
+        except Exception:
+            continue
+        m2 = re.search(r"(\d{1,2})-(\d{1,2}) (\w{3}) (\d{4})", rest[:3000])
+        if m2:
+            end = datetime(int(m2.group(4)), MON[m2.group(3).lower()], int(m2.group(2)), tzinfo=timezone.utc)
+        if now - timedelta(days=1) <= end <= now + timedelta(days=24):
+            todo.append(eid)
+    fetched = 0
+    for eid in todo:
+        c = cache.get(eid) or {}
+        if c.get("at", 0) > time.time() - 8 * 3600 or fetched >= 8:
+            continue
+        try:
+            h = get(f"https://www.fis-ski.com/DB/general/event-details.html?sectorcode=AL&eventid={eid}&seasoncode={season}",
+                    timeout=30).decode("utf-8", "replace")
+            fetched += 1
+            races = []
+            for row in h.split('class="table-row reset-padding ')[1:]:
+                iso = re.search(r'data-iso-date="([^"]+)"', row)
+                disc = re.search(r'<div class="clip">\s*([^<]+?)\s*</div>', row)
+                g = re.search(r"gender__item_([mw])", row)
+                place = re.search(r'justify-left gray">([^<]+)</div>', row)
+                if not (iso and disc and g) or "training" in disc.group(1).lower() or ">TRA<" in row:
+                    continue
+                if re.search(r">\s*Cancelled\s*<", row):
+                    continue
+                dt = datetime.fromisoformat(iso.group(1)).astimezone(timezone.utc)
+                pl = re.sub(r"\s*\([A-Z]{3}\)\s*$", "", (place.group(1) if place else "").strip())
+                pl = FIS_PLACE.get(pl.lower(), pl)
+                nm = FIS_DISC.get(disc.group(1).lower(), disc.group(1))
+                races.append({"date": dt.strftime("%Y-%m-%dT%H:%M:%SZ"), "label": f"{nm} · {pl}" if pl else nm,
+                              "who": "Hommes" if g.group(1) == "m" else "Femmes", "tv": "RTS 2"})
+            cache[eid] = {"at": time.time(), "races": races}
+            time.sleep(3)
+        except Exception as e:
+            print(f"  ! ski FIS {eid}: {e}", file=sys.stderr)
+    cache = {k: v for k, v in cache.items() if k in todo}
+    save("ski_fis.json", cache)
+    out, seen = [], set()
+    for r in (r for k in todo for r in (cache.get(k) or {}).get("races", [])):
+        if (r["date"], r["who"]) not in seen:
+            seen.add((r["date"], r["who"]))
+            out.append(r)
+    return out
+
 def update_matches(teams, old, ids):
     out = dict(old)
     cal = load("ski_calendar.json", [])  # calendrier Coupe du monde (a mettre a jour chaque saison)
     if cal:
         today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
         up = sorted((r for r in cal if r["date"] >= today), key=lambda r: r["date"])
-        out["ski"] = {"races": [dict(r, tv="RTS 2") for w in ("Hommes", "Femmes") for r in [x for x in up if x["who"] == w][:6]]}
+        try:
+            fis = fis_races()
+        except Exception as e:
+            print(f"  ! ski FIS calendrier: {e}", file=sys.stderr)
+            fis = []
+        if fis:  # courses officielles (avec l'heure), puis le calendrier pour la suite
+            last_fis = max(r["date"][:10] for r in fis)
+            up = sorted([r for r in fis if r["date"][:10] >= today] + [r for r in up if r["date"] > last_fis], key=lambda r: r["date"])
+        out["ski"] = {"races": [dict(r, tv="RTS 2") for w in ("Hommes", "Femmes") for r in [x for x in up if x["who"] == w][:8]]}
     for t in teams:
         if not t.get("tsdb") or t.get("sport") == "ski":
             continue
