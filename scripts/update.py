@@ -1649,6 +1649,15 @@ def espn_matches(out):
                        "result": "V" if a > b else "D" if a < b else "N", "comp": g["comp"]}
                 if not m.get("last") or new["date"] >= m["last"].get("date", ""):
                     m["last"] = new
+            form = []  # forme : les 5 derniers resultats (le plus recent a droite)
+            for g in past[-5:]:
+                try:
+                    a2, b2 = int(float(g["a"])), int(float(g["b"]))
+                    form.append("V" if a2 > b2 else "D" if a2 < b2 else "N")
+                except Exception:
+                    pass
+            if form:
+                m["form"] = form
             fut = [g for g in games if not g["done"] and g["dt"] > now - timedelta(minutes=115) and g["comp"] != "Amical"]
             if fut:
                 g = fut[0]

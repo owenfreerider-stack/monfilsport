@@ -355,6 +355,63 @@ body{overscroll-behavior-y:none}
 #allread{padding:7px 12px;font-size:14px}
 /* liste plus legere : 4 lignes de resume, le reste en ouvrant la news */
 .item p.ex{-webkit-line-clamp:4}
+/* cartes de Tout : sobres */
+.club{min-height:132px}
+.mini{display:flex;align-items:center;gap:8px;margin-top:8px}
+.mini .rk{font:800 15px/1 "Barlow Condensed",sans-serif;padding:4px 7px;border-radius:6px;background:rgba(255,255,255,.92);color:var(--c)}
+.frm{display:inline-flex;gap:3px}
+.frm i{width:18px;height:18px;border-radius:4px;font:800 11px/18px Barlow,sans-serif;font-style:normal;text-align:center;color:#0e1512;background:#e5e7eb}
+.frm i.V{background:#5fd068}.frm i.N{background:#d7dbe0}.frm i.D{background:#ff7b6b}
+.nx2{display:block;margin-top:8px;font-size:13.5px;line-height:1.3;opacity:.92}
+/* fiche club */
+.hero{position:relative;overflow:hidden;margin:4px 0 6px;border-radius:20px;padding:16px;color:#fff;background:radial-gradient(120% 90% at 100% 0%,color-mix(in srgb,var(--c2,var(--c)) 35%,transparent),transparent 60%),linear-gradient(150deg,var(--c),color-mix(in srgb,var(--c) 55%,#000));box-shadow:0 10px 30px -12px color-mix(in srgb,var(--c) 70%,transparent);animation:rise .35s ease}
+@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.hero{animation:none}}
+.h-top{display:flex;align-items:center;gap:12px}
+.h-top>div{flex:1;min-width:0}
+.h-top .crest{width:52px;height:52px;font-size:17px;flex:none}
+.h-ic{font-size:36px}
+.hero h2{font:800 28px/1 "Barlow Condensed",sans-serif;margin:0}
+.hero p{margin:4px 0 0;font-size:14px;opacity:.9}
+.hero p b{font-weight:800}
+.h-two{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+@media(max-width:520px){.h-two{grid-template-columns:1fr}}
+.h-box{background:rgba(0,0,0,.22);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:10px 12px;backdrop-filter:blur(4px)}
+.h-box>i{display:block;font-style:normal;font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;opacity:.75;margin-bottom:6px}
+.vs3{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:8px}
+.tt{display:flex;flex-direction:column;align-items:center;gap:4px;min-width:0;text-align:center;font-size:12.5px;font-weight:600;line-height:1.2}
+.tt span{overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.tt img{width:34px;height:34px;object-fit:contain;filter:drop-shadow(0 1px 2px rgba(0,0,0,.4))}
+.tt i{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font:800 16px "Barlow Condensed",sans-serif;font-style:normal;color:#fff;border:2px solid rgba(255,255,255,.7)}
+.vs3 .sc{font:800 30px/1 "Barlow Condensed",sans-serif;white-space:nowrap}
+.vs3 .sc small{opacity:.6;margin:0 3px}
+.vs3 .sc.t{font-size:24px}
+.h-meta{display:block;margin-top:8px;font-size:13px;text-align:center;opacity:.92}
+.h-meta strong{font-weight:800}
+.res{font-style:normal;font-weight:800;margin-right:6px;padding:1px 6px;border-radius:4px;color:#0e1512}
+.res.V{background:#5fd068}.res.N{background:#d7dbe0}.res.D{background:#ff7b6b}
+.hero .tvb{display:table;margin:6px auto 0;font-size:12.5px;font-weight:700;padding:2px 9px;border-radius:99px;background:rgba(255,255,255,.18)}
+.liv{font-style:normal;font-size:13px;padding:3px 7px;border-radius:5px;background:#e11d48;animation:pulse 1.4s infinite}
+@keyframes pulse{50%{opacity:.55}}
+.hero .none{opacity:.75;font-size:14px}
+.h-next{margin-top:12px;padding:10px 12px;border-radius:14px;background:rgba(0,0,0,.22)}
+.h-next b{display:block;font:800 22px/1.1 "Barlow Condensed",sans-serif}
+.h-next span{font-size:13.5px;opacity:.92}
+.podium{list-style:none;margin:0;padding:0}
+.podium li{display:grid;grid-template-columns:18px minmax(0,1fr) auto;gap:6px;padding:3px 0;font-size:14px}
+.podium li b{opacity:.75}.podium li span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.podium li em{font-style:normal;font-weight:700}
+.compact #hero:not(:empty)+.views{margin-top:14px}
+.agenda.gone{display:none!important}
+.h-frm{display:flex;align-items:center;gap:8px;margin-top:6px!important}
+.h-two.p2{grid-template-columns:1fr 1fr}
+.h-two.p2 .podium li{font-size:12.5px;grid-template-columns:14px minmax(0,1fr) auto}
+.h-race{display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:8px;align-items:center;padding:6px 0;border-top:1px solid rgba(255,255,255,.12)}
+.h-race:first-child{border-top:0;padding-top:0}
+.h-race b{font:800 18px/1.1 "Barlow Condensed",sans-serif}
+.h-d{font-size:12.5px;font-weight:700;opacity:.85}
+.h-w{font:800 12px/20px Barlow,sans-serif;width:22px;text-align:center;border-radius:5px}
+.h-w.H{background:#dbeafe;color:#1e3a8a}.h-w.F{background:#fce7f3;color:#9d174d}
+.h-tv{display:block;margin-top:6px;font-size:12.5px;opacity:.85}
 </style>
 </head>
 <body>
@@ -366,6 +423,7 @@ body{overscroll-behavior-y:none}
   <nav class="sports" id="sports" aria-label="Choisir un sport"></nav>
   <div class="agenda" id="agenda" aria-label="Prochains matchs et courses"></div>
   <div class="clubs" id="clubs"></div>
+  <div id="hero"></div>
   <div class="views" id="views" role="tablist"></div>
   <div class="subs" id="subs"></div>
   <section id="vTable" hidden><div class="tbls" id="tbls"></div></section>
@@ -467,6 +525,37 @@ function skiLines(m){let h='';const rs=(m&&Array.isArray(m.races)?m.races:[]).fi
  for(const who of ['Hommes','Femmes']){const r=rs.find(x=>x.who===who);if(r){const d=toD(r.date);h+=`<span class="ln gl"><i>${who==='Hommes'?'H':'F'}</i><span>${d?esc(shortDay(d)):''} · ${esc(String(r.label).split(' · ')[0])}${r.tv?` · 📺 ${esc(r.tv)}`:''}</span></span>`}}
  if(m&&m.last&&m.last.winner)h+=`<span class="ln gl"><i>Dernier</i><span>${esc(String(m.last.winner).split(' ').slice(-1)[0])}</span></span>`;return h}
 function heads(id){return items.filter(i=>i.team===id).sort((a,b)=>String(b.date).localeCompare(String(a.date))).slice(0,2).map(i=>`<span class="hl">${esc(i.title)}</span>`).join('')}
+// ---------- fiche du club ----------
+function rankOf(id){for(const k of Object.keys(tables)){const T=tables[k];const r=T&&Array.isArray(T.rows)&&T.rows.find(x=>x.club===id);if(r)return {r,T}}return null}
+function formOf(id){const m=matches[id]||{};if(Array.isArray(m.form)&&m.form.length)return m.form.slice(-5);const x=rankOf(id);
+ if(x&&Array.isArray(x.r.form))return x.r.form.slice(0,5).reverse().map(f=>/W/.test(f)?'V':'D');return []}
+const formHTML=f=>f.length?`<span class="frm">${f.map(r=>`<i class="${esc(r)}" title="${r==='V'?'Victoire':r==='N'?'Nul':'Défaite'}">${esc(r)}</i>`).join('')}</span>`:'';
+const ord=n=>n===1?'1er':n+'e';
+function logoOf(name){const n=norm(name||'');if(!n)return '';for(const k of Object.keys(tables)){const T=tables[k];if(!T||!Array.isArray(T.rows))continue;
+ const r=T.rows.find(x=>x.logo&&(norm(x.team)===n||norm(x.team).includes(n)||n.includes(norm(x.team))));if(r&&safeUrl(r.logo))return r.logo}return ''}
+function until(d,timed){const now=new Date();const days=Math.round((new Date(d.getFullYear(),d.getMonth(),d.getDate())-new Date(now.getFullYear(),now.getMonth(),now.getDate()))/864e5);
+ const h=timed?' · '+hm(d):'';if(days<=0)return (timed&&d.getHours()>=18?'Ce soir':'Aujourd\'hui')+h;if(days===1)return 'Demain'+h;if(days<7){const w=wd(d,{weekday:'long'});return w.charAt(0).toUpperCase()+w.slice(1)+h}return wd(d,{weekday:'short',day:'numeric',month:'short'})}
+function clubMini(t){const x=rankOf(t.id);const f=formOf(t.id);const m=matches[t.id]||{};const n=m.next&&m.next.opp&&upcoming(m.next.date,t.sport)?m.next:null;const d=n&&toD(n.date);
+ return `<span class="mini">${x?`<b class="rk">${ord(x.r.rank)}</b>`:''}${formHTML(f)}</span>${n&&d?`<span class="nx2">${esc(until(d,hasTime(n.date)))} · ${n.home===false?'à':'vs'} ${esc(n.opp)}</span>`:''}`}
+function skiMini(){const m=matches.ski||{};const r=(Array.isArray(m.races)?m.races:[]).filter(x=>upcoming(x.date,'ski')).sort((a,b)=>String(a.date).localeCompare(String(b.date)))[0];const d=r&&toD(r.date);
+ return r&&d?`<span class="nx2">${esc(until(d,hasTime(r.date)))} · ${esc(r.label)}</span>`:''}
+function teamTile(name,logo,col){return `<span class="tt">${logo?`<img src="${esc(logo)}" alt="" onerror="this.remove()">`:`<i style="background:${col||'#888'}">${esc(String(name||'?').replace(/^(FC|SC|AFC|1\. FC|HC|EHC|EV|SV)\s+/,'').slice(0,1))}</i>`}<span>${esc(name||'')}</span></span>`}
+function renderHero(){const el=$('hero');const done=()=>{$('agenda').classList.toggle('gone',!!el.innerHTML)};setTimeout(done,0);
+ if(sport==='ski'&&view!=='skiers'){const m=matches.ski||{};const rs=(Array.isArray(m.races)?m.races:[]).filter(x=>upcoming(x.date,'ski')).sort((a,b)=>String(a.date).localeCompare(String(b.date)));const r=rs[0];const d=r&&toD(r.date);const t=tOf('ski')||{col:'#14508c'};
+  const lead=g=>{const T=tables['ski_'+g];const l=T&&T.disc&&T.disc.ALL||[];return l.slice(0,3).map(x=>`<li><b>${esc(x.rank)}</b><span>${esc(String(x.name).replace(/^(\S)\S*\s+/,'$1. '))}</span><em>${esc(x.pts)}</em></li>`).join('')};
+  el.innerHTML=`<section class="hero" style="--c:${col(t.col)}"><div class="h-top"><span class="h-ic">⛷️</span><div><h2>Coupe du monde</h2><p>${r&&d?'Prochaine course : '+esc(until(d,hasTime(r.date))):'Ski alpin'}</p></div></div>
+  ${rs.length?`<div class="h-next">${rs.slice(0,3).map(z=>{const dz=toD(z.date);return `<div class="h-race"><span class="h-d">${esc(until(dz,hasTime(z.date)))}</span><b>${esc(z.label)}</b><span class="h-w ${z.who==='Hommes'?'H':'F'}">${z.who==='Hommes'?'H':'F'}</span></div>`}).join('')}<span class="h-tv">📺 ${esc(r.tv||'RTS 2')}</span></div>`:''}
+  <div class="h-two p2"><div class="h-box"><i>Général hommes</i><ol class="podium">${lead('M')||'<li>—</li>'}</ol></div><div class="h-box"><i>Général femmes</i><ol class="podium">${lead('W')||'<li>—</li>'}</ol></div></div></section>`;return}
+ const t=team&&!team.startsWith('g:')&&tOf(team);if(!t||sport==='all'||t.sport==='ski'||t.id==='nl'){el.innerHTML='';return}
+ const m=matches[t.id]||{};const x=rankOf(t.id);const f=formOf(t.id);const L=m.last&&m.last.opp?m.last:null;const N=m.next&&m.next.opp&&upcoming(m.next.date,t.sport)?m.next:null;
+ const ld=L&&toD(L.date),nd=N&&toD(N.date);const live=N&&phase(N.date,t.sport)==='live';const me={name:t.name,logo:(x&&x.r.logo)||'',col:col(t.col)};
+ const pair=(home,opp,oppLogo)=>home===false?[teamTile(opp,oppLogo,'#555'),teamTile(me.name,me.logo,me.col)]:[teamTile(me.name,me.logo,me.col),teamTile(opp,oppLogo,'#555')];
+ let lastH='<span class="none">—</span>';if(L){const sc=String(L.score||'').split('-');const [a,b]=L.home===false?[sc[1],sc[0]]:[sc[0],sc[1]];const p=pair(L.home,L.opp,logoOf(L.opp));
+  lastH=`<div class="vs3">${p[0]}<b class="sc">${esc(a||'')}<small>-</small>${esc(b||'')}</b>${p[1]}</div><span class="h-meta">${L.result?`<em class="res ${esc(L.result)}">${L.result==='V'?'Victoire':L.result==='N'?'Nul':'Défaite'}</em>`:''}${ld?esc(dayLabel(ld)):''}${L.comp?' · '+esc(L.comp):''}</span>`}
+ let nextH='<span class="none">Pas encore annoncé</span>';if(N&&nd){const p=pair(N.home,N.opp,logoOf(N.opp));
+  nextH=`<div class="vs3">${p[0]}<b class="sc t">${live?'<em class="liv">EN DIRECT</em>':hasTime(N.date)?hm(nd):'—'}</b>${p[1]}</div><span class="h-meta"><strong>${esc(until(nd,hasTime(N.date)))}</strong>${N.comp?' · '+esc(N.comp):''}</span>${N.tv?`<span class="tvb">📺 ${esc(N.tv)}</span>`:''}`}
+ el.innerHTML=`<section class="hero" style="--c:${col(t.col)};--c2:${col(t.col2||t.col)}"><div class="h-top"><span class="crest${(t.ab||'').length>3?' sm':''}">${esc(t.ab||t.name.slice(0,3).toUpperCase())}</span><div><h2>${esc(t.name)}</h2><p>${esc(t.league||'')}${x?` · <b>${ord(x.r.rank)}</b> · ${esc(x.r.pts)} pts`:''}</p>${f.length?`<p class="h-frm">Forme ${formHTML(f)}</p>`:''}</div></div>
+ <div class="h-two"><div class="h-box"><i>Dernier match</i>${lastH}</div><div class="h-box"><i>Prochain match</i>${nextH}</div></div></section>`}
 function bubble(n){return n?`<span class="n">${n>99?'99+':n}</span>`:''}
 // ---------- photo sur la carte d'un club (gardee sur ce telephone) ----------
 const CARDOK=/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/;
@@ -481,11 +570,11 @@ function renderClubs(){
   const ph=cardPhoto(t.id);
   return `<button class="club${wide?' wide':''}${ph?' ph':''}" style="--c:${col(t.col)};--c2:${col(t.col2||t.col)}${ph?`;--ph:url('${ph}')`:''}" data-t="${esc(t.id)}" aria-pressed="${team===t.id}">${ICON[t.animal]||ICON[t.sport]||ICON.star}
   <span class="crest${(t.ab||'').length>3?' sm':''}">${esc(t.ab||t.name.slice(0,3).toUpperCase())}${bubble(n)}</span>
-  <span><span class="nm">${esc(t.name)}</span><span class="sub">${esc(t.league||'')}</span>${ski?skiLines(matches[t.id]):matches[t.id]?lastLine(matches[t.id])+nextLine(matches[t.id],t.sport):heads(t.id)}</span></button>`});
+  <span><span class="nm">${esc(t.name)}</span><span class="sub">${esc(t.league||'')}</span>${ski?skiMini():clubMini(t)}</span></button>`});
  const gs=[...new Set(teams.filter(t=>t.group&&okSport(t)).map(t=>t.group))].map(g=>{const mem=teams.filter(t=>t.group===g&&okSport(t));const n=mem.reduce((s,t)=>s+unread(t.id),0);const key='g:'+g;
   const ph=cardPhoto(key);
   return `<button class="club${ph?' ph':''}" style="--c:#2b3640${ph?`;--ph:url('${ph}')`:''}" data-t="${esc(key)}" aria-pressed="${team===key}">${ICON.star}<span class="crest">+${mem.length}${bubble(n)}</span>
-  <span><span class="nm">${esc(g)}</span><span class="sub">${n?`${n} nouvelle${n>1?'s':''} news`:'À jour'}</span>${mem.map(t=>{const m=matches[t.id]||{};const nx=m.next&&m.next.opp&&upcoming(m.next.date,t.sport)?m.next:null;const d=nx&&toD(nx.date);const u=unread(t.id);
+  <span><span class="nm">${esc(g)}</span><span class="sub">${mem.map(x=>esc(x.name)).join(' · ')}</span>${''&&mem.map(t=>{const m=matches[t.id]||{};const nx=m.next&&m.next.opp&&upcoming(m.next.date,t.sport)?m.next:null;const d=nx&&toD(nx.date);const u=unread(t.id);
    return `<span class="ln gl"><span class="dot" style="background:${col(t.col)}"></span><span><b>${esc(t.name)}</b>${u?` <b class="r V">${u}</b>`:''}${nx?`<small class="nx">${d?esc(shortDay(d))+(hasTime(nx.date)?', '+hm(d):''):''} ${nx.home===false?'à':'vs'} ${esc(nx.opp)}</small>`:''}</span></span>`}).join('')}</span></button>`});
  $('clubs').innerHTML=main.join('')+gs.join('');
 }
@@ -626,7 +715,7 @@ $('wlogo').addEventListener('change',async e=>{const f=e.target.files&&e.target.
   mk.logo=data;mkSave();$('wnote').textContent="Logo enregistré sur ce téléphone."}catch(err){$('wnote').textContent="Impossible de lire cette image."}
  e.target.value=''});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('set').hidden)$('set').hidden=true});
-function all(){document.body.classList.toggle('compact',sport!=='all');applyWall();renderSports();renderAgenda();renderClubs();renderViews();renderSubs();renderCats();renderEss();renderFeed();renderTables();renderGames();renderSkiers();renderSrcs()}
+function all(){document.body.classList.toggle('compact',sport!=='all');applyWall();renderSports();renderAgenda();renderClubs();renderHero();renderViews();renderSubs();renderCats();renderEss();renderFeed();renderTables();renderGames();renderSkiers();renderSrcs()}
 // ---------- onglets : sport puis rubrique ----------
 function renderSports(){$('sports').innerHTML=SPORTS.map(([id,l,ic])=>{const n=items.filter(i=>known(i)&&isNew(i)&&(id==='all'||(tOf(i.team)||{}).sport===id)).length;
  return `<button class="sp" data-sp="${id}" aria-pressed="${sport===id}"><b>${ic}</b>${l}${n&&id!=='all'?`<span class="cn">${n>99?'99+':n}</span>`:''}</button>`}).join('')}
@@ -682,7 +771,9 @@ function saveRead(){const keep={};for(const i of items)if(read[i.id])keep[i.id]=
 try{const r=JSON.parse(localStorage.getItem('fs-read')||'{}');if(r&&typeof r==='object')read=r}catch(e){}
 $('today').textContent=wd(new Date(),{weekday:'long',day:'numeric',month:'long'});
 const toFeed=()=>{const el=$('tools');const y=el.getBoundingClientRect().top+window.scrollY-8;window.scrollTo({top:y,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})};
-$('clubs').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(!b)return;team=team===b.dataset.t?null:b.dataset.t;cat='all';shown=PAGE;all();if(team)toFeed()});
+$('clubs').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(!b)return;const id=b.dataset.t;
+ if(!id.startsWith('g:')){const t=tOf(id);if(t){sport=t.sport;try{localStorage.setItem('sport',sport)}catch(x){}team=t.sport==='ski'?null:id}}else team=team===id?null:id;
+ view='news';cat='all';shown=PAGE;all();window.scrollTo({top:0,behavior:'smooth'})});
 $('sports').addEventListener('click',e=>{const b=e.target.closest('[data-sp]');if(!b)return;sport=b.dataset.sp;try{localStorage.setItem('sport',sport)}catch(x){}
  if(team){const t=team.startsWith('g:')?teams.find(x=>x.group===team.slice(2)&&okSport(x)):tOf(team);if(!okSport(t))team=null}cat='all';shown=PAGE;all()});
 $('subs').addEventListener('click',e=>{const b=e.target.closest('[data-sub]');if(!b)return;team=b.dataset.sub||null;cat='all';shown=PAGE;all()});
