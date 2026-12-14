@@ -346,6 +346,164 @@
   ]
  },
  {
+  "id": "yverdon",
+  "name": "Yverdon Sport",
+  "sport": "foot",
+  "league": "Challenge League",
+  "col": "#00843d",
+  "col2": "#ffffff",
+  "ab": "YS",
+  "animal": "star",
+  "tsdb": "Yverdon Sport",
+  "sources": [
+   [
+    "24 heures",
+    "https://www.24heures.ch/sports"
+   ],
+   [
+    "La Région",
+    "https://www.laregion.ch/"
+   ],
+   [
+    "Blick · Challenge League",
+    "https://www.blick.ch/fr/sport/football/challenge-league/"
+   ],
+   [
+    "RTS Sport",
+    "https://www.rts.ch/sport/football/"
+   ],
+   [
+    "Yverdon Sport (officiel)",
+    "https://www.yverdonsport.ch/"
+   ]
+  ],
+  "kw": [
+   "yverdon sport",
+   "yverdon-sport",
+   "yverdon sport fc",
+   "ysfc",
+   "martin andermatt"
+  ],
+  "weak": [
+   "yverdon",
+   "yverdonnois",
+   "yverdonnoise"
+  ],
+  "ctx": [
+   "challenge league",
+   "football",
+   "foot",
+   "match",
+   "but",
+   "buts",
+   "victoire",
+   "defaite",
+   "nul",
+   "entraineur",
+   "andermatt",
+   "stade municipal",
+   "xamax",
+   "aarau",
+   "wil",
+   "winterthur",
+   "carouge",
+   "nyon",
+   "kriens",
+   "ouchy",
+   "rapperswil",
+   "transfert",
+   "attaquant",
+   "defenseur",
+   "gardien",
+   "milieu",
+   "penalty",
+   "coupe de suisse",
+   "sfl"
+  ],
+  "own": [
+   "yverdonsport.ch"
+  ],
+  "exclude": [
+   "amateure",
+   "andebol",
+   "atletismo",
+   "b team",
+   "basket",
+   "basketball",
+   "basquetebol",
+   "benfica b",
+   "ciclismo",
+   "damen",
+   "dames",
+   "e-sports",
+   "equipa b",
+   "esports",
+   "femenino",
+   "feminin",
+   "feminina",
+   "feminine",
+   "feminines",
+   "feminino",
+   "frauen",
+   "futebol feminino",
+   "futsal",
+   "handball",
+   "hc yverdon",
+   "hockey",
+   "hoquei",
+   "ii",
+   "judo",
+   "juniores",
+   "juniors",
+   "natacao",
+   "player profile",
+   "polo aquatico",
+   "profil du joueur",
+   "rugby",
+   "spielerprofil",
+   "sub-19",
+   "sub-23",
+   "tenis de mesa",
+   "u18",
+   "u19",
+   "u21",
+   "u23",
+   "unihockey",
+   "volei",
+   "voleibol",
+   "volley",
+   "women",
+   "womens",
+   "yverdon-les-bains hc"
+  ],
+  "body_exclude": [
+   "equipe feminine",
+   "yverdon sport feminin",
+   "ys feminin",
+   "frauen",
+   "women"
+  ],
+  "queries": [
+   "\"Yverdon Sport\"",
+   "\"Yverdon-Sport\" football",
+   "Yverdon Challenge League",
+   "\"Yverdon Sport\" site:24heures.ch OR site:blick.ch OR site:laregion.ch OR site:rts.ch OR site:lematin.ch OR site:lfm.ch",
+   "de:\"Yverdon\" Challenge League"
+  ],
+  "feeds": [
+   {
+    "name": "24 Heures",
+    "url": "https://partner-feeds.publishing.tamedia.ch/rss/24heures/sports",
+    "lang": "fr"
+   },
+   {
+    "name": "Blick",
+    "url": "https://www.blick.ch/fr/sport/football/rss.xml",
+    "lang": "fr"
+   }
+  ]
+ },
+ {
   "id": "lhc",
   "name": "Lausanne HC",
   "sport": "hockey",

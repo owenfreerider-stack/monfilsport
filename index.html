@@ -248,6 +248,28 @@ input:focus{outline:2px solid var(--acc);outline-offset:1px}
 .vw{all:unset;cursor:pointer;padding:10px 14px 9px;font:800 20px/1 "Barlow Condensed",sans-serif;color:var(--soft);border-bottom:3px solid transparent;margin-bottom:-2px;white-space:nowrap}
 .vw[aria-pressed=true]{color:var(--ink);border-bottom-color:var(--acc)}
 .vw:focus-visible{outline:2px solid var(--acc)}
+@media(max-width:600px){.vw{padding:10px 9px 9px;font-size:18px}}
+.subs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:12px 0 2px;margin:0 -2px}
+.subs::-webkit-scrollbar{display:none}
+.sub2{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:7px;padding:7px 13px 7px 8px;border-radius:99px;border:1px solid var(--line);background:var(--card);font-weight:600;font-size:14px;white-space:nowrap}
+.sub2 i{width:12px;height:12px;border-radius:50%;background:var(--cc);box-shadow:0 0 0 2px color-mix(in srgb,var(--cc) 30%,transparent)}
+.sub2[aria-pressed=true]{background:var(--cc,var(--ink));border-color:var(--cc,var(--ink));color:#fff}
+.sub2[aria-pressed=true] i{background:#fff}
+.sub2.all{padding-left:13px}.sub2.all[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.sktgl{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 0}
+.sktgl .chip{padding:7px 13px;font-size:14px}
+.ski-t td.tm b{font:800 11px/1 Barlow,sans-serif;padding:2px 4px;border-radius:3px;background:var(--chip);margin-left:6px;vertical-align:1px}
+.ski-t td.tm b.SUI{background:#d52b1e;color:#fff}
+.ski-t tr.fav td{font-weight:700}
+.ski-t tr.fav td.tm em::after{content:" ★";color:#e0a800}
+.race{display:grid;grid-template-columns:78px minmax(0,1fr);gap:10px;padding:10px 0;border-top:1px solid var(--line)}
+.race:first-child{border-top:0}
+.race .dt{font:800 17px/1.1 "Barlow Condensed",sans-serif}
+.race .dt small{display:block;font:500 12px Barlow,sans-serif;color:var(--soft);margin-top:2px}
+.race b{display:block;font-size:16px;line-height:1.3}
+.race .who{display:flex;flex-wrap:wrap;gap:6px;margin-top:5px;font-size:13px;font-weight:600}
+.race .who span{padding:2px 8px;border-radius:6px;background:var(--chip)}
+.race .who span.H{background:#dbeafe;color:#1e3a8a}.race .who span.F{background:#fce7f3;color:#9d174d}
 /* l'essentiel du jour */
 .ess{margin:16px 0 4px;padding:14px 16px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
 .ess h3{margin:0 0 6px;font:800 21px/1.1 "Barlow Condensed",sans-serif;display:flex;align-items:baseline;gap:8px}
@@ -311,6 +333,7 @@ input:focus{outline:2px solid var(--acc);outline-offset:1px}
   <div class="agenda" id="agenda" aria-label="Prochains matchs et courses"></div>
   <div class="clubs" id="clubs"></div>
   <div class="views" id="views" role="tablist"></div>
+  <div class="subs" id="subs"></div>
   <section id="vTable" hidden><div class="tbls" id="tbls"></div></section>
   <section id="vGames" hidden><div class="gms" id="gms"></div></section>
   <section id="vNews">
@@ -569,11 +592,15 @@ $('wlogo').addEventListener('change',async e=>{const f=e.target.files&&e.target.
   mk.logo=data;mkSave();$('wnote').textContent="Logo enregistré sur ce téléphone."}catch(err){$('wnote').textContent="Impossible de lire cette image."}
  e.target.value=''});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('set').hidden)$('set').hidden=true});
-function all(){applyWall();renderSports();renderAgenda();renderClubs();renderViews();renderCats();renderEss();renderFeed();renderTables();renderGames();renderSkiers();renderSrcs()}
+function all(){applyWall();renderSports();renderAgenda();renderClubs();renderViews();renderSubs();renderCats();renderEss();renderFeed();renderTables();renderGames();renderSkiers();renderSrcs()}
 // ---------- onglets : sport puis rubrique ----------
 function renderSports(){$('sports').innerHTML=SPORTS.map(([id,l,ic])=>{const n=items.filter(i=>known(i)&&isNew(i)&&(id==='all'||(tOf(i.team)||{}).sport===id)).length;
  return `<button class="sp" data-sp="${id}" aria-pressed="${sport===id}"><b>${ic}</b>${l}${n&&id!=='all'?`<span class="cn">${n>99?'99+':n}</span>`:''}</button>`}).join('')}
-function viewsFor(){return sport==='ski'?[['news','News'],['games','Courses'],['skiers','Skieurs']]:[['news','News'],['table','Classement'],['games','Matchs']]}
+function viewsFor(){return sport==='ski'?[['news','News'],['games','Courses'],['table','Classement'],['skiers','Skieurs']]:[['news','News'],['table','Classement'],['games','Matchs']]}
+// sous-rubriques : un bouton par club du sport choisi
+function renderSubs(){const el=$('subs');const show=(sport==='foot'||sport==='hockey'||sport==='all')&&view!=='skiers';el.hidden=!show;if(!show)return;
+ const list=teams.filter(t=>okSport(t)&&t.sport!=='ski');
+ el.innerHTML=`<button class="sub2 all" data-sub="" aria-pressed="${!team}">Tous</button>`+list.map(t=>`<button class="sub2" data-sub="${esc(t.id)}" style="--cc:${col(t.col)}" aria-pressed="${team===t.id}"><i></i>${esc(t.name)}</button>`).join('')}
 function renderViews(){const vs=viewsFor();if(!vs.some(v=>v[0]===view))view='news';
  $('views').innerHTML=vs.map(([id,l])=>`<button class="vw" role="tab" data-vw="${id}" aria-pressed="${view===id}" aria-selected="${view===id}">${l}</button>`).join('');
  $('vNews').hidden=view!=='news';$('vTable').hidden=view!=='table';$('vGames').hidden=view!=='games'}
@@ -590,11 +617,17 @@ function renderEss(){const now=Date.now();let pool=items.filter(i=>known(i)&&inS
  $('ess').hidden=top.length<2||!!q;if($('ess').hidden)return;
  $('ess').innerHTML=`<h3>L'essentiel <small>les news qui comptent le plus${pool.length?'':''}</small></h3><ol>${top.map(i=>{const t=tOf(i.team);return `<li><button data-open="${esc(i.id)}" style="--cc:${col(t.col)}">${bandBadge(t)}<span>${esc(i.title)}</span></button></li>`}).join('')}</ol>`}
 // classements
-const TBL_OF={bayern:['bundesliga'],stuttgart:['bundesliga'],spurs:['premier'],palace:['premier'],benfica:['liga_pt'],lhc:['nl'],zsc:['nl'],nl:['nl']};
+const TBL_OF={yverdon:['challenge'],bayern:['bundesliga'],stuttgart:['bundesliga'],spurs:['premier'],palace:['premier'],benfica:['liga_pt'],lhc:['nl'],zsc:['nl'],nl:['nl']};
+let skG='M',skD='ALL';
+const DISC=[['ALL','Général'],['DH','Descente'],['SG','Super-G'],['GS','Géant'],['SL','Slalom']];
 function renderTables(){if(view!=='table'){return}
+ if(sport==='ski'){const T=tables['ski_'+skG];const favs=skiers.map(x=>norm(String(x.name||'').split(' ').slice(-1)[0])).filter(Boolean);
+  const tog=`<div class="sktgl">${[['M','Hommes'],['W','Femmes']].map(([k,l])=>`<button class="chip" data-skg="${k}" aria-pressed="${skG===k}">${l}</button>`).join('')}</div><div class="sktgl">${DISC.map(([k,l])=>`<button class="chip" data-skd="${k}" aria-pressed="${skD===k}">${l}</button>`).join('')}</div>`;
+  const rows=T&&T.disc&&Array.isArray(T.disc[skD])?T.disc[skD]:[];
+  $('tbls').innerHTML=tog+(rows.length?`<div class="tbl ski-t"><h3>${esc(DISC.find(d=>d[0]===skD)[1])} · ${skG==='M'?'Hommes':'Femmes'}<small>${esc(T.info||'')}</small></h3><table><thead><tr><th class="c-rk">#</th><th>Skieur</th><th class="c-x">Points</th></tr></thead><tbody>${rows.map(r=>{const f=favs.some(x=>x&&norm(r.name).split(' ').includes(x));return `<tr class="${f?'fav':''}"><td class="rk">${esc(r.rank)}</td><td class="tm"><span><em>${esc(r.name)}</em><b class="${esc(r.nat)}">${esc(r.nat)}</b></span></td><td class="pt">${esc(r.pts)}</td></tr>`}).join('')}</tbody></table><p>★ = tes skieurs et skieuses. Les 15 premiers.</p></div>`:'<p class="empty">Pas encore de classement pour cette discipline.</p>');return}
  let keys=Object.keys(tables).filter(k=>tables[k]&&Array.isArray(tables[k].rows)&&(sport==='all'||tables[k].sport===sport));
  if(team){const ids=team.startsWith('g:')?teams.filter(t=>t.group===team.slice(2)&&okSport(t)).map(t=>t.id):[team];const want=[...new Set(ids.flatMap(id=>TBL_OF[id]||[]))];if(want.length)keys=want.filter(k=>keys.includes(k))}
- const order=['nl','bundesliga','premier','liga_pt'];keys.sort((a,b)=>order.indexOf(a)-order.indexOf(b));
+ const order=['nl','bundesliga','premier','liga_pt','challenge'];keys.sort((a,b)=>order.indexOf(a)-order.indexOf(b));
  if(!keys.length){$('tbls').innerHTML='<p class="empty">Le classement arrive avec la prochaine mise à jour.</p>';return}
  $('tbls').innerHTML=keys.map(k=>{const T=tables[k];const hk=T.sport==='hockey';const u=toD(T.updated);
   return `<div class="tbl"><h3>${esc(T.name)}<small>${u?'à jour '+esc(dayLabel(u).toLowerCase())+' à '+hm(u):''}</small></h3><div style="overflow-x:auto"><table><thead><tr><th class="c-rk">#</th><th>Équipe</th><th class="c-n">J</th>${hk?'<th class="hide-s c-x">Forme</th>':'<th class="hide-s c-x">G-N-P</th>'}<th class="c-d">Diff</th><th class="c-p">Pts</th></tr></thead><tbody>${T.rows.map(r=>{const me=r.club&&tOf(r.club);const cut=hk&&(r.rank===6||r.rank===10);
@@ -602,7 +635,7 @@ function renderTables(){if(view!=='table'){return}
 // matchs (dernier resultat, prochain match et chaine TV) ou courses de ski
 function renderGames(){if(view!=='games')return;
  if(sport==='ski'){const m=matches.ski||{};const rs=(Array.isArray(m.races)?m.races:[]).filter(r=>upcoming(r.date)).sort((a,b)=>String(a.date).localeCompare(String(b.date))).slice(0,12);const t=tOf('ski')||{col:'#555',name:'Ski'};
-  $('gms').innerHTML=['Hommes','Femmes'].map(who=>{const l=rs.filter(r=>r.who===who);return `<div class="gm" style="--c:${col(t.col)}"><div class="club-band"><span>Coupe du monde · ${who}</span><small>⛷️</small></div><div class="gb">${l.length?l.map(r=>{const d=toD(r.date);return `<div class="row"><i>${d?esc(shortDay(d)):''}</i><div>${esc(r.label)}${r.tv?`<br><span class="tvb">📺 ${esc(r.tv)}</span>`:''}</div></div>`}).join(''):'<div class="row"><i></i><div class="none">Pas de course prévue pour le moment</div></div>'}</div></div>`}).join('')+(m.last&&m.last.winner?`<div class="gm" style="--c:${col(t.col)}"><div class="club-band"><span>Dernière course</span><small>🏆</small></div><div class="gb"><div class="row"><i>Vainqueur</i><div>${esc(m.last.winner)}${m.last.label?`<br><small>${esc(m.last.label)}</small>`:''}</div></div></div></div>`:'');return}
+  $('gms').innerHTML=`<div class="gm" style="--c:${col(t.col)};grid-column:1/-1"><div class="club-band"><span>Prochaines courses · Coupe du monde</span><small>⛷️</small></div><div class="gb">${rs.length?rs.map(r=>{const d=toD(r.date);const H=r.who==='Hommes';return `<div class="race"><div class="dt">${d?(()=>{const l=dayLabel(d);return esc(/^(Aujourd|Demain|Hier)/.test(l)?l:wd(d,{weekday:'short'}))+`<small>${esc(wd(d,{day:'numeric',month:'short'}))}</small>`})():''}</div><div><b>${esc(r.label)}</b><div class="who"><span class="${H?'H':'F'}">${H?'Hommes':'Femmes'}</span>${r.tv?`<span>📺 ${esc(r.tv)}</span>`:''}</div></div></div>`}).join(''):'<div class="none">Pas de course prévue pour le moment</div>'}</div></div>`+(m.last&&m.last.winner?`<div class="gm" style="--c:${col(t.col)}"><div class="club-band"><span>Dernière course</span><small>🏆</small></div><div class="gb"><div class="row"><i>Vainqueur</i><div>${esc(m.last.winner)}${m.last.label?`<br><small>${esc(m.last.label)}</small>`:''}</div></div></div></div>`:'');return}
  let list=teams.filter(t=>t.sport!=='ski'&&okSport(t)&&t.id!=='nl');
  if(team)list=list.filter(t=>team.startsWith('g:')?t.group===team.slice(2):t.id===team);
  $('gms').innerHTML=list.map(t=>{const m=matches[t.id]||{};const L=m.last,N=m.next;const nd=N&&N.opp&&upcoming(N.date,t.sport)?toD(N.date):null;const ld=L&&toD(L.date);
@@ -617,6 +650,8 @@ const toFeed=()=>{const el=$('tools');const y=el.getBoundingClientRect().top+win
 $('clubs').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(!b)return;team=team===b.dataset.t?null:b.dataset.t;cat='all';shown=PAGE;all();if(team)toFeed()});
 $('sports').addEventListener('click',e=>{const b=e.target.closest('[data-sp]');if(!b)return;sport=b.dataset.sp;try{localStorage.setItem('sport',sport)}catch(x){}
  if(team){const t=team.startsWith('g:')?teams.find(x=>x.group===team.slice(2)&&okSport(x)):tOf(team);if(!okSport(t))team=null}cat='all';shown=PAGE;all()});
+$('subs').addEventListener('click',e=>{const b=e.target.closest('[data-sub]');if(!b)return;team=b.dataset.sub||null;cat='all';shown=PAGE;all()});
+$('tbls').addEventListener('click',e=>{const g=e.target.closest('[data-skg]'),d=e.target.closest('[data-skd]');if(g)skG=g.dataset.skg;if(d)skD=d.dataset.skd;if(g||d)renderTables()});
 $('views').addEventListener('click',e=>{const b=e.target.closest('[data-vw]');if(!b)return;view=b.dataset.vw;all()});
 $('ess').addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(b)openNews(b.dataset.open)});
 $('cats').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;cat=b.dataset.c;shown=PAGE;all()});

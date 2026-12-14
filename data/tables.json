@@ -978,5 +978,262 @@
     "club": ""
    }
   ]
+ },
+ "challenge": {
+  "name": "Challenge League",
+  "sport": "foot",
+  "updated": "2026-12-14T17:40:00Z",
+  "rows": [
+   {
+    "rank": 1,
+    "team": "Lausanne Ouchy",
+    "short": "SLO",
+    "gp": 17,
+    "w": 12,
+    "d": 4,
+    "l": 1,
+    "gd": 27,
+    "pts": 40,
+    "logo": "",
+    "club": ""
+   },
+   {
+    "rank": 2,
+    "team": "Winterthur",
+    "short": "WIN",
+    "gp": 17,
+    "w": 10,
+    "d": 4,
+    "l": 3,
+    "gd": 24,
+    "pts": 34,
+    "logo": "",
+    "club": ""
+   },
+   {
+    "rank": 3,
+    "team": "Yverdon-Sport",
+    "short": "YVE",
+    "gp": 17,
+    "w": 8,
+    "d": 6,
+    "l": 3,
+    "gd": 10,
+    "pts": 30,
+    "logo": "",
+    "club": "yverdon"
+   },
+   {
+    "rank": 4,
+    "team": "Xamax",
+    "short": "XAM",
+    "gp": 17,
+    "w": 7,
+    "d": 4,
+    "l": 6,
+    "gd": -2,
+    "pts": 25,
+    "logo": "",
+    "club": ""
+   },
+   {
+    "rank": 5,
+    "team": "Wil",
+    "short": "WIL",
+    "gp": 17,
+    "w": 6,
+    "d": 6,
+    "l": 5,
+    "gd": -1,
+    "pts": 24,
+    "logo": "",
+    "club": ""
+   },
+   {
+    "rank": 6,
+    "team": "Kriens",
+    "short": "KRI",
+    "gp": 17,
+    "w": 5,
+    "d": 5,
+    "l": 7,
+    "gd": -5,
+    "pts": 20,
+    "logo": "",
+    "club": ""
+   },
+   {
+    "rank": 7,
+    "team": "Aarau",
+    "short": "AAR",
+    "gp": 17,
+    "w": 5,
+    "d": 3,
+    "l": 9,
+    "gd": -8,
+    "pts": 18,
+    "logo": "",
+    "club": ""
+   },
+   {
+    "rank": 8,
+    "team": "Étoile Carouge",
+    "short": "ETC",
+    "gp": 17,
+    "w": 4,
+    "d": 5,
+    "l": 8,
+    "gd": -7,
+    "pts": 17,
+    "logo": "",
+    "club": ""
+   },
+   {
+    "rank": 9,
+    "team": "Rapperswil-Jona",
+    "short": "RAP",
+    "gp": 17,
+    "w": 4,
+    "d": 4,
+    "l": 9,
+    "gd": -12,
+    "pts": 16,
+    "logo": "",
+    "club": ""
+   },
+   {
+    "rank": 10,
+    "team": "Nyon",
+    "short": "NYO",
+    "gp": 17,
+    "w": 2,
+    "d": 3,
+    "l": 12,
+    "gd": -26,
+    "pts": 9,
+    "logo": "",
+    "club": ""
+   }
+  ]
+ },
+ "ski_M": {
+  "name": "Coupe du monde · Hommes",
+  "sport": "ski",
+  "updated": "2026-12-14T17:40:00Z",
+  "info": "Après 9 courses sur 42 (dernière le 13.12.)",
+  "disc": {
+   "ALL": [
+    {
+     "rank": 1,
+     "name": "Lucas Pinheiro Braathen",
+     "nat": "BRA",
+     "pts": 580
+    },
+    {
+     "rank": 2,
+     "name": "Marco Odermatt",
+     "nat": "SUI",
+     "pts": 412
+    },
+    {
+     "rank": 3,
+     "name": "Loic Meillard",
+     "nat": "SUI",
+     "pts": 300
+    },
+    {
+     "rank": 4,
+     "name": "Raphael Haaser",
+     "nat": "AUT",
+     "pts": 291
+    },
+    {
+     "rank": 5,
+     "name": "Marco Schwarz",
+     "nat": "AUT",
+     "pts": 231
+    },
+    {
+     "rank": 6,
+     "name": "Stefan Brennsteiner",
+     "nat": "AUT",
+     "pts": 190
+    },
+    {
+     "rank": 7,
+     "name": "Alex Vinatzer",
+     "nat": "ITA",
+     "pts": 151
+    },
+    {
+     "rank": 8,
+     "name": "River Radamus",
+     "nat": "USA",
+     "pts": 141
+    },
+    {
+     "rank": 9,
+     "name": "Anton Grammel",
+     "nat": "GER",
+     "pts": 138
+    },
+    {
+     "rank": 10,
+     "name": "Atle Lie Mcgrath",
+     "nat": "NOR",
+     "pts": 134
+    },
+    {
+     "rank": 11,
+     "name": "Joshua Sturm",
+     "nat": "AUT",
+     "pts": 128
+    },
+    {
+     "rank": 12,
+     "name": "Eirik Hystad Solberg",
+     "nat": "NOR",
+     "pts": 124
+    },
+    {
+     "rank": 13,
+     "name": "Timon Haugan",
+     "nat": "NOR",
+     "pts": 123
+    },
+    {
+     "rank": 14,
+     "name": "Fabian Ax Swartz",
+     "nat": "SWE",
+     "pts": 119
+    },
+    {
+     "rank": 15,
+     "name": "Henrik Kristoffersen",
+     "nat": "NOR",
+     "pts": 106
+    }
+   ],
+   "DH": [
+    {
+     "rank": 1,
+     "name": "Marco Odermatt",
+     "nat": "SUI",
+     "pts": 100
+    },
+    {
+     "rank": 2,
+     "name": "Marco Schwarz",
+     "nat": "AUT",
+     "pts": 80
+    },
+    {
+     "rank": 3,
+     "name": "Stefan Rogentin",
+     "nat": "SUI",
+     "pts": 60
+    }
+   ]
+  }
  }
 }

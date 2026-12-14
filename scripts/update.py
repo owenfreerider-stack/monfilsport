@@ -1425,12 +1425,12 @@ COMP = {"German Bundesliga": "Bundesliga", "English Premier League": "Premier Le
         "UEFA Europa League": "Ligue Europa", "UEFA Conference League": "Ligue Conférence",
         "German DFB Pokal": "Coupe d'Allemagne", "German DFB-Pokal": "Coupe d'Allemagne", "DFB Pokal": "Coupe d'Allemagne", "English League Cup": "Coupe de la Ligue",
         "English FA Cup": "FA Cup", "Swiss National League": "National League",
-        "Portuguese Taca de Portugal": "Coupe du Portugal", "Champions Hockey League": "Champions Hockey League"}
+        "Portuguese Taca de Portugal": "Coupe du Portugal", "Swiss Challenge League": "Challenge League", "Swiss Cup": "Coupe de Suisse", "Champions Hockey League": "Champions Hockey League"}
 
 # chaine TV en Suisse selon la competition (saison 2026/27)
 TV_CH = {"Bundesliga": "Sky Sport", "Coupe d'Allemagne": "Sky Sport", "Premier League": "Sky Sport",
          "Ligue des champions": "blue Sport", "Ligue Europa": "blue Sport", "Ligue Conférence": "blue Sport",
-         "National League": "MySports"}
+         "National League": "MySports", "Challenge League": "blue Sport", "Coupe de Suisse": "blue Sport / SRF"}
 
 def last_of(e, tid):
     home = side(e, tid)
@@ -1591,6 +1591,57 @@ TABLES = [
     ("liga_pt", "Liga Portugal", "foot", "por.1", {"benfica": "benfica"}),
 ]
 
+def wiki_table(page, clubs):
+    """Classement d'une page Wikipedia (modele 'Sports table', style football)."""
+    url = ("https://en.wikipedia.org/w/api.php?format=json&action=parse&prop=wikitext&redirects=1&page="
+           + urllib.parse.quote(page))
+    w = json.loads(get(url, timeout=20).decode("utf-8"))["parse"]["wikitext"]["*"]
+    i = w.find("{{#invoke:Sports table")
+    w = w[i:w.find("\n}}", i)] if i >= 0 else ""
+    order = re.search(r"team_order\s*=\s*([^\n|]+)", w)
+    codes = [c.strip() for c in order.group(1).split(",") if c.strip()] if order else []
+    val = lambda k, c: int((re.search(r"\|\s*" + k + "_" + re.escape(c) + r"\s*=\s*(-?\d+)", w) or [0, 0])[1])
+    rows = []
+    for c in codes:
+        nm = re.search(r"\|\s*name_" + re.escape(c) + r"\s*=\s*\[\[(?:[^\]|]*\|)?([^\]]+)\]\]", w)
+        nm = nm.group(1).strip() if nm else c
+        wn, dr, ls, gf, ga = (val(k, c) for k in ("win", "draw", "loss", "gf", "ga"))
+        rows.append({"team": nm, "short": c, "gp": wn + dr + ls, "w": wn, "d": dr, "l": ls, "gd": gf - ga, "pts": 3 * wn + dr,
+                     "logo": "", "club": next((cid for cid, k in clubs.items() if k in norm(nm)), "")})
+    rows.sort(key=lambda r: (-r["pts"], -r["gd"]))
+    for k, r in enumerate(rows, 1):
+        r["rank"] = k
+    return rows
+
+def fis_standings(g):
+    """Classement Coupe du monde FIS : general (ALL) et par discipline (DH, SG, GS, SL), 15 premiers."""
+    now = datetime.now(timezone.utc)
+    season = now.year + 1 if now.month >= 7 else now.year
+    url = ("https://www.fis-ski.com/DB/alpine-skiing/cup-standings.html?sectorcode=AL&seasoncode=%d&cupcode=WC"
+           "&disciplinecode=ALL&gendercode=%s&nationcode=" % (season, g))
+    h = get(url, timeout=30).decode("utf-8", "replace")
+    after = re.search(r'note_text">\s*([^<]+)<', h)
+    disc = {}
+    for blk in h.split('<a class="table-row  reset-padding"')[1:]:
+        blk = blk[:blk.find("</a>")]
+        nm = re.search(r'align-xs-top">\s*([^<]+?)\s*<', blk)
+        nat = re.search(r'country__name-short">(\w+)<', blk)
+        if not nm:
+            continue
+        parts = htmlmod.unescape(nm.group(1)).split()
+        last = [x for x in parts if x.isupper() and len(x) > 1]
+        first = [x for x in parts if x not in last]
+        name = " ".join(first + [x.capitalize() if "-" not in x else "-".join(y.capitalize() for y in x.split("-")) for x in last])
+        for code, rk, pts in re.findall(r'hidden-sm-up justify-left">(\w+)</div>.*?justify-right(?: bold)?">([^<]*)</div>.*?justify-right(?: bold)?">([^<]*)</div>', blk, re.S):
+            if rk.strip().isdigit() and pts.strip().isdigit():
+                disc.setdefault(code, []).append({"rank": int(rk), "name": name, "nat": nat.group(1) if nat else "", "pts": int(pts)})
+    for k in disc:
+        disc[k] = sorted(disc[k], key=lambda r: r["rank"])[:15]
+    a = after.group(1).strip() if after else ""
+    m = re.search(r"(\d{2})-(\d{2})-(\d{4})\s*\((\d+)/(\d+)\)", a)
+    info = f"Après {m.group(4)} courses sur {m.group(5)} (dernière le {m.group(1)}.{m.group(2)}.)" if m else ""
+    return {"disc": disc, "info": info}
+
 def update_tables(old):
     out = dict(old or {})
     now = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
@@ -1613,6 +1664,21 @@ def update_tables(old):
                 out[key] = {"name": name, "sport": sport, "updated": now, "rows": rows}
         except Exception as e:
             print(f"  ! classement {name}: {e}", file=sys.stderr)
+    # Challenge League (Yverdon) : tableau Wikipedia, mis a jour apres chaque journee
+    try:
+        t = wiki_table("2026–27 Swiss Challenge League", {"yverdon": "yverdon"})
+        if len(t) >= 8:
+            out["challenge"] = {"name": "Challenge League", "sport": "foot", "updated": now, "rows": t}
+    except Exception as e:
+        print(f"  ! classement Challenge League: {e}", file=sys.stderr)
+    # ski : classements Coupe du monde (general et par discipline), hommes et femmes
+    for g, nm in (("M", "Coupe du monde · Hommes"), ("W", "Coupe du monde · Femmes")):
+        try:
+            d = fis_standings(g)
+            if d and d.get("disc", {}).get("ALL"):
+                out["ski_" + g] = dict(d, name=nm, sport="ski", updated=now)
+        except Exception as e:
+            print(f"  ! classement ski {g}: {e}", file=sys.stderr)
     try:
         j = json.loads(get("https://www.nationalleague.ch/api/teams?lang=fr-CH", timeout=20).decode("utf-8"))
         rows = []
