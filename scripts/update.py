@@ -1502,8 +1502,64 @@ def save(name, obj):
     with open(os.path.join(DATA, name), "w", encoding="utf-8") as f:
         json.dump(obj, f, ensure_ascii=False, indent=1)
 
+# ---------- avis laisses sur le site (boutons sous chaque article -> "issues" GitHub) ----------
+def gh_api(path, data=None, method=None):
+    tok, repo = os.environ.get("GH_TOKEN"), os.environ.get("GH_REPO")
+    if not tok or not repo:
+        return None
+    req = urllib.request.Request("https://api.github.com/repos/" + repo + path, method=method,
+                                 data=json.dumps(data).encode() if data is not None else None,
+                                 headers={"Authorization": "Bearer " + tok, "Accept": "application/vnd.github+json",
+                                          "User-Agent": "mon-fil-sport", "Content-Type": "application/json"})
+    with urllib.request.urlopen(req, timeout=20) as r:
+        return json.loads(r.read().decode() or "null")
+
+def feedback():
+    """[Retirer] -> l'article (et ses doublons) disparait pour de bon ; [Claude] -> note gardee pour Claude."""
+    log = load("feedback.json", [])
+    remove = set()
+    try:
+        issues = gh_api("/issues?state=open&per_page=100") or []
+    except Exception as e:
+        print(f"  ! avis: {e}", file=sys.stderr)
+        return remove
+    for it in issues:
+        if it.get("pull_request"):
+            continue
+        title, body = it.get("title", ""), it.get("body") or ""
+        f = dict(re.findall(r"^(id|club|source|titre|lien): ?(.*)$", body, flags=re.M))
+        msg = (re.search(r"^Message : (.*?)(?:\n\nid:|\Z)", body, flags=re.S | re.M) or [None, ""])[1].strip()
+        entry = {"n": it.get("number"), "date": it.get("created_at"), "id": f.get("id", ""), "club": f.get("club", ""),
+                 "source": f.get("source", ""), "titre": f.get("titre", ""), "lien": f.get("lien", ""), "message": msg}
+        if title.startswith("[Retirer]") and f.get("id"):
+            remove.add(f["id"])
+            entry["type"] = "retire"
+            try:
+                gh_api(f"/issues/{it['number']}/comments", {"body": "C'est fait : l'article est retiré du site. ✔"})
+                gh_api(f"/issues/{it['number']}", {"state": "closed"}, "PATCH")
+            except Exception as e:
+                print(f"  ! avis fermeture: {e}", file=sys.stderr)
+        elif title.startswith("[Claude]"):
+            entry["type"] = "message"  # reste ouvert : Claude le lira et le fermera une fois traite
+        else:
+            continue
+        if not any(x.get("n") == entry["n"] for x in log):
+            log.append(entry)
+    save("feedback.json", log[-300:])
+    print(f"avis: {len(remove)} article(s) a retirer")
+    return remove
+
 def main():
     teams = load("teams.json", [])
+    removed = feedback()
+    if removed:  # l'article retire et tous ses doublons : on ne les reprend plus jamais
+        old = load("news.json", [])
+        ids = set(removed)
+        for d in old:
+            if d.get("id") in removed:
+                ids.update(m.get("id") for m in d.get("more", []) if m.get("id"))
+        save("checked.json", sorted(set(load("checked.json", [])) | ids)[-4000:])
+        save("news.json", [d for d in old if d.get("id") not in ids])
     if os.environ.get("ONLY") != "matches":
         news = translate_news(update_news(teams, load("news.json", [])))
         news = translate_news(cluster(news, teams))
