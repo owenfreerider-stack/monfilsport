@@ -49,7 +49,8 @@
    "opp": "SC Freiburg",
    "home": false,
    "comp": "Bundesliga",
-   "tv": "Sky Sport"
+   "tv": "Sky Sport",
+   "id": "2508847"
   }
  },
  "palace": {
@@ -65,7 +66,8 @@
    "date": "2026-12-16T19:30:00Z",
    "opp": "Sunderland",
    "home": true,
-   "comp": "Coupe de la Ligue"
+   "comp": "Coupe de la Ligue",
+   "id": "2625269"
   }
  },
  "spurs": {
@@ -125,7 +127,7 @@
   "races": [
    {
     "date": "2026-12-17T11:00:00Z",
-    "label": "Descente · TCM: 16.12.2026, 17:00 (LOC) at Pitla Sala - Selva Val Gardena",
+    "label": "Descente · Val Gardena",
     "who": "Hommes",
     "tv": "RTS 2"
    },
@@ -143,31 +145,31 @@
    },
    {
     "date": "2026-12-20T09:30:00Z",
-    "label": "Géant · TCM: 19.12.2026, 18:00 (LOC) at Casa della Cultura La Villa - Strada Colz 75B, 39036 La Villa in Badia",
+    "label": "Géant",
     "who": "Hommes",
     "tv": "RTS 2"
    },
    {
     "date": "2026-12-21T16:45:00Z",
-    "label": "Slalom · TCM: 20.12.2026, 17:00 (LOC) at Casa della Cultura La Villa - Strada Colz 75B, 39036 La Villa in Badia",
+    "label": "Slalom",
     "who": "Hommes",
     "tv": "RTS 2"
    },
    {
     "date": "2026-12-23T16:45:00Z",
-    "label": "Slalom · TCM: 22.12.2026, 17:00 (LOC) at 3Tre House - Via Spinale 41 bis 38086 Madonna di Campiglio (IT)",
+    "label": "Slalom",
     "who": "Hommes",
     "tv": "RTS 2"
    },
    {
     "date": "2026-12-28T10:30:00Z",
-    "label": "Descente · TCM: 27.12.2026, 17:00 (LOC) at Race Office - Via Btg. Morbegno, 2",
+    "label": "Descente",
     "who": "Hommes",
     "tv": "RTS 2"
    },
    {
     "date": "2026-12-29T10:30:00Z",
-    "label": "Super-G · TCM: 28.12.2026, 17:00 (LOC) at Race Office - Via Btg. Morbegno, 2",
+    "label": "Super-G",
     "who": "Hommes",
     "tv": "RTS 2"
    },
