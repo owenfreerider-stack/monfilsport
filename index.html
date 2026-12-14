@@ -433,6 +433,9 @@ body{overscroll-behavior-y:none}
 .td-r span{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .td-r small{font-size:12px;color:var(--soft);white-space:nowrap}
 .td-r .liv{color:#fff}
+/* page d'un club : plus besoin du bandeau du club sur chaque news */
+.one .item .club-band,.compact.one .fband{display:none}
+.one .item{border-left:4px solid var(--c)}
 </style>
 </head>
 <body>
@@ -744,7 +747,7 @@ $('wlogo').addEventListener('change',async e=>{const f=e.target.files&&e.target.
   mk.logo=data;mkSave();$('wnote').textContent="Logo enregistré sur ce téléphone."}catch(err){$('wnote').textContent="Impossible de lire cette image."}
  e.target.value=''});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('set').hidden)$('set').hidden=true});
-function all(){document.body.classList.toggle('compact',sport!=='all');applyWall();renderSports();renderAgenda();renderToday();renderClubs();renderHero();renderViews();renderSubs();renderCats();renderEss();renderFeed();renderTables();renderGames();renderSkiers();renderSrcs()}
+function all(){document.body.classList.toggle('compact',sport!=='all');document.body.classList.toggle('one',!!team&&!team.startsWith('g:'));applyWall();renderSports();renderAgenda();renderToday();renderClubs();renderHero();renderViews();renderSubs();renderCats();renderEss();renderFeed();renderTables();renderGames();renderSkiers();renderSrcs()}
 // ---------- onglets : sport puis rubrique ----------
 function renderSports(){$('sports').innerHTML=SPORTS.map(([id,l,ic])=>{const n=items.filter(i=>known(i)&&isNew(i)&&(id==='all'||(tOf(i.team)||{}).sport===id)).length;
  return `<button class="sp" data-sp="${id}" aria-pressed="${sport===id}"><b>${ic}</b>${l}${n&&id!=='all'?`<span class="cn">${n>99?'99+':n}</span>`:''}</button>`}).join('')}
