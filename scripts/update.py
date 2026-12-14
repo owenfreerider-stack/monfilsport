@@ -1463,7 +1463,7 @@ def fis_races():
     cache = load("ski_fis.json", {})
     cal = get(f"https://www.fis-ski.com/DB/alpine-skiing/calendar-results.html?sectorcode=AL&seasoncode={season}"
               f"&categorycode=WC&seasonmonth=X-{season}", timeout=30).decode("utf-8", "replace")
-    todo = []
+    todo, cal_place = [], {}
     for eid, rest in re.findall(r'<div class="table-row[^"]*"[^>]*\bid="(\d+)"(.*?)(?=<div class="table-row|$)', cal, re.S):
         dates = re.findall(r"(\d{1,2})(?:-\d{1,2})? (\w{3}) (\d{4})", rest[:3000])
         if not dates:
@@ -1478,6 +1478,9 @@ def fis_races():
             end = datetime(int(m2.group(4)), MON[m2.group(3).lower()], int(m2.group(2)), tzinfo=timezone.utc)
         if now - timedelta(days=1) <= end <= now + timedelta(days=24):
             todo.append(eid)
+            pm = re.search(r'class="bold clip[^"]*">\s*([^<]+?)\s*<', rest)
+            if pm:
+                cal_place[eid] = htmlmod.unescape(pm.group(1))
     fetched = 0
     for eid in todo:
         c = cache.get(eid) or {}
@@ -1488,7 +1491,7 @@ def fis_races():
                     timeout=30).decode("utf-8", "replace")
             fetched += 1
             races = []
-            ev_place = (re.findall(r'justify-left gray">\s*([^<]+?\([A-Z]{3}\))\s*</div>', h) or [""])[0]
+            ev_place = cal_place.get(eid) or (re.findall(r'justify-left gray">\s*([^<]+?\([A-Z]{3}\))\s*</div>', h) or [""])[0]
             for row in h.split('class="table-row reset-padding ')[1:]:
                 iso = re.search(r'data-iso-date="([^"]+)"', row)
                 disc = re.search(r'<div class="clip">\s*([^<]+?)\s*</div>', row)
@@ -1500,6 +1503,7 @@ def fis_races():
                     continue
                 dt = datetime.fromisoformat(iso.group(1)).astimezone(timezone.utc)
                 pl = re.sub(r"\s*\([A-Z]{3}\)\s*$", "", (place.group(1) if place else ev_place).strip())
+                pl = re.sub(r"\s+S(ü|ue)dtirol$", "", pl)
                 pl = FIS_PLACE.get(pl.lower(), pl)
                 nm = FIS_DISC.get(disc.group(1).lower(), disc.group(1))
                 races.append({"date": dt.strftime("%Y-%m-%dT%H:%M:%SZ"), "label": f"{nm} · {pl}" if pl else nm,
@@ -1529,8 +1533,9 @@ def update_matches(teams, old, ids):
             print(f"  ! ski FIS calendrier: {e}", file=sys.stderr)
             fis = []
         if fis:  # courses officielles (avec l'heure), puis le calendrier pour la suite
-            last_fis = max(r["date"][:10] for r in fis)
-            up = sorted([r for r in fis if r["date"][:10] >= today] + [r for r in up if r["date"] > last_fis], key=lambda r: r["date"])
+            have = {(r["date"][:10], r["who"]) for r in fis}  # la FIS a le dernier mot (courses deplacees, heures)
+            up = sorted([r for r in fis if r["date"][:10] >= today] + [r for r in up if (r["date"][:10], r["who"]) not in have],
+                        key=lambda r: r["date"])
         out["ski"] = {"races": [dict(r, tv="RTS 2") for w in ("Hommes", "Femmes") for r in [x for x in up if x["who"] == w][:8]]}
     for t in teams:
         if not t.get("tsdb") or t.get("sport") == "ski":
