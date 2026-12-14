@@ -595,7 +595,7 @@ function skiLines(m){let h='';const rs=(m&&Array.isArray(m.races)?m.races:[]).fi
  if(m&&m.last&&m.last.winner)h+=`<span class="ln gl"><i>Dernier</i><span>${esc(String(m.last.winner).split(' ').slice(-1)[0])}</span></span>`;return h}
 function heads(id){return items.filter(i=>i.team===id).sort((a,b)=>String(b.date).localeCompare(String(a.date))).slice(0,2).map(i=>`<span class="hl">${esc(i.title)}</span>`).join('')}
 // ---------- fiche du club ----------
-function clubLogo(id){const x=rankOf(id);return x&&safeUrl(x.r.logo)?x.r.logo:''}
+function clubLogo(id){const x=rankOf(id);if(x&&safeUrl(x.r.logo))return x.r.logo;const t=tOf(id);return t&&safeUrl(t.logo)?t.logo:''}
 function crestHTML(t){const lg=clubLogo(t.id);return lg?`<span class="crest lg"><img src="${esc(lg)}" alt="${esc(t.name)}" onerror="this.parentNode.classList.remove('lg');this.parentNode.textContent='${esc(t.ab||'')}'"></span>`:`<span class="crest${(t.ab||'').length>3?' sm':''}">${esc(t.ab||t.name.slice(0,3).toUpperCase())}</span>`}
 function rankOf(id){for(const k of Object.keys(tables)){const T=tables[k];const r=T&&Array.isArray(T.rows)&&T.rows.find(x=>x.club===id);if(r)return {r,T}}return null}
 function formOf(id){const m=matches[id]||{};if(Array.isArray(m.form)&&m.form.length)return m.form.slice(-5);const x=rankOf(id);

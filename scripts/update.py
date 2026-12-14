@@ -1660,6 +1660,47 @@ ESPN_COMP = {"German Cup": "Coupe d'Allemagne", "Carabao Cup": "Coupe de la Ligu
              "Portuguese League Cup": "Coupe de la Ligue (Portugal)", "English FA Cup": "FA Cup", "FA Cup": "FA Cup",
              "Club Friendly": "Amical", "German Bundesliga": "Bundesliga", "English Premier League": "Premier League"}
 
+# beIN SPORTS (France) : quelle chaine exacte pour un match de Bundesliga
+BEIN_CH = ["66265DD1-D2AA-4A89-9412-2455186E90ED", "1E886E98-3104-4D8E-A97F-734B23108E8A", "6DB008B8-66DA-423E-805D-616211D4B174",
+           "EF7E0369-CFD9-4607-9238-EC483E6D58A3", "A4425E44-B004-4137-ACB4-458BA4D710F8", "BBD26D71-897D-4799-87A1-A87120130D48",
+           "9B4708C5-F5F0-452A-8157-4661C30FAE6A", "76D2430C-8BCB-41BD-A1DE-FBA0D58C5E8A", "FB208953-1C70-4D1E-B918-103AB02AB181",
+           "6F425028-14F0-4E38-B776-71A9DB3F3493"]
+BEIN_MEMO = {}
+
+def bein_channel(dt, opp, me="bayern"):
+    """Chaine beIN du direct qui commence juste avant le coup d'envoi (Bundesliga, coupe d'Allemagne)."""
+    key = dt.strftime("%Y-%m-%dT%H:%M")
+    if key in BEIN_MEMO:
+        return BEIN_MEMO[key]
+    ch = "beIN SPORTS"
+    try:
+        a, b = (dt - timedelta(minutes=40)), (dt + timedelta(minutes=10))
+        url = ("https://www.beinsports.com/api/opta/tv-event?searchKey=&limit=3000&startBefore=" + b.strftime("%Y-%m-%dT%H:%M:%S.000Z")
+               + "&endAfter=" + a.strftime("%Y-%m-%dT%H:%M:%S.000Z") + "".join("&channelIds=" + c for c in BEIN_CH))
+        rows = (json.loads(get(url, timeout=20).decode("utf-8")) or {}).get("rows") or []
+        cands = []
+        for r in rows:
+            d = r.get("data") or {}
+            txt = norm(json.dumps(d, ensure_ascii=False))
+            if "bundesliga" not in txt and "coupe d'allemagne" not in txt and "dfb" not in txt:
+                continue
+            if "bundesliga 2" in txt or not any(x.get("name") == "Direct" for x in d.get("airingAttributes") or []):
+                continue
+            try:
+                start = datetime.fromisoformat(d["airingDateTimeUTC"])
+            except Exception:
+                continue
+            if a <= start <= b:
+                hit = me in txt or norm(opp).split(" ")[-1] in txt
+                cands.append((not hit, (d.get("airingChannel") or {}).get("name", "")))
+        cands.sort()
+        if cands and (len(cands) == 1 or not cands[0][0]):
+            ch = cands[0][1] or ch
+    except Exception as e:
+        print(f"  ! beIN: {e}", file=sys.stderr)
+    BEIN_MEMO[key] = ch
+    return ch
+
 def espn_matches(out):
     now = datetime.now(timezone.utc)
     for tid_, eid in ESPN_IDS.items():
@@ -1727,11 +1768,15 @@ def espn_matches(out):
             fut = [g for g in games if not g["done"] and g["dt"] > now - timedelta(minutes=115) and g["comp"] != "Amical"]
             m["fixtures"] = [{"date": g["dt"].strftime("%Y-%m-%dT%H:%M:%SZ"), "opp": g["opp"], "home": g["home"], "comp": g["comp"],
                               "tv": TV_CH.get(g["comp"], "")} for g in fut[:5]]
+            if m.get("fixtures") and m.get("next") and m["fixtures"][0]["date"] == m["next"].get("date") and m["next"].get("tv"):
+                m["fixtures"][0]["tv"] = m["next"]["tv"]
             if fut:
                 g = fut[0]
                 old_n = m.get("next") or {}
                 n = {"date": g["dt"].strftime("%Y-%m-%dT%H:%M:%SZ"), "opp": g["opp"], "home": g["home"], "comp": g["comp"]}
-                if TV_CH.get(n["comp"]):
+                if TV_CH.get(n["comp"]) == "beIN SPORTS" and g["dt"] < now + timedelta(days=12):
+                    n["tv"] = bein_channel(g["dt"], g["opp"], tid_)
+                elif TV_CH.get(n["comp"]):
                     n["tv"] = TV_CH[n["comp"]]
                 elif old_n.get("tv") and old_n.get("date", "")[:10] == n["date"][:10]:
                     n["tv"] = old_n["tv"]
