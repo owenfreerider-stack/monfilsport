@@ -463,6 +463,25 @@ body{overscroll-behavior-y:none}
 @keyframes inR{from{opacity:.2;transform:translateX(40px)}to{opacity:1;transform:none}}
 @keyframes inL{from{opacity:.2;transform:translateX(-40px)}to{opacity:1;transform:none}}
 #hero{touch-action:pan-y}
+.crest.lg{padding:6px;box-sizing:border-box}
+.crest.lg img{width:100%;height:100%;object-fit:contain}
+.sub2 img.sl{width:20px;height:20px;object-fit:contain;border-radius:50%;background:#fff;padding:2px;box-sizing:border-box}
+.bb.lgb{padding:2px 6px;display:inline-grid;place-items:center}
+.bb.lgb img{height:18px;width:auto;max-width:26px;object-fit:contain;display:block}
+.podium.pd li{grid-template-columns:20px minmax(0,1fr) auto}
+.podium.pd li em{font-weight:500;opacity:.8;font-size:11.5px}
+.h-two.p2+.h-two.p2{margin-top:8px}
+.h-two.p2 .h-box>i{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.h-ic{font-size:28px}
+.h-next{margin-top:10px;padding:8px 10px}
+.h-race{grid-template-columns:84px minmax(0,1fr) auto;padding:4px 0}
+.h-race b{font-size:15.5px}
+.h-d{font-size:11.5px}
+.h-tv{font-size:11.5px;margin-top:4px}
+.h-two.p2{gap:8px;margin-top:8px}
+.h-two.p2 .h-box{padding:7px 9px}
+.h-two.p2 .h-box>i{font-size:10px;margin-bottom:3px}
+.h-two.p2 .podium li{padding:1px 0;font-size:12px}
 </style>
 </head>
 <body>
@@ -504,9 +523,7 @@ body{overscroll-behavior-y:none}
   <h3 class="set-t">Fond d'écran</h3>
   <div class="walls" id="walls"></div>
   <label class="wphoto"><input type="file" accept="image/*" id="wfile" hidden><span>📷 Mettre ma photo</span></label>
-  <h3 class="set-t">Photo sur la carte d'un club</h3>
-  <div class="cphs" id="cardph"></div>
-  <input type="file" accept="image/*" id="cfile" hidden>
+  <div hidden><div class="cphs" id="cardph"></div><input type="file" accept="image/*" id="cfile" hidden></div>
   <h3 class="set-t">Créer mon fond avec un logo</h3>
   <div class="mk"><div class="mkprev" id="mkprev"></div><div class="mkctl">
     <label class="wphoto"><input type="file" accept="image/*" id="wlogo" hidden><span>🖼️ Choisir le logo</span></label>
@@ -578,6 +595,8 @@ function skiLines(m){let h='';const rs=(m&&Array.isArray(m.races)?m.races:[]).fi
  if(m&&m.last&&m.last.winner)h+=`<span class="ln gl"><i>Dernier</i><span>${esc(String(m.last.winner).split(' ').slice(-1)[0])}</span></span>`;return h}
 function heads(id){return items.filter(i=>i.team===id).sort((a,b)=>String(b.date).localeCompare(String(a.date))).slice(0,2).map(i=>`<span class="hl">${esc(i.title)}</span>`).join('')}
 // ---------- fiche du club ----------
+function clubLogo(id){const x=rankOf(id);return x&&safeUrl(x.r.logo)?x.r.logo:''}
+function crestHTML(t){const lg=clubLogo(t.id);return lg?`<span class="crest lg"><img src="${esc(lg)}" alt="${esc(t.name)}" onerror="this.parentNode.classList.remove('lg');this.parentNode.textContent='${esc(t.ab||'')}'"></span>`:`<span class="crest${(t.ab||'').length>3?' sm':''}">${esc(t.ab||t.name.slice(0,3).toUpperCase())}</span>`}
 function rankOf(id){for(const k of Object.keys(tables)){const T=tables[k];const r=T&&Array.isArray(T.rows)&&T.rows.find(x=>x.club===id);if(r)return {r,T}}return null}
 function formOf(id){const m=matches[id]||{};if(Array.isArray(m.form)&&m.form.length)return m.form.slice(-5);const x=rankOf(id);
  if(x&&Array.isArray(x.r.form))return x.r.form.slice(0,5).reverse().map(f=>/W/.test(f)?'V':'D');return []}
@@ -603,7 +622,9 @@ function renderHero(){const el=$('hero');const done=()=>{$('agenda').classList.t
  if(sport==='ski'&&view!=='skiers'){const m=matches.ski||{};const rs=(Array.isArray(m.races)?m.races:[]).filter(x=>upcoming(x.date,'ski')).sort((a,b)=>String(a.date).localeCompare(String(b.date)));const r=rs[0];const d=r&&toD(r.date);const t=tOf('ski')||{col:'#14508c'};
   const lead=g=>{const T=tables['ski_'+g];const l=T&&T.disc&&T.disc.ALL||[];return l.slice(0,3).map(x=>`<li><b>${esc(x.rank)}</b><span>${esc(String(x.name).replace(/^(\S)\S*\s+/,'$1. '))}</span><em>${esc(x.pts)}</em></li>`).join('')};
   el.innerHTML=`<section class="hero" style="--c:${col(t.col)}"><div class="h-top"><span class="h-ic">⛷️</span><div><h2>Coupe du monde</h2><p>${r&&d?'Prochaine course : '+esc(until(d,hasTime(r.date))):'Ski alpin'}</p></div></div>
-  ${rs.length?`<div class="h-next">${rs.slice(0,3).map(z=>{const dz=toD(z.date);return `<div class="h-race"><span class="h-d">${esc(until(dz,hasTime(z.date)))}</span><b>${esc(z.label)}</b><span class="h-w ${z.who==='Hommes'?'H':'F'}">${z.who==='Hommes'?'H':'F'}</span></div>`}).join('')}<span class="h-tv">📺 ${esc(r.tv||'RTS 2')}</span></div>`:''}
+  ${rs.length?`<div class="h-next">${rs.slice(0,2).map(z=>{const dz=toD(z.date);return `<div class="h-race"><span class="h-d">${esc(until(dz,hasTime(z.date)))}</span><b>${esc(z.label)}</b><span class="h-w ${z.who==='Hommes'?'H':'F'}">${z.who==='Hommes'?'H':'F'}</span></div>`}).join('')}<span class="h-tv">📺 ${esc(r.tv||'RTS 2')}</span></div>`:''}
+  ${m.podium&&(m.podium.Hommes||m.podium.Femmes)?`<div class="h-two p2">${['Hommes','Femmes'].map(w=>{const P=m.podium[w];if(!P)return '<div class="h-box"><i>Dernière course</i>—</div>';const dP=toD(P.date);
+   return `<div class="h-box"><i>${esc(P.label)}${dP?' · '+esc(wd(dP,{day:'numeric',month:'short'})):''}</i><ol class="podium pd">${(P.podium||[]).map(x=>`<li><b>${['🥇','🥈','🥉'][x.rank-1]||x.rank}</b><span>${esc(String(x.name).replace(/^(\S)\S*\s+/,'$1. '))}${x.nat==='SUI'?' 🇨🇭':''}</span><em>${esc(x.rank===1?'':x.time)}</em></li>`).join('')}</ol></div>`}).join('')}</div>`:''}
   <div class="h-two p2"><div class="h-box"><i>Général hommes</i><ol class="podium">${lead('M')||'<li>—</li>'}</ol></div><div class="h-box"><i>Général femmes</i><ol class="podium">${lead('W')||'<li>—</li>'}</ol></div></div></section>`;return}
  const t=team&&!team.startsWith('g:')&&tOf(team);if(!t||sport==='all'||t.sport==='ski'||t.id==='nl'){el.innerHTML='';return}
  const m=matches[t.id]||{};const x=rankOf(t.id);const f=formOf(t.id);const L=m.last&&m.last.opp?m.last:null;const N=m.next&&m.next.opp&&upcoming(m.next.date,t.sport)?m.next:null;
@@ -615,7 +636,7 @@ function renderHero(){const el=$('hero');const done=()=>{$('agenda').classList.t
   nextH=`<div class="vs3">${p[0]}<b class="sc t">${live?'<em class="liv">EN DIRECT</em>':hasTime(N.date)?hm(nd):'—'}</b>${p[1]}</div><span class="h-meta"><strong>${esc(until(nd,false))}</strong></span>${N.tv?`<span class="tvb">📺 ${esc(N.tv)}</span>`:''}`}
  const sl=swipeList();const si=sl.findIndex(z=>z.id===t.id);
  const nav=sl.length>1?`<div class="h-nav"><button data-step="-1" aria-label="Club précédent">‹</button><span>${sl.map((z,k)=>`<i class="${k===si?'on':''}" style="--d:${col(z.col)}"></i>`).join('')}</span><button data-step="1" aria-label="Club suivant">›</button></div>`:'';
- el.innerHTML=`<section class="hero" style="--c:${col(t.col)};--c2:${col(t.col2||t.col)}"><div class="h-top"><span class="crest${(t.ab||'').length>3?' sm':''}">${esc(t.ab||t.name.slice(0,3).toUpperCase())}</span><div><h2>${esc(t.name)}</h2><p>${esc(t.league||'')}${x?` · <b>${ord(x.r.rank)}</b> · ${esc(x.r.pts)} pts`:''}</p>${f.length?`<p class="h-frm">Forme ${formHTML(f)}</p>`:''}</div></div>
+ el.innerHTML=`<section class="hero" style="--c:${col(t.col)};--c2:${col(t.col2||t.col)}"><div class="h-top">${crestHTML(t)}<div><h2>${esc(t.name)}</h2><p>${esc(t.league||'')}${x?` · <b>${ord(x.r.rank)}</b> · ${esc(x.r.pts)} pts`:''}</p>${f.length?`<p class="h-frm">Forme ${formHTML(f)}</p>`:''}</div></div>
  <div class="h-two sm"><div class="h-box"><i>Dernier</i>${lastH}</div><div class="h-box"><i>Prochain</i>${nextH}</div></div>${nav}</section>`}
 function bubble(n){return n?`<span class="n">${n>99?'99+':n}</span>`:''}
 // ---------- photo sur la carte d'un club (gardee sur ce telephone) ----------
@@ -672,7 +693,7 @@ function renderFeed(){
  $('feed').innerHTML=banner+html+'</ul>';
 }
 const SPORTI={foot:'⚽',hockey:'🏒',ski:'⛷️'};
-function bandBadge(t){const ph=cardPhoto(t.id);return ph?`<i class="bb ph" style="--ph:url('${ph}')"></i>`:`<i class="bb">${esc(t.ab||t.name.slice(0,3).toUpperCase())}</i>`}
+function bandBadge(t){const ph=cardPhoto(t.id);const lg=t.id&&clubLogo(t.id);if(lg&&!ph)return `<i class="bb lgb"><img src="${esc(lg)}" alt="" onerror="this.parentNode.textContent='${esc(t.ab||'')}'"></i>`;return ph?`<i class="bb ph" style="--ph:url('${ph}')"></i>`:`<i class="bb">${esc(t.ab||t.name.slice(0,3).toUpperCase())}</i>`}
 function metaHTML(i,t,d,showTeam=true){const site=/^[a-z0-9.-]+\.[a-z]{2,}$/i.test(i.site||'')?i.site:'';
  return `${site?`<img src="https://www.google.com/s2/favicons?domain=${esc(site)}&sz=32" alt="" loading="lazy">`:''}<span class="src">${esc(i.source||'')}</span><span>${hasTime(i.date)?esc(ago(d)):''}</span>
    ${showTeam?`<span class="tag team">${SPORTI[t.sport]?SPORTI[t.sport]+' ':''}${esc(t.name)}</span>`:''}${i.cat==='transfert'?(i.rumeur===false?'<span class="tag transfert">Transfert officiel</span>':'<span class="tag rum">Rumeur</span>'+relTag(i)):i.cat?`<span class="tag ${i.cat==='club'?'actu':esc(i.cat)}">${esc(i.cat==='club'?'Actu':(CATNAME[i.cat]||i.cat))}</span>`:''}${nMore(i)?`<span class="tag nsrc" title="${nMore(i)+1} journaux">+${nMore(i)}</span>`:''}`}
@@ -784,14 +805,14 @@ function viewsFor(){return sport==='ski'?[['news','News'],['games','Courses'],['
 // sous-rubriques : un bouton par club du sport choisi
 function renderSubs(){const el=$('subs');const show=(sport==='foot'||sport==='hockey')&&view!=='skiers';el.hidden=!show;if(!show)return;
  const list=teams.filter(t=>okSport(t)&&t.sport!=='ski');
- el.innerHTML=`<button class="sub2 all" data-sub="" aria-pressed="${!team}">Tous</button>`+list.map(t=>`<button class="sub2" data-sub="${esc(t.id)}" style="--cc:${col(t.col)}" aria-pressed="${team===t.id}"><i></i>${esc(t.name)}</button>`).join('')}
+ el.innerHTML=`<button class="sub2 all" data-sub="" aria-pressed="${!team}">Tous</button>`+list.map(t=>`<button class="sub2" data-sub="${esc(t.id)}" style="--cc:${col(t.col)}" aria-pressed="${team===t.id}">${clubLogo(t.id)?`<img class="sl" src="${esc(clubLogo(t.id))}" alt="" onerror="this.remove()">`:'<i></i>'}${esc(t.name)}</button>`).join('')}
 function renderViews(){const vs=viewsFor();if(!vs.some(v=>v[0]===view))view='news';
  $('views').innerHTML=vs.map(([id,l])=>`<button class="vw" role="tab" data-vw="${id}" aria-pressed="${view===id}" aria-selected="${view===id}">${l}</button>`).join('');
  $('vNews').hidden=view!=='news';$('vTable').hidden=view!=='table';$('vGames').hidden=view!=='games'}
 // fiabilite des rumeurs (selon le journal ou le journaliste)
 const REL_HI=['kicker','skysports','sky.de','sky sport','bbc','theathletic','the athletic','nytimes','theguardian','guardian','lequipe','l\'equipe','record.pt','abola','a bola','ojogo','o jogo','24heures','rts.ch','blick','nzz','tagesanzeiger','fabrizio romano','romano','plettenberg','ornstein','here we go','sportbild','sueddeutsche','tz.de','abendzeitung','standard.co.uk','telegraph','football.london','rmc','footmercato','planetehockey','watson','le matin','lematin'];
 const REL_LO=['teamtalk','caughtoffside','footballinsider','football insider','hitc','express.co.uk','dailystar','daily star','thesun','the sun','mirror','sportwitness','africafoot','tribuna','fichajes','tottenhamhotspurnews','spurs-web','glorioso1904','canoticias','terra.com','eplindex','footballfancast','givemesport','fcbinside','90min','sport witness','team talk','fussballtransfers','todofichajes','fcinside'];
-function relTag(i){const t=norm([i.source,i.site,i.title,i.orig].join(' '));if(REL_HI.some(k=>t.includes(k)))return '<span class="tag rel">Source fiable</span>';if(REL_LO.some(k=>t.includes(k)))return '<span class="tag unrel">À vérifier</span>';return ''}
+function relTag(i){const t=norm([i.source,i.site,i.title,i.orig].concat(moreOf(i).map(m=>m.source+' '+(m.site||''))).join(' '));if(REL_HI.some(k=>t.includes(k)))return '<span class="tag rel">Source fiable</span>';if(REL_LO.some(k=>t.includes(k)))return '<span class="tag unrel">À vérifier</span>';return ''}
 // l'essentiel : les 5 news qui comptent le plus aujourd'hui
 function weight(i){let w=0;const tr=i.cat==='transfert';if(tr&&i.rumeur===false)w+=6;else if(tr)w+=2+(relTag(i).includes('rel"')?2:0);
  if(i.cat==='blessure')w+=4;if(i.cat==='match')w+=i.summary?4:2;if(i.cat==='coulisses')w+=1;if(i.cat==='club')w+=1;w+=1.5*Math.min(4,nMore(i));if(i.summary)w+=1;return w}

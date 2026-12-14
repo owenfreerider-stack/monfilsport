@@ -258,11 +258,17 @@ OTHER_SPORTS = ["hoquei", "hoquei em patins", "basquetebol", "basket", "basketba
                 "feminino", "feminina", "women's", "frauen", "basquete", "pallavolo", "pallacanestro", "rugby", "raguebi",
                 "rugbi", "vrac"]
 
+LOW_SRC = ["fcbinside", "fcinside", "tribuna", "fichajes", "sportwitness", "sport witness", "teamtalk", "caughtoffside",
+           "footballinsider", "hitc", "givemesport", "footballfancast", "tottenhamhotspurnews", "spurs-web", "glorioso1904",
+           "africafoot", "90min", "fussballtransfers", "eplindex", "canoticias", "dailystar", "express.co.uk"]
+
 def score(n, skier_kw):
     s = {"coulisses": 3.5, "transfert": 2.6, "blessure": 2.2, "match": 1.8, "club": 1.0}.get(n["cat"], 1)
     src = norm(n.get("source", "") + " " + n.get("site", ""))
     if any(k in src for k in TRUSTED):
         s += 2
+    if any(k in src for k in LOW_SRC):  # sites de fans / a rumeurs : passent apres les vrais journaux
+        s -= 2
     if n.get("lang") == "fr":
         s += 0.6
     if n["team"] == "ski" and has_kw(norm(n["title"]), skier_kw):
@@ -1458,6 +1464,8 @@ FIS_PLACE = {"val gardena-groeden": "Val Gardena", "val gardena-groeden suedtiro
              "cortina d'ampezzo": "Cortina", "madonna di campiglio": "Madonna di Campiglio", "kronplatz": "Kronplatz"}
 MON = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
 
+FIS_PODIUM = {}
+
 def fis_races():
     now = datetime.now(timezone.utc)
     season = now.year + 1 if now.month >= 7 else now.year
@@ -1477,7 +1485,7 @@ def fis_races():
         m2 = re.search(r"(\d{1,2})-(\d{1,2}) (\w{3}) (\d{4})", rest[:3000])
         if m2:
             end = datetime(int(m2.group(4)), MON[m2.group(3).lower()], int(m2.group(2)), tzinfo=timezone.utc)
-        if now - timedelta(days=1) <= end <= now + timedelta(days=24):
+        if now - timedelta(days=9) <= end <= now + timedelta(days=24):
             todo.append(eid)
             pm = re.search(r'class="bold clip[^"]*">\s*([^<]+?)\s*<', rest)
             if pm:
@@ -1485,6 +1493,9 @@ def fis_races():
     fetched = 0
     for eid in todo:
         c = cache.get(eid) or {}
+        last_day = max([r["date"] for r in c.get("races", [])] or [""])
+        if last_day and last_day < (now - timedelta(days=1)).strftime("%Y-%m-%dT%H:%M:%SZ"):
+            continue  # etape terminee : plus besoin de la relire
         if c.get("at", 0) > time.time() - 8 * 3600 or fetched >= 14:
             continue
         try:
@@ -1496,7 +1507,7 @@ def fis_races():
             for row in h.split('class="table-row reset-padding ')[1:]:
                 iso = re.search(r'data-iso-date="([^"]+)"', row)
                 disc = re.search(r'<div class="clip">\s*([^<]+?)\s*</div>', row)
-                g = re.search(r"gender__item_([mw])", row)
+                g = re.search(r"gender__item_([mwl])", row)  # l = dames
                 place = re.search(r'justify-left gray">\s*([^<]+?\([A-Z]{3}\))\s*</div>', row)  # "Lieu (PAYS)", pas le TCM
                 if not (iso and disc and g) or "training" in disc.group(1).lower() or ">TRA<" in row:
                     continue
@@ -1507,14 +1518,44 @@ def fis_races():
                 pl = re.sub(r"\s+S(ü|ue)dtirol$", "", pl)
                 pl = FIS_PLACE.get(pl.lower(), pl)
                 nm = FIS_DISC.get(disc.group(1).lower(), disc.group(1))
+                rid = re.search(r"raceid=(\d+)", row)
                 races.append({"date": dt.strftime("%Y-%m-%dT%H:%M:%SZ"), "label": f"{nm} · {pl}" if pl else nm,
-                              "who": "Hommes" if g.group(1) == "m" else "Femmes", "tv": "RTS 2"})
+                              "who": "Hommes" if g.group(1) == "m" else "Femmes", "tv": "RTS 2", "rid": rid.group(1) if rid else ""})
             cache[eid] = {"at": time.time(), "races": races}
             time.sleep(3)
         except Exception as e:
             print(f"  ! ski FIS {eid}: {e}", file=sys.stderr)
+    # podium de la derniere course de chaque sexe
+    pods = cache.get("_podium", {})
+    allr = [r for k in todo for r in (cache.get(k) or {}).get("races", [])]
+    lim = (now - timedelta(hours=3)).strftime("%Y-%m-%dT%H:%M:%SZ")
+    for who in ("Hommes", "Femmes"):
+        past = sorted([r for r in allr if r["who"] == who and r["date"] < lim and r.get("rid")], key=lambda r: r["date"])
+        if not past or (pods.get(who) or {}).get("rid") == past[-1]["rid"]:
+            continue
+        r = past[-1]
+        try:
+            t = get(f"https://www.fis-ski.com/DB/general/results.html?sectorcode=AL&raceid={r['rid']}", timeout=30).decode("utf-8", "replace")
+            pod = []
+            for card in t.split('class="podium-item')[1:4]:
+                rk = re.search(r'result-card__rank">(\d)', card)
+                nm = re.search(r'result-card__name">\s*([^<]+?)\s*<', card)
+                tm = re.search(r'result-card__result">([^<]*)<', card)
+                nat = re.search(r"flag-([A-Z]{3})", card)
+                if rk and nm:
+                    parts = htmlmod.unescape(nm.group(1)).split()
+                    lastn = [x for x in parts if x.isupper() and len(x) > 1]
+                    name = " ".join([x for x in parts if x not in lastn] + [x.capitalize() for x in lastn])
+                    pod.append({"rank": int(rk.group(1)), "name": name, "nat": nat.group(1) if nat else "", "time": (tm.group(1) if tm else "").strip()})
+            if pod:
+                pods[who] = {"rid": r["rid"], "date": r["date"], "label": r["label"], "podium": sorted(pod, key=lambda x: x["rank"])}
+        except Exception as e:
+            print(f"  ! ski podium {who}: {e}", file=sys.stderr)
     cache = {k: v for k, v in cache.items() if k in todo}
+    cache["_podium"] = pods
     save("ski_fis.json", cache)
+    FIS_PODIUM.clear()
+    FIS_PODIUM.update(pods)
     out, seen = [], set()
     for r in (r for k in todo for r in (cache.get(k) or {}).get("races", [])):
         if (r["date"], r["who"]) not in seen:
@@ -1537,7 +1578,8 @@ def update_matches(teams, old, ids):
             have = {(r["date"][:10], r["who"]) for r in fis}  # la FIS a le dernier mot (courses deplacees, heures)
             up = sorted([r for r in fis if r["date"][:10] >= today] + [r for r in up if (r["date"][:10], r["who"]) not in have],
                         key=lambda r: r["date"])
-        out["ski"] = {"races": [dict(r, tv="RTS 2") for w in ("Hommes", "Femmes") for r in [x for x in up if x["who"] == w][:8]]}
+        out["ski"] = {"races": [dict(r, tv="RTS 2") for w in ("Hommes", "Femmes") for r in [x for x in up if x["who"] == w][:8]],
+                      "podium": dict(FIS_PODIUM)}
     for t in teams:
         if not t.get("tsdb") or t.get("sport") == "ski":
             continue
