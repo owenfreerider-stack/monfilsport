@@ -1,5 +1,57 @@
 [
  {
+  "id": "zsc-1626d30bfe",
+  "team": "zsc",
+  "title": "Le héros champion du ZSC renforce Langnau lors de la Coupe Spengler",
+  "source": "Blick",
+  "site": "blick.ch",
+  "url": "https://www.blick.ch/sport/eishockey/nl/klub-news-neuigkeiten-zu-scl-tigers/y46g7nn",
+  "date": "2026-12-14T13:18:44Z",
+  "added": 1797257631657,
+  "cat": "club",
+  "lang": "de",
+  "link": "https://www.blick.ch/sport/eishockey/nl/klub-news-neuigkeiten-zu-scl-tigers/y46g7nn",
+  "desc": "Die SCL Tigers haben ihre Verstärkungen für den Spengler Cup komplett. Neu wird auch ZSC-Stürmer Chris Balstisberger für die Emmentaler auflaufen.",
+  "tr": 1,
+  "orig": "ZSC-Meisterheld verstärkt Langnau am Spengler Cup",
+  "from": "de",
+  "cv": 2,
+  "dchk": 1,
+  "summary": "Les Tigers SCL ont complété leurs renforts pour la Coupe Spengler. L'attaquant du ZSC Chris Balstisberger jouera également pour l'Emmental. Avec l'équipe zurichoise, Baltisberger a remporté cinq titres de champion de Suisse et la League des champions de hockey. En 2018, il faisait également partie de l'équipe nationale suisse qui a remporté l'argent à la Coupe du monde. A Davos, il y a une réunion de famille. L'effectif du tournoi comprend donc un total de 27 joueurs.",
+  "mix": 1,
+  "sumsrc": [
+   "zsc-1626d30bfe"
+  ],
+  "sv": 4
+ },
+ {
+  "id": "bayern-d8224bcf59",
+  "team": "bayern",
+  "title": "Quatre nouvelles pistes : le Bayern explore intensivement le marché des transferts",
+  "source": "FCBinside",
+  "site": "fcbinside.de",
+  "url": "https://fcbinside.de/2026/12/14/vier-neue-spuren-bayern-sondiert-intensiv-den-transfermarkt/",
+  "date": "2026-12-14T13:00:33Z",
+  "added": 1797257592643,
+  "cat": "transfert",
+  "lang": "de",
+  "rumeur": true,
+  "link": "https://fcbinside.de/2026/12/14/vier-neue-spuren-bayern-sondiert-intensiv-den-transfermarkt/",
+  "desc": "Ob der FC Bayern im Winter auf dem Transfermarkt zuschlägt, ist weiterhin offen. Während sich die Verantwortlichen mit öffentlichen Aussagen zurückhalten, kursieren zahlreiche Gerüchte rund um potenzielle Neuzugänge. Zuletzt führten vier neue Transfer-Spuren nach München. Die Bayern-Bosse wollen erst nach dem letzten Pflichtspiel des Jahres, kommenden Freitag gegen Werder Bremen, über mögliche Wintertransfers entscheiden. An […] Der Beitrag Vier neue Spuren: Bayern sondiert intensiv den Transfermarkt erschien zuerst auf FCBinside - Aktuelle FC Bayern News .",
+  "feed_all": 1,
+  "tr": 1,
+  "orig": "Vier neue Spuren: Bayern sondiert intensiv den Transfermarkt",
+  "from": "de",
+  "cv": 2,
+  "dchk": 1,
+  "summary": "Quatre nouvelles rumeurs de transfert circulent au FC Bayern. Les Munichois sont apparemment préoccupés par plusieurs positions. Reste à savoir si le FC Bayern arrivera sur le marché des transferts cet hiver. Selon Herbert Hainer, cela ne devrait pas échouer en raison des possibilités financières. Une chose est claire : après la défaite 3-1 contre Hoffenheim, la pression a nettement augmenté. Les supporters du FCB, en particulier, réclament de toute urgence des renforts en personnel en janvier.",
+  "mix": 1,
+  "sumsrc": [
+   "bayern-d8224bcf59"
+  ],
+  "sv": 4
+ },
+ {
   "id": "spurs-cb41da612a",
   "team": "spurs",
   "title": "Pourquoi Tottenham est prêt à infliger une première boucle de neuf ans à Hull City",
@@ -67,10 +119,14 @@
   "cv": 2,
   "link": "https://www.teamtalk.com/tottenham-hotspur/bayern-munich-plotting-gut-wrenching-mikey-moore-swoop-report",
   "dchk": 1,
-  "summary": "Le Bayern Munich aurait préparé un raid sensationnel sur Tottenham Hotspur pour l'un des jeunes talents d'élite du club, après l'avoir vu de près cette saison. Après un début de vie difficile en Allemagne, Moore a commencé à faire la une des journaux et a marqué un brillant doublé lors d'une défaite 4-1 contre le RB Leipzig ce week-end. Cela l'a amené à sept buts au cours de la saison, et maintenant un rapport de Football Insider affirme que l'équipe de Vincent Kompany « admire depuis longtemps le joueur de 19 ans » et le considère comme un « énorme talent » qu'ils « peuvent développer pour devenir une star de la première équipe à l'Allianz Arena ». Cependant, Tottenham rendra probablement presque impossible pour les géants allemands de transformer leur intérêt en quelque chose de plus concret que cela, étant donné à quel point ils apprécient Moore.",
-  "mix": 2,
+  "summary": "Les médias allemands ont fait l'éloge de la star de Tottenham Hotspur, Mikey Moore, après que le joueur de 19 ans ait marqué un doublé pour Cologne lors d'une défaite 4-1 contre le RB Leipzig samedi après-midi. L'ailier a obtenu un prêt d'une saison avec l'équipe de Bundesliga au cours de l'été, les Spurs souhaitant que l'adolescent acquière une expérience plus précieuse en équipe première après avoir excellé chez les Rangers la saison dernière. Il a ouvert son compteur de buts lors du match nul 1-1 du mois dernier contre le Bayern Munich, avant de véritablement retrouver sa forme contre le RB Leipzig samedi. Contrôle du ballon, finition – un but parfait. Selon FotMob, le jeune compte trois buts et une passe décisive en 12 matches de championnat cette saison, après avoir joué 808 minutes. \"Il a également converti sa course en solo pour porter le score à 2-0 et aurait pu réussir un tour du chapeau sans faute en 35 minutes si Saïd El Mala l'avait laissé tirer le penalty.",
+  "mix": 5,
   "sumsrc": [
-   "spurs-a536f02717"
+   "spurs-52e114f743",
+   "spurs-7990361d0f",
+   "spurs-9a0542bc82",
+   "spurs-a536f02717",
+   "spurs-a8908898e1"
   ],
   "sv": 4,
   "more": [
@@ -81,8 +137,7 @@
     "site": "football.london",
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWlNIVDl1U3JHY1htdWdSaWt2WVlNQU1rdmVnVk1iaFRDckZoVlNRVTU5NzNST3E5SE81cW5fR3RoRkhuZ0VqM0RhMjF0TEpjeDdXUVQ0X0xtV3ZFZUcwaDF4Y3p6N1FHdGF6eFhwMktvWHppMGRyUko5c2xaWDlJMWlvZDEzVVh0Zk51RzF3Y1V3bk1aNjZ6N3llNkfSAaIBQVVfeXFMTjRqckdIdUVoYWpjdTZJOUdMcFZULWFwQThZNVdrbzZGdjBDSGZncnVnaWpYY0RDN28yZVVOT1RJQV9FaV94U2FaLXEtZXZlVWJMWXd1WXhHcXpuX0EzLWFhazFmWkZsWmxfYWNfakZ2LVlEU1pPNWRfaXhPdlN2Q3RFT2hzMVVrWDRpUXRvNGt2Zk14UnB0clBXUjJOX1d6ZFlB?oc=5",
     "link": "https://www.football.london/tottenham-hotspur-fc/news/mikey-moore-spurs-koln-bundesliga-35048444",
-    "date": "2026-12-12T19:21:35Z",
-    "summary": "Les médias allemands ont fait l'éloge de la star de Tottenham Hotspur, Mikey Moore, après que le joueur de 19 ans ait marqué un doublé pour Cologne lors d'une défaite 4-1 contre le RB Leipzig samedi après-midi. L'ailier a obtenu un prêt d'une saison avec l'équipe de Bundesliga au cours de l'été, les Spurs souhaitant que l'adolescent acquière une expérience plus précieuse en équipe première après avoir excellé chez les Rangers la saison dernière. Il a ouvert son compteur de buts lors du match nul 1-1 du mois dernier contre le Bayern Munich, avant de véritablement retrouver sa forme contre le RB Leipzig samedi. Contrôle du ballon, finition – un but parfait. Selon FotMob, le jeune compte trois buts et une passe décisive en 12 matches de championnat cette saison, après avoir joué 808 minutes. \"Il a également converti sa course en solo pour porter le score à 2-0 et aurait pu réussir un tour du chapeau sans faute en 35 minutes si Saïd El Mala l'avait laissé tirer le penalty."
+    "date": "2026-12-12T19:21:35Z"
    },
    {
     "id": "spurs-52e114f743",
@@ -128,8 +183,7 @@
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdU4xM0l1b1g1TDRhcVpNZGM4SER0R1U1M0l2VkxzTy1wZHZNV1V0LW9PMndBVXhhVnloVTl6Z0RVZDVQUjVUZEVLQXZ0YmdrVHJSV1RlSDFJSGdyNDZXSHpvSkxQY1IwME5lWUZWM2U1ZHF0RWhWRjVTNEJLMmZCUl9aUERmQWR3elpoUnBjUjR6MnJYdy1CdkJheXFRRnB2a0xDMlkwTWdKR3R0d0ZrYjlHODJIa2VGY2J5azhCOFh2RHV6a1lF?oc=5",
     "date": "2026-12-13T10:26:43Z"
    }
-  ],
-  "summary1": "Le Bayern Munich aurait préparé un raid sensationnel sur Tottenham Hotspur pour l'un des jeunes talents d'élite du club, après l'avoir vu de près cette saison. Après un début de vie difficile en Allemagne, Moore a commencé à faire la une des journaux et a marqué un brillant doublé lors d'une défaite 4-1 contre le RB Leipzig ce week-end. Cela l'a amené à sept buts au cours de la saison, et maintenant un rapport de Football Insider affirme que l'équipe de Vincent Kompany « admire depuis longtemps le joueur de 19 ans » et le considère comme un « énorme talent » qu'ils « peuvent développer pour devenir une star de la première équipe à l'Allianz Arena ». Cependant, Tottenham rendra probablement presque impossible pour les géants allemands de transformer leur intérêt en quelque chose de plus concret que cela, étant donné à quel point ils apprécient Moore."
+  ]
  },
  {
   "id": "ski-4afd962ac0",
@@ -149,7 +203,7 @@
   "from": "de",
   "cv": 2,
   "dchk": 1,
-  "summary": "Seul un quart de la Coupe du monde de ski est terminé. Mais une bataille passionnante pour le gros ballon se prépare déjà. Ramenez la victoire à la maison sur cette pente brutale. Avec son triomphe en slalom, Pinheiro Braathen a pris la 5ème place. Bode Miller a connu pour la dernière fois un excellent départ il y a 22 ans. L'Américain, vainqueur du classement général de la Coupe du Monde avec 194 points d'avance à l'issue de la saison 2004/05, a également réalisé son 5ème à Val d'Isère.",
+  "summary": "Seul un quart de la Coupe du monde de ski est terminé. Mais une bataille passionnante pour le gros ballon se prépare déjà. Ramenez la victoire à la maison sur cette pente brutale. Avec son triomphe en slalom, Pinheiro Braathen a pris la 5ème place. Bode Miller a connu pour la dernière fois un excellent départ il y a 22 ans.",
   "mix": 1,
   "sumsrc": [
    "ski-4afd962ac0"
@@ -184,7 +238,7 @@
  {
   "id": "lhc-43ee3b7304",
   "team": "lhc",
-  "title": "SIERRE – Et Douay rebondit en Valais!",
+  "title": "À peine son engagement temporaire d’un mois avec le Genève-Servette HC arrivé à échéance",
   "source": "Planète Hockey",
   "site": "planetehockey.com",
   "url": "https://planetehockey.com/sierre-et-douay-rebondit-en-valais/",
@@ -203,12 +257,13 @@
   "sumsrc": [
    "lhc-43ee3b7304"
   ],
-  "sv": 4
+  "sv": 4,
+  "title0": "SIERRE – Et Douay rebondit en Valais!"
  },
  {
   "id": "lhc-cf5f1eb330",
   "team": "lhc",
-  "title": "GENÈVE – Fin de contrat pour Flo Douay",
+  "title": "Le 23 octobre dernier, les Aigles devaient composer avec de nombreux blessés et Floran Douay avait répondu présent…",
   "source": "Planète Hockey",
   "site": "planetehockey.com",
   "url": "https://planetehockey.com/geneve-fin-de-contrat-pour-flo-douay/",
@@ -227,7 +282,8 @@
   "sumsrc": [
    "lhc-cf5f1eb330"
   ],
-  "sv": 4
+  "sv": 4,
+  "title0": "GENÈVE – Fin de contrat pour Flo Douay"
  },
  {
   "id": "spurs-0b5a0632ce",
@@ -444,7 +500,7 @@
  {
   "id": "bayern-fb44ff4b11",
   "team": "bayern",
-  "title": "Avec Derry Scherhant du SC Freiburg, le Bayern devrait également avoir un œil sur d'éventuelles alternatives pour…",
+  "title": "Un voyage secret à Liverpool ? Eberl commente les rumeurs concernant Ngumoha",
   "source": "FCBinside",
   "site": "fcbinside.de",
   "url": "https://fcbinside.de/2026/12/14/geheimer-liverpool-trip-eberl-aeussert-sich-zu-ngumoha-geruechten/",
@@ -461,11 +517,11 @@
   "from": "de",
   "cv": 2,
   "dchk": 1,
-  "summary": "Max Eberl wurde mit Gerüchten über eine Transferreise nach Liverpool konfrontiert und wich der Frage aus. Nach dem 3:5 gegen Slavia Prag verliert der FC Bayern auch bei der TSG Hoffenheim mit 1:3. Cinq jours après une défaite humiliante contre le Slavia Prague en Ligue des champions (3-5), le Bayern Munich s’est incliné sur la pelouse d’Hoffenheim, ce dimanche en Bundesliga (3-1). Bereits im vergangenen Sommer hatten sich die Münchner intensiv um den englischen Flügelspieler bemüht. Red.), haben wir gerade nur Lucho Díaz auf dem Platz. Das ist ein bisschen wie, wenn bei den drei Musketieren nur noch einer da wäre. Nach dem 3:5-Debakel in Prag gab es beim FC Bayern laut Vincent Kompany eine ehrliche wie deutliche Analyse. Vincent Kompany évoque sa méthode de management et la pression sur le Bayern Munich après sa défaite 5-3 face au Slavia Prague en Ligue des champions.",
-  "mix": 6,
+  "summary": "Max Eberl a été confronté à des rumeurs concernant un transfert à Liverpool et a esquivé la question. Après le 3:5 contre le Slavia Prague, le FC Bayern a également perdu 1:3 au TSG Hoffenheim. Il ne croit plus qu'ils seront champions. L'équipe munichoise avait déjà déployé des efforts intensifs pour recruter l'ailier anglais l'été dernier. Red.), nous n’avons actuellement que Lucho Díaz sur le terrain. C'est un peu comme s'il ne restait plus qu'un des trois mousquetaires.",
+  "mix": 4,
   "sumsrc": [
    "bayern-20b935b395",
-   "bayern-da8b49d34a",
+   "bayern-d22f3d2bb0",
    "bayern-fa06ffb4ff",
    "bayern-fb44ff4b11"
   ],
@@ -478,8 +534,7 @@
     "site": "kicker.de",
     "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZ1NhNXVSeVhTLXlKQlNLcmtDbkVZRUFJMFdhVlN3akFBT2xhNFN0UVFOU1VtejEwNkNMcFhqMk1PeXAwN005cnlCOU5SY3V4akMxTkpic081T3VXUnFEa3JEeW8tcjlTR2wxTDNTbGhRcGRxU21JY1ZhNW5sSFFoaDlEQ3hhS192anZWdXFMdkxKNjA?oc=5",
     "link": "https://www.kicker.de/du-hast-keine-ausreden-kompany-vor-wichtigen-aufgaben-1280929/video",
-    "date": "2026-12-13T22:05:23Z",
-    "summary": "5 coachs passés par la Bundesliga qui pourraient remplacer Vincent Kompany sur le banc du Bayern Munich. Darum haben wir es nicht verdient, heute etwas nach Hause mitzunehmen“, lautete das ernüchternde Fazit von Abwehrspieler Jonathan Tah am DAZN-Mikrofon. Cinq jours après avoir pris l’eau à domicile contre le Slavia Prague (3-5), en Ligue des champions, le club bavarois s’est incliné ce dimanche sur le terrain de Hoffenheim (1-3), à l’occasion de la 13e journée de Bundesliga. Problem: Nur 60 Sekunden später stand Asllani erneut am Elfmeterpunkt, weil Aleksandar Pavlovic Hlozek von hinten mit dem Fuß traf. Libre de tout contrat depuis son départ de Bologne en septembre 2026, l’Italien de 41 ans passé par Schalke 04 et Leipzig a déjà démontré ses capacités à évoluer avec des joueurs de haut niveau."
+    "date": "2026-12-13T22:05:23Z"
    },
    {
     "id": "bayern-d22f3d2bb0",
@@ -488,8 +543,7 @@
     "site": "bild.de",
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSy1qY1lQc0pIVGFhMHZ6Nndwc0NPclprM21UNng4RGxxRl9tLS1pbG53SGxNWWpXbF9jeDhqMkxReDhxOEZFLUdIV2tBdHNLams1Q01EaWc0Y200dzc4Z1IzTF9rNE5Ndzd2Nk5seGdyejZmbUk3TEdMSk1mMWJXQzhsVExsSVFiN3l4VV9yVkZxd25wOTMzQ21YNnhuU3JBTHFEVVVrRkJodHgzTlNuUDg0RG1uc0ZhT25vMGIxV0owUVpqQ2ln?oc=5",
     "link": "https://www.bild.de/sport/fussball/fc-bayern-didi-hamann-schlaegt-nach-peinlich-pleite-gegen-prag-alarm-6b1d46a68324fcf23b741a81",
-    "date": "2026-12-12T13:17:29Z",
-    "summary": "Nach dem 3:5-Debakel in Prag gab es beim FC Bayern laut Vincent Kompany eine ehrliche wie deutliche Analyse. Vincent Kompany évoque sa méthode de management et la pression sur le Bayern Munich après sa défaite 5-3 face au Slavia Prague en Ligue des champions. Er glaubt nicht mehr, dass sie Meister werden. Didi Hamann greift den Coach nun direkt an. Vor dem Bundesliga-Spiel bei der TSG Hoffenheim am Sonntag (17.30 Uhr) sieht Sky-Experte Hamann vor allem ein Problem: die körperliche Verfassung der Münchner! Bitter: Auch Superstar Michael Olise (25) droht, gegen Hoffenheim auszufallen."
+    "date": "2026-12-12T13:17:29Z"
    },
    {
     "id": "bayern-20b935b395",
@@ -547,9 +601,7 @@
     "date": "2026-12-12T18:05:00Z",
     "link": "https://madeinfoot.ouest-france.fr/infos/article-bayern-munich-vincent-kompany-annonce-le-forfait-de-michael-olise-qui-a-joue-en-souffrant-enormement-dernierement-548941.html"
    }
-  ],
-  "title0": "Un voyage secret à Liverpool ? Eberl commente les rumeurs concernant Ngumoha",
-  "summary1": "Max Eberl wurde mit Gerüchten über eine Transferreise nach Liverpool konfrontiert und wich der Frage aus. Nach dem 3:5 gegen Slavia Prag verliert der FC Bayern auch bei der TSG Hoffenheim mit 1:3. Cinq jours après une défaite humiliante contre le Slavia Prague en Ligue des champions (3-5), le Bayern Munich s’est incliné sur la pelouse d’Hoffenheim, ce dimanche en Bundesliga (3-1). Bereits im vergangenen Sommer hatten sich die Münchner intensiv um den englischen Flügelspieler bemüht. Red.), haben wir gerade nur Lucho Díaz auf dem Platz. Das ist ein bisschen wie, wenn bei den drei Musketieren nur noch einer da wäre."
+  ]
  },
  {
   "id": "bayern-38649f9433",
@@ -592,7 +644,7 @@
  {
   "id": "bayern-0f76baf8c8",
   "team": "bayern",
-  "title": "Au début de la saison 1978/79, après quelques années glorieuses avec trois victoires en coupe nationale et trois…",
+  "title": "Presque fini au HSV : Uli Hoeneß et le presque changement qui aurait tout changé",
   "source": "tz",
   "site": "tz.de",
   "url": "https://www.tz.de/sport/fc-bayern/uli-hoeness-beim-fc-bayern-warum-sein-hsv-transfer-1978-platzte-94637197.html",
@@ -609,14 +661,26 @@
   "from": "de",
   "cv": 2,
   "dchk": 1,
-  "summary": "Uli Hoeneß était sur le point de rejoindre HSV en 1978. Mais un diagnostic de genou et une apparition à la télévision ont tout changé. D’abord en tant que joueur, mais surtout plus tard en tant que manager et président. Mais cela a failli ne pas se produire. Au début de la saison 1978/79, après quelques années glorieuses avec trois victoires en coupe nationale et trois titres de champion d'Allemagne, Hoeneß n'était plus un joueur régulier sous la direction de l'entraîneur du Bayern de l'époque, Gyula Lorant. La star de longue date du Bayern avait déjà effectué un entraînement d'essai avec sa nouvelle équipe désignée, qui, selon le Sport Bild (numéro 6.",
-  "mix": 1,
+  "summary": "Uli Hoeneß était sur le point de rejoindre HSV en 1978. Mais un diagnostic de genou et une apparition à la télévision ont tout changé. D’abord en tant que joueur, mais surtout plus tard en tant que manager et président. Mais cela a failli ne pas se produire. Au début de la saison 1978/79, après quelques années glorieuses avec trois victoires en coupe nationale et trois titres de champion d'Allemagne, Hoeneß n'était plus un joueur régulier sous la direction de l'entraîneur du Bayern de l'époque, Gyula Lorant. La star de longue date du Bayern avait déjà effectué un entraînement d'essai avec sa nouvelle équipe désignée, qui, selon le Sport Bild (numéro 6. Le FC Bayern Munich a une histoire émouvante.",
+  "mix": 2,
   "sumsrc": [
    "bayern-0f76baf8c8"
   ],
   "sv": 4,
-  "more": [],
-  "title0": "Presque fini au HSV : Uli Hoeneß et le presque changement qui aurait tout changé"
+  "more": [
+   {
+    "id": "bayern-c7130af8c3",
+    "title": "Presque fini au HSV : Uli Hoeneß et le déménagement qui aurait tout changé",
+    "source": "tz",
+    "site": "tz.de",
+    "url": "https://www.tz.de/sport/fc-bayern/uli-hoeness-beim-fc-bayern-warum-sein-hsv-transfer-1978-platzte-94637197.html",
+    "link": "https://www.tz.de/sport/fc-bayern/uli-hoeness-beim-fc-bayern-warum-sein-hsv-transfer-1978-platzte-94637197.html",
+    "date": "2026-12-14T08:06:19Z",
+    "desc": "Uli Hoeneß stand 1978 kurz vor einem Wechsel zum HSV. Doch ein Knie-Befund und ein TV-Auftritt änderten alles. Unser Blick ins Archiv von Absolut Bayern.",
+    "summary": "Uli Hoeneß était sur le point de rejoindre HSV en 1978. Mais un diagnostic de genou et une apparition à la télévision ont tout changé. Le FC Bayern Munich a une histoire émouvante. D’abord en tant que joueur, mais surtout plus tard en tant que manager et président. Au début de la saison 1978/79, après quelques années glorieuses avec trois victoires en coupe nationale et trois titres de champion d'Allemagne, Hoeneß n'était plus un joueur régulier sous la direction de l'entraîneur du Bayern de l'époque, Gyula Lorant. La star de longue date du Bayern avait déjà effectué un entraînement d'essai avec sa nouvelle équipe désignée, qui, selon le Sport Bild (numéro 6."
+   }
+  ],
+  "summary1": "Uli Hoeneß était sur le point de rejoindre HSV en 1978. Mais un diagnostic de genou et une apparition à la télévision ont tout changé. D’abord en tant que joueur, mais surtout plus tard en tant que manager et président. Mais cela a failli ne pas se produire. Au début de la saison 1978/79, après quelques années glorieuses avec trois victoires en coupe nationale et trois titres de champion d'Allemagne, Hoeneß n'était plus un joueur régulier sous la direction de l'entraîneur du Bayern de l'époque, Gyula Lorant. La star de longue date du Bayern avait déjà effectué un entraînement d'essai avec sa nouvelle équipe désignée, qui, selon le Sport Bild (numéro 6."
  },
  {
   "id": "bayern-be3be06b13",
@@ -947,7 +1011,7 @@
  {
   "id": "nl-e7308fd95c",
   "team": "nl",
-  "title": "Le temps de Mirko Pantkowski avec les Tigres de Straubing est à nouveau terminé",
+  "title": "Le temps de Mirko Pantkowski avec les Tigers de Straubing est à nouveau terminé",
   "source": "eishockey-magazin.com",
   "site": "eishockey-magazin.com",
   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPOGtFWlFPUlo4NGJ3UDBTQ215QjdmNGZPNkp3SmYtTzAzbTVESVlTQ0xoUXdMSHBDRlQwLS0xLXdrYmpyR2F3MEl0cHNTRHZQZFpkMzJ1MGo5QmJ1NWU0Q0xZOVNzVVREcHpQRm1JOWlpa1JpTEF5Y0FOWGF3a2J0MldaZVhTUUhDaVh5alpObERqRkkyQVZLMVFoYWR0UHJZSDY0d29COUVEbjc2RC1jN2pxcXIyOUctcUhkaw?oc=5",
@@ -1503,11 +1567,13 @@
   "cv": 2,
   "link": "https://www.sueddeutsche.de/bayern/fussball-bundesliga-klare-comeback-plaene-von-kane-level-wieder-erreichen-dpa.urn-newsml-dpa-com-20090101-261213-930-141741",
   "dchk": 1,
-  "summary": "Le FC Bayern devra se passer de Harry Kane pendant plusieurs mois. L'attaquant révèle ce qui est particulièrement important lors de son retour sur le terrain. Le joueur de 33 ans s'est fixé des objectifs ambitieux pour son retour et souhaite attaquer à nouveau dans la phase cruciale de la saison. Récompense bien méritée pour une année exceptionnelle, tant avec les champions allemands du record qu'avec l'équipe nationale anglaise. Au FC Köln, il a subi une déchirure du ligament syndesmotique à la cheville gauche fin novembre. «Je me sentais mieux que jamais.",
-  "mix": 3,
+  "summary": "Mehrere Monate muss der FC Bayern auf Harry Kane verzichten. Harry Kane est élu personnalité sportive de l’année 2026 par la BBC après un Ballon d’Or historique et des titres remportés avec le Bayern Munich. Direkt aus dem dpa-Newskanal: Dieser Text wurde automatisch von der Deutschen Presse-Agentur (dpa) übernommen und von der SZ-Redaktion nicht bearbeitet. Der 33-Jährige hat sich für sein Comeback ambitionierte Ziele gesetzt und möchte in der entscheidenden Phase der Saison wieder angreifen. FC Köln hatte er Ende November einen Syndesmosebandriss im linken Sprunggelenk erlitten. En tous cas, Vincent Kompany est encore soutenu par ses joueurs.",
+  "mix": 5,
   "sumsrc": [
+   "bayern-102c07ec9e",
    "bayern-3f10912a7f",
    "bayern-6cc643617f",
+   "bayern-a51c4249de",
    "bayern-da9d3a748a"
   ],
   "sv": 4,
@@ -1529,6 +1595,32 @@
     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSE5XT3FGVm0yV3c4TUZ6WVJVUjFkcVJHWWFJY2t5Q044TnlJbGpfXzFaRndWeERMRlBlQ1pzenNQV0xLczBUOXZLMU9taUpDVGFhZzRWejJiTFZvSWlYbDRuV1dqZXk2Ti1jRlh1ZGRDd19MY2dXVi03ZnVIV1YzM1VGcmtOOHU3U0xGdExjOEt2aW9nbVNabU5wREROaTZKNVkwdFpyNWNFcFkyV0h1bmlJVWZaRExfam1kak5Qc1FxcGJVekF2ZnFkVjAwRVNhalZ3RXVfMEZxSzFEeVFB?oc=5",
     "date": "2026-12-14T09:37:06Z",
     "link": "https://www.bild.de/sport/fussball/fc-bayern-lustiger-moment-bei-ehrung-von-harry-kane-zur-sports-personality-of-the-year-6b1fae82f68742fe093ee0f8"
+   },
+   {
+    "id": "bayern-a51c4249de",
+    "title": "Harry Kane sacré personnalité sportive de l’année 2026 par la BBC après un Ballon d’Or historique et des succès avec le Bayern Munich",
+    "source": "Goal.com",
+    "site": "goal.com",
+    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNSzJlbVRxWHZOUkkwX2p1TzNBUEtndDE2WHdFczB4TnlmMXpxY1NGWTBOdE1uNC1raEZTVTN3QkhzUC1SZlZLNUZvc1gxZm1pQXVnUV9jalJidU9jTXdfYlJiclM2cEdtaUktbmFkNzNfbG9Wb200dXpqNjFueWFRNjJrNjg3SzQ0UUdnSkJHNlROWmZZaUMzV3IwOUJ4eGZCMk9zMWdwcThHN0ZCT1FxeEFqRkpxczV3RktaMndabVJ5TzdZaVRONFFyeDBxX2xzc2NJRmJSRmw2VHdPQ3lXc3hESjdWeTZlMUhBS1BGZmJJYl9nbnBUZm1FSXI3cjV3RHB3ZjRHUlpPWkVJMjBn?oc=5",
+    "date": "2026-12-14T07:55:44Z",
+    "link": "https://www.goal.com/fr/news/harry-kane-sacre-personnalite-sportive-de-l-annee-2026-par-la-bbc-apres-un-ballon-d-or-historique-et-des-succes-avec-le-bayern-munich/blt70a5a878c8251711"
+   },
+   {
+    "id": "bayern-102c07ec9e",
+    "title": "Bundesliga : le Bayern Munich s'incline pour la première fois de la saison et s'enfonce dans la crise",
+    "source": "DW.com",
+    "site": "dw.com",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5OaU9pOFV3R0Z5NWo3U2s5clM4cW9PRGNLSFNUSUE0OTJoTXpHWGYtU2pwU0lCaWpnNE5YR0hOc0xkQUgwOUtvdVJIZVQ1VU5ZaWI3Tjhoemg5Y1B0aWs1NHRtLUdzYnUzZmtsOU82LXBNUUVVb0xmeHlWa9IBe0FVX3lxTE4yOWRhZDJtTko1VlNsSVlSRm9rRHVJbU9XX1VLVGhJSUhnWXNBckpKeTBzWGVfcE5WckRIbUxpQ2JkMi1FcVRpRlQ2c0xCa2pZYjhJZ2p1ZFktQXhVenFETWU5OGFRa3d5VU01MmVyRlFvTGs4OEdQQzYxTQ?oc=5",
+    "date": "2026-12-14T07:05:06Z",
+    "link": "https://www.dw.com/fr/bundesliga-defaite-bayern-munich-crise/a-80215202"
+   },
+   {
+    "id": "bayern-66f60594d0",
+    "title": "Arsenal et le Real Madrid s'imposent avec aisance, tandis que Manchester United et le Bayern Munich subissent des défaites.",
+    "source": "Vietnam.vn",
+    "site": "vietnam.vn",
+    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMjVVSVNxNG84TC1NNXRsS1NXTnJLQ0tDeDBZVk9ZMnVSbE1qMkZvb0UwMDFkcGpNX2hUZ2lxWWh1bVpoZHlSdlFoZUNTTTVKODBvZWFJbWZqRkhiMXhBMTQtcFZQZEZyemU0LUNmTTd4bXdWR1A2blRzQ3Qtb2MwYzJxYzRRN3BubEduUA?oc=5",
+    "date": "2026-12-14T05:25:26Z"
    }
   ]
  },
@@ -1692,7 +1784,7 @@
  {
   "id": "nl-4dbb117068",
   "team": "nl",
-  "title": "Nouvelles de la Ligue nationale – Hedlund de Gottéron écope de 3 suspensions de match",
+  "title": "Nouvelles de la League nationale – Hedlund de Gottéron écope de 3 suspensions de match",
   "source": "SRF",
   "site": "srf.ch",
   "url": "https://www.srf.ch/sport/eishockey/national-league/news-aus-der-national-league-gotterons-hedlund-kassiert-3-spielsperren",
@@ -2375,7 +2467,8 @@
     "source": "CANAL+",
     "site": "canalplus.com",
     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSnVsb3otMnhPOEtwQlhpUk96WHpWQzlwM0J4UU1SZndHN1kzTDZYZk9jUTBGLWNwMV9SLWg2b1ZiM0JvUzltZFpoNDJZN1hPV3otSms4VE9iLWN0cEpBdkhwWmZ4UDdLdU5PemFIUUhHaG1JVG1naWlXWEs3cjRxMUNyZWtERkR4U2lVaS1PakhvelRkQnpKZlg0SGs4WVpnbEc2SDhIc19kQQ?oc=5",
-    "date": "2026-12-13T23:45:16Z"
+    "date": "2026-12-13T23:45:16Z",
+    "link": "https://www.canalplus.com/rw/sport/le-resume-de-crystal-palace-man-united/h/49386630_50001/resume-casting/"
    }
   ]
  },
@@ -3607,50 +3700,6 @@
   ]
  },
  {
-  "id": "lhc-07779f2005",
-  "team": "lhc",
-  "title": "LAUSANNE – Voyager aux couleurs du LHC, c’est désormais possible",
-  "source": "Planète Hockey",
-  "site": "planetehockey.com",
-  "url": "https://planetehockey.com/lausanne-voyager-aux-couleurs-du-lhc-cest-desormais-possible/",
-  "date": "2026-12-11T18:30:00Z",
-  "added": 1797057237179,
-  "cat": "club",
-  "lang": "fr",
-  "link": "https://planetehockey.com/lausanne-voyager-aux-couleurs-du-lhc-cest-desormais-possible/",
-  "desc": "À l’occasion de la mise en service du nouveau tram, le Lausanne Hockey Club et les tl s’associent pour faire circuler, jusqu’en avril 2028, une rame entièrement habillée aux couleurs du club. Véritable trait d’union entre Renens, Prilly, l’Ouest lausannois, la Vaudoise aréna et le centre-ville de Lausanne, ce tram accompagnera les supporters et les ...",
-  "tr": 1,
-  "cv": 2,
-  "dchk": 1,
-  "summary": "À l’occasion de la mise en service du nouveau tram, le Lausanne Hockey Club et les tl s’associent pour faire circuler, jusqu’en avril 2028, une rame entièrement habillée aux couleurs du club. Véritable trait d’union entre Renens, Prilly, l’Ouest lausannois, la Vaudoise aréna et le centre-ville de Lausanne, ce tram accompagnera les supporters et les habitants de toute la région dans leurs déplacements quotidiens, les jours de match comme tout au long de l’année. Le Lausanne Hockey Club franchit une nouvelle étape dans son ancrage local. Il symbolise la passion, la transmission et la fierté d’appartenance qui rassemblent les générations autour du LHC. Ce partenariat de proximité illustre particulièrement bien l’engagement de nos collaboratrices et collaborateurs au service de la mobilité et du hockey.",
-  "mix": 2,
-  "sumsrc": [
-   "lhc-07779f2005",
-   "lhc-ce74ef1535"
-  ],
-  "sv": 4,
-  "more": [
-   {
-    "id": "lhc-ce74ef1535",
-    "title": "Un tram aux couleurs du LHC pour une région qui vibre hockey",
-    "source": "Lausanne HC",
-    "site": "lausannehc.ch",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNczc0UTYtVDdIekZrOFRrRnRNa2V4OERuaHZMdmYtWGVjWmZxVW94RS1nRGlaQUFPNzVEVU44R1pTUXpNcDhQelRSbU9RWURtMURpanlHak1BZ0EtVG9VVXFOTGx0QzY5MTBsQjQ1RXpOU2laQW40UG93dk5TTkd0M0dYVGxKQXNwSFBqc2c0U0cwZl9fb3B2WHZ4dUNfLURmZ1NzeUNWSQ?oc=5",
-    "link": "https://lausannehc.ch/actualites-evenements/un-tram-aux-couleurs-du-lhc-pour-une-region-qui-vibre-hockey",
-    "date": "2026-12-10T08:38:09Z"
-   },
-   {
-    "id": "lhc-ea1cf737b9",
-    "title": "Les TL dévoilent un tram aux couleurs du LHC avant son lancement",
-    "source": "24 Heures",
-    "site": "24heures.ch",
-    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOblJ4WnJCYVp3aDBjbjhlQnI5UEpMdllDOWhLNlVnV0pzeUx5NFZ6bHBVRzR3bFNXZllEakZ5ZGpvenJLeWIxdmtpUmc5eTBrNGFEZjVvQU5NYzBEZXZPTWJNUFJnQ2JPTEdXczZuU3Y5MzBNVHhpLWpva29EcG9Wekhwd1F1WmlhVVE?oc=5",
-    "date": "2026-12-10T14:46:21Z",
-    "link": "https://www.24heures.ch/lhc-un-tram-aux-couleurs-des-lions-a-lausanne-224982117572"
-   }
-  ]
- },
- {
   "id": "spurs-1b935f2ce0",
   "team": "spurs",
   "title": "Champion du monde 2018 avec les Bleus et ex-gardien de l'OL et de Tottenham, Hugo Lloris annonce sa retraite à 39 ans",
@@ -3881,7 +3930,7 @@
  {
   "id": "nl-26695cee49",
   "team": "nl",
-  "title": "Nouvelles de la Ligue nationale – Les Lakers recrutent l’attaquant canadien",
+  "title": "Nouvelles de la League nationale – Les Lakers recrutent l’attaquant canadien",
   "source": "SRF",
   "site": "srf.ch",
   "url": "https://www.srf.ch/sport/eishockey/national-league/news-aus-der-national-league-lakers-holen-kanadischen-stuermer",
@@ -4108,12 +4157,33 @@
   "cv": 2,
   "dchk": 1,
   "summary": "L’enquête sur les violences survenues en marge du derby entre Lausanne et Fribourg-Gottéron, le 24 octobre dernier, a connu une avancée importante. Une vaste opération policière, menée les 9 et 10 décembre dans trois cantons, a abouti à l’interpellation de 14 personnes soupçonnées d’avoir participé aux débordements et à l’agression de supporters lausannois. Coordonnée par la Police cantonale vaudoise avec les forces de l’ordre fribourgeoises, bernoises et valaisannes, l’intervention a mobilisé 80 policiers. Après leur audition, six d’entre elles ont fait l’objet d’une demande de mise en détention provisoire. La situation avait ensuite dégénéré à proximité de la gare de Prilly-Malley, où trois supporters lausannois avaient été agressés par des individus soupçonnés d’appartenir aux ultras fribourgeois.",
-  "mix": 1,
+  "mix": 3,
   "sumsrc": [
    "lhc-7923487bdc"
   ],
   "sv": 4,
   "more": [
+   {
+    "id": "lhc-7925f12827",
+    "title": "Débordements en hockey sur glace: Quatorze ultras de Gottéron interpellés après les violences d’octobre à Lausanne",
+    "source": "24 Heures",
+    "site": "24heures.ch",
+    "url": "https://www.24heures.ch/gotteron-14-ultras-interpelles-apres-les-violences-a-lausanne-807129171530",
+    "link": "https://www.24heures.ch/gotteron-14-ultras-interpelles-apres-les-violences-a-lausanne-807129171530",
+    "date": "2026-12-11T09:28:27Z",
+    "desc": "Soupçonnés d’émeute et d’agression en marge du derby face au LHC, les suspects ont été arrêtés lors d’une opération menée dans trois cantons.",
+    "summary": "Quatorze personnes ont été interpellées par la police après les débordements du match de hockey sur glace entre Lausanne et Fribourg-Gottéron, le 24 octobre dernier. Elles sont soupçonnées d'émeute et d'agression contre des supporters lausannois. Ces personnes ont été arrêtées mercredi et jeudi au matin, lors d'une opération de police impliquant les polices cantonales vaudoise, fribourgeoise, bernoise et valaisanne, indique vendredi la police vaudoise dans un communiqué. Elles ont été auditionnées par les enquêteurs du canton de Vaud et par le Ministère public. La police a procédé à 19 perquisitions à leurs domiciles, ainsi qu'au local des ultras fribourgeois. Plusieurs objets ont été saisis tels que des armes de types soft-air et de chasse, des poings américains, des engins pyrotechniques et des cagoules."
+   },
+   {
+    "id": "lhc-30180b2eb7",
+    "title": "Une opération coordonnée a été menée dans quatre cantons suite aux violences commises fin octobre après le match…",
+    "source": "Le Matin",
+    "site": "lematin.ch",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdlc4TkZOeDJPcmgzcUVoVHVzUFU1YXhoWUFXMHVrdGZlOHE1UkJLdWhvU3dDbG5SS3Z1ZGxKR1kzbHFPR0JLbFppRXo2T1JZMEI2NjhQQzhNVXExc0ZwaEpMN21QbDhkdzdoTjVBUHU1WGFMZGlCMmQ5eHAyTUdKN2FkVWxQVkw3TTNVZmNZV1ZyYjJMZjhzcWQ0ckVlUlI3bnloRVpDa1haYjJUcGthRTFzUkJZamdWa09XeFZXTFFrcFBW?oc=5",
+    "link": "https://www.lematin.ch/story/vaudfribourgbernevalais-vaste-operation-avec-80-policiers-14-ultras-de-gotteron-arretes-103683262",
+    "date": "2026-12-11T08:37:03Z",
+    "summary": "Une opération coordonnée a été menée dans quatre cantons suite aux violences commises fin octobre après le match entre le Lausanne HC et Fribourg-Gottéron. Mobilisant 80 intervenants des polices cantonales vaudoise, fribourgeoise, bernoise et valaisanne, est-il précisé, l'opération s’est déroulée sous la direction du premier procureur du Ministère public d’arrondissement de Lausanne. Au final, 14 personnes soupçonnées d’émeute et d’agression contre des supporters lausannois ont été arrêtées. Au total, 19 perquisitions ont été menées aux domiciles de différents individus et dans un local du groupe des ultras fribourgeois. Plusieurs objets ont été saisis: «armes de types soft-air et de chasse, des coups de poing américain, des engins pyrotechniques et des cagoules», détaille la police cantonale vaudoise."
+   },
    {
     "id": "lhc-f235a67c93",
     "title": "Après le derby LHC-Gottéron, la police fait tomber quatorze ultras fribourgeois",
@@ -4122,8 +4192,27 @@
     "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaUpJSFZvRXdxVFQ4dVhTWERrcU51UkRDcW5ZaTZGOWU4TVk2V2VZQ01rT25GNlR2bFJneHBUTlU2cHhPUVQtaWkyeHhwT2NCTlF1Q3lrYjlTUW5rQzNJVkpaemxKS0Qzb0VZckpoOFZBeXlWN3lFeDNPczV5WFlTbm5TTVRWTlVsTUpzVVRoOXJlaGN0NWlZY3cwbkM?oc=5",
     "date": "2026-12-11T17:09:58Z",
     "link": "https://www.24heures.ch/derby-lhc-gotteron-quatorze-ultras-fribourgeois-interpelles-161297629419"
+   },
+   {
+    "id": "lhc-d24e8b446b",
+    "title": "Des ultras de Gottéron arrêtés pour les violences à Lausanne",
+    "source": "Frapp",
+    "site": "frapp.ch",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc0dSLWhaZGRJcEJVOVFVYTduWFpSZ1NRelFKbEFpbDFZcU1QYXVWZlhTODFVajFMVEF4Rm95TlFhd2xTV0I4ZzgxV0toRTJTcmQyRHM4SGpVTXU2OWNzaGJFUEc3LTMtRHpJcThfZlF6enJWeEEtYmVMM0pocFdXbE9sOWV6ZXoyejczZWlSanlpbGlmQ01zNFVYbXZZUQ?oc=5",
+    "date": "2026-12-11T14:00:13Z",
+    "link": "https://frapp.ch/fr/articles/stories/des-ultras-de-gotteron-arretes-pour-les-violences-a-lausanne"
+   },
+   {
+    "id": "lhc-7fa7c76387",
+    "title": "LHC-Gottéron: 14 ultras ont été interpellés",
+    "source": "RFJ",
+    "site": "rfj.ch",
+    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQamMtNUpUbXhOZVlMMmUwNFJyRkJUaUZRdVpUczFTdGx2aEVCalpRVkY2SDNON1Zjd1ZTRmxHWWtWTXYzdkF1UXZIOVRTb2hGdFdFbU13Ry1uQ203V0xvTWFoUWpKUEplNWdCSnctUkNCTU1UTXdybm5yMnIwNlMxdDVkVFVzMEh0dUMzeFZ2c0dlYmxBWXY4?oc=5",
+    "date": "2026-12-11T08:42:00Z",
+    "link": "https://www.rfj.ch/rfj/Sport/Hockey/20261211-LHC-Gotteron-14-ultras-ont-ete-interpelles.html"
    }
-  ]
+  ],
+  "summary1": "L’enquête sur les violences survenues en marge du derby entre Lausanne et Fribourg-Gottéron, le 24 octobre dernier, a connu une avancée importante. Une vaste opération policière, menée les 9 et 10 décembre dans trois cantons, a abouti à l’interpellation de 14 personnes soupçonnées d’avoir participé aux débordements et à l’agression de supporters lausannois. Coordonnée par la Police cantonale vaudoise avec les forces de l’ordre fribourgeoises, bernoises et valaisannes, l’intervention a mobilisé 80 policiers. Après leur audition, six d’entre elles ont fait l’objet d’une demande de mise en détention provisoire. La situation avait ensuite dégénéré à proximité de la gare de Prilly-Malley, où trois supporters lausannois avaient été agressés par des individus soupçonnés d’appartenir aux ultras fribourgeois."
  },
  {
   "id": "nl-9a30367746",
@@ -4269,13 +4358,27 @@
   "from": "de",
   "cv": 2,
   "dchk": 1,
-  "summary": "Six mois après avoir perdu la finale de la Coupe du monde, l'équipe nationale suisse revient à Zurich et bat la Suède 5-2. Là, la Finlande est devenue un grand trouble-fête lors des prolongations. Jeudi, l'équipe nationale a disputé à Zurich son premier match international depuis cette amère soirée dans le cadre de l'Euro Hockey Tour. L'entraîneur Jan Cadieux s'est montré tout aussi satisfait : \"Je suis fier de l'équipe, ils ont fait preuve de caractère et se sont bien amusés sur la glace.\" « Assis là, vous pouvez voir les lumières du stade. L'attaquant Simon Knak était également motivé par ces souvenirs : « Il y a certainement eu quelques émotions qui sont ressorties.",
-  "mix": 1,
+  "summary": "Six mois après avoir perdu la finale de la Coupe du monde, l'équipe nationale suisse revient à Zurich et bat la Suède 5-2. Là, la Finlande est devenue un grand trouble-fête lors des prolongations. Jeudi, l'équipe nationale a disputé à Zurich son premier match international depuis cette amère soirée dans le cadre de l'Euro Hockey Tour. L'entraîneur Jan Cadieux s'est montré tout aussi satisfait : \"Je suis fier de l'équipe, ils ont fait preuve de caractère et se sont bien amusés sur la glace.\" « Assis là, vous pouvez voir les lumières du stade. L'attaquant Simon Knak était également motivé par ces souvenirs : « Il y a certainement eu quelques émotions qui sont ressorties. Lorsque les Suisses ont joué pour la dernière fois devant leur public, l'euphorie était immense.",
+  "mix": 2,
   "sumsrc": [
    "zsc-e93a07091d"
   ],
   "sv": 4,
-  "title0": "Sélectionneur émotif de l’équipe nationale – Cadieux : « Les émotions de la Coupe du monde sont revenues »"
+  "title0": "Sélectionneur émotif de l’équipe nationale – Cadieux : « Les émotions de la Coupe du monde sont revenues »",
+  "more": [
+   {
+    "id": "zsc-168a74f383",
+    "title": "La Suisse avant l’Euro Hockey Tour – L’équipe nationale n’a presque que de bons souvenirs de Zurich",
+    "source": "SRF",
+    "site": "srf.ch",
+    "url": "https://www.srf.ch/sport/eishockey/nationalmannschaft/schweiz-vor-euro-hockey-tour-an-zuerich-hat-die-nati-fast-nur-gute-erinnerungen",
+    "link": "https://www.srf.ch/sport/eishockey/nationalmannschaft/schweiz-vor-euro-hockey-tour-an-zuerich-hat-die-nati-fast-nur-gute-erinnerungen",
+    "date": "2026-12-10T07:35:04Z",
+    "desc": "Sechs Monate nach dem Silbergewinn an der Heim-WM kehrt die Nati für die Euro Hockey Tour nach Zürich zurück.",
+    "summary": "Six mois après avoir remporté l'argent à la Coupe du monde à domicile, l'équipe nationale revient à Zurich pour l'Euro Hockey Tour. Lorsque les Suisses ont joué pour la dernière fois devant leur public, l'euphorie était immense. Inspirée par l'enthousiasme national pour le hockey sur glace et l'atmosphère de chair de poule qui règne dans l'arène de Zurich-Altstetten, l'équipe nationale s'est qualifiée pour la troisième fois consécutive en finale de la Coupe du monde. Et a subi l'une des défaites les plus douloureuses de tous les temps contre la Finlande (0:1 n.V.). « Il y a eu beaucoup d'émotions positives, mais aussi beaucoup d'émotions négatives qui ont tout éclipsé », résume l'attaquant de Gottéron. Rico Gredig, Alain Graf et Nils Rhyn, tous nés en 2005, s'apprêtent désormais à faire leurs débuts en tenue nationale."
+   }
+  ],
+  "summary1": "Six mois après avoir perdu la finale de la Coupe du monde, l'équipe nationale suisse revient à Zurich et bat la Suède 5-2. Là, la Finlande est devenue un grand trouble-fête lors des prolongations. Jeudi, l'équipe nationale a disputé à Zurich son premier match international depuis cette amère soirée dans le cadre de l'Euro Hockey Tour. L'entraîneur Jan Cadieux s'est montré tout aussi satisfait : \"Je suis fier de l'équipe, ils ont fait preuve de caractère et se sont bien amusés sur la glace.\" « Assis là, vous pouvez voir les lumières du stade. L'attaquant Simon Knak était également motivé par ces souvenirs : « Il y a certainement eu quelques émotions qui sont ressorties."
  },
  {
   "id": "spurs-d1b2d70cd0",
@@ -4375,73 +4478,29 @@
   "sv": 4
  },
  {
-  "id": "lhc-7925f12827",
-  "team": "lhc",
-  "title": "Débordements en hockey sur glace: Quatorze ultras de Gottéron interpellés après les violences d’octobre à Lausanne",
-  "source": "24 Heures",
-  "site": "24heures.ch",
-  "url": "https://www.24heures.ch/gotteron-14-ultras-interpelles-apres-les-violences-a-lausanne-807129171530",
-  "date": "2026-12-11T09:28:27Z",
-  "added": 1796985974490,
+  "id": "spurs-3c033f637c",
+  "team": "spurs",
+  "title": "Prédicteur de Premier League - jouez et voyez à quoi pourrait ressembler le tableau !",
+  "source": "Sky Sports",
+  "site": "skysports.com",
+  "url": "https://www.skysports.com/football/live-blog/11675/13612918/premier-league-predictor-predict-the-fixtures-each-gameweek-generate-your-table-and-share-results",
+  "date": "2026-12-11T08:30:00Z",
+  "added": 1797257602083,
   "cat": "club",
-  "lang": "fr",
-  "link": "https://www.24heures.ch/gotteron-14-ultras-interpelles-apres-les-violences-a-lausanne-807129171530",
-  "desc": "Soupçonnés d’émeute et d’agression en marge du derby face au LHC, les suspects ont été arrêtés lors d’une opération menée dans trois cantons.",
+  "lang": "en",
+  "link": "https://www.skysports.com/football/live-blog/11675/13612918/premier-league-predictor-predict-the-fixtures-each-gameweek-generate-your-table-and-share-results",
+  "feed_all": 1,
   "tr": 1,
-  "cv": 2,
-  "more": [
-   {
-    "id": "lhc-d24e8b446b",
-    "title": "Des ultras de Gottéron arrêtés pour les violences à Lausanne",
-    "source": "Frapp",
-    "site": "frapp.ch",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc0dSLWhaZGRJcEJVOVFVYTduWFpSZ1NRelFKbEFpbDFZcU1QYXVWZlhTODFVajFMVEF4Rm95TlFhd2xTV0I4ZzgxV0toRTJTcmQyRHM4SGpVTXU2OWNzaGJFUEc3LTMtRHpJcThfZlF6enJWeEEtYmVMM0pocFdXbE9sOWV6ZXoyejczZWlSanlpbGlmQ01zNFVYbXZZUQ?oc=5",
-    "date": "2026-12-11T14:00:13Z",
-    "link": "https://frapp.ch/fr/articles/stories/des-ultras-de-gotteron-arretes-pour-les-violences-a-lausanne"
-   },
-   {
-    "id": "lhc-7fa7c76387",
-    "title": "LHC-Gottéron: 14 ultras ont été interpellés",
-    "source": "RFJ",
-    "site": "rfj.ch",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQamMtNUpUbXhOZVlMMmUwNFJyRkJUaUZRdVpUczFTdGx2aEVCalpRVkY2SDNON1Zjd1ZTRmxHWWtWTXYzdkF1UXZIOVRTb2hGdFdFbU13Ry1uQ203V0xvTWFoUWpKUEplNWdCSnctUkNCTU1UTXdybm5yMnIwNlMxdDVkVFVzMEh0dUMzeFZ2c0dlYmxBWXY4?oc=5",
-    "date": "2026-12-11T08:42:00Z",
-    "link": "https://www.rfj.ch/rfj/Sport/Hockey/20261211-LHC-Gotteron-14-ultras-ont-ete-interpelles.html"
-   }
-  ],
-  "dchk": 1,
-  "summary": "Quatorze personnes ont été interpellées par la police après les débordements du match de hockey sur glace entre Lausanne et Fribourg-Gottéron, le 24 octobre dernier. Elles sont soupçonnées d'émeute et d'agression contre des supporters lausannois. Ces personnes ont été arrêtées mercredi et jeudi au matin, lors d'une opération de police impliquant les polices cantonales vaudoise, fribourgeoise, bernoise et valaisanne, indique vendredi la police vaudoise dans un communiqué. Elles ont été auditionnées par les enquêteurs du canton de Vaud et par le Ministère public. La police a procédé à 19 perquisitions à leurs domiciles, ainsi qu'au local des ultras fribourgeois. Plusieurs objets ont été saisis tels que des armes de types soft-air et de chasse, des poings américains, des engins pyrotechniques et des cagoules.",
-  "mix": 3,
-  "sumsrc": [
-   "lhc-7925f12827",
-   "lhc-7fa7c76387",
-   "lhc-d24e8b446b"
-  ],
-  "sv": 4
- },
- {
-  "id": "lhc-30180b2eb7",
-  "team": "lhc",
-  "title": "Une opération coordonnée a été menée dans quatre cantons suite aux violences commises fin octobre après le match…",
-  "source": "Le Matin",
-  "site": "lematin.ch",
-  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdlc4TkZOeDJPcmgzcUVoVHVzUFU1YXhoWUFXMHVrdGZlOHE1UkJLdWhvU3dDbG5SS3Z1ZGxKR1kzbHFPR0JLbFppRXo2T1JZMEI2NjhQQzhNVXExc0ZwaEpMN21QbDhkdzdoTjVBUHU1WGFMZGlCMmQ5eHAyTUdKN2FkVWxQVkw3TTNVZmNZV1ZyYjJMZjhzcWQ0ckVlUlI3bnloRVpDa1haYjJUcGthRTFzUkJZamdWa09XeFZXTFFrcFBW?oc=5",
-  "date": "2026-12-11T08:37:03Z",
-  "added": 1796979590377,
-  "cat": "blessure",
-  "lang": "fr",
-  "link": "https://www.lematin.ch/story/vaudfribourgbernevalais-vaste-operation-avec-80-policiers-14-ultras-de-gotteron-arretes-103683262",
-  "body_ok": 1,
-  "tr": 1,
+  "orig": "Premier League predictor - play and see how the table could look!",
+  "from": "en",
   "cv": 2,
   "dchk": 1,
-  "summary": "Une opération coordonnée a été menée dans quatre cantons suite aux violences commises fin octobre après le match entre le Lausanne HC et Fribourg-Gottéron. Mobilisant 80 intervenants des polices cantonales vaudoise, fribourgeoise, bernoise et valaisanne, est-il précisé, l'opération s’est déroulée sous la direction du premier procureur du Ministère public d’arrondissement de Lausanne. Au final, 14 personnes soupçonnées d’émeute et d’agression contre des supporters lausannois ont été arrêtées. Au total, 19 perquisitions ont été menées aux domiciles de différents individus et dans un local du groupe des ultras fribourgeois. Plusieurs objets ont été saisis: «armes de types soft-air et de chasse, des coups de poing américain, des engins pyrotechniques et des cagoules», détaille la police cantonale vaudoise.",
+  "summary": "Jouez à notre nouveau jeu hebdomadaire pour prédire chaque semaine de match de Premier League et voir combien de fans sont d'accord. Consultez votre classement prévu avec notre calculateur de table et partagez-le avec vos amis. Désolé, ce blog est actuellement indisponible.",
   "mix": 1,
   "sumsrc": [
-   "lhc-30180b2eb7"
+   "spurs-3c033f637c"
   ],
-  "sv": 4,
-  "title0": "Opération massive: 80 policiers arrêtent 14 ultras de Gottéron"
+  "sv": 4
  },
  {
   "id": "lhc-42a7216bf7",
@@ -4965,27 +5024,6 @@
   ]
  },
  {
-  "id": "lhc-ff7a968df1",
-  "team": "lhc",
-  "title": "Transports publics: Un tram aux couleurs du LHC circulera dans les rues lausannoises",
-  "source": "24 Heures",
-  "site": "24heures.ch",
-  "url": "https://www.24heures.ch/lhc-un-tram-aux-couleurs-des-lions-a-lausanne-224982117572",
-  "date": "2026-12-10T14:46:21Z",
-  "added": 1796917675870,
-  "cat": "club",
-  "lang": "fr",
-  "link": "https://www.24heures.ch/lhc-un-tram-aux-couleurs-des-lions-a-lausanne-224982117572",
-  "desc": "Le Lausanne Hockey Club et les TL ont conclu un partenariat prévoyant notamment l’habillage intégral d’une rame.",
-  "tr": 1,
-  "cv": 2,
-  "dchk": 1,
-  "sumsrc": [
-   "lhc-ff7a968df1"
-  ],
-  "sv": 4
- },
- {
   "id": "lhc-9ed04650ca",
   "team": "lhc",
   "title": "Genève-Servette peut-il vraiment faire tomber les Zurich Lions?",
@@ -5018,32 +5056,6 @@
   "link": "https://www.24heures.ch/national-league-geneve-servette-saffirme-comme-rival-de-zurich-689308828307",
   "dchk": 1,
   "noread": 1
- },
- {
-  "id": "zsc-168a74f383",
-  "team": "zsc",
-  "title": "La Suisse avant l’Euro Hockey Tour – L’équipe nationale n’a presque que de bons souvenirs de Zurich",
-  "source": "SRF",
-  "site": "srf.ch",
-  "url": "https://www.srf.ch/sport/eishockey/nationalmannschaft/schweiz-vor-euro-hockey-tour-an-zuerich-hat-die-nati-fast-nur-gute-erinnerungen",
-  "date": "2026-12-10T07:35:04Z",
-  "added": 1796894171380,
-  "cat": "club",
-  "lang": "de",
-  "link": "https://www.srf.ch/sport/eishockey/nationalmannschaft/schweiz-vor-euro-hockey-tour-an-zuerich-hat-die-nati-fast-nur-gute-erinnerungen",
-  "desc": "Sechs Monate nach dem Silbergewinn an der Heim-WM kehrt die Nati für die Euro Hockey Tour nach Zürich zurück.",
-  "tr": 1,
-  "orig": "Schweiz vor Euro Hockey Tour – An Zürich hat die Nati fast nur gute Erinnerungen",
-  "from": "de",
-  "cv": 2,
-  "dchk": 1,
-  "summary": "Six mois après avoir remporté l'argent à la Coupe du monde à domicile, l'équipe nationale revient à Zurich pour l'Euro Hockey Tour. Lorsque les Suisses ont joué pour la dernière fois devant leur public, l'euphorie était immense. Inspirée par l'enthousiasme national pour le hockey sur glace et l'atmosphère de chair de poule qui règne dans l'arène de Zurich-Altstetten, l'équipe nationale s'est qualifiée pour la troisième fois consécutive en finale de la Coupe du monde. Et a subi l'une des défaites les plus douloureuses de tous les temps contre la Finlande (0:1 n.V.). « Il y a eu beaucoup d'émotions positives, mais aussi beaucoup d'émotions négatives qui ont tout éclipsé », résume l'attaquant de Gottéron. Rico Gredig, Alain Graf et Nils Rhyn, tous nés en 2005, s'apprêtent désormais à faire leurs débuts en tenue nationale.",
-  "mix": 1,
-  "sumsrc": [
-   "zsc-168a74f383"
-  ],
-  "sv": 4,
-  "more": []
  },
  {
   "id": "zsc-b25a72e8d9",
@@ -5527,7 +5539,7 @@
  {
   "id": "lhc-c4bd6c3054",
   "team": "lhc",
-  "title": "Ligue nationale 2026-2027",
+  "title": "League nationale 2026-2027",
   "source": "rts.ch",
   "site": "rts.ch",
   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMng2RDlvWTZqb1U5SU8zYzF1TVBjUEVrNkdhaTBXZ2YxczFKRXZGVDVBZWl4WHJ3OXpLWjY4b2NiSi1OSmRZN21NSDVDR2piZm9LOUw5QVgxZDNMUTlDTTAxaWMxZWZ1QlBLcS1TOVpxVkd3YnEwc3hvSmttMXVSY2twTFJyRkJvUkFuOGxXR1dKQzVH?oc=5",
@@ -5545,6 +5557,29 @@
   "dchk": 1,
   "sumsrc": [
    "lhc-c4bd6c3054"
+  ],
+  "sv": 4
+ },
+ {
+  "id": "ski-9060345403",
+  "team": "ski",
+  "title": "Odermatt a un atout majeur dans la course au gros globe",
+  "source": "watson",
+  "site": "watson.ch",
+  "url": "https://www.watson.ch/fr/sport/etats-unis/207559894-odermatt-a-un-atout-majeur-dans-la-course-au-gros-globe",
+  "date": "2026-12-07T18:00:57Z",
+  "added": 1797257630652,
+  "cat": "club",
+  "lang": "fr",
+  "link": "https://www.watson.ch/fr/sport/etats-unis/207559894-odermatt-a-un-atout-majeur-dans-la-course-au-gros-globe",
+  "desc": "Avec deux victoires et une deuxième place à Beaver Creek, le Nidwaldien a fait taire les critiques et revient à huit points de Lucas Pinheiro Braathen. Sa régularité pourrait faire la différence. Une fois encore, on l’avait enterré trop vite. Après une 3e place pour lancer sa saison à Sölden, puis un 8e rang en géant à Copper Mountain, où deux grosses erreurs lui avaient coûté cher, les premiers doutes n’avaient pas tardé à surgir autour de Marco Odermatt. Le Nidwaldien avait-il encore suffisamment faim de victoires et de mordant pour s’imposer au plus haut niveau? La concurrence avait-elle désormais les armes pour rivaliser avec lui, voire le dépasser? «Odi» allait-il perdre le classement général de la Coupe du monde au profit de Lucas Pinheiro Braathen? Cette dernière interrogation tenait peut-être moins aux doutes suscités par Odermatt qu’à l’état de grâce de son rival brésilo-norvégi",
+  "tr": 1,
+  "cv": 2,
+  "dchk": 1,
+  "summary": "Le Nidwaldien a fait taire les critiques et revient à huit points de Lucas Pinheiro Braathen. Sa régularité pourrait faire la différence. Une fois encore, on l’avait enterré trop vite. Après une 3e place pour lancer sa saison à Sölden, puis un 8e rang en géant à Copper Mountain, où deux grosses erreurs lui avaient coûté cher, les premiers doutes n’avaient pas tardé à surgir autour de Marco Odermatt. À cela s’ajoute un calendrier de la FIS particulièrement favorable à Pinheiro Braathen: cet hiver, les slaloms et les géants sont nettement plus nombreux que les descentes et les super-G. Mais ce week-end à Beaver Creek a rappelé une vérité que l’on aurait tort d’oublier: miser contre Marco Odermatt, c’est souvent prendre le risque de perdre.",
+  "mix": 1,
+  "sumsrc": [
+   "ski-9060345403"
   ],
   "sv": 4
  },
@@ -5685,6 +5720,29 @@
   ],
   "sv": 4,
   "dchk": 1
+ },
+ {
+  "id": "ski-1431360f11",
+  "team": "ski",
+  "title": "Odermatt gagne la première descente et égale un record",
+  "source": "watson",
+  "site": "watson.ch",
+  "url": "https://www.watson.ch/fr/sport/ski-alpin/642575308-ski-alpin-odermatt-gagne-la-descente-de-beaver-creek",
+  "date": "2026-12-04T20:10:00Z",
+  "added": 1797257630656,
+  "cat": "match",
+  "lang": "fr",
+  "link": "https://www.watson.ch/fr/sport/ski-alpin/642575308-ski-alpin-odermatt-gagne-la-descente-de-beaver-creek",
+  "desc": "Le Nidwaldien a remporté vendredi la première descente de la saison, à Beaver Creek. Un 55e succès en Coupe du monde, qui lui permet d'égaler le record suisse de Vreni Schneider. Marco Odermatt a survolé les débats lors de la première épreuve de vitesse de la saison. Le Nidwaldien a remporté vendredi la descente de Beaver Creek en devançant de 0''45 son étonnant dauphin Marco Schwarz, le Grison Stefan Rogentin terminant 3e à 0''46. Battu dans les deux premiers géants de l'hiver avec un 3e rang à Sölden et un 8e à Copper Mountain, Marco Odermatt a cueilli son 55e succès en Coupe du monde pour égaler la légende Vreni Schneider, no 1 helvétique chez les dames. Seuls l'Autrichien Marcel Hirscher (67) et le Suédois Ingemar Stenmark (86) ont fait mieux chez les messieurs. Le Nidwaldien a déclaré après sa course: Loin d'être le plus rapide sur le haut du parcours, «Odi» s'est fait une petite fr",
+  "tr": 1,
+  "cv": 2,
+  "dchk": 1,
+  "summary": "Marco Odermatt a gagné la descente de Beaver Creek. Avec ce 55e succès en Coupe du monde, il égale Vreni Schneider. Seuls l'Autrichien Marcel Hirscher (67) et le Suédois Ingemar Stenmark (86) ont fait mieux chez les messieurs. Le vainqueur des trois derniers globes de descente a fait la différence dans les longues courbes typées super-G, triomphant ainsi pour la sixième fois déjà sur la piste des «Birds of Prey», la deuxième d'affilée en descente. Porteur du dossard 17, Stefan Rogentin a pour sa part décroché son quatrième podium dans une descente de Coupe du monde, devançant de 0''31 le vice-champion olympique Giovanni Franzoni (4e). Tous deux disputaient leur première épreuve officielle de la saison.",
+  "mix": 1,
+  "sumsrc": [
+   "ski-1431360f11"
+  ],
+  "sv": 4
  },
  {
   "id": "lhc-004f6a6656",
