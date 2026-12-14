@@ -1,10 +1,10 @@
 {
  "zsc": {
   "last": {
-   "date": "2026-12-05",
-   "opp": "SCL Tigers",
-   "home": true,
-   "score": "1-5",
+   "date": "2026-12-06",
+   "opp": "HC Davos",
+   "home": false,
+   "score": "3-4",
    "result": "D",
    "comp": "National League"
   },
@@ -13,14 +13,99 @@
    "opp": "Genève-Servette HC",
    "home": false,
    "comp": "National League",
-   "id": "2519178",
    "tv": "MySports"
-  }
+  },
+  "form": [
+   "V",
+   "V",
+   "V",
+   "D",
+   "D"
+  ],
+  "results": [
+   {
+    "date": "2026-12-06T14:45:00Z",
+    "opp": "HC Davos",
+    "home": false,
+    "comp": "National League",
+    "score": "3-4",
+    "result": "D"
+   },
+   {
+    "date": "2026-12-05T18:45:00Z",
+    "opp": "SCL Tigers",
+    "home": true,
+    "comp": "National League",
+    "score": "1-5",
+    "result": "D"
+   },
+   {
+    "date": "2026-11-29T13:00:00Z",
+    "opp": "HC Ajoie",
+    "home": true,
+    "comp": "National League",
+    "score": "4-3",
+    "result": "V"
+   },
+   {
+    "date": "2026-11-27T18:45:00Z",
+    "opp": "SC Rapperswil-Jona Lakers",
+    "home": false,
+    "comp": "National League",
+    "score": "5-4 (t.a.b.)",
+    "result": "V"
+   },
+   {
+    "date": "2026-11-24T18:45:00Z",
+    "opp": "Fribourg-Gottéron",
+    "home": false,
+    "comp": "National League",
+    "score": "5-1",
+    "result": "V"
+   }
+  ],
+  "fixtures": [
+   {
+    "date": "2026-12-16T18:45:00Z",
+    "opp": "Genève-Servette HC",
+    "home": false,
+    "comp": "National League",
+    "tv": "MySports"
+   },
+   {
+    "date": "2026-12-18T18:45:00Z",
+    "opp": "SC Bern",
+    "home": true,
+    "comp": "National League",
+    "tv": "MySports"
+   },
+   {
+    "date": "2026-12-19T18:45:00Z",
+    "opp": "HC Ambri-Piotta",
+    "home": false,
+    "comp": "National League",
+    "tv": "MySports"
+   },
+   {
+    "date": "2026-12-22T18:45:00Z",
+    "opp": "EHC Kloten",
+    "home": false,
+    "comp": "National League",
+    "tv": "MySports"
+   },
+   {
+    "date": "2026-12-23T18:45:00Z",
+    "opp": "EHC Biel-Bienne",
+    "home": true,
+    "comp": "National League",
+    "tv": "MySports"
+   }
+  ]
  },
  "lhc": {
   "last": {
    "date": "2026-12-05",
-   "opp": "Zug",
+   "opp": "EV Zug",
    "home": true,
    "score": "3-4",
    "result": "D",
@@ -31,9 +116,94 @@
    "opp": "SCL Tigers",
    "home": false,
    "comp": "National League",
-   "id": "2519183",
    "tv": "MySports"
-  }
+  },
+  "form": [
+   "V",
+   "V",
+   "V",
+   "V",
+   "D"
+  ],
+  "results": [
+   {
+    "date": "2026-12-05T18:45:00Z",
+    "opp": "EV Zug",
+    "home": true,
+    "comp": "National League",
+    "score": "3-4 (a.p.)",
+    "result": "D"
+   },
+   {
+    "date": "2026-12-04T18:45:00Z",
+    "opp": "EHC Kloten",
+    "home": false,
+    "comp": "National League",
+    "score": "2-1 (t.a.b.)",
+    "result": "V"
+   },
+   {
+    "date": "2026-12-02T18:45:00Z",
+    "opp": "SCL Tigers",
+    "home": true,
+    "comp": "National League",
+    "score": "2-1",
+    "result": "V"
+   },
+   {
+    "date": "2026-11-28T18:45:00Z",
+    "opp": "EHC Biel-Bienne",
+    "home": false,
+    "comp": "National League",
+    "score": "5-1",
+    "result": "V"
+   },
+   {
+    "date": "2026-11-27T18:45:00Z",
+    "opp": "SC Bern",
+    "home": true,
+    "comp": "National League",
+    "score": "4-2",
+    "result": "V"
+   }
+  ],
+  "fixtures": [
+   {
+    "date": "2026-12-18T18:45:00Z",
+    "opp": "SCL Tigers",
+    "home": false,
+    "comp": "National League",
+    "tv": "MySports"
+   },
+   {
+    "date": "2026-12-19T18:45:00Z",
+    "opp": "HC Lugano",
+    "home": true,
+    "comp": "National League",
+    "tv": "MySports"
+   },
+   {
+    "date": "2026-12-23T18:45:00Z",
+    "opp": "HC Ajoie",
+    "home": true,
+    "comp": "National League",
+    "tv": "MySports"
+   },
+   {
+    "date": "2027-01-02T18:45:00Z",
+    "opp": "HC Ambri-Piotta",
+    "home": false,
+    "comp": "National League",
+    "tv": "MySports"
+   },
+   {
+    "date": "2027-01-04T18:45:00Z",
+    "opp": "ZSC Lions",
+    "home": true,
+    "comp": "National League",
+    "tv": "MySports"
+   }
+  ]
  },
  "stuttgart": {
   "last": {
@@ -51,7 +221,93 @@
    "comp": "Bundesliga",
    "tv": "Sky Sport",
    "id": "2508847"
-  }
+  },
+  "form": [
+   "N",
+   "V",
+   "D",
+   "D",
+   "V"
+  ],
+  "results": [
+   {
+    "date": "2026-12-12T14:30:00Z",
+    "opp": "1. FC Union Berlin",
+    "home": true,
+    "comp": "Bundesliga",
+    "score": "2-1",
+    "result": "V"
+   },
+   {
+    "date": "2026-12-09T20:00:00Z",
+    "opp": "Lille",
+    "home": true,
+    "comp": "Ligue des champions",
+    "score": "0-1",
+    "result": "D"
+   },
+   {
+    "date": "2026-12-06T16:30:00Z",
+    "opp": "SV Elversberg",
+    "home": false,
+    "comp": "Bundesliga",
+    "score": "2-5",
+    "result": "D"
+   },
+   {
+    "date": "2026-12-01T17:00:00Z",
+    "opp": "Dynamo Dresden",
+    "home": true,
+    "comp": "Coupe d'Allemagne",
+    "score": "2-1",
+    "result": "V"
+   },
+   {
+    "date": "2026-11-28T17:30:00Z",
+    "opp": "Eintracht Frankfurt",
+    "home": true,
+    "comp": "Bundesliga",
+    "score": "2-2",
+    "result": "N"
+   }
+  ],
+  "fixtures": [
+   {
+    "date": "2026-12-20T14:30:00Z",
+    "opp": "SC Freiburg",
+    "home": false,
+    "comp": "Bundesliga",
+    "tv": "Sky Sport"
+   },
+   {
+    "date": "2027-01-09T14:30:00Z",
+    "opp": "FC Augsburg",
+    "home": true,
+    "comp": "Bundesliga",
+    "tv": "Sky Sport"
+   },
+   {
+    "date": "2027-01-12T17:30:00Z",
+    "opp": "RB Leipzig",
+    "home": false,
+    "comp": "Bundesliga",
+    "tv": "Sky Sport"
+   },
+   {
+    "date": "2027-01-15T19:30:00Z",
+    "opp": "Mainz",
+    "home": true,
+    "comp": "Bundesliga",
+    "tv": "Sky Sport"
+   },
+   {
+    "date": "2027-01-19T20:00:00Z",
+    "opp": "Club Brugge",
+    "home": true,
+    "comp": "Ligue des champions",
+    "tv": "blue Sport"
+   }
+  ]
  },
  "palace": {
   "last": {
@@ -68,7 +324,93 @@
    "home": true,
    "comp": "Coupe de la Ligue",
    "id": "2625269"
-  }
+  },
+  "form": [
+   "D",
+   "D",
+   "N",
+   "N",
+   "V"
+  ],
+  "results": [
+   {
+    "date": "2026-12-13T19:00:00Z",
+    "opp": "Manchester United",
+    "home": true,
+    "comp": "Premier League",
+    "score": "2-1",
+    "result": "V"
+   },
+   {
+    "date": "2026-12-10T17:45:00Z",
+    "opp": "Jagiellonia Bialystok",
+    "home": false,
+    "comp": "Ligue Europa",
+    "score": "2-2",
+    "result": "N"
+   },
+   {
+    "date": "2026-12-05T15:00:00Z",
+    "opp": "Aston Villa",
+    "home": false,
+    "comp": "Premier League",
+    "score": "3-3",
+    "result": "N"
+   },
+   {
+    "date": "2026-12-02T19:30:00Z",
+    "opp": "Chelsea",
+    "home": false,
+    "comp": "Premier League",
+    "score": "1-2",
+    "result": "D"
+   },
+   {
+    "date": "2026-11-29T14:05:00Z",
+    "opp": "Hull City",
+    "home": true,
+    "comp": "Premier League",
+    "score": "2-3",
+    "result": "D"
+   }
+  ],
+  "fixtures": [
+   {
+    "date": "2026-12-16T19:30:00Z",
+    "opp": "Sunderland",
+    "home": true,
+    "comp": "Coupe de la Ligue",
+    "tv": ""
+   },
+   {
+    "date": "2026-12-20T14:00:00Z",
+    "opp": "Sunderland",
+    "home": false,
+    "comp": "Premier League",
+    "tv": "Sky Sport"
+   },
+   {
+    "date": "2026-12-27T19:00:00Z",
+    "opp": "Arsenal",
+    "home": true,
+    "comp": "Premier League",
+    "tv": "Sky Sport"
+   },
+   {
+    "date": "2026-12-30T19:30:00Z",
+    "opp": "AFC Bournemouth",
+    "home": true,
+    "comp": "Premier League",
+    "tv": "Sky Sport"
+   },
+   {
+    "date": "2027-01-02T15:00:00Z",
+    "opp": "Brentford",
+    "home": false,
+    "comp": "Premier League",
+    "tv": "Sky Sport"
+   }
+  ]
  },
  "spurs": {
   "last": {
@@ -79,6 +421,92 @@
    "result": "D",
    "comp": "Premier League"
   },
+  "form": [
+   "V",
+   "V",
+   "N",
+   "N",
+   "D"
+  ],
+  "results": [
+   {
+    "date": "2026-12-14T20:00:00Z",
+    "opp": "Hull City",
+    "home": false,
+    "comp": "Premier League",
+    "score": "0-2",
+    "result": "D"
+   },
+   {
+    "date": "2026-12-06T16:30:00Z",
+    "opp": "Arsenal",
+    "home": true,
+    "comp": "Premier League",
+    "score": "1-1",
+    "result": "N"
+   },
+   {
+    "date": "2026-12-03T20:00:00Z",
+    "opp": "Fulham",
+    "home": true,
+    "comp": "Premier League",
+    "score": "1-1",
+    "result": "N"
+   },
+   {
+    "date": "2026-11-29T14:05:00Z",
+    "opp": "Sunderland",
+    "home": false,
+    "comp": "Premier League",
+    "score": "2-0",
+    "result": "V"
+   },
+   {
+    "date": "2026-11-21T15:00:00Z",
+    "opp": "Ipswich Town",
+    "home": true,
+    "comp": "Premier League",
+    "score": "2-0",
+    "result": "V"
+   }
+  ],
+  "fixtures": [
+   {
+    "date": "2026-12-19T17:30:00Z",
+    "opp": "Liverpool",
+    "home": false,
+    "comp": "Premier League",
+    "tv": "Sky Sport"
+   },
+   {
+    "date": "2026-12-26T15:00:00Z",
+    "opp": "AFC Bournemouth",
+    "home": true,
+    "comp": "Premier League",
+    "tv": "Sky Sport"
+   },
+   {
+    "date": "2026-12-29T19:30:00Z",
+    "opp": "Brighton & Hove Albion",
+    "home": true,
+    "comp": "Premier League",
+    "tv": "Sky Sport"
+   },
+   {
+    "date": "2027-01-03T16:30:00Z",
+    "opp": "Manchester City",
+    "home": false,
+    "comp": "Premier League",
+    "tv": "Sky Sport"
+   },
+   {
+    "date": "2027-01-06T19:30:00Z",
+    "opp": "Fulham",
+    "home": false,
+    "comp": "Premier League",
+    "tv": "Sky Sport"
+   }
+  ],
   "next": {
    "date": "2026-12-19T17:30:00Z",
    "opp": "Liverpool",
@@ -92,10 +520,96 @@
    "date": "2026-12-14",
    "opp": "Braga",
    "home": true,
-   "score": "2-2",
-   "result": "N",
+   "score": "3-2",
+   "result": "V",
    "comp": "Liga Portugal"
   },
+  "form": [
+   "D",
+   "V",
+   "V",
+   "V",
+   "V"
+  ],
+  "results": [
+   {
+    "date": "2026-12-14T20:15:00Z",
+    "opp": "Braga",
+    "home": true,
+    "comp": "Liga Portugal",
+    "score": "3-2",
+    "result": "V"
+   },
+   {
+    "date": "2026-12-10T20:00:00Z",
+    "opp": "OFI Crete",
+    "home": true,
+    "comp": "Ligue Europa",
+    "score": "6-1",
+    "result": "V"
+   },
+   {
+    "date": "2026-12-05T15:30:00Z",
+    "opp": "C.D. Nacional",
+    "home": false,
+    "comp": "Liga Portugal",
+    "score": "4-0",
+    "result": "V"
+   },
+   {
+    "date": "2026-11-30T20:15:00Z",
+    "opp": "FC Famalicao",
+    "home": true,
+    "comp": "Liga Portugal",
+    "score": "4-0",
+    "result": "V"
+   },
+   {
+    "date": "2026-11-26T17:45:00Z",
+    "opp": "Viktoria Plzen",
+    "home": false,
+    "comp": "Ligue Europa",
+    "score": "0-4",
+    "result": "D"
+   }
+  ],
+  "fixtures": [
+   {
+    "date": "2026-12-17T20:45:00Z",
+    "opp": "Tondela",
+    "home": true,
+    "comp": "Coupe du Portugal",
+    "tv": ""
+   },
+   {
+    "date": "2026-12-21T18:45:00Z",
+    "opp": "Rio Ave",
+    "home": false,
+    "comp": "Liga Portugal",
+    "tv": ""
+   },
+   {
+    "date": "2026-12-29T20:45:00Z",
+    "opp": "Sporting CP",
+    "home": true,
+    "comp": "Liga Portugal",
+    "tv": ""
+   },
+   {
+    "date": "2027-01-10T20:00:00Z",
+    "opp": "Arouca",
+    "home": false,
+    "comp": "Liga Portugal",
+    "tv": ""
+   },
+   {
+    "date": "2027-01-17T18:00:00Z",
+    "opp": "Académico de Viseu",
+    "home": false,
+    "comp": "Liga Portugal",
+    "tv": ""
+   }
+  ],
   "next": {
    "date": "2026-12-17T20:45:00Z",
    "opp": "Tondela",
@@ -119,7 +633,45 @@
    "comp": "Bundesliga",
    "tv": "Sky Sport",
    "id": "2508846"
-  }
+  },
+  "results": [],
+  "fixtures": [
+   {
+    "date": "2026-12-18T19:30:00Z",
+    "opp": "Werder Bremen",
+    "home": true,
+    "comp": "Bundesliga",
+    "tv": "Sky Sport"
+   },
+   {
+    "date": "2027-01-09T17:30:00Z",
+    "opp": "Borussia Mönchengladbach",
+    "home": false,
+    "comp": "Bundesliga",
+    "tv": "Sky Sport"
+   },
+   {
+    "date": "2027-01-13T19:30:00Z",
+    "opp": "Bayer Leverkusen",
+    "home": true,
+    "comp": "Bundesliga",
+    "tv": "Sky Sport"
+   },
+   {
+    "date": "2027-01-16T17:30:00Z",
+    "opp": "Eintracht Frankfurt",
+    "home": false,
+    "comp": "Bundesliga",
+    "tv": "Sky Sport"
+   },
+   {
+    "date": "2027-01-20T20:00:00Z",
+    "opp": "Manchester United",
+    "home": false,
+    "comp": "Ligue des champions",
+    "tv": "blue Sport"
+   }
+  ]
  },
  "ski": {
   "races": [
