@@ -233,6 +233,10 @@ LOWVAL = ["direct", "en direct", "live", "liveticker", "live-ticker", "compositi
           "die tore der", "os golos da", "resultats et classement", "arbitre", "arbitres", "arbitrage", "schiedsrichter",
           "referee", "referees", "ref watch", "arbitro", "arbitragem", "var"]
 LOWVAL_N = None
+# news hors sport (tram aux couleurs du club, enquete de police...) : on ne garde que le sport
+HORS_SPORT = ["tram", "rame", "transports publics", "strassenbahn"]
+def bex(t):
+    return [norm(x) for x in t.get("body_exclude", []) + HORS_SPORT]
 def low_value(text):
     global LOWVAL_N
     if LOWVAL_N is None:
@@ -244,7 +248,7 @@ def excluded(nt, t):
     global NOISE_N
     if NOISE_N is None:
         NOISE_N = [norm(x) for x in NOISE]
-    return has_kw(nt, [norm(x).strip() for x in t.get("exclude", [])]) or any(x in nt for x in NOISE_N) or low_value(nt)
+    return has_kw(nt, [norm(x).strip() for x in t.get("exclude", [])] + [norm(x) for x in HORS_SPORT]) or any(x in nt for x in NOISE_N) or low_value(nt)
 
 OTHER_PATHS = ["/modalidades", "/basquetebol", "/basket", "/hoquei", "/futsal", "/voleibol", "/volei", "/andebol",
                "/handball", "/eishockey", "/volleyball", "/futebol-feminino", "/frauen"]
@@ -397,7 +401,7 @@ def update_news(teams, old):
             # le club doit etre cite des le debut de l'article (pas juste en passant)
             tt = tmap[doc["team"]]
             own_src = any(norm(o) in norm(doc.get("source", "") + " " + doc.get("site", "")) for o in tt.get("own", []))
-            other = has_kw(ntx[:900], [norm(x) for x in tt.get("body_exclude", [])])  # equipe feminine, juniors...
+            other = has_kw(ntx[:900], bex(tt))  # equipe feminine, juniors...
             if txt and (team_match(ntx[:250], tt) or own_src) and not other and not any(has_kw(ntx, [x]) for x in excl):
                 doc["link"], doc["body_ok"], doc["sum_raw"] = real, 1, txt
                 by_id[doc["id"]] = doc
@@ -520,7 +524,7 @@ def merge_by_summary(news, teams):
     for n in news:
         if n.get("summary"):
             txt = n["summary"][:450]
-            info[n["id"]] = ({ALIAS.get(w, w) for w in entities(txt, tw.get(n["team"], set()))}, tokens(txt), ts(n))
+            info[n["id"]] = ({ALIAS.get(w, w) for w in entities(txt, tw.get(n["team"], set()))}, tokens(txt) - tw.get(n["team"], set()), ts(n))
     out, gone, merged = [], set(), 0
     for i, a in enumerate(news):
         if a["id"] in gone:
@@ -533,7 +537,8 @@ def merge_by_summary(news, teams):
                 eb, tb_, sb = info[b["id"]]
                 common = ea & eb
                 ratio = len(ta & tb_) / max(1, min(len(ta), len(tb_)))
-                if abs(sa - sb) < 48 * 3600 and len(common) >= 3 and ratio >= 0.3:
+                if (abs(sa - sb) < 48 * 3600 and len(common) >= 3 and ratio >= 0.3) or \
+                        (abs(sa - sb) < 36 * 3600 and len(common) >= 1 and ratio >= 0.33):
                     gone.add(b["id"])
                     merged += 1
                     c = {k: b[k] for k in ("id", "title", "source", "site", "url", "link", "date", "desc") if b.get(k)}
@@ -619,19 +624,65 @@ def _caches():
         LINKS = load("links.json", {})
 
 def save_caches():
+    if NAMES is not None:
+        save("names.json", sorted(NAMES)[-2000:])
     if TRC is not None:
         save("tr_cache.json", dict(list(TRC.items())[-3000:]))
         save("links.json", dict(list(LINKS.items())[-3000:]))
 
-def translate(text):
-    _caches()
+NAMES = None  # noms de famille de joueurs vus ("Bryan Zaragoza" -> Zaragoza), a ne jamais traduire
+PAIR = re.compile(r"(?<![.!?:]\s)(?<!^)\b([A-Z][a-zà-ÿ]{2,})\s+([A-ZÀ-Ý][a-zà-ÿ]{2,}(?:-[A-Z][a-zà-ÿ]+)?)\b")
+
+def _names():
+    global NAMES
+    if NAMES is None:
+        NAMES = set(load("names.json", []))
+        for t in load("teams.json", []):
+            for k in t.get("kw", []):
+                w = k.split()
+                if len(w) >= 2 and all(x[:1].isalpha() for x in w):
+                    NAMES.add(" ".join(x.capitalize() for x in w[1:]))
+    return NAMES
+
+def _raw_tr(text):
     key = text.strip()
     if key in TRC:
-        out, src = TRC[key]
-        return out, src
+        return tuple(TRC[key])
     out, src = _translate(text)
     if out and len(key) <= 400:
         TRC[key] = [out, src]
+    return out, src
+
+def fix_names(src_text, out):
+    """Remet les noms de joueurs que Google a traduits comme des villes (Zaragoza -> Saragosse)."""
+    names = _names()
+    for first, last in PAIR.findall(src_text)[:4]:  # "Prenom Nom" dans le texte d'origine
+        if last in names or last.lower() in ("bayern", "munich", "fc", "sc"):
+            continue
+        try:
+            if _raw_tr(first)[0].strip(" .") == first and _raw_tr(last)[0].strip(" .") != last:
+                names.add(last)
+        except Exception:
+            break
+    for n in names:
+        if not out or n in out or not re.search(r"\b" + re.escape(n) + r"\b", src_text):
+            continue
+        try:
+            t = _raw_tr(n)[0].strip(" .")
+        except Exception:
+            break
+        if t and t != n and t in out:
+            out = re.sub(r"\b(?:à |a )?" + re.escape(t) + r"\b", n, out) if t[:1].isupper() else out
+    return out
+
+def translate(text):
+    _caches()
+    out, src = _raw_tr(text)
+    if out:
+        try:
+            out = fix_names(text, out)
+        except Exception as e:
+            print(f"  ! noms: {e}", file=sys.stderr)
     return out, src
 
 def _translate(text):
@@ -1110,12 +1161,19 @@ def summarize(news, cache, max_groups=60, sport_of=None, teams_by_id=None):
         if sport_of.get(d["team"]) == "foot":
             if any(w in path for w in OTHER_PATHS) or re.search(r"\ba 100\b|centaine", both) or has_kw(both, OTHER_SPORTS):
                 d["drop"] = 1
-        if any(w in path for w in t.get("path_exclude", []) + VIDEO_PATHS) or has_kw(both, [norm(x) for x in t.get("body_exclude", [])]):
+        if any(w in path for w in t.get("path_exclude", []) + VIDEO_PATHS) or has_kw(both, bex(t)):
             d["drop"] = 1
         # titre qui ne parle pas du club (ex. tirage de la FA Cup) : on prend la phrase du resume qui parle du club
-        if d.get("summary") and t and not team_match(norm(d["title"]), t) and t.get("sport") != "ski":
+        strong = [norm(k) for k in t.get("kw", [])]
+        weak = [norm(k) for k in t.get("weak", [])]
+        own = [norm(o) for o in t.get("own", [])]
+        from_club = d.get("feed_all") or any(o in norm(d.get("source", "") + " " + d.get("site", "")) for o in own)
+        title_ok = has_kw(norm(d.get("title0") or d["title"]), strong + weak)
+        if d.get("title0") and (title_ok or from_club):
+            d["title"] = d.pop("title0")  # le titre d'origine parlait deja du club : on le remet
+        if d.get("summary") and t and not title_ok and not from_club and t.get("sport") != "ski" and not d.get("title0"):
             for x in sentences(d["summary"]):
-                if team_match(norm(x), t):
+                if has_kw(norm(x), strong):
                     x = x.strip().rstrip(".")
                     if len(x) > 120:
                         cut = x.rfind(",", 50, 120)
@@ -1206,9 +1264,9 @@ def summarize(news, cache, max_groups=60, sport_of=None, teams_by_id=None):
             print(f"  - retire (vieil article): {d['title'][:70]}", file=sys.stderr)
             continue
         t = tb.get(d["team"], {})
-        if cache.get(d["id"]) and t.get("body_exclude"):
+        if cache.get(d["id"]):
             lead = norm(" ".join(cache[d["id"]])[:900])
-            if has_kw(lead, [norm(x) for x in t["body_exclude"]]):
+            if has_kw(lead, bex(t)):
                 d["drop"] = 1
                 print(f"  - retire (autre equipe du club): {d['title'][:70]}", file=sys.stderr)
                 continue
@@ -1455,6 +1513,12 @@ def main():
         if gone:  # news retirees (vieil article, autre sport...) : on s'en souvient pour ne pas les reprendre
             save("checked.json", sorted(set(load("checked.json", [])) | set(gone))[-4000:])
         news = [d for d in news if not d.get("drop")]
+        for d in news:  # titres traduits avant qu'on connaisse le nom du joueur (Zaragoza -> Saragosse) : on corrige
+            if d.get("orig") and not TR["blocked"]:
+                try:
+                    d["title"] = fix_names(d["orig"], d["title"])
+                except Exception as e:
+                    print(f"  ! noms titre: {e}", file=sys.stderr)
         news = merge_by_summary(news, teams)
         for d in news:  # liens « la meme info ailleurs » : sans doublon, 8 au maximum
             seen, mm = {title_key(d["title"])[:60]}, []
