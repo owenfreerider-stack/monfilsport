@@ -575,6 +575,14 @@
    "result": "D",
    "comp": "Premier League"
   },
+  "next": {
+   "date": "2026-12-19T17:30:00Z",
+   "opp": "Liverpool",
+   "home": false,
+   "comp": "Premier League",
+   "tv": "Canal+",
+   "id": "2494151"
+  },
   "form": [
    "V",
    "V",
@@ -737,14 +745,7 @@
     "comp": "Premier League",
     "tv": "Canal+"
    }
-  ],
-  "next": {
-   "date": "2026-12-19T17:30:00Z",
-   "opp": "Liverpool",
-   "home": false,
-   "comp": "Premier League",
-   "tv": "Canal+"
-  }
+  ]
  },
  "benfica": {
   "last": {
@@ -754,6 +755,14 @@
    "score": "3-2",
    "result": "V",
    "comp": "Liga Portugal"
+  },
+  "next": {
+   "date": "2026-12-17T20:45:00Z",
+   "opp": "Tondela",
+   "home": true,
+   "comp": "Coupe du Portugal",
+   "tv": "Sport TV",
+   "id": "2631014"
   },
   "form": [
    "D",
@@ -917,14 +926,7 @@
     "comp": "Ligue Europa",
     "tv": "Canal+"
    }
-  ],
-  "next": {
-   "date": "2026-12-17T20:45:00Z",
-   "opp": "Tondela",
-   "home": true,
-   "comp": "Coupe du Portugal",
-   "tv": "Sport TV"
-  }
+  ]
  },
  "bayern": {
   "last": {
