@@ -1320,7 +1320,7 @@ POL_JUNK = ["commentaire", "respect mutuel", "civisme", "censur", "favoris", "ne
             "cliquez", "inscri", "lire aussi", "a lire aussi", "getty", "keystone", "imago", "©", "copyright", "tous droits",
             "telechargez", "notre application", "suivez-nous", "partager", "whatsapp", "podcast", "en savoir plus",
             "voir aussi", "plus d'infos", "article reserve", "contenu sponsorise", "red.)", "(red", "ecrire un", "click here",
-            "sign up", "subscribe", "verify your age", "gambling", "pronostiqueur", "pronostic", "pourboire", "groupe de pari", "parier", "experts en hockey", "18+", "24+", "jeux d'argent", "vous souhaitez", "s'adressant a jamie carragher"]
+            "sign up", "subscribe", "verify your age", "verifier votre age", "votre age", "honnete reponse", "reponse honnete", "gambling", "pronostiqueur", "pronostic", "pourboire", "groupe de pari", "parier", "experts en hockey", "18+", "24+", "jeux d'argent", "vous souhaitez", "s'adressant a jamie carragher"]
 
 def polish_summary(d, tw):
     """Resume propre : phrases completes, en francais, dans le sujet, sans bla-bla de site (4 phrases max)."""
@@ -2249,6 +2249,8 @@ def main():
         for d in news:
             if d.get("summary"):
                 d["summary"] = polish_summary(d, twp.get(d["team"], set())) or None
+            if d.get("title") and d["title"][:1].islower():
+                d["title"] = d["title"][:1].upper() + d["title"][1:]
                 if not d["summary"]:
                     d.pop("summary")
         for d in news:  # liens « la meme info ailleurs » : sans doublon, 8 au maximum
