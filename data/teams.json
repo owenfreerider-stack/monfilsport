@@ -71,13 +71,16 @@
    "hockey",
    "hoquei",
    "ii",
+   "joueuse",
    "judo",
    "juniores",
+   "liga bpi",
    "natacao",
    "player profile",
    "polo aquatico",
    "profil du joueur",
    "rugby",
+   "spielerin",
    "spielerprofil",
    "sub-19",
    "sub-23",
@@ -89,7 +92,8 @@
    "voleibol",
    "volley",
    "women",
-   "womens"
+   "womens",
+   "wsl"
   ],
   "feeds": [
    {
@@ -126,6 +130,35 @@
     "lang": "en",
     "all": true
    }
+  ],
+  "body_exclude": [
+   "campus",
+   "damen",
+   "dfb-frauen",
+   "equipe feminine",
+   "fc bayern frauen",
+   "feminina",
+   "feminine",
+   "feminines",
+   "feminino",
+   "frauen",
+   "frauen-bundesliga",
+   "futebol feminino",
+   "joueuse",
+   "joueuses",
+   "liga bpi",
+   "lionesses",
+   "nachwuchs",
+   "nationalspielerin",
+   "section feminine",
+   "spielerin",
+   "spielerinnen",
+   "u17",
+   "u19",
+   "women",
+   "women's",
+   "womens",
+   "wsl"
   ]
  },
  {
@@ -196,13 +229,16 @@
    "hockey",
    "hoquei",
    "ii",
+   "joueuse",
    "judo",
    "juniores",
+   "liga bpi",
    "natacao",
    "player profile",
    "polo aquatico",
    "profil du joueur",
    "rugby",
+   "spielerin",
    "spielerprofil",
    "sub-19",
    "sub-23",
@@ -214,7 +250,8 @@
    "voleibol",
    "volley",
    "women",
-   "womens"
+   "womens",
+   "wsl"
   ],
   "feeds": [
    {
@@ -246,6 +283,35 @@
     "lang": "en",
     "all": true
    }
+  ],
+  "body_exclude": [
+   "campus",
+   "damen",
+   "dfb-frauen",
+   "equipe feminine",
+   "fc bayern frauen",
+   "feminina",
+   "feminine",
+   "feminines",
+   "feminino",
+   "frauen",
+   "frauen-bundesliga",
+   "futebol feminino",
+   "joueuse",
+   "joueuses",
+   "liga bpi",
+   "lionesses",
+   "nachwuchs",
+   "nationalspielerin",
+   "section feminine",
+   "spielerin",
+   "spielerinnen",
+   "u17",
+   "u19",
+   "women",
+   "women's",
+   "womens",
+   "wsl"
   ]
  },
  {
@@ -296,9 +362,11 @@
    "hoquei",
    "hóquei",
    "ii",
+   "joueuse",
    "judo",
    "juniores",
    "juventude de viana",
+   "liga bpi",
    "natacao",
    "oc barcelos",
    "oliveirense",
@@ -312,6 +380,7 @@
    "rugby",
    "râguebi",
    "sanjoanense",
+   "spielerin",
    "spielerprofil",
    "sub-19",
    "sub-23",
@@ -325,7 +394,8 @@
    "volley",
    "vrac",
    "women",
-   "womens"
+   "womens",
+   "wsl"
   ],
   "tsdb": "Benfica",
   "sources": [
@@ -373,6 +443,35 @@
     "lang": "en",
     "all": true
    }
+  ],
+  "body_exclude": [
+   "campus",
+   "damen",
+   "dfb-frauen",
+   "equipe feminine",
+   "fc bayern frauen",
+   "feminina",
+   "feminine",
+   "feminines",
+   "feminino",
+   "frauen",
+   "frauen-bundesliga",
+   "futebol feminino",
+   "joueuse",
+   "joueuses",
+   "liga bpi",
+   "lionesses",
+   "nachwuchs",
+   "nationalspielerin",
+   "section feminine",
+   "spielerin",
+   "spielerinnen",
+   "u17",
+   "u19",
+   "women",
+   "women's",
+   "womens",
+   "wsl"
   ]
  },
  {
@@ -484,14 +583,17 @@
    "hockey",
    "hoquei",
    "ii",
+   "joueuse",
    "judo",
    "juniores",
    "juniors",
+   "liga bpi",
    "natacao",
    "player profile",
    "polo aquatico",
    "profil du joueur",
    "rugby",
+   "spielerin",
    "spielerprofil",
    "sub-19",
    "sub-23",
@@ -506,14 +608,39 @@
    "volley",
    "women",
    "womens",
+   "wsl",
    "yverdon-les-bains hc"
   ],
   "body_exclude": [
+   "campus",
+   "damen",
+   "dfb-frauen",
    "equipe feminine",
-   "yverdon sport feminin",
-   "ys feminin",
+   "fc bayern frauen",
+   "feminina",
+   "feminine",
+   "feminines",
+   "feminino",
    "frauen",
-   "women"
+   "frauen-bundesliga",
+   "futebol feminino",
+   "joueuse",
+   "joueuses",
+   "liga bpi",
+   "lionesses",
+   "nachwuchs",
+   "nationalspielerin",
+   "section feminine",
+   "spielerin",
+   "spielerinnen",
+   "u17",
+   "u19",
+   "women",
+   "women's",
+   "womens",
+   "wsl",
+   "ys feminin",
+   "yverdon sport feminin"
   ],
   "queries": [
    "\"Yverdon Sport\"",
@@ -531,11 +658,6 @@
    {
     "name": "Blick",
     "url": "https://www.blick.ch/fr/sport/football/rss.xml",
-    "lang": "fr"
-   },
-   {
-    "name": "Le Matin",
-    "url": "https://partner-feeds.publishing.tamedia.ch/rss/lematin/sports",
     "lang": "fr"
    },
    {
@@ -812,11 +934,6 @@
     "lang": "fr"
    },
    {
-    "name": "Le Matin",
-    "url": "https://partner-feeds.publishing.tamedia.ch/rss/lematin/sports",
-    "lang": "fr"
-   },
-   {
     "name": "LFM",
     "url": "https://www.lfm.ch/feed/",
     "lang": "fr"
@@ -1041,11 +1158,6 @@
    {
     "name": "watson",
     "url": "https://www.watson.ch/fr/api/2.0/rss/index.xml?tag=Sport",
-    "lang": "fr"
-   },
-   {
-    "name": "Le Matin",
-    "url": "https://partner-feeds.publishing.tamedia.ch/rss/lematin/sports",
     "lang": "fr"
    }
   ]
@@ -1363,13 +1475,16 @@
    "hockey",
    "hoquei",
    "ii",
+   "joueuse",
    "judo",
    "juniores",
+   "liga bpi",
    "natacao",
    "player profile",
    "polo aquatico",
    "profil du joueur",
    "rugby",
+   "spielerin",
    "spielerprofil",
    "sub-19",
    "sub-23",
@@ -1381,7 +1496,8 @@
    "voleibol",
    "volley",
    "women",
-   "womens"
+   "womens",
+   "wsl"
   ],
   "feeds": [
    {
@@ -1400,6 +1516,35 @@
     "url": "https://www.transfermarkt.de/rss/news",
     "lang": "de"
    }
+  ],
+  "body_exclude": [
+   "campus",
+   "damen",
+   "dfb-frauen",
+   "equipe feminine",
+   "fc bayern frauen",
+   "feminina",
+   "feminine",
+   "feminines",
+   "feminino",
+   "frauen",
+   "frauen-bundesliga",
+   "futebol feminino",
+   "joueuse",
+   "joueuses",
+   "liga bpi",
+   "lionesses",
+   "nachwuchs",
+   "nationalspielerin",
+   "section feminine",
+   "spielerin",
+   "spielerinnen",
+   "u17",
+   "u19",
+   "women",
+   "women's",
+   "womens",
+   "wsl"
   ]
  },
  {
@@ -1460,13 +1605,16 @@
    "hockey",
    "hoquei",
    "ii",
+   "joueuse",
    "judo",
    "juniores",
+   "liga bpi",
    "natacao",
    "player profile",
    "polo aquatico",
    "profil du joueur",
    "rugby",
+   "spielerin",
    "spielerprofil",
    "sub-19",
    "sub-23",
@@ -1478,7 +1626,8 @@
    "voleibol",
    "volley",
    "women",
-   "womens"
+   "womens",
+   "wsl"
   ],
   "feeds": [
    {
@@ -1498,6 +1647,35 @@
     "lang": "en",
     "all": true
    }
+  ],
+  "body_exclude": [
+   "campus",
+   "damen",
+   "dfb-frauen",
+   "equipe feminine",
+   "fc bayern frauen",
+   "feminina",
+   "feminine",
+   "feminines",
+   "feminino",
+   "frauen",
+   "frauen-bundesliga",
+   "futebol feminino",
+   "joueuse",
+   "joueuses",
+   "liga bpi",
+   "lionesses",
+   "nachwuchs",
+   "nationalspielerin",
+   "section feminine",
+   "spielerin",
+   "spielerinnen",
+   "u17",
+   "u19",
+   "women",
+   "women's",
+   "womens",
+   "wsl"
   ]
  }
 ]

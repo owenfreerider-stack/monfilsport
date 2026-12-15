@@ -313,6 +313,9 @@ def low_value(text):
         LOWVAL_N = [norm(x) for x in LOWVAL]
     return has_kw(norm(text), LOWVAL_N)
 
+WOMEN = ["frauen", "damen", "spielerin", "spielerinnen", "nationalspielerin", "frauen-bundesliga", "women's", "womens", "wsl",
+         "liga bpi", "feminino", "feminina", "feminine", "feminines", "joueuse", "joueuses", "equipe feminine", "lionesses",
+         "dfb-frauen", "women's super league", "championnat feminin", "d1 arkema"]
 FLUFF = ["instagram", "memes", "meme prefere", "tiktok", "programme du football", "programme du week-end", "quiz", "horoscope"]
 def excluded(nt, t):
     """Mots exclus du club (mots entiers, ex. 'volley', 'benfica b') + bruit general (pronostics...)."""
@@ -1667,7 +1670,9 @@ def daily_digest(news, teams):
             age = now - datetime.fromisoformat(old.get("at", "2000-01-01T00:00:00+00:00").replace("Z", "+00:00"))
         except Exception:
             age = timedelta(days=1)
-        if old.get("key") == key or (old.get("text") and age < timedelta(hours=3)):
+        alive = {d["id"] for d in news}
+        removed = any(x not in alive for x in old.get("ids", []))  # une news du resume a ete retiree : on le refait
+        if old.get("key") == key or (old.get("text") and age < timedelta(hours=3) and not removed and old.get("ids")):
             continue
         items = "\n".join(f"- {d['title']}" + (f" : {(d.get('summary') or '')[:260]}" if d.get("summary") else "") for d in mine)
         try:
@@ -1680,7 +1685,8 @@ def daily_digest(news, teams):
             continue
         txt = str((r or {}).get("resume") or "").strip() if isinstance(r, dict) else ""
         if len(txt) > 40:
-            dg[t["id"]] = {"text": txt[:420], "at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "key": key, "n": len(mine)}
+            dg[t["id"]] = {"text": txt[:420], "at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "key": key, "n": len(mine),
+                           "ids": [d["id"] for d in mine]}
             done += 1
         time.sleep(0.3 if AI_KEY else 4)
     save("digest.json", dg)
@@ -2603,6 +2609,7 @@ def main():
         news = merge_by_summary(news, teams)
         fix_summary_lang(news, limit=80)
         twp = {t["id"]: {norm(w) for w in re.findall(r"\w+", " ".join([t["name"]] + t.get("kw", [])[:6])) if len(w) > 3} for t in teams}
+        tmap_all = {t["id"]: t for t in teams}
         for d in news:
             if d.get("summary"):
                 d["summary"] = polish_summary(d, twp.get(d["team"], set())) or None
@@ -2629,6 +2636,13 @@ def main():
                 print(f"  ! nom dans le titre: {e}", file=sys.stderr)
             if not d.get("summary"):
                 d.pop("summary", None)
+            tm = tmap_all.get(d["team"]) or {}
+            if tm.get("sport") in ("foot", "hockey"):
+                body = norm(" ".join([d.get("summary") or "", d.get("desc") or "", d.get("orig") or "", d["title"],
+                                      d.get("link") or "", d.get("url") or ""]))
+                if has_kw(body, WOMEN) or any(w in body for w in ("/frauen", "/women", "/feminino", "/damen", "frauen-")):
+                    d["drop"] = 1  # equipe feminine (« Le Bayern prolonge avec Dallmann ») : pas l'equipe premiere
+                    continue
             if d.get("title") and d["title"][:1].islower():
                 d["title"] = d["title"][:1].upper() + d["title"][1:]
                 if not d["summary"]:
@@ -2643,6 +2657,10 @@ def main():
                 mm.append(m)
             if "more" in d:
                 d["more"] = mm[:8]
+        gone2 = [d["id"] for d in news if d.get("drop")]
+        if gone2:
+            save("checked.json", sorted(set(load("checked.json", [])) | set(gone2))[-4000:])
+        news = [d for d in news if not d.get("drop")]
         n_img = 0  # photo des articles deja lus avant (une vingtaine par passage)
         for d in news:
             if n_img >= 25 or time_left() < 3 * 60:
