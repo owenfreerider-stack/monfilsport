@@ -1555,11 +1555,27 @@ def gemini_call(prompt):
     return None
 
 def ai_call(prompt):
-    if not AI_KEY:
+    if not AI_KEY or AI_STATE.get("claude_off"):
+        if not GEM_KEY:
+            raise AIBusy("credit Claude epuise et pas de cle Gemini")
+        AI_STATE["engine"] = "Gemini"
         return gemini_call(prompt)
     body = json.dumps({"model": AI_MODEL, "max_tokens": 500, "messages": [{"role": "user", "content": prompt}]}).encode()
-    raw = get("https://api.anthropic.com/v1/messages", timeout=40, data=body,
-              headers={"x-api-key": AI_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json"})
+    try:
+        raw = get("https://api.anthropic.com/v1/messages", timeout=40, data=body,
+                  headers={"x-api-key": AI_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json"})
+    except urllib.error.HTTPError as e:
+        try:
+            msg = e.read().decode("utf-8", "replace")[:300]
+        except Exception:
+            msg = ""
+        if e.code in (400, 401, 402, 403) and (e.code != 400 or re.search(r"credit|balance|billing", msg, re.I)):
+            # plus de credit (ou cle refusee) : on continue avec Gemini gratuit jusqu'a la recharge
+            AI_STATE["claude_off"] = f"HTTP {e.code}: {msg[:120]}"
+            print(f"  ! Claude indisponible ({AI_STATE['claude_off']}) : on passe a Gemini", file=sys.stderr)
+            return ai_call(prompt)
+        raise
+    AI_STATE["engine"] = "Claude"
     out = json.loads(raw)
     txt = "".join(b.get("text", "") for b in out.get("content", []) if b.get("type") == "text")
     m = re.search(r"\{.*\}", txt, re.S)
@@ -2704,7 +2720,15 @@ def main():
             print(f"  ! resume du jour: {e}", file=sys.stderr)
         save("news.json", ai_rewrite(load("news.json", []), load("articles.json", {}), teams))
     save_caches()
-    save("status.json", {"updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")})
+    st = {"updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
+    if AI_STATE.get("engine") or AI_STATE.get("claude_off"):
+        st["ai"] = AI_STATE.get("engine") or ""
+        st["claudeOff"] = bool(AI_STATE.get("claude_off"))
+    else:
+        old = load("status.json", {})
+        if old.get("ai"):
+            st["ai"], st["claudeOff"] = old["ai"], old.get("claudeOff", False)
+    save("status.json", st)
 
 if __name__ == "__main__":
     main()

@@ -604,6 +604,8 @@ body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area
 .dg h3{margin:0 0 6px;font:800 13px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--soft)}
 .dg p{margin:0;font-size:16px;line-height:1.5;font-weight:500}
 .dg small{display:block;margin-top:7px;font-size:12px;color:var(--soft)}
+.aiw{margin:8px 0 0;padding:9px 12px;border-radius:12px;font-size:13.5px;line-height:1.4;background:color-mix(in srgb,#f59e0b 18%,var(--card));border:1px solid color-mix(in srgb,#f59e0b 45%,transparent)}
+.aiw[hidden]{display:none}
 /* À la une */
 .ess{padding:0;background:none;border:0;margin:10px 0 6px}
 .ess h3{font:800 15px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--soft);margin:0 0 10px}
@@ -631,6 +633,7 @@ body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area
   <div class="agenda" id="agenda" aria-label="Prochains matchs et courses"></div>
   <div id="todayBox"></div>
   <div class="clubs" id="clubs"></div>
+  <p class="aiw" id="aiWarn" hidden>⚠️ Crédit Claude épuisé : résumés en mode gratuit. Recharge sur platform.claude.com → Facturation.</p>
   <div class="subs" id="subs"></div>
   <div id="hero"></div>
   <div id="digest"></div>
@@ -674,6 +677,8 @@ body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area
   </div></div>
   <p class="set-note">Enregistre d'abord l'image du logo sur ton téléphone (par exemple depuis le site du club), puis choisis-la ici.</p>
   <p class="set-note" id="wnote">Le fond reste sur ce téléphone.</p>
+  <h3 class="set-t">Titres et résumés</h3>
+  <p class="set-note" id="aiNote" style="text-align:left">—</p>
   <h3 class="set-t">Les journaux</h3>
   <div class="srcs" id="srcs"></div>
   <p class="set-note">Mis à jour automatiquement toutes les heures, de 6h à minuit.</p>
@@ -1071,6 +1076,8 @@ async function load(){
   const [tm,nw,mt,st,sk,tb,dg]=await Promise.all([getJ('teams.json'),getJ('news.json').catch(()=>[]),getJ('matches.json').catch(()=>({})),getJ('status.json').catch(()=>null),getJ('skiers.json').catch(()=>[]),getJ('tables.json').catch(()=>({})),getJ('digest.json').catch(()=>({}))]);digest=dg&&typeof dg==='object'?dg:{};
   tables=tb&&typeof tb==='object'?tb:{};teams=Array.isArray(tm)?tm:[];items=Array.isArray(nw)?nw:[];matches=mt||{};skiers=Array.isArray(sk)?sk:[];
   const d=st&&st.updatedAt&&new Date(st.updatedAt);
+  {const an=$('aiNote');if(an){an.textContent=st&&st.claudeOff?"⚠️ Le crédit Claude est épuisé : les titres et résumés sont écrits par Gemini (gratuit, un peu moins bien) en attendant. Pour revenir à Claude : platform.claude.com → Facturation → Acheter des crédits. Ça repart tout seul à la mise à jour suivante.":(st&&st.ai==='Claude'?"✅ Écrits par Claude. Crédit OK.":st&&st.ai==='Gemini'?"Écrits par Gemini (gratuit).":"Écrits automatiquement à chaque mise à jour.")}
+   const w=$('aiWarn');if(w)w.hidden=!(st&&st.claudeOff)}
   if(d&&!isNaN(d)){upd.innerHTML='À jour<br><b></b>';upd.querySelector('b').textContent=ymd(d)===ymd(new Date())?hm(d):`${dayLabel(d).toLowerCase()} ${hm(d)}`}else upd.textContent='Première mise à jour en cours';
   all();
  }catch(e){upd.textContent='Impossible de charger les news pour le moment.'}
