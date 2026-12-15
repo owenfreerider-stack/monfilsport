@@ -108,6 +108,8 @@ MEDIA = {"sky sport", "sky sports", "sky sport news", "sky.de", "kicker", "bild"
 TR_FIX = [(r"\bgr[eè]ve\b", "strike", "offensive"), (r"\bfrappe de transfert\b", "strike", "offensive de transfert"),
           (r"\bOG\b", "OG", "csc"), (r"\ble patron\b", "boss", "l'entraîneur"), (r"\bpatron des Spurs\b", "boss", "entraîneur des Spurs"),
           (r"\bdéchirante\b", "", "fracassante"), (r"\bclubber\b", "", "joueur de club"),
+          (r"\b[Pp]ackage surprise\b", "surprise package", "La surprise"), (r"\bl'édenté\b", "toothless", "l'inoffensif"),
+          (r"\bcsc\b", "", "csc"), (r"\bdoublé de\b", "", "doublé de"),
           (r"\bFraude\b", "Swindon", "Swindon"), (r"\b([Ll]e) Bayer\b(?! Leverkusen)", "Bayer", r"\1 Bayer Leverkusen")]
 def tr_fix(orig, out):
     for pat, need, rep in TR_FIX:
@@ -119,6 +121,10 @@ def tr_fix(orig, out):
 def strip_crumbs(t, source=""):
     """'Titre - Bayern - SZ.de' / 'Bundesliga - Titre' / 'Ang. : Titre' -> 'Titre'."""
     t = re.sub(r"^(Ang|All|Esp|Ita|Por|Fra|Ned|Hol|Tur|Sui|Bel|Arg|Bré|Bre|Mex|Eco|Sco|Aut|Gre|Rus|Ukr|USA|Mon)\.?\s*:\s*", "", t)
+    t = re.sub(r"^(Hockey sur glace|Hockey|Ski alpin|Ski|Football|Foot|Fussball|Fußball|Eishockey|Futebol|Premier League|PL|"
+               r"Bundesliga|Liga Portugal|National League|NL|Mercato|Transferts?|Transfer|Exclu|Exclusif|Exclusive|Officiel|Official|"
+               r"Breaking|Update|Info)\s*[:|]\s+(?=\S)", "", t, flags=re.I)
+    t = re.sub(r"\s+[–-]\s+(rapport|report|reports|exclusif|exclusive|officiel|official|vid[eé]o|live)\s*$", "", t, flags=re.I)
     src = norm(source)
     for _ in range(3):
         m = re.match(r"^(.*\S)\s+[-–|]\s+([^-–|]{2,30})$", t)
@@ -274,7 +280,7 @@ def team_match(nt, t):
 
 NOISE_N = None
 # news qui n'apportent presque rien a lire (direct, compositions, photos, videos...) : mots entiers
-LOWVAL = ["direct", "en direct", "live", "liveticker", "live-ticker", "compositions", "composition", "aufstellung",
+LOWVAL = ["2eme mi-temps", "1ere mi-temps", "mi-temps", "halbzeit", "intervalo", "minute par minute", "direct", "en direct", "live", "liveticker", "live-ticker", "compositions", "composition", "aufstellung",
           "aufstellungen", "lineups", "line-ups", "onze", "xi", "o onze", "spielinfos", "informations sur le jeu", "bilder",
           "fotos", "fotogalerie", "galerie", "photos", "en images", "na integra", "en integralite", "in voller lange",
           "em direto", "direto", "relato", "cm radio", "reportagem", "as it happened", "live blog", "video", "videos",
@@ -369,6 +375,10 @@ def update_news(teams, old):
             n["id"] = "nl-" + n["id"].split("-", 1)[-1]
             by_id.pop(nid, None)
             by_id[n["id"]] = n
+            continue
+        if t["id"] == "nl" and has_kw(norm(n["title"]), ["gotteron", "geneve-servette", "servette", "gshc", "fribourg", "geneve"]) \
+                and not has_kw(norm(n["title"]), ["lausanne", "lhc"]) and not has_kw(norm(n["title"]), ["douay"]):
+            del by_id[nid]  # jamais de news de Geneve ou Fribourg (sauf si elles touchent Lausanne)
             continue
         if excluded(norm(n.get("orig") or n["title"]), t) or not (team_match(nt, t) or n.get("feed_all") or (n.get("body_ok") and t.get("rescue")) or (own and any(o in src for o in own) and (not t.get("rescue") or n.get("summary")))):
             del by_id[nid]
@@ -580,7 +590,8 @@ def match_events():
             words = [w for w in re.findall(r"[a-z0-9]+", norm(g.get("opp", ""))) if len(w) >= 4 and w not in OPP_SKIP]
             words += [a for w in words for a in OPP_ALIAS.get(w, [])]
             if words:
-                ev.setdefault(tid, []).append((ko.timestamp(), words, f"{tid}:{words[0]}:{ko.date()}"))
+                info = {k: g.get(k) for k in ("opp", "score", "result", "home", "comp") if g.get(k) is not None}
+                ev.setdefault(tid, []).append((ko.timestamp(), words, f"{tid}:{words[0]}:{ko.date()}", info))
     return ev
 
 def match_key(n, ev):
@@ -588,12 +599,12 @@ def match_key(n, ev):
     if n.get("cat") == "transfert":
         return None
     text = norm(" ".join([n["title"], n.get("orig", ""), (n.get("desc") or n.get("summary") or "")[:300]]))
-    for ko, words, key in ev.get(n["team"], []):
+    for ko, words, key, info in ev.get(n["team"], []):
         d = n["_ts"] - ko
-        if -36 * 3600 < d < 30 * 3600 and has_kw(text, words):
+        if (-36 * 3600 < d < 30 * 3600 and has_kw(text, words)) or \
+                (0 < d < 20 * 3600 and not n["_en"] and n.get("cat") in ("match", "club", "blessure")):
+            n["_game"] = info  # « Tottenham retombe dans ses travers » le soir du match
             return key
-        if 0 < d < 20 * 3600 and not n["_en"] and n.get("cat") in ("match", "club", "blessure"):
-            return key  # « Tottenham retombe dans ses travers » le soir du match
     return None
 
 def same_story(a, b, team_words):
@@ -723,7 +734,11 @@ def cluster(news, teams):
         if not host.get("summary") and n.get("summary"):
             host["summary"] = n["summary"]
     for n in news:
-        for k in ("_tk", "_en", "_ts", "_mem", "_mk"):
+        if n.get("_mk") and n.get("_game") and n.get("cat") == "match":
+            n["game"] = n["_game"]
+        else:
+            n.pop("game", None)
+        for k in ("_tk", "_en", "_ts", "_mem", "_mk", "_game"):
             n.pop(k, None)
         if "more" in n:
             n["more"].sort(key=lambda m: m.get("dup", 0))
@@ -1269,9 +1284,9 @@ def lines_to_french(lines):
     out = [l.strip() for l in fr.split("\n") if l.strip()]
     return out or None
 
-OTHER_HINT = re.compile(r"\b(der|die|das|und|nicht|ist|mit|auf|den|dem|ein|eine|noch|wird|hat|sich|the|and|with|has|was|for|that|his|their|they|have|been|os|em|com|nao|uma|para|foi|pelo|pela|dos|das)\b")
+OTHER_HINT = re.compile(r"\b(der|die|das|und|nicht|ist|mit|auf|den|dem|ein|eine|noch|wird|hat|sich|von|zum|zur|im|fur|auch|bei|aus|nach|vor|sie|er|es|wir|nur|schon|uber|wurde|kann|soll|seit|gegen|beim|einen|einem|keine|the|and|with|has|was|for|that|his|their|they|have|been|will|would|after|from|this|which|who|but|not|are|were|it's|he|she|it|your|you|our|us|by|is|of|to|be|an|its|than|about|the|and|with|has|was|for|that|his|their|they|have|been|os|em|com|nao|uma|para|foi|pelo|pela|dos|das)\b")
 def foreign_sent(snt):
-    n = norm(snt)
+    n = norm(snt).replace("ß", "ss").replace("ü", "u").replace("ö", "o").replace("ä", "a")
     o = len(OTHER_HINT.findall(n))
     return o >= 2 and o > len(FR_HINT.findall(n))
 
@@ -1300,6 +1315,52 @@ def fix_summary_lang(news, limit=40):
             except Exception as e:
                 print(f"  ! traduction resume melange: {e}", file=sys.stderr)
     print(f"resumes corriges (langue): {done}")
+
+POL_JUNK = ["commentaire", "respect mutuel", "civisme", "censur", "favoris", "newsletter", "cookie", "publicite", "abonne",
+            "cliquez", "inscri", "lire aussi", "a lire aussi", "getty", "keystone", "imago", "©", "copyright", "tous droits",
+            "telechargez", "notre application", "suivez-nous", "partager", "whatsapp", "podcast", "en savoir plus",
+            "voir aussi", "plus d'infos", "article reserve", "contenu sponsorise", "red.)", "(red", "ecrire un", "click here",
+            "sign up", "subscribe", "verify your age", "gambling", "pronostiqueur", "pronostic", "pourboire", "groupe de pari", "parier", "experts en hockey", "18+", "24+", "jeux d'argent", "vous souhaitez", "s'adressant a jamie carragher"]
+
+def polish_summary(d, tw):
+    """Resume propre : phrases completes, en francais, dans le sujet, sans bla-bla de site (4 phrases max)."""
+    txt = re.sub(r"\s+", " ", d.get("summary") or "").strip()
+    if not txt:
+        return ""
+    parts = [x.strip() for x in re.split(r"(?<=[.!?»…])\s+(?=[A-ZÀ-Ý«\"“0-9])", txt) if x.strip()]
+    out = []
+    for i, x in enumerate(parts):
+        x = re.sub(r"^[A-ZÀ-Ý][A-Za-zÀ-ÿ' .-]{1,30}\s+[–-]\s+(?=[A-ZÀ-Ý])", "", x) if i == 0 else x  # « GENEVE – » , « Stuttgart – »
+        nx = norm(x)
+        if len(x) < 35 or not x[:1].isupper() and not x[:1] in "«\"“0123456789":
+            continue
+        if any(j in nx for j in POL_JUNK) or foreign_sent(x):
+            continue
+        if x.count("»") > x.count("«") or x.count("”") > x.count("“"):
+            continue  # fin de citation sans son debut
+        if not re.search(r"[.!?»…\"”)]$", x):
+            if i == len(parts) - 1:
+                continue  # phrase coupee a la fin
+            x += "."
+        if x.endswith("…") or x.endswith("..."):
+            continue
+        if title_key(x)[:60] == title_key(d.get("title", ""))[:60]:
+            continue
+        out.append(x)
+    # on commence par une phrase qui parle du club ou du sujet du titre
+    keys = (tw | entities(d.get("title", ""), set())) - GENERIC
+    for _ in range(2):
+        if len(out) > 2 and keys and not any(k in tokens(out[0]) for k in keys) and any(k in tokens(" ".join(out[1:])) for k in keys):
+            out.pop(0)
+    res, n = [], 0
+    for x in out:
+        if n + len(x) > 620 and res:
+            break
+        res.append(x)
+        n += len(x) + 1
+        if len(res) >= 4:
+            break
+    return " ".join(res)
 
 def fix_cut_title(cur, path):
     """'Inquietude a Benfica ... de Len…' + adresse '.../inquietude-a-benfica-...-de-lenglet' -> titre complet."""
@@ -2183,7 +2244,13 @@ def main():
                 except Exception as e:
                     print(f"  ! noms titre: {e}", file=sys.stderr)
         news = merge_by_summary(news, teams)
-        fix_summary_lang(news)
+        fix_summary_lang(news, limit=80)
+        twp = {t["id"]: {norm(w) for w in re.findall(r"\w+", " ".join([t["name"]] + t.get("kw", [])[:6])) if len(w) > 3} for t in teams}
+        for d in news:
+            if d.get("summary"):
+                d["summary"] = polish_summary(d, twp.get(d["team"], set())) or None
+                if not d["summary"]:
+                    d.pop("summary")
         for d in news:  # liens « la meme info ailleurs » : sans doublon, 8 au maximum
             seen, mm = {title_key(d["title"])[:60]}, []
             for m in sorted(d.get("more", []), key=lambda m: (not m.get("link"), not m.get("summary"))):

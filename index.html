@@ -171,6 +171,16 @@ input:focus{outline:2px solid var(--acc);outline-offset:1px}
 .sh-body .stripe{height:5px;border-radius:5px;background:var(--c);margin:6px 0 14px;width:64px}
 .sh-body h2{font:800 clamp(25px,6.4vw,34px)/1.12 "Barlow Condensed",sans-serif;margin:10px 0 14px;letter-spacing:-.005em}
 .sh-body .sum{font-size:17px;line-height:1.58;margin:0 0 14px}
+.sh-body .lead{font-size:18px;line-height:1.5;font-weight:600;margin:0 0 12px}
+.sh-body .pts{margin:0 0 16px;padding:0;list-style:none;display:grid;gap:10px}
+.sh-body .pts li{position:relative;padding-left:18px;font-size:16px;line-height:1.55;color:color-mix(in srgb,var(--ink) 88%,var(--soft))}
+.sh-body .pts li::before{content:"";position:absolute;left:2px;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--c,var(--acc))}
+.gpill{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:6px 0 8px;padding:7px 11px;border-radius:10px;background:color-mix(in srgb,var(--ink) 7%,transparent);font-size:14px;width:fit-content;max-width:100%}
+.gpill b{font-weight:700}
+.gpill span{font-size:12px;font-weight:700;padding:2px 7px;border-radius:6px;background:var(--soft);color:var(--bg)}
+.gpill.V span{background:#16a34a;color:#fff}.gpill.D span{background:#dc2626;color:#fff}.gpill.N span{background:#a3a3a3;color:#111}
+.gpill small{color:var(--soft);font-size:12px}
+.item .gpill{font-size:13px;padding:5px 9px;margin:8px 0 6px}
 .sh-body .tag.nsrc,.sh-body .tag.tr{display:none}
 .sh-body .mixed{margin:0 0 6px;font-size:13px;font-weight:600;color:var(--acc)}
 .sh-body .nosum{color:var(--soft);font-size:16px;font-style:italic}
@@ -355,7 +365,7 @@ body{overscroll-behavior-y:none}
 .srch{flex:0 0 auto;max-width:none}.srch:not(.closed){flex:1 1 200px}
 #allread{padding:7px 12px;font-size:14px}
 /* liste plus legere : 4 lignes de resume, le reste en ouvrant la news */
-.item p.ex{-webkit-line-clamp:4}
+.item p.ex{-webkit-line-clamp:3}
 /* cartes de Tout : sobres */
 .club{min-height:132px}
 .mini{display:flex;align-items:center;gap:8px;margin-top:8px}
@@ -702,10 +712,17 @@ function renderFeed(){
   html+=`<li class="item${isNew(i)?' new':''}" style="--c:${col(t.col)}" data-id="${esc(i.id)}"><button class="lk" data-open="${esc(i.id)}">
    <div class="club-band">${bandBadge(t)}<span>${esc(t.name)}</span><small>${SPORTI[t.sport]||''}</small></div>
    <div class="meta">${metaHTML(i,t,d,false)}</div>
-   <h3>${esc(i.title)}</h3>${i.summary?`<p class="ex">${esc(i.summary)}</p>`:i.noread?`<p class="ex nr">Article à lire sur ${esc(i.source||'le journal')} ↗</p>`:''}</button></li>`}
+   ${gameHTML(i,t)}<h3>${esc(i.title)}</h3>${i.summary?`<p class="ex">${esc(sents(i.summary)[0]||'')}</p>`:i.noread?`<p class="ex nr">Article à lire sur ${esc(i.source||'le journal')} ↗</p>`:''}</button></li>`}
  $('feed').innerHTML=banner+html+'</ul>';
 }
 const SPORTI={foot:'⚽',hockey:'🏒',ski:'⛷️'};
+// phrases d'un resume (pour la phrase d'accroche et les points cles)
+function sents(x){return String(x||'').split(/(?<=[.!?»…])\s+(?=[A-ZÀ-Ý«"“0-9])/).map(s=>s.trim()).filter(Boolean)}
+// pastille du match dont parle l'article : « Hull City 2-0 Tottenham · Défaite »
+function gameHTML(i,t){const g=i.game;if(!g||!g.opp)return'';const me=t.short||t.name;const sc=String(g.score||'');
+ const p=sc.split('-');const txt=sc?(g.home?`${me} ${sc} ${g.opp}`:`${g.opp} ${p[1]}-${p[0]} ${me}`):(g.home?`${me} – ${g.opp}`:`${g.opp} – ${me}`);
+ const r={V:'Victoire',N:'Nul',D:'Défaite'}[g.result]||'';
+ return `<div class="gpill ${esc(g.result||'')}"><b>${esc(txt)}</b>${r?`<span>${r}</span>`:''}${g.comp?`<small>${esc(g.comp)}</small>`:''}</div>`}
 function bandBadge(t){const ph=cardPhoto(t.id);const lg=t.id&&clubLogo(t.id);if(lg&&!ph)return `<i class="bb lgb"><img src="${esc(lg)}" alt="" onerror="this.parentNode.textContent='${esc(t.ab||'')}'"></i>`;return ph?`<i class="bb ph" style="--ph:url('${ph}')"></i>`:`<i class="bb">${esc(t.ab||t.name.slice(0,3).toUpperCase())}</i>`}
 function metaHTML(i,t,d,showTeam=true){const site=/^[a-z0-9.-]+\.[a-z]{2,}$/i.test(i.site||'')?i.site:'';
  return `${site?`<img src="https://www.google.com/s2/favicons?domain=${esc(site)}&sz=32" alt="" loading="lazy">`:''}<span class="src">${esc(i.source||'')}</span><span>${hasTime(i.date)?esc(ago(d)):''}</span>
@@ -719,16 +736,9 @@ function openNews(id,push=true){const i=items.find(x=>x.id===id);if(!i)return;co
  const srcs=[{source:i.source,title:i.title,link:i.link,url:i.url}].concat(moreOf(i)).filter(m=>safeUrl(m.link)||safeUrl(m.url));
  const nb=i.mix||1;
  $('shBody').innerHTML=`<div class="stripe"></div><div class="meta">${metaHTML(i,t,d)}</div><h2>${esc(i.title)}</h2>
- ${i.summary?`<p class="mixed">${nb>1?`En bref · d'après ${esc(nb)} journaux`:'En bref'}</p><p class="sum">${esc(i.summary)}</p>`:(i.noread?`<p class="nosum">Ce journal ne laisse pas lire son article ici : pas de résumé possible. Ouvre-le juste en dessous.</p>`:`<p class="nosum">Le résumé n'est pas encore prêt. Il arrive avec une prochaine mise à jour ; en attendant, l'article est juste en dessous.</p>`)}
+ ${gameHTML(i,t)}${i.summary?(()=>{const ss=sents(i.summary);return `<p class="mixed">${nb>1?`En bref · d'après ${esc(nb)} journaux`:'En bref'}</p><p class="lead">${esc(ss[0]||'')}</p>${ss.length>1?`<ul class="pts">${ss.slice(1).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}`})():(i.noread?`<p class="nosum">Ce journal ne laisse pas lire son article ici. Ouvre-le juste en dessous.</p>`:`<p class="nosum">Pas encore de résumé : l'article est juste en dessous.</p>`)}
  <p class="when">${esc(dayLabel(d))}${hasTime(i.date)?' à '+hm(d):''}</p>
- ${srcs.length?`<div class="also"><h4>${srcs.length>1?`Les ${srcs.length} articles`:"L'article"}</h4>${srcs.map(m=>`<a href="${esc(safeUrl(m.link)||safeUrl(m.url))}" target="_blank" rel="noopener"><b>${esc(m.source||'Article')} ↗</b><span>${esc(m.title||'')}</span></a>`).join('')}</div>`:''}
- <div class="fb" id="fb"><h4>Ton avis sur cet article</h4><div class="fb-row"><button class="fb-x" id="fbX">Retirer cet article</button><button id="fbM">Message pour Claude</button></div>
- <div id="fbBox" hidden><textarea id="fbTxt" maxlength="600" placeholder="Ex. : mauvais club, je veux plus d'articles comme ça, titre mal traduit…"></textarea><button id="fbSend">Envoyer</button></div>
- <p>GitHub s'ouvre avec ton message déjà écrit : appuie sur « Create » pour l'envoyer. Un article retiré disparaît tout de suite chez toi, et du site à la prochaine mise à jour.</p></div>`;
- $('fbX').onclick=()=>{hiddenIds[i.id]=Date.now();try{localStorage.setItem('hiddenIds',JSON.stringify(hiddenIds))}catch(e){}
-  window.open(fbIssue('x',i,t,''),'_blank','noopener');closeSheet();renderClubs();renderCats();renderFeed()};
- $('fbM').onclick=()=>{$('fbBox').hidden=false;$('fbTxt').focus()};
- $('fbSend').onclick=()=>{const m=$('fbTxt').value.trim();if(!m){$('fbTxt').focus();return}window.open(fbIssue('m',i,t,m),'_blank','noopener');$('fbBox').innerHTML='<p>Merci ! Message prêt sur GitHub (pense à « Create »).</p>'};
+ ${srcs.length?`<div class="also"><h4>${srcs.length>1?`Lire les ${srcs.length} articles`:"Lire l'article"}</h4>${srcs.map(m=>`<a href="${esc(safeUrl(m.link)||safeUrl(m.url))}" target="_blank" rel="noopener"><b>${esc(m.source||'Article')} ↗</b><span>${esc(m.title||'')}</span></a>`).join('')}</div>`:''}`;
  $('shGo').hidden=true;
  const k=lastList.findIndex(x=>x.id===id);$('shPrev').disabled=k<=0;$('shNext').disabled=k<0||k>=lastList.length-1;
  $('shBody').scrollTop=0;
