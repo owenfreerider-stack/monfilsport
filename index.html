@@ -180,6 +180,11 @@ input:focus{outline:2px solid var(--acc);outline-offset:1px}
 .gpill span{font-size:12px;font-weight:700;padding:2px 7px;border-radius:6px;background:var(--soft);color:var(--bg)}
 .gpill.V span{background:#16a34a;color:#fff}.gpill.D span{background:#dc2626;color:#fff}.gpill.N span{background:#a3a3a3;color:#111}
 .gpill small{color:var(--soft);font-size:12px}
+.thumb{float:right;width:88px;height:88px;margin:2px 0 6px 12px;border-radius:10px;overflow:hidden;background:color-mix(in srgb,var(--ink) 6%,transparent)}
+.item .lk::after{content:"";display:block;clear:both}
+.thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.shimg{margin:4px 0 12px;border-radius:14px;overflow:hidden;aspect-ratio:16/9;background:color-mix(in srgb,var(--ink) 6%,transparent)}
+.shimg img{width:100%;height:100%;object-fit:cover;display:block}
 .item .gpill{font-size:13px;padding:5px 9px;margin:8px 0 6px}
 .sh-body .tag.nsrc,.sh-body .tag.tr{display:none}
 .sh-body .mixed{margin:0 0 6px;font-size:13px;font-weight:600;color:var(--acc)}
@@ -712,10 +717,11 @@ function renderFeed(){
   html+=`<li class="item${isNew(i)?' new':''}" style="--c:${col(t.col)}" data-id="${esc(i.id)}"><button class="lk" data-open="${esc(i.id)}">
    <div class="club-band">${bandBadge(t)}<span>${esc(t.name)}</span><small>${SPORTI[t.sport]||''}</small></div>
    <div class="meta">${metaHTML(i,t,d,false)}</div>
-   ${gameHTML(i,t)}<h3>${esc(i.title)}</h3>${i.summary?`<p class="ex">${esc(sents(i.summary)[0]||'')}</p>`:i.noread?`<p class="ex nr">Article à lire sur ${esc(i.source||'le journal')} ↗</p>`:''}</button></li>`}
+   ${gameHTML(i,t)}${imgOk(i.img)?`<div class="thumb"><img src="${esc(i.img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></div>`:''}<h3>${esc(i.title)}</h3>${i.summary?`<p class="ex">${esc(sents(i.summary)[0]||'')}</p>`:i.noread?`<p class="ex nr">Article à lire sur ${esc(i.source||'le journal')} ↗</p>`:''}</button></li>`}
  $('feed').innerHTML=banner+html+'</ul>';
 }
 const SPORTI={foot:'⚽',hockey:'🏒',ski:'⛷️'};
+const imgOk=u=>typeof u==='string'&&/^https:\/\/[^\s"'<>]+$/.test(u);
 // phrases d'un resume (pour la phrase d'accroche et les points cles)
 function sents(x){return String(x||'').split(/(?<=[.!?»…])\s+(?=[A-ZÀ-Ý«"“0-9])/).map(s=>s.trim()).filter(Boolean)}
 // pastille du match dont parle l'article : « Hull City 2-0 Tottenham · Défaite »
@@ -735,7 +741,7 @@ function openNews(id,push=true){const i=items.find(x=>x.id===id);if(!i)return;co
  $('shCard').style.setProperty('--c',col(t.col));
  const srcs=[{source:i.source,title:i.title,link:i.link,url:i.url}].concat(moreOf(i)).filter(m=>safeUrl(m.link)||safeUrl(m.url));
  const nb=i.mix||1;
- $('shBody').innerHTML=`<div class="stripe"></div><div class="meta">${metaHTML(i,t,d)}</div><h2>${esc(i.title)}</h2>
+ $('shBody').innerHTML=`<div class="stripe"></div>${imgOk(i.img)?`<div class="shimg"><img src="${esc(i.img)}" alt="" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></div>`:''}<div class="meta">${metaHTML(i,t,d)}</div><h2>${esc(i.title)}</h2>
  ${gameHTML(i,t)}${i.summary?(()=>{const ss=sents(i.summary);return `<p class="mixed">${nb>1?`En bref · d'après ${esc(nb)} journaux`:'En bref'}</p><p class="lead">${esc(ss[0]||'')}</p>${ss.length>1?`<ul class="pts">${ss.slice(1).map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}`})():(i.noread?`<p class="nosum">Ce journal ne laisse pas lire son article ici. Ouvre-le juste en dessous.</p>`:`<p class="nosum">Pas encore de résumé : l'article est juste en dessous.</p>`)}
  <p class="when">${esc(dayLabel(d))}${hasTime(i.date)?' à '+hm(d):''}</p>
  ${srcs.length?`<div class="also"><h4>${srcs.length>1?`Lire les ${srcs.length} articles`:"Lire l'article"}</h4>${srcs.map(m=>`<a href="${esc(safeUrl(m.link)||safeUrl(m.url))}" target="_blank" rel="noopener"><b>${esc(m.source||'Article')} ↗</b><span>${esc(m.title||'')}</span></a>`).join('')}</div>`:''}`;

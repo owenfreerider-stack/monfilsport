@@ -1209,6 +1209,10 @@ def page_info(head):
         re.search(r'<meta[^>]+content=["\']([^"\']{10,300})["\'][^>]*(?:property|name)=["\'](?:og:title|twitter:title)', head, re.I)
     if m:
         info["title"] = re.sub(r"\s+", " ", htmlmod.unescape(m.group(1))).strip()
+    m = re.search(r'<meta[^>]+(?:property|name)=["\'](?:og:image|twitter:image)(?::src)?["\'][^>]*content=["\'](https://[^"\'\s]{10,500})', head, re.I) or \
+        re.search(r'<meta[^>]+content=["\'](https://[^"\'\s]{10,500})["\'][^>]*(?:property|name)=["\'](?:og:image|twitter:image)', head, re.I)
+    if m and not re.search(r"logo|default|placeholder|favicon|sprite|share-image|fallback", m.group(1), re.I):
+        info["img"] = htmlmod.unescape(m.group(1))
     dates = re.findall(r'(?:published_time|datePublished|date_published|pubdate)["\']?\s*(?:content\s*=\s*|:\s*)["\'](\d{4}-\d{2}-\d{2})', head + "", re.I)
     dates += re.findall(r'content=["\'](\d{4}-\d{2}-\d{2})[^"\']*["\'][^>]*(?:published_time|datePublished)', head, re.I)
     if dates:
@@ -1411,6 +1415,52 @@ def polish_summary(d, tw):
             break
     return " ".join(res)
 
+VAGUE = re.compile(r"\b(ce|cet|cette|un|une|l'|le|la|son|sa|leur|notre|this|a|dieser|diese|ein|eine|um|uma|este|esta)\s*"
+                   r"(?:[\w'’-]+\s+){0,3}?(joueur|joueuse|defenseur|attaquant|buteur|milieu|gardien|lateral|ailier|international|"
+                   r"talent|joyau|pepite|crack|star|vedette|cadre|titulaire|recrue|cible|espoir|prodige|entraineur|coach|"
+                   r"player|defender|striker|forward|midfielder|winger|keeper|goalkeeper|wonderkid|starlet|youngster|target|"
+                   r"spieler|verteidiger|sturmer|stuermer|mittelfeldspieler|torhuter|talent|juwel|jogador|avancado|medio|defesa|"
+                   r"hockeyeur|skieur|skieuse)\b")
+NAME_PAIR = re.compile(r"\b([A-ZÀ-Ý][a-zà-ÿ'’]+(?:-[A-ZÀ-Ý][a-zà-ÿ]+)?)\s+((?:(?:de|da|van|von|dos|del|di|le)\s+)?[A-ZÀ-Ý][a-zà-ÿ'’]+(?:-[A-ZÀ-Ý][a-zà-ÿ]+)?)\b")
+NOT_PERSON = set(norm(w) for w in """sabener strasse straße allianz arena premier league ligue champions bundesliga national league
+ real madrid manchester united city crystal palace aston villa west ham borussia dortmund werder bremen eintracht frankfurt union berlin
+ hull city fc sporting lisbonne porto braga suisse suede finlande allemagne angleterre portugal coupe monde europa conference
+ saint gall val isere sky sport bild kicker selon comme apres avant mais pourtant ainsi lors depuis pendant""".split())
+
+def name_in_title(d, tw):
+    """« Un joyau de 17 ans bouscule le Bayern » -> « Matous Srb : un joyau de 17 ans bouscule le Bayern »."""
+    title = d.get("title") or ""
+    if d.get("named") or not VAGUE.search(norm(title)):
+        return title
+    for m in NAME_PAIR.finditer(title):  # le titre nomme deja quelqu'un
+        if norm(m.group(1)) not in NOT_PERSON | FR_COMMON | STOP and norm(m.group(2).split()[-1]) not in NOT_PERSON | tw | GENERIC \
+                and m.start() > 0:
+            return title
+    txt = d.get("summary") or ""
+    first_sent = re.split(r"(?<=[.!?])\s", txt, 1)[0]
+    best, score = None, 0
+    for m in NAME_PAIR.finditer(txt):
+        first, last = m.group(1), m.group(2)
+        nf, nl = norm(first), norm(last.split()[-1])
+        if nf in NOT_PERSON or nl in NOT_PERSON or nl in tw or nf in tw or nl in GENERIC or nf in STOP or nf in FR_COMMON or len(nl) < 3:
+            continue
+        if nf in ("le", "la", "les", "un", "une", "des", "du", "de", "l", "en", "au", "aux"):
+            continue
+        if re.search(r"(entraineur|coach|directeur|president|selon|d'apres)\s*$", norm(txt[max(0, m.start() - 30):m.start()])):
+            continue  # l'entraineur ou la personne qui parle, pas le sujet
+        if re.match(r"\s*,?\s*(rapporte|revele|affirme|indique|explique|a declare|a revele|a indique|journaliste|selon|de sky|de bild|du kicker)", norm(txt[m.end():m.end() + 25])):
+            continue  # le journaliste
+        n = len(re.findall(r"\b" + re.escape(last.split()[-1]) + r"\b", txt))
+        if n < 2 and m.group(0) not in first_sent:
+            continue
+        if n > score:
+            best, score = f"{first} {last}", n
+    if not best or norm(best.split()[-1]) in norm(title):
+        return title
+    d["named"] = 1
+    low = title[:1].lower() + title[1:] if re.match(r"^(Un|Une|Ce|Cet|Cette|Le|La|Les|L'|L’|Son|Sa|Deux|Trois)\b", title) else title
+    return f"{best} : {low}"
+
 def fix_cut_title(cur, path):
     """'Inquietude a Benfica ... de Len…' + adresse '.../inquietude-a-benfica-...-de-lenglet' -> titre complet."""
     base = re.sub(r"\s*(…|\.\.\.)\s*$", "", cur).strip()
@@ -1525,6 +1575,8 @@ def summarize(news, cache, max_groups=60, sport_of=None, teams_by_id=None):
                 print(f"  ! lecture {key}: {e}", file=sys.stderr)
             if not cache.get(key) and m.get("desc"):
                 cache[key] = sentences(m["desc"]) or [m["desc"]]  # article ferme : on prend le chapeau du flux
+            if (PAGE.get(link) or {}).get("img") and not d.get("img"):
+                d["img"] = PAGE[link]["img"]  # photo de l'article (celle d'un autre journal si besoin)
             if m is d:
                 d["dchk"] = 1
                 full = (PAGE.get(link) or {}).get("title") or ""
@@ -2300,6 +2352,27 @@ def main():
                 d["summary"] = polish_summary(d, twp.get(d["team"], set())) or None
             if d.get("title") and len(d["title"]) > 95 and re.search(r"[a-z]\. [A-ZÀ-Ý]", d["title"][:95]):
                 d["title"] = re.split(r"(?<=[a-z])\. (?=[A-ZÀ-Ý])", d["title"], 1)[0]  # titre en 2 phrases : la 1re suffit
+            if not d.get("summary") and d.get("desc") and not looks_like_data(d["desc"]):
+                fr = to_french(re.sub(r"\s+", " ", d["desc"]).strip()[:500], tries=1)
+                if fr and len(fr) > 80:
+                    d["summary"] = polish_summary({"summary": fr, "title": d["title"]}, twp.get(d["team"], set())) or None
+                    if not d["summary"]:
+                        d.pop("summary")
+            if not d.get("summary"):
+                for m in d.get("more", []):  # le journal principal est ferme : le resume d'un autre journal
+                    if m.get("summary") and not foreign_sent(m["summary"][:200]):
+                        d["summary"] = polish_summary({"summary": m["summary"], "title": d["title"]}, twp.get(d["team"], set())) or None
+                        if d["summary"]:
+                            break
+                        d.pop("summary")
+            if d.get("summary"):
+                d.pop("noread", None)
+            try:
+                d["title"] = name_in_title(d, twp.get(d["team"], set()))
+            except Exception as e:
+                print(f"  ! nom dans le titre: {e}", file=sys.stderr)
+            if not d.get("summary"):
+                d.pop("summary", None)
             if d.get("title") and d["title"][:1].islower():
                 d["title"] = d["title"][:1].upper() + d["title"][1:]
                 if not d["summary"]:
@@ -2314,6 +2387,26 @@ def main():
                 mm.append(m)
             if "more" in d:
                 d["more"] = mm[:8]
+        n_img = 0  # photo des articles deja lus avant (une vingtaine par passage)
+        for d in news:
+            if n_img >= 25 or time_left() < 3 * 60:
+                break
+            if d.get("img") or d.get("imgtry"):
+                continue
+            for m in [d] + d.get("more", [])[:3]:
+                lk = m.get("link")
+                if not lk or "news.google.com" in lk:
+                    continue
+                n_img += 1
+                try:
+                    head = get(lk, timeout=8, limit=250_000).decode("utf-8", "replace").partition("</head>")[0]
+                    im = page_info(head).get("img")
+                    if im:
+                        d["img"] = im
+                        break
+                except Exception:
+                    pass
+            d["imgtry"] = 1
         keep = {k for d in news for k in [d["id"]] + [m.get("id") or m.get("url") for m in d.get("more", [])]}
         save("articles.json", {k: v for k, v in cache.items() if k in keep})
         save("news.json", news)
