@@ -1501,6 +1501,7 @@ GEM_KEY = os.environ.get("GEMINI_API_KEY", "").strip()  # cle gratuite Google AI
 GEM_MODELS = [m for m in [os.environ.get("GEMINI_MODEL", "")] if m] + ["gemini-flash-latest", "gemini-2.5-flash",
                                                                       "gemini-flash-lite-latest", "gemini-2.5-flash-lite"]
 AI_STATE = {"blocked": False}
+QUOTA_OUT = set()
 AI_PROMPT = """Tu es redacteur d'un fil d'actualite sportive en francais (Suisse romande), au style clair et sobre.
 Club ou sujet suivi : {team}.
 Voici un titre et des extraits d'un ou plusieurs articles (souvent en allemand, anglais ou portugais) :
@@ -1524,6 +1525,8 @@ def gemini_call(prompt):
     body = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
                        "generationConfig": {"temperature": 0.3, "responseMimeType": "application/json"}}).encode()
     for model in list(GEM_MODELS):
+        if model in QUOTA_OUT:
+            continue
         try:
             raw = get(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent", timeout=25,
                       data=body, headers={"x-goog-api-key": GEM_KEY, "content-type": "application/json"})
@@ -1532,7 +1535,10 @@ def gemini_call(prompt):
                 GEM_MODELS.remove(model)  # modele pas disponible : on essaie le suivant
                 continue
             if e.code == 429:
-                raise AIBusy("quota Gemini atteint pour le moment")
+                QUOTA_OUT.add(model)  # quota du jour atteint pour ce modele : on essaie le suivant
+                if len(QUOTA_OUT) >= len(GEM_MODELS):
+                    raise AIBusy("quota Gemini atteint pour tous les modeles")
+                continue
             if e.code in (500, 502, 503, 504) and len(GEM_MODELS) > 1:
                 GEM_MODELS.append(GEM_MODELS.pop(GEM_MODELS.index(model)))  # modele surcharge : le suivant d'abord
                 continue
@@ -1574,7 +1580,7 @@ def ai_rewrite(news, cache, teams, limit=60):
         limit = min(limit, 25)  # Gemini gratuit : ~25 news par passage, une toutes les 4 s
     names = {t["id"]: t["name"] for t in teams}
     done = errs = 0
-    for d in news:
+    for d in sorted(news, key=lambda x: x.get("date", ""), reverse=True):  # les plus recentes d'abord
         if done >= limit or errs >= 6 or AI_STATE["blocked"] or time_left() < -5 * 60:  # l'IA a 5 min en plus du budget
             break
         parts = []
@@ -1677,8 +1683,9 @@ def daily_digest(news, teams):
         items = "\n".join(f"- {d['title']}" + (f" : {(d.get('summary') or '')[:260]}" if d.get("summary") else "") for d in mine)
         try:
             r = ai_call(DIGEST_PROMPT.format(team=t["name"], items=items))
-        except AIBusy:
+        except AIBusy as e:
             AI_STATE["blocked"] = True
+            print(f"  ! resume du jour: {e}", file=sys.stderr)
             break
         except Exception as e:
             print(f"  ! resume du jour {t['id']}: {e}", file=sys.stderr)
