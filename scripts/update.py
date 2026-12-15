@@ -359,6 +359,7 @@ def update_news(teams, old):
             del by_id[nid]
             continue
         if t.get("sport") == "ski":
+            n["title"] = strip_crumbs(n["title"], n.get("source", "")) or n["title"]
             continue
         nt = norm(n.get("orig") or n["title"]) + " " + norm(n["title"])
         src = norm(n.get("source", "") + " " + n.get("site", ""))
@@ -630,6 +631,11 @@ def same_story(a, b, team_words):
         da = {d for d in DISCIPLINES if d in a["_tk"]}
         db = {d for d in DISCIPLINES if d in b["_tk"]}
         if sk and not (da and db and not (da & db)):
+            return True
+        # meme skieur(se) nomme(e) dans les deux titres (meme non suivi) : la meme course
+        na = {norm(x) for x in re.findall(r"\b[A-ZÀ-Ý][a-zà-ÿ]{4,}", a["title"])} - GENERIC - WEAK - FR_COMMON
+        nb = {norm(x) for x in re.findall(r"\b[A-ZÀ-Ý][a-zà-ÿ]{4,}", b["title"])} - GENERIC - WEAK - FR_COMMON
+        if len(na & nb) >= 2 and not (da and db and not (da & db)):
             return True
     if title_key(a["title"]) == title_key(b["title"]):
         return True
@@ -2278,7 +2284,7 @@ def main():
         gone = [d["id"] for d in news if d.get("drop")]
         if gone:  # news retirees (vieil article, autre sport...) : on s'en souvient pour ne pas les reprendre
             save("checked.json", sorted(set(load("checked.json", [])) | set(gone))[-4000:])
-        news = [d for d in news if not d.get("drop") and len(re.findall(r"\w+", d.get("title", ""))) >= 4]  # « Données » : titre vide
+        news = [d for d in news if not d.get("drop") and len(d.get("title", "").split()) >= 4]  # « Données » : titre vide
         for d in news:  # titres traduits avant qu'on connaisse le nom du joueur (Zaragoza -> Saragosse) : on corrige
             if d.get("orig") and not TR["blocked"]:
                 try:
