@@ -153,8 +153,17 @@ EX_PLAYER = re.compile(r"(?<![a-z])(ex-[a-z]|ex [a-z]+-?(spieler|star|profi|joue
                        r"former [a-z]+ (star|player|striker|midfielder|defender|keeper|captain|boss|manager)|former (star|player)|"
                        r"ex-?(tottenham|spurs|bayern|benfica|vfb|palace)|antigo (jogador|avancado|medio|defesa|guarda-redes|capitao)|"
                        r"emprestado|cedido|loanee|loaned out|on loan at|out on loan)")
-def ex_player(text):
-    return bool(EX_PLAYER.search(norm(text)))
+def ex_player(text, t=None):
+    """Ancien joueur / joueur prete DU club suivi (« ex-Bayern » compte pour le Bayern, pas pour Benfica ou Palhinha joue)."""
+    nt = norm(text)
+    for m in EX_PLAYER.finditer(nt):
+        if t is None:
+            return True
+        win = nt[max(0, m.start() - 25):m.end() + 35]
+        words = [norm(w) for w in [t["name"]] + [k for k in t.get("kw", []) if len(k) > 2][:8]]
+        if any(re.search(r"(?<![a-z])" + re.escape(w), win) for w in words if w):
+            return True
+    return False
 
 def clean_title(t):
     t = re.sub(r"\s+", " ", t).strip()
@@ -310,7 +319,7 @@ def excluded(nt, t):
     global NOISE_N
     if NOISE_N is None:
         NOISE_N = [norm(x) for x in NOISE]
-    if t.get("sport") in ("foot", "hockey") and ex_player(nt):
+    if t.get("sport") in ("foot", "hockey") and ex_player(nt, t):
         return True
     if has_kw(nt, FLUFF):
         return True
@@ -372,7 +381,7 @@ def update_news(teams, old):
             n["title"] = tr_fix(n["orig"], n["title"])
         if n.get("orig"):
             n["orig"] = strip_crumbs(n["orig"], n.get("source", "") + " " + n.get("site", "")) or n["orig"]
-        if t.get("sport") in ("foot", "hockey") and ex_player(n["title"]):
+        if t.get("sport") in ("foot", "hockey") and (ex_player(n["title"], t) or ex_player(n.get("orig") or "", t)):
             del by_id[nid]
             continue
         if t["id"] == "lhc" and not has_kw(norm(n.get("orig") or n["title"]), ["lausanne", "lhc", "lions", "lausanne-hc", "vaudoise arena", "malley"]) \
@@ -1464,6 +1473,10 @@ def name_in_title(d, tw):
 # ---------- titres et resumes ecrits par Claude (si une cle API est configuree dans GitHub) ----------
 AI_KEY = os.environ.get("ANTHROPIC_API_KEY", "").strip()
 AI_MODEL = os.environ.get("AI_MODEL", "claude-haiku-5-5")
+GEM_KEY = os.environ.get("GEMINI_API_KEY", "").strip()  # cle gratuite Google AI Studio
+GEM_MODELS = [m for m in [os.environ.get("GEMINI_MODEL", "")] if m] + ["gemini-flash-latest", "gemini-2.5-flash",
+                                                                      "gemini-flash-lite-latest", "gemini-2.5-flash-lite"]
+AI_STATE = {"blocked": False}
 AI_PROMPT = """Tu es redacteur d'un fil d'actualite sportive en francais (Suisse romande), au style clair et sobre.
 Club ou sujet suivi : {team}.
 Voici un titre et des extraits d'un ou plusieurs articles (souvent en allemand, anglais ou portugais) :
@@ -1480,7 +1493,32 @@ Ecris en francais naturel, comme un journaliste francophone (jamais du mot a mot
 Garde les noms propres exactement comme dans les textes (ne traduis jamais un nom de joueur ou de club). Ecris les montants et dates en francais.
 Reponds uniquement avec un objet JSON : {{"titre": "...", "resume": "...", "garder": true}}"""
 
+class AIBusy(Exception):
+    pass
+
+def gemini_call(prompt):
+    body = json.dumps({"contents": [{"parts": [{"text": prompt}]}],
+                       "generationConfig": {"temperature": 0.3, "responseMimeType": "application/json"}}).encode()
+    for model in list(GEM_MODELS):
+        try:
+            raw = get(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent", timeout=40,
+                      data=body, headers={"x-goog-api-key": GEM_KEY, "content-type": "application/json"})
+        except urllib.error.HTTPError as e:
+            if e.code in (404, 400) and len(GEM_MODELS) > 1:
+                GEM_MODELS.remove(model)  # modele pas disponible : on essaie le suivant
+                continue
+            if e.code == 429:
+                raise AIBusy("quota Gemini atteint pour le moment")
+            raise
+        out = json.loads(raw)
+        txt = "".join(p.get("text", "") for c in out.get("candidates", [])[:1] for p in c.get("content", {}).get("parts", []))
+        m = re.search(r"\{.*\}", txt, re.S)
+        return json.loads(m.group(0)) if m else None
+    return None
+
 def ai_call(prompt):
+    if not AI_KEY:
+        return gemini_call(prompt)
     body = json.dumps({"model": AI_MODEL, "max_tokens": 500, "messages": [{"role": "user", "content": prompt}]}).encode()
     raw = get("https://api.anthropic.com/v1/messages", timeout=40, data=body,
               headers={"x-api-key": AI_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json"})
@@ -1491,12 +1529,14 @@ def ai_call(prompt):
 
 def ai_rewrite(news, cache, teams, limit=60):
     """Chaque news (nouvelle ou modifiee) : titre et resume rediges par Claude a partir des articles d'origine."""
-    if not AI_KEY:
+    if not AI_KEY and not GEM_KEY:
         return news
+    if not AI_KEY:
+        limit = min(limit, 30)  # Gemini gratuit : ~30 news par passage, une toutes les 5 s
     names = {t["id"]: t["name"] for t in teams}
     done = errs = 0
     for d in news:
-        if done >= limit or errs >= 4 or time_left() < 3 * 60:
+        if done >= limit or errs >= 4 or AI_STATE["blocked"] or time_left() < 3 * 60:
             break
         parts = []
         for m in [d] + d.get("more", [])[:3]:
@@ -1516,9 +1556,13 @@ def ai_rewrite(news, cache, teams, limit=60):
         try:
             r = ai_call(AI_PROMPT.format(team=names.get(d["team"], d["team"]), title=d.get("orig") or d["title"],
                                          texts="\n\n".join(parts)[:4500]))
+        except AIBusy as e:
+            AI_STATE["blocked"] = True
+            print(f"  ! IA: {e}", file=sys.stderr)
+            break
         except Exception as e:
             errs += 1
-            print(f"  ! Claude: {e}", file=sys.stderr)
+            print(f"  ! IA: {e}", file=sys.stderr)
             continue
         done += 1
         d["ai"] = key
@@ -1534,8 +1578,8 @@ def ai_rewrite(news, cache, teams, limit=60):
         if len(sm) >= 60:
             d["summary"] = sm
             d.pop("noread", None)
-        time.sleep(0.3)
-    print(f"Claude: {done} news reecrites")
+        time.sleep(0.3 if AI_KEY else 4.5)
+    print(f"IA ({'Claude' if AI_KEY else 'Gemini ' + (GEM_MODELS[0] if GEM_MODELS else '?')}): {done} news reecrites")
     return [d for d in news if not d.get("drop")]
 
 def fix_cut_title(cur, path):

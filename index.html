@@ -498,6 +498,12 @@ body{overscroll-behavior-y:none}
 .h-two.p2 .h-box{padding:7px 9px}
 .h-two.p2 .h-box>i{font-size:10px;margin-bottom:3px}
 .h-two.p2 .podium li{padding:1px 0;font-size:12px}
+/* installer l'app sur le telephone */
+.inst{display:flex;align-items:center;gap:10px;margin:10px 0 4px;padding:10px 12px;border-radius:12px;background:var(--card);border:1px solid var(--line);font-size:14px;line-height:1.35}
+.inst[hidden]{display:none}
+.inst span{flex:1;min-width:0}
+.inst button{font:inherit;font-weight:700;border:0;border-radius:9px;padding:7px 11px;background:var(--acc);color:var(--accInk);cursor:pointer}
+.inst button.x{background:transparent;color:var(--soft);padding:4px 6px}
 /* classement : mes clubs bien visibles, logos lisibles */
 .tbl tr.me td{background:color-mix(in srgb,var(--acc) 22%,transparent)!important;color:var(--ink);font-weight:800}
 .tbl tr.me td.rk{box-shadow:inset 5px 0 0 var(--cc);color:var(--ink)}
@@ -518,6 +524,7 @@ body{overscroll-behavior-y:none}
     <div><h1>Mon fil sport</h1><div class="today" id="today"></div></div>
     <div class="tright"><div class="upd" id="upd">Chargement…</div><button class="gear" id="gear" aria-label="Réglages" title="Réglages"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M19.4 13a7.5 7.5 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.2h-4l-.4 2.7a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.5 7.5 0 0 0 0 2l-2.2 1.6 2 3.5 2.5-1c.5.4 1.1.7 1.7 1l.4 2.7h4l.4-2.7c.6-.3 1.2-.6 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></button></div>
   </div>
+  <div class="inst" id="inst" hidden><span id="instTxt"></span><button id="instGo" hidden>Installer</button><button class="x" id="instX" aria-label="Fermer">✕</button></div>
   <nav class="sports" id="sports" aria-label="Choisir un sport"></nav>
   <div class="agenda" id="agenda" aria-label="Prochains matchs et courses"></div>
   <div id="todayBox"></div>
@@ -936,6 +943,15 @@ async function load(){
 }
 load();
 upd.addEventListener('click',()=>{upd.textContent='Actualisation…';load()});
+// proposer d'installer l'app (iPhone : Partager > Sur l'ecran d'accueil ; Android : bouton Installer)
+{const ls=k=>{try{return localStorage.getItem(k)}catch(e){return null}};
+ const standalone=window.matchMedia('(display-mode: standalone)').matches||navigator.standalone===true;
+ const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);let prompt=null;
+ const show=t=>{if(standalone||ls('instX'))return;$('instTxt').textContent=t;$('inst').hidden=false};
+ if(ios)show("Installe l'app : touche le bouton Partager, puis « Sur l'écran d'accueil ».");
+ window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();prompt=e;$('instGo').hidden=false;show("Installe Mon fil sport comme une app sur ce téléphone.")});
+ $('instGo').onclick=async()=>{if(!prompt)return;prompt.prompt();try{await prompt.userChoice}catch(e){}$('inst').hidden=true};
+ $('instX').onclick=()=>{try{localStorage.setItem('instX','1')}catch(e){}$('inst').hidden=true}}
 if('serviceWorker' in navigator){try{navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
 setInterval(()=>{if(!document.hidden)renderAgenda()},6e4);
