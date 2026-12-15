@@ -1077,6 +1077,7 @@ async function load(){
   tables=tb&&typeof tb==='object'?tb:{};teams=Array.isArray(tm)?tm:[];items=Array.isArray(nw)?nw:[];matches=mt||{};skiers=Array.isArray(sk)?sk:[];
   const d=st&&st.updatedAt&&new Date(st.updatedAt);
   {const an=$('aiNote');if(an){an.textContent=st&&st.claudeOff?"⚠️ Le crédit Claude est épuisé : les titres et résumés sont écrits par Gemini (gratuit, un peu moins bien) en attendant. Pour revenir à Claude : platform.claude.com → Facturation → Acheter des crédits. Ça repart tout seul à la mise à jour suivante.":(st&&st.ai==='Claude'?"✅ Écrits par Claude. Crédit OK.":st&&st.ai==='Gemini'?"Écrits par Gemini (gratuit).":"Écrits automatiquement à chaque mise à jour.")}
+   const sp=st&&st.spend;if(an&&sp&&!st.claudeOff){const f=x=>(+x||0).toFixed(2).replace('.',',')+' $';an.textContent+=` Dépensé ce mois : ${f(sp.month)} · depuis le début : ${f(sp.total)}`+(sp.credit?` · il reste environ ${f(Math.max(0,sp.credit-sp.total))} sur ${f(sp.credit)}.`:'.')}
    const w=$('aiWarn');if(w)w.hidden=!(st&&st.claudeOff)}
   if(d&&!isNaN(d)){upd.innerHTML='À jour<br><b></b>';upd.querySelector('b').textContent=ymd(d)===ymd(new Date())?hm(d):`${dayLabel(d).toLowerCase()} ${hm(d)}`}else upd.textContent='Première mise à jour en cours';
   all();

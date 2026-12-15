@@ -1577,6 +1577,9 @@ def ai_call(prompt):
         raise
     AI_STATE["engine"] = "Claude"
     out = json.loads(raw)
+    u = out.get("usage") or {}
+    AI_STATE["in"] = AI_STATE.get("in", 0) + int(u.get("input_tokens") or 0)
+    AI_STATE["out"] = AI_STATE.get("out", 0) + int(u.get("output_tokens") or 0)
     txt = "".join(b.get("text", "") for b in out.get("content", []) if b.get("type") == "text")
     m = re.search(r"\{.*\}", txt, re.S)
     return json.loads(m.group(0)) if m else None
@@ -2721,6 +2724,17 @@ def main():
         save("news.json", ai_rewrite(load("news.json", []), load("articles.json", {}), teams))
     save_caches()
     st = {"updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
+    # depense Claude estimee (prix Haiku 5.5 : 0,10 $ / million de mots-jetons lus, 0,50 $ ecrits)
+    spend = load("ai_spend.json", {})
+    if AI_STATE.get("in") or AI_STATE.get("out"):
+        month = datetime.now(timezone.utc).strftime("%Y-%m")
+        cost = AI_STATE.get("in", 0) / 1e6 * 0.10 + AI_STATE.get("out", 0) / 1e6 * 0.50
+        spend[month] = round(spend.get(month, 0) + cost, 4)
+        spend["total"] = round(spend.get("total", 0) + cost, 4)
+        save("ai_spend.json", spend)
+    if spend:
+        st["spend"] = {"month": spend.get(datetime.now(timezone.utc).strftime("%Y-%m"), 0), "total": spend.get("total", 0),
+                       "credit": spend.get("credit")}
     if AI_STATE.get("engine") or AI_STATE.get("claude_off"):
         st["ai"] = AI_STATE.get("engine") or ""
         st["claudeOff"] = bool(AI_STATE.get("claude_off"))
