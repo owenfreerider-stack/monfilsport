@@ -1,20 +1,20 @@
 {
  "bayern": {
-  "text": "Le Bayern a perdu 3-1 contre Hoffenheim dans un contexte de crise et de blessures. Face aux absences de Harry Kane et Ismael Saibari, le club lorgne sur Kai Havertz et Rayan Cherki, tandis que l'OM bloque le départ d'Amine Gouiri.",
-  "at": "2026-12-15T10:53:13Z",
-  "key": "3eb9749bbe",
+  "text": "Le Bayern traverse une crise sportive et de blessures, avec Laimer fixant son retour. Le club prolonge Dallmann mais écarte un recrutement hivernal massif malgré des pistes comme Havertz ou Gouiri.",
+  "at": "2026-12-15T12:39:14Z",
+  "key": "3a1f77e725",
   "n": 10,
   "ids": [
+   "bayern-9591c7cc3e",
+   "bayern-b71331b1d0",
+   "bayern-ae7f726783",
+   "bayern-444d5c0e19",
    "bayern-d0274b0a2f",
    "bayern-82cabfe3d7",
    "bayern-1410d81dbe",
    "bayern-613e5db73b",
    "bayern-764aed48fa",
-   "bayern-c74a936495",
-   "bayern-77572b4a8f",
-   "bayern-cd0cdf2a9f",
-   "bayern-5b8fc9aae2",
-   "bayern-639c9d922b"
+   "bayern-c74a936495"
   ]
  },
  "spurs": {
@@ -93,6 +93,17 @@
    "palace-43d78da35f",
    "palace-600b54cb0a",
    "palace-0d2eaa82e6"
+  ]
+ },
+ "zsc": {
+  "text": "Simon Knak brille avec la Suisse mais un autre joueur zurichois s'est blessé au dos. Chris Baltisberger jouera la Coupe Spengler avec Langnau pour retrouver son frère Phil.",
+  "at": "2026-12-15T12:39:14Z",
+  "key": "864e8112a0",
+  "n": 3,
+  "ids": [
+   "zsc-568cff610f",
+   "zsc-b7f0fa91eb",
+   "zsc-73e10f569d"
   ]
  }
 }
