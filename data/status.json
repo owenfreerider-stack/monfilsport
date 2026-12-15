@@ -1,3 +1,10 @@
 {
- "updatedAt": "2026-12-15T12:47:12Z"
+ "updatedAt": "2026-12-15T15:01:39Z",
+ "spend": {
+  "month": 0.0262,
+  "total": 0.0262,
+  "credit": 5.0
+ },
+ "ai": "Claude",
+ "claudeOff": false
 }
