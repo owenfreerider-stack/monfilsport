@@ -1487,7 +1487,7 @@ EXTRAITS :
 {texts}
 
 Ecris en francais naturel, comme un journaliste francophone (jamais du mot a mot) :
-- "titre" : 60 a 95 caracteres, informatif, qui dit qui et quoi (nomme le joueur ou l'entraineur concerne s'il est connu), sans putaclic, sans point final, sans nom de journal.
+- "titre" : 60 a 95 caracteres, reformule librement (pas la traduction mot a mot du titre d'origine), informatif, qui dit qui et quoi (nomme le joueur ou l'entraineur concerne s'il est connu), sans putaclic, sans point final, sans nom de journal.
 - "resume" : 2 a 4 phrases courtes et factuelles, uniquement avec ce que disent les extraits (n'invente rien), la plus importante en premier.
 - "garder" : false si l'info ne concerne pas l'equipe premiere actuelle de {team} (ancien joueur, joueur prete ailleurs, equipe feminine ou jeunes, autre sport) ou n'a aucun interet ; sinon true.
 Garde les noms propres exactement comme dans les textes (ne traduis jamais un nom de joueur ou de club). Ecris les montants et dates en francais.
@@ -1573,9 +1573,9 @@ def ai_rewrite(news, cache, teams, limit=60):
             print(f"  ! IA: {e}", file=sys.stderr)
             continue
         done += 1
+        if not r or not isinstance(r, dict):
+            continue  # reponse vide : on reessaiera au prochain passage
         d["ai"] = key
-        if not r:
-            continue
         if r.get("garder") is False:
             d["drop"] = 1
             continue
