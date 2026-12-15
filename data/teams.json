@@ -119,6 +119,12 @@
     "url": "https://www.tz.de/sport/fc-bayern/rssfeed.rdf",
     "lang": "de",
     "all": true
+   },
+   {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/football/bayernmunich/rss",
+    "lang": "en",
+    "all": true
    }
   ]
  },
@@ -221,6 +227,24 @@
     "name": "Foot Mercato",
     "url": "https://www.footmercato.net/flux-rss",
     "lang": "fr"
+   },
+   {
+    "name": "BBC Sport",
+    "url": "https://feeds.bbci.co.uk/sport/football/teams/tottenham-hotspur/rss.xml",
+    "lang": "en",
+    "all": true
+   },
+   {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/football/tottenham-hotspur/rss",
+    "lang": "en",
+    "all": true
+   },
+   {
+    "name": "Football London",
+    "url": "https://www.football.london/tottenham-hotspur-fc/?service=rss",
+    "lang": "en",
+    "all": true
    }
   ]
  },
@@ -342,6 +366,12 @@
     "name": "Foot Mercato",
     "url": "https://www.footmercato.net/flux-rss",
     "lang": "fr"
+   },
+   {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/football/benfica/rss",
+    "lang": "en",
+    "all": true
    }
   ]
  },
@@ -501,6 +531,21 @@
    {
     "name": "Blick",
     "url": "https://www.blick.ch/fr/sport/football/rss.xml",
+    "lang": "fr"
+   },
+   {
+    "name": "Le Matin",
+    "url": "https://partner-feeds.publishing.tamedia.ch/rss/lematin/sports",
+    "lang": "fr"
+   },
+   {
+    "name": "LFM",
+    "url": "https://www.lfm.ch/feed/",
+    "lang": "fr"
+   },
+   {
+    "name": "La Région",
+    "url": "https://www.laregion.ch/feed/",
     "lang": "fr"
    }
   ],
@@ -765,6 +810,16 @@
     "name": "watson",
     "url": "https://www.watson.ch/fr/api/2.0/rss/index.xml?tag=Sport",
     "lang": "fr"
+   },
+   {
+    "name": "Le Matin",
+    "url": "https://partner-feeds.publishing.tamedia.ch/rss/lematin/sports",
+    "lang": "fr"
+   },
+   {
+    "name": "LFM",
+    "url": "https://www.lfm.ch/feed/",
+    "lang": "fr"
    }
   ]
  },
@@ -986,6 +1041,11 @@
    {
     "name": "watson",
     "url": "https://www.watson.ch/fr/api/2.0/rss/index.xml?tag=Sport",
+    "lang": "fr"
+   },
+   {
+    "name": "Le Matin",
+    "url": "https://partner-feeds.publishing.tamedia.ch/rss/lematin/sports",
     "lang": "fr"
    }
   ]
@@ -1425,6 +1485,18 @@
     "name": "Foot Mercato",
     "url": "https://www.footmercato.net/flux-rss",
     "lang": "fr"
+   },
+   {
+    "name": "BBC Sport",
+    "url": "https://feeds.bbci.co.uk/sport/football/teams/crystal-palace/rss.xml",
+    "lang": "en",
+    "all": true
+   },
+   {
+    "name": "The Guardian",
+    "url": "https://www.theguardian.com/football/crystalpalace/rss",
+    "lang": "en",
+    "all": true
    }
   ]
  }

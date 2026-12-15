@@ -334,7 +334,8 @@ OTHER_SPORTS = ["hoquei", "hoquei em patins", "basquetebol", "basket", "basketba
 
 LOW_SRC = ["fcbinside", "fcinside", "tribuna", "fichajes", "sportwitness", "sport witness", "teamtalk", "caughtoffside",
            "footballinsider", "hitc", "givemesport", "footballfancast", "tottenhamhotspurnews", "spurs-web", "glorioso1904",
-           "africafoot", "90min", "fussballtransfers", "eplindex", "canoticias", "dailystar", "express.co.uk"]
+           "africafoot", "90min", "fussballtransfers", "eplindex", "canoticias", "dailystar", "express.co.uk", "senego",
+           "rdcsport", "footnews.be", "score.fr", "football-talk", "sport-ivoire", "ysscores", "tufutbolero", "footballtransfers"]
 
 def score(n, skier_kw):
     s = {"coulisses": 3.5, "transfert": 2.6, "blessure": 2.2, "match": 1.8, "club": 1.0}.get(n["cat"], 1)
@@ -1507,7 +1508,7 @@ EXTRAITS :
 {texts}
 
 Ecris en francais naturel, comme un journaliste francophone (jamais du mot a mot) :
-- "titre" : 60 a 95 caracteres, reformule librement (pas la traduction mot a mot du titre d'origine), informatif, qui dit qui et quoi (nomme le joueur ou l'entraineur concerne s'il est connu), sans putaclic, sans point final, sans nom de journal.
+- "titre" : 60 a 95 caracteres, reformule librement (pas la traduction mot a mot du titre d'origine), avec le fait precis (jamais un titre vague comme « actualite », « coulisses », « point sur », « les dernieres nouvelles »), informatif, qui dit qui et quoi (nomme le joueur ou l'entraineur concerne s'il est connu), sans putaclic, sans point final, sans nom de journal.
 - "resume" : 2 a 4 phrases courtes et factuelles, uniquement avec ce que disent les extraits (n'invente rien), la plus importante en premier.
 - "garder" : false si l'info ne concerne pas l'equipe premiere actuelle de {team} (ancien joueur, joueur prete ailleurs, equipe feminine ou jeunes, autre sport) ou n'a aucun interet ; sinon true.
 Garde les noms propres exactement comme dans les textes (ne traduis jamais un nom de joueur ou de club). Ecris les montants et dates en francais.
@@ -1555,6 +1556,13 @@ def ai_call(prompt):
     m = re.search(r"\{.*\}", txt, re.S)
     return json.loads(m.group(0)) if m else None
 
+GENERIC_T = re.compile(r"(actualit[ée]s?|coulisses|nouvelles|news|infos?|derni[eè]res? (nouvelles|infos)|point sur|tour d'horizon|"
+                       r"ce qu'il faut savoir|le point|revue de presse|r[ée]sum[ée] de l'actualit[ée]|quotidien(ne)?)\b", re.I)
+def vague_title(t):
+    """« Actualite quotidienne et coulisses du VfB Stuttgart » : un titre qui ne dit rien de precis."""
+    t = t or ""
+    return bool(GENERIC_T.search(t)) and not re.search(r"\d|[A-ZÀ-Ý][a-zà-ÿ]+\s+[A-ZÀ-Ý][a-zà-ÿ]+", re.sub(r"^\S+\s*", "", t).replace("VfB Stuttgart", "").replace("FC Bayern", "").replace("Lausanne HC", "").replace("Crystal Palace", "").replace("ZSC Lions", ""))
+
 def ai_rewrite(news, cache, teams, limit=60):
     """Chaque news (nouvelle ou modifiee) : titre et resume rediges par Claude a partir des articles d'origine."""
     if not AI_KEY and not GEM_KEY:
@@ -1579,7 +1587,7 @@ def ai_rewrite(news, cache, teams, limit=60):
         if not parts:
             continue
         key = hashlib.sha1((d.get("orig") or d["title"]).encode() + "|".join(parts).encode()).hexdigest()[:12]
-        if d.get("ai") == key:
+        if d.get("ai") == key and not vague_title(d["title"]):
             continue
         try:
             r = ai_call(AI_PROMPT.format(team=names.get(d["team"], d["team"]), title=d.get("orig") or d["title"],
@@ -1600,6 +1608,20 @@ def ai_rewrite(news, cache, teams, limit=60):
             d["drop"] = 1
             continue
         t, sm = str(r.get("titre") or "").strip(), str(r.get("resume") or "").strip()
+        if vague_title(t):  # titre trop vague : on redemande une fois, avec un fait precis
+            try:
+                r2 = ai_call(AI_PROMPT.format(team=names.get(d["team"], d["team"]), title=d.get("orig") or d["title"],
+                                              texts="\n\n".join(parts)[:4500]) +
+                             f"\nATTENTION : le titre « {t} » est trop vague. Donne un titre avec le fait precis le plus important "
+                             "(qui, quoi : un nom de joueur, un score, un transfert, une blessure...).")
+                if isinstance(r2, dict) and r2.get("titre") and not vague_title(r2["titre"]):
+                    t = str(r2["titre"]).strip()
+                    sm = str(r2.get("resume") or sm).strip()
+                else:
+                    t = ""
+            except Exception:
+                t = ""
+            time.sleep(0.3 if AI_KEY else 4)
         if 25 <= len(t) <= 140:
             d.setdefault("orig", d["title"])
             d["title"] = t.rstrip(".")
@@ -1609,6 +1631,60 @@ def ai_rewrite(news, cache, teams, limit=60):
         time.sleep(0.3 if AI_KEY else 4)
     print(f"IA ({'Claude' if AI_KEY else 'Gemini ' + (GEM_MODELS[0] if GEM_MODELS else '?')}): {done} news reecrites")
     return [d for d in news if not d.get("drop")]
+
+DIGEST_PROMPT = """Tu ecris pour un fan de {team} qui n'a que 10 secondes. Voici les news des dernieres 24 heures sur {team} :
+
+{items}
+
+Ecris en francais naturel un resume du jour de 2 ou 3 phrases courtes (maximum 300 caracteres au total), avec les faits
+les plus importants d'abord (resultat, blessure, transfert officiel, grosse rumeur). Pas d'introduction, pas de formule
+comme « Aujourd'hui » ou « En resume ». N'invente rien. Garde les noms propres exactement.
+Reponds uniquement avec un objet JSON : {{"resume": "..."}}"""
+
+def daily_digest(news, teams):
+    """« Le resume du jour » de chaque club, redige par l'IA (une fois toutes les 3 h au plus, si les news ont change)."""
+    dg = load("digest.json", {})
+    now = datetime.now(timezone.utc)
+    done = 0
+    for t in teams:
+        if AI_STATE["blocked"] or time_left() < -4 * 60:
+            break
+        mine = []
+        for d in news:
+            try:
+                dt = datetime.fromisoformat(d["date"].replace("Z", "+00:00"))
+            except Exception:
+                continue
+            if d["team"] == t["id"] and now - dt < timedelta(hours=24):
+                mine.append(d)
+        mine = mine[:10]
+        if len(mine) < 2:
+            dg.pop(t["id"], None)  # trop peu de news aujourd'hui : pas de resume
+            continue
+        key = hashlib.sha1("|".join(sorted(d["id"] for d in mine)).encode()).hexdigest()[:10]
+        old = dg.get(t["id"]) or {}
+        try:
+            age = now - datetime.fromisoformat(old.get("at", "2000-01-01T00:00:00+00:00").replace("Z", "+00:00"))
+        except Exception:
+            age = timedelta(days=1)
+        if old.get("key") == key or (old.get("text") and age < timedelta(hours=3)):
+            continue
+        items = "\n".join(f"- {d['title']}" + (f" : {(d.get('summary') or '')[:260]}" if d.get("summary") else "") for d in mine)
+        try:
+            r = ai_call(DIGEST_PROMPT.format(team=t["name"], items=items))
+        except AIBusy:
+            AI_STATE["blocked"] = True
+            break
+        except Exception as e:
+            print(f"  ! resume du jour {t['id']}: {e}", file=sys.stderr)
+            continue
+        txt = str((r or {}).get("resume") or "").strip() if isinstance(r, dict) else ""
+        if len(txt) > 40:
+            dg[t["id"]] = {"text": txt[:420], "at": now.strftime("%Y-%m-%dT%H:%M:%SZ"), "key": key, "n": len(mine)}
+            done += 1
+        time.sleep(0.3 if AI_KEY else 4)
+    save("digest.json", dg)
+    print(f"resumes du jour: {done}")
 
 def fix_cut_title(cur, path):
     """'Inquietude a Benfica ... de Len…' + adresse '.../inquietude-a-benfica-...-de-lenglet' -> titre complet."""
@@ -2082,6 +2158,37 @@ def update_matches(teams, old, ids):
                              "comp": comp(e), "id": e.get("idEvent")}
                 if TV_CH.get(m["next"]["comp"]):
                     m["next"]["tv"] = TV_CH[m["next"]["comp"]]
+            if m and t["id"] not in ESPN_IDS and t["id"] not in NL_IDS:
+                # club sans autre source (Yverdon) : on garde l'historique des resultats d'un passage a l'autre
+                hist = list((old.get(t["id"]) or {}).get("results") or [])
+                news_res = [m["last"]] if m.get("last") else []
+                try:
+                    lg = (last[0] if last else {}).get("idLeague") or ""
+                    if lg:
+                        for e in (tsdb("eventspastleague.php", id=lg).get("events") or []):
+                            if tid in (e.get("idHomeTeam"), e.get("idAwayTeam")) and e.get("intHomeScore") not in (None, ""):
+                                news_res.append(last_of(e, tid))
+                        fx = []
+                        for e in (tsdb("eventsnextleague.php", id=lg).get("events") or []):
+                            if tid in (e.get("idHomeTeam"), e.get("idAwayTeam")):
+                                home = side(e, tid)
+                                dt = ev_time(e)
+                                f = {"date": dt.strftime("%Y-%m-%dT%H:%M:%SZ") if dt else e.get("dateEvent"),
+                                     "opp": e.get("strAwayTeam") if home else e.get("strHomeTeam"), "home": home, "comp": comp(e)}
+                                if TV_CH.get(f["comp"]):
+                                    f["tv"] = TV_CH[f["comp"]]
+                                fx.append(f)
+                        if m.get("next") and not any(f["date"][:10] == m["next"]["date"][:10] for f in fx):
+                            fx.insert(0, {k: m["next"][k] for k in ("date", "opp", "home", "comp", "tv") if k in m["next"]})
+                        m["fixtures"] = sorted(fx, key=lambda f: f["date"])[:8]
+                except Exception as e3:
+                    print(f"  ! historique {t['id']}: {e3}", file=sys.stderr)
+                for r in news_res:
+                    if r and r.get("date") and not any(h.get("date", "")[:10] == r["date"][:10] for h in hist):
+                        hist.append(r)
+                hist.sort(key=lambda r: r["date"], reverse=True)
+                m["results"] = hist[:12]
+                m["form"] = [r.get("result") for r in reversed(hist[:5]) if r.get("result")]
             if m:
                 prev_tv = ((old.get(t["id"]) or {}).get("next") or {}).get("tv")
                 if prev_tv and "next" in m and "tv" not in m["next"] and (old.get(t["id"]) or {}).get("next", {}).get("opp") == m["next"]["opp"]:
@@ -2565,7 +2672,11 @@ def main():
         save("tables.json", update_tables(load("tables.json", {})))
         save("tsdb_ids.json", ids)
     if os.environ.get("ONLY") != "matches" and (AI_KEY or GEM_KEY):
-        # a la fin (apres les matchs) : l'IA reecrit titres et resumes avec le temps qui reste
+        # a la fin (apres les matchs) : l'IA ecrit le resume du jour de chaque club, puis reecrit titres et resumes
+        try:
+            daily_digest(load("news.json", []), teams)
+        except Exception as e:
+            print(f"  ! resume du jour: {e}", file=sys.stderr)
         save("news.json", ai_rewrite(load("news.json", []), load("articles.json", {}), teams))
     save_caches()
     save("status.json", {"updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")})

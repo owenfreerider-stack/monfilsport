@@ -592,6 +592,18 @@ body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area
 .nl-r span{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .nl-r em{font-style:normal;font-weight:700;font-size:13px}
 .nl-r.me{background:rgba(255,255,255,.2)}
+.pl{display:flex;flex-wrap:wrap;gap:5px;margin:0 0 6px}
+.pl span{font-size:12px;font-weight:700;padding:2px 8px;border-radius:99px;background:color-mix(in srgb,#f5c518 22%,transparent);color:var(--ink)}
+.plf{display:flex;gap:8px;margin-bottom:8px}
+.plf input{flex:1;min-width:0;font:inherit;font-size:16px;padding:9px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.plf button{font:inherit;font-weight:700;border:0;border-radius:10px;padding:0 14px;background:var(--acc);color:var(--accInk);cursor:pointer}
+.pll{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.plc{display:inline-flex;align-items:center;gap:6px;padding:5px 6px 5px 10px;border-radius:99px;background:var(--card);border:1px solid var(--line);font-size:14px;font-weight:600}
+.plc button{all:unset;cursor:pointer;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:11px;color:var(--soft);background:color-mix(in srgb,var(--ink) 8%,transparent)}
+.dg{margin:12px 0 4px;padding:13px 15px 12px;border-radius:16px;background:var(--card);border:1px solid var(--line);border-left:5px solid var(--c)}
+.dg h3{margin:0 0 6px;font:800 13px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--soft)}
+.dg p{margin:0;font-size:16px;line-height:1.5;font-weight:500}
+.dg small{display:block;margin-top:7px;font-size:12px;color:var(--soft)}
 /* À la une */
 .ess{padding:0;background:none;border:0;margin:10px 0 6px}
 .ess h3{font:800 15px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--soft);margin:0 0 10px}
@@ -621,6 +633,7 @@ body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area
   <div class="clubs" id="clubs"></div>
   <div class="subs" id="subs"></div>
   <div id="hero"></div>
+  <div id="digest"></div>
   <div class="views" id="views" role="tablist"></div>
   <section id="vTable" hidden><div class="tbls" id="tbls"></div></section>
   <section id="vGames" hidden><div class="gms" id="gms"></div></section>
@@ -645,6 +658,10 @@ body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area
 <div id="wall" aria-hidden="true"></div>
 <div class="set" id="set" hidden role="dialog" aria-modal="true" aria-label="Réglages"><div class="set-back" data-sclose></div><div class="set-card">
   <div class="set-head"><h2>Réglages</h2><button class="sh-x" data-sclose aria-label="Fermer">✕</button></div>
+  <h3 class="set-t">Mes joueurs</h3>
+  <p class="set-note" style="text-align:left;margin:0 0 8px">Leurs news sont mises en avant avec une ⭐ et un filtre « Mes joueurs ».</p>
+  <form class="plf" id="plf"><input id="plIn" maxlength="40" placeholder="Ex. Harry Kane, Connor Carrick, Marco Odermatt" autocomplete="off" aria-label="Nom du joueur"><button>Ajouter</button></form>
+  <div class="pll" id="pll"></div>
   <h3 class="set-t">Fond d'écran</h3>
   <div class="walls" id="walls"></div>
   <label class="wphoto"><input type="file" accept="image/*" id="wfile" hidden><span>📷 Mettre ma photo</span></label>
@@ -664,7 +681,12 @@ body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area
 <div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-label="Détail de la news"><div class="sh-back" data-close></div><article class="sh-card" id="shCard"><div class="sh-bar" id="shBar"><button class="sh-x" data-close aria-label="Fermer">✕</button></div><div class="sh-body" id="shBody"></div><div class="sh-foot"><a class="sh-go" id="shGo" target="_blank" rel="noopener"></a><div class="sh-nav"><button id="shPrev">‹ Précédente</button><button id="shNext">Suivante ›</button></div></div></article></div>
 <script>
 {
-const catOk=(i,c)=>c==='all'||(c==='autre'?!['transfert','match','blessure'].includes(i.cat):i.cat===c);
+// « Mes joueurs » : les joueurs suivis (gardes sur ce telephone)
+let players=[];try{const p=JSON.parse(localStorage.getItem('players')||'[]');if(Array.isArray(p))players=p.filter(x=>typeof x==='string').slice(0,20)}catch(e){}
+function savePlayers(){try{localStorage.setItem('players',JSON.stringify(players))}catch(e){}}
+const pKey=n=>norm(n).split(/\s+/).filter(Boolean).pop()||'';
+function playersOf(i){if(!players.length)return [];const txt=' '+norm((i.title||'')+' '+(i.orig||'')+' '+(i.summary||'')).replace(/[^a-z0-9]+/g,' ')+' ';return players.filter(p=>{const k=pKey(p);return k.length>2&&txt.includes(' '+k+' ')})}
+const catOk=(i,c)=>c==='all'||(c==='joueurs'?playersOf(i).length>0:c==='autre'?!['transfert','match','blessure'].includes(i.cat):i.cat===c);
 const CATS=[['all','Tout'],['transfert','Transferts'],['match','Matchs'],['blessure','Blessures'],['autre','Autres']];
 const CATNAME={transfert:'Transfert',match:'Match',blessure:'Blessure',coulisses:'Coulisses',club:'Club'};
 const ICON={
@@ -771,6 +793,12 @@ function renderHero(){const el=$('hero');const done=()=>{$('agenda').classList.t
  const nav=false?`<div class="h-nav"><button data-step="-1" aria-label="Club précédent">‹</button><span>${sl.map((z,k)=>`<i class="${k===si?'on':''}" style="--d:${col(z.col)}"></i>`).join('')}</span><button data-step="1" aria-label="Club suivant">›</button></div>`:'';
  el.innerHTML=`<section class="hero" style="--c:${col(t.col)};--c2:${col(t.col2||t.col)}"><div class="h-top">${crestHTML(t)}<div><h2>${esc(t.name)}</h2><p>${esc(t.league||'')}${x?` · <b>${ord(x.r.rank)}</b> · ${esc(x.r.pts)} pts`:''}</p>${f.length?`<p class="h-frm">Forme ${formHTML(f)}</p>`:''}</div></div>
  <div class="h-two sm"><div class="h-box"><i>Dernier</i>${lastH}</div><div class="h-box"><i>Prochain</i>${nextH}</div></div>${nav}</section>`}
+// « Le resume du jour » du club (ecrit par l'IA a partir des news des dernieres 24 h)
+let digest={};
+function renderDigest(){const el=$('digest');const id=sport==='ski'?'ski':(team&&!team.startsWith('g:')?team:'');const D=id&&digest[id];
+ if(!D||!D.text||view!=='news'||sport==='all'||q){el.innerHTML='';return}const t=tOf(id)||{col:'#555'};const d=toD(D.at);
+ el.innerHTML=`<section class="dg" style="--c:${col(t.col)}"><h3>Le résumé du jour</h3><p>${esc(D.text)}</p>${d?`<small>D'après ${esc(D.n||'')} news · ${esc(hm(d))}</small>`:''}</section>`}
+function renderPlayers(){const el=$('pll');if(!el)return;el.innerHTML=players.length?players.map((p,k)=>`<span class="plc">⭐ ${esc(p)}<button data-pdel="${k}" aria-label="Retirer ${esc(p)}">✕</button></span>`).join(''):'<p class="set-note" style="text-align:left;margin:0">Aucun joueur pour le moment.</p>'}
 function bubble(n){return n?`<span class="n">${n>99?'99+':n}</span>`:''}
 // ---------- photo sur la carte d'un club (gardee sur ce telephone) ----------
 const CARDOK=/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/;
@@ -805,7 +833,8 @@ function renderAgenda(){
 }
 function renderCats(){
  const pool=items.filter(i=>known(i)&&inSel(i)&&isNew(i));
- $('cats').innerHTML=CATS.map(([id,l])=>{const n=pool.filter(i=>catOk(i,id)).length;return `<button class="chip" data-c="${id}" aria-pressed="${cat===id}">${l}${n?`<span class="cn">${n}</span>`:''}</button>`}).join('');
+ const cs=players.length?[CATS[0],['joueurs','⭐ Mes joueurs'],...CATS.slice(1)]:CATS;if(cat==='joueurs'&&!players.length)cat='all';
+ $('cats').innerHTML=cs.map(([id,l])=>{const n=pool.filter(i=>catOk(i,id)).length;return `<button class="chip" data-c="${id}" aria-pressed="${cat===id}">${l}${n?`<span class="cn">${n}</span>`:''}</button>`}).join('');
  $('allread').hidden=!pool.length;
 }
 function renderFeed(){
@@ -827,11 +856,11 @@ const SPORTI={foot:'⚽',hockey:'🏒',ski:'⛷️'};
 // carte d'article, style appli sport : grande photo pour la 1re news du jour, puis photo a gauche
 function catLabel(i){return i.cat==='transfert'?(i.rumeur===false?'Officiel':'Rumeur'):(i.cat==='club'?'Actu':(CATNAME[i.cat]||''))}
 function picHTML(i,t,cls){return imgOk(i.img)?`<div class="${cls}"><img src="${esc(i.img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><b class="ph">${esc(t.ab||'')}</b></div>`:`<div class="${cls} noimg"><b class="ph">${esc(t.ab||'')}</b></div>`}
-function ncHTML(i,t,d,big){const cl=catLabel(i);const n=nMore(i);
+function ncHTML(i,t,d,big){const cl=catLabel(i);const n=nMore(i);const pl=playersOf(i);
  return `<li class="item nc ${big?'big':'row'}${isNew(i)?' new':''}${read[i.id]?' seen':''}" style="--c:${col(t.col)}" data-id="${esc(i.id)}"><button class="lk" data-open="${esc(i.id)}">
   ${picHTML(i,t,'nc-img')}${big&&cl?`<span class="nc-tag c-${esc(i.cat||'')}${i.rumeur===false?' off':''}">${esc(cl)}</span>`:''}
   <div class="nc-b">${big?`<div class="nc-meta">${bandBadge(t)}<span class="nc-club">${esc(t.name)}</span><span class="nc-src">${esc(i.source||'')}${hasTime(i.date)?' · '+esc(ago(d)):''}</span>${n?`<span class="nc-n">+${n}</span>`:''}</div>`:`<div class="nc-meta">${bandBadge(t)}<span class="nc-club">${esc(t.name)}</span></div>`}
-  ${gameHTML(i,t)}<h3>${esc(i.title)}</h3>${big&&i.summary?`<p class="ex">${esc(sents(i.summary)[0]||'')}</p>`:''}${!big?`<div class="nc-foot">${cl?`<span class="nc-cat c-${esc(i.cat||'')}${i.rumeur===false?' off':''}">${esc(cl)}</span>`:''}<span>${esc(i.source||'')}${hasTime(i.date)?' · '+esc(ago(d)):''}</span>${n?`<span class="nc-n">+${n}</span>`:''}</div>`:''}</div></button></li>`}
+  ${gameHTML(i,t)}${pl.length?`<div class="pl">${pl.slice(0,3).map(p=>`<span>⭐ ${esc(p)}</span>`).join('')}</div>`:''}<h3>${esc(i.title)}</h3>${big&&i.summary?`<p class="ex">${esc(sents(i.summary)[0]||'')}</p>`:''}${!big?`<div class="nc-foot">${cl?`<span class="nc-cat c-${esc(i.cat||'')}${i.rumeur===false?' off':''}">${esc(cl)}</span>`:''}<span>${esc(i.source||'')}${hasTime(i.date)?' · '+esc(ago(d)):''}</span>${n?`<span class="nc-n">+${n}</span>`:''}</div>`:''}</div></button></li>`}
 const imgOk=u=>typeof u==='string'&&/^https:\/\/[^\s"'<>]+$/.test(u);
 // phrases d'un resume (pour la phrase d'accroche et les points cles)
 function sents(x){return String(x||'').split(/(?<=[.!?»…])\s+(?=[A-ZÀ-Ý«"“0-9])/).map(s=>s.trim()).filter(Boolean)}
@@ -937,7 +966,7 @@ $('wlogo').addEventListener('change',async e=>{const f=e.target.files&&e.target.
   mk.logo=data;mkSave();$('wnote').textContent="Logo enregistré sur ce téléphone."}catch(err){$('wnote').textContent="Impossible de lire cette image."}
  e.target.value=''});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('set').hidden)$('set').hidden=true});
-function all(){document.body.classList.toggle('compact',true);if(!window._boot&&teams.length){window._boot=1;if(!team&&(sport==='foot'||sport==='hockey')){const l=swipeList();if(l.length)team=l[0].id}}document.body.classList.toggle('allv',sport==='all');if(sport==='all')view='news';document.body.classList.toggle('one',!!team&&!team.startsWith('g:'));applyWall();renderSports();renderAgenda();renderToday();renderClubs();renderHero();renderViews();renderSubs();renderCats();renderEss();renderFeed();renderTables();renderGames();renderSkiers();renderSrcs()}
+function all(){document.body.classList.toggle('compact',true);if(!window._boot&&teams.length){window._boot=1;if(!team&&(sport==='foot'||sport==='hockey')){const l=swipeList();if(l.length)team=l[0].id}}document.body.classList.toggle('allv',sport==='all');if(sport==='all')view='news';document.body.classList.toggle('one',!!team&&!team.startsWith('g:'));applyWall();renderSports();renderAgenda();renderToday();renderClubs();renderHero();renderDigest();renderViews();renderSubs();renderCats();renderEss();renderFeed();renderTables();renderGames();renderSkiers();renderSrcs()}
 // ---------- onglets : sport puis rubrique ----------
 function renderSports(){$('sports').innerHTML=SPORTS.map(([id,l,ic])=>{const n=items.filter(i=>known(i)&&isNew(i)&&(id==='all'||(tOf(i.team)||{}).sport===id)).length;
  return `<button class="sp" data-sp="${id}" aria-pressed="${sport===id}"><b>${ic}</b>${l}${n&&id!=='all'?`<span class="cn">${n>99?'99+':n}</span>`:''}</button>`}).join('')}
@@ -955,7 +984,7 @@ const REL_HI=['kicker','skysports','sky.de','sky sport','bbc','theathletic','the
 const REL_LO=['teamtalk','caughtoffside','footballinsider','football insider','hitc','express.co.uk','dailystar','daily star','thesun','the sun','mirror','sportwitness','africafoot','tribuna','fichajes','tottenhamhotspurnews','spurs-web','glorioso1904','canoticias','terra.com','eplindex','footballfancast','givemesport','fcbinside','90min','sport witness','team talk','fussballtransfers','todofichajes','fcinside'];
 function relTag(i){const t=norm([i.source,i.site,i.title,i.orig].concat(moreOf(i).map(m=>m.source+' '+(m.site||''))).join(' '));if(REL_HI.some(k=>t.includes(k)))return '<span class="tag rel">Source fiable</span>';if(REL_LO.some(k=>t.includes(k)))return '<span class="tag unrel">À vérifier</span>';return ''}
 // l'essentiel : les 5 news qui comptent le plus aujourd'hui
-function weight(i){let w=0;const tr=i.cat==='transfert';if(tr&&i.rumeur===false)w+=6;else if(tr)w+=2+(relTag(i).includes('rel"')?2:0);
+function weight(i){let w=playersOf(i).length?3:0;const tr=i.cat==='transfert';if(tr&&i.rumeur===false)w+=6;else if(tr)w+=2+(relTag(i).includes('rel"')?2:0);
  if(i.cat==='blessure')w+=4;if(i.cat==='match')w+=i.summary?4:2;if(i.cat==='coulisses')w+=1;if(i.cat==='club')w+=1;w+=1.5*Math.min(4,nMore(i));if(i.summary)w+=1;return w}
 const ESS_NO=/composition|compos |onze probable|probables|en direct|\blive\b|programme tv|quelle cha[iî]ne/i;
 function renderEss(){const now=Date.now();const ok=i=>known(i)&&inSel(i)&&!ESS_NO.test(i.title);let pool=items.filter(i=>ok(i)&&now-(+(toD(i.date)||0))<26*36e5);
@@ -1039,7 +1068,7 @@ const upd=$('upd');
 const getJ=async f=>{const r=await fetch('data/'+f+'?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error(f);return r.json()};
 async function load(){
  try{
-  const [tm,nw,mt,st,sk,tb]=await Promise.all([getJ('teams.json'),getJ('news.json').catch(()=>[]),getJ('matches.json').catch(()=>({})),getJ('status.json').catch(()=>null),getJ('skiers.json').catch(()=>[]),getJ('tables.json').catch(()=>({}))]);
+  const [tm,nw,mt,st,sk,tb,dg]=await Promise.all([getJ('teams.json'),getJ('news.json').catch(()=>[]),getJ('matches.json').catch(()=>({})),getJ('status.json').catch(()=>null),getJ('skiers.json').catch(()=>[]),getJ('tables.json').catch(()=>({})),getJ('digest.json').catch(()=>({}))]);digest=dg&&typeof dg==='object'?dg:{};
   tables=tb&&typeof tb==='object'?tb:{};teams=Array.isArray(tm)?tm:[];items=Array.isArray(nw)?nw:[];matches=mt||{};skiers=Array.isArray(sk)?sk:[];
   const d=st&&st.updatedAt&&new Date(st.updatedAt);
   if(d&&!isNaN(d)){upd.innerHTML='À jour<br><b></b>';upd.querySelector('b').textContent=ymd(d)===ymd(new Date())?hm(d):`${dayLabel(d).toLowerCase()} ${hm(d)}`}else upd.textContent='Première mise à jour en cours';
@@ -1057,6 +1086,9 @@ upd.addEventListener('click',()=>{upd.textContent='Actualisation…';load()});
   if(ptr.classList.contains('ready')){busy=true;ptr.classList.add('busy');ptr.querySelector('b').textContent='Actualisation…';
    try{await load()}catch(e){}ptr.querySelector('b').textContent='À jour';setTimeout(()=>{ptr.style.height='0px';ptr.classList.remove('ready','busy');busy=false},500)}
   else ptr.style.height='0px'})}
+$('plf').addEventListener('submit',e=>{e.preventDefault();const v=$('plIn').value.trim().replace(/\s+/g,' ');if(v.length<3||players.some(p=>norm(p)===norm(v)))return;players.push(v);savePlayers();$('plIn').value='';renderPlayers();all()});
+$('pll').addEventListener('click',e=>{const b=e.target.closest('[data-pdel]');if(!b)return;players.splice(+b.dataset.pdel,1);savePlayers();renderPlayers();all()});
+renderPlayers();
 if('serviceWorker' in navigator){try{navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
 setInterval(()=>{if(!document.hidden)renderAgenda()},6e4);
