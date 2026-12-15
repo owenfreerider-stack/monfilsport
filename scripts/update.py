@@ -653,6 +653,10 @@ def same_story(a, b, team_words):
 def matches_group(n, host, w):
     return any(same_story(n, m, w) for m in [host] + host.get("_mem", []))
 
+FR_COMMON = set(norm(w) for w in """deux trois quatre cinq apres avant pour dans avec sans cette quand comment pourquoi voici
+ affaire nouvelle nouveau grand grande petit encore deja enfin selon contre depuis pendant lors toujours jamais rien
+ victoire defaite match saison ligue coupe""".split())
+
 def club_words(t):
     """Mots qui designent le club lui-meme (pas ses joueurs : « Carrick » doit rester un nom pour regrouper les news)."""
     base = {norm(w) for w in re.findall(r"\w+", t["name"])} | {norm(t.get("ab", ""))}
@@ -673,32 +677,47 @@ def merge_by_summary(news, teams):
             return 0
     info = {}
     for n in news:
-        if n.get("summary"):
-            txt = n["summary"][:450]
-            info[n["id"]] = ({ALIAS.get(w, w) for w in entities(txt, tw.get(n["team"], set()))}, tokens(txt) - tw.get(n["team"], set()), ts(n))
+        w = tw.get(n["team"], set())
+        txt = (n.get("summary") or n.get("desc") or "")[:450]
+        full = n["title"] + ". " + n.get("orig", "") + ". " + txt
+        ent = {ALIAS.get(x, x) for x in entities(txt, w) | entities(n["title"], w) | entities(n.get("orig", ""), w)} - GENERIC
+        bag = {ALIAS.get(x, x) for x in tokens(full)} - w - WEAK - GENERIC
+        tn = {ALIAS.get(norm(x), norm(x)) for x in re.findall(r"\b[A-ZÀ-Ý][\wÀ-ÿ'’-]{3,}", n["title"])}
+        tn = {x for x in tn if x not in w and x not in WEAK and x not in GENERIC and x not in STOP and x not in FR_COMMON}
+        info[n["id"]] = (ent | tn, tokens(txt) - w, ts(n), bag, bool(txt), tn)
     out, gone, merged = [], set(), 0
     for i, a in enumerate(news):
         if a["id"] in gone:
             continue
-        if a["id"] in info:
-            ea, ta, sa = info[a["id"]]
-            for b in news[i + 1:]:
-                if b["id"] in gone or b["id"] not in info or b["team"] != a["team"]:
-                    continue
-                eb, tb_, sb = info[b["id"]]
-                common = ea & eb
-                ratio = len(ta & tb_) / max(1, min(len(ta), len(tb_)))
-                if (abs(sa - sb) < 48 * 3600 and len(common) >= 3 and ratio >= 0.3) or \
-                        (abs(sa - sb) < 36 * 3600 and len(common) >= 1 and ratio >= 0.33):
-                    gone.add(b["id"])
-                    merged += 1
-                    c = {k: b[k] for k in ("id", "title", "source", "site", "url", "link", "date", "desc") if b.get(k)}
-                    c["summary"] = b.get("summary1") or b["summary"]
-                    a.setdefault("more", []).append(c)
-                    a["more"].extend(b.get("more", []))
+        ea, ta, sa, ba, ha, na = info[a["id"]]
+        for b in news[i + 1:]:
+            if b["id"] in gone or b["team"] != a["team"]:
+                continue
+            eb, tb_, sb, bb, hb, nb_ = info[b["id"]]
+            common = ea & eb
+            ratio = len(ta & tb_) / max(1, min(len(ta), len(tb_)))
+            bratio = len(ba & bb) / max(1, min(len(ba), len(bb)))
+            dt = abs(sa - sb)
+            same = (ha and hb and dt < 48 * 3600 and len(common) >= 3 and ratio >= 0.3 and (na & nb_ or len(common) >= 4)) or \
+                   (ha and hb and dt < 36 * 3600 and len(common) >= 1 and ratio >= 0.33 and (na & nb_ or ratio >= 0.45)) or \
+                   (dt < 48 * 3600 and na & nb_ and len(common) >= 2 and bratio >= 0.2)  # un nom en commun dans les titres + resumes proches
+            if not same:
+                continue
+            gone.add(b["id"])
+            merged += 1
+            c = {k: b[k] for k in ("id", "title", "source", "site", "url", "link", "date", "desc") if b.get(k)}
+            if b.get("summary1") or b.get("summary"):
+                c["summary"] = b.get("summary1") or b["summary"]
+            a.setdefault("more", []).append(c)
+            a["more"].extend(b.get("more", []))
+            if c.get("summary"):
+                if a.get("summary"):
                     a.setdefault("summary1", a["summary"])
                     a["summary"] = mix_summaries([a["summary1"], c["summary"]])
                     a["mix"] = max(2, a.get("mix", 1) + 1)
+                else:
+                    a["summary"] = c["summary"]
+            ea, ba = ea | eb, ba | bb
         out.append(a)
     print(f"regroupees grace aux resumes: {merged}")
     return out
