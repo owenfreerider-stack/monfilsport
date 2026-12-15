@@ -140,7 +140,7 @@ EX_PLAYER = re.compile(r"(?<![a-z])(ex-[a-z]|ex [a-z]+-?(spieler|star|profi|joue
                        r"defenseur|milieu|international|pensionnaire|lion|aigle|du |de l)|joueur prete|joueurs pretes|prete par|"
                        r"former [a-z]+ (star|player|striker|midfielder|defender|keeper|captain|boss|manager)|former (star|player)|"
                        r"ex-?(tottenham|spurs|bayern|benfica|vfb|palace)|antigo (jogador|avancado|medio|defesa|guarda-redes|capitao)|"
-                       r"emprestado|cedido)")
+                       r"emprestado|cedido|loanee|loaned out|on loan at|out on loan)")
 def ex_player(text):
     return bool(EX_PLAYER.search(norm(text)))
 
@@ -292,12 +292,15 @@ def low_value(text):
         LOWVAL_N = [norm(x) for x in LOWVAL]
     return has_kw(norm(text), LOWVAL_N)
 
+FLUFF = ["instagram", "memes", "meme prefere", "tiktok", "programme du football", "programme du week-end", "quiz", "horoscope"]
 def excluded(nt, t):
     """Mots exclus du club (mots entiers, ex. 'volley', 'benfica b') + bruit general (pronostics...)."""
     global NOISE_N
     if NOISE_N is None:
         NOISE_N = [norm(x) for x in NOISE]
     if t.get("sport") in ("foot", "hockey") and ex_player(nt):
+        return True
+    if has_kw(nt, FLUFF):
         return True
     return has_kw(nt, [norm(x).strip() for x in t.get("exclude", [])] + [norm(x) for x in HORS_SPORT]) or any(x in nt for x in NOISE_N) or low_value(nt)
 
@@ -619,6 +622,8 @@ def same_story(a, b, team_words):
         return True  # avant-match, compte rendu, reactions autour du meme adversaire : un seul article
     if a.get("cat") == b.get("cat") == "match" and abs(a.get("_ts", 0) - b.get("_ts", 0)) < 6 * 3600 and not (a["_en"] and b["_en"] and not ent):
         return True  # deux comptes rendus de match a moins de 6 h : le meme match
+    if ent and len(common) >= 2 and abs(a.get("_ts", 0) - b.get("_ts", 0)) < 24 * 3600:
+        return True  # meme joueur, meme jour, memes mots : la meme info
     return (sim >= 0.5 and not short) or len(ent) >= 2 or (len(ent) >= 1 and len(common) >= 3)
 
 def matches_group(n, host, w):
