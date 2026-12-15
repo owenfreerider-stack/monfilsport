@@ -50,7 +50,9 @@ KW_TRANSFER = ["mercato", "transfert", "recrue", "signe ", "signature", "prolong
                "target", "loan", "signing", "move for", "agreement", "accord", "clause", "verpflicht", "unterschreib",
                "holt ", "verlaesst", "rejoint", "rejoindra", "rejoindre", "saison prochaine", "nachste saison", "naechste saison",
                "nachster saison", "naechster saison", "verlasst", "debarque", "quitte ", "engage ", "joins ", "joining", "s'engage"]
-KW_OFFICIAL = ["officiel", "official", "oficial", "offiziell", "here we go", "confirme", "confirmed", "s'engage"]
+KW_OFFICIAL = ["officiel", "official", "oficial", "offiziell", "here we go", "confirme", "confirmed", "s'engage", "a prolonge",
+               "prolonge son", "prolonge le contrat", "prolonge jusqu", "prolongation du contrat", "annonce la prolongation",
+               "finira la saison", "jusqu'au terme", "verlangert", "renova", "renovou", "extends contract", "signs new"]
 KW_INJURY = ["blesse", "blessure", "forfait", "indisponible", "operation", "rechute", "verletz", "ausfall",
              "lesao", "lesionado", "injury", "injured", "ruled out", "sidelined", "ischio", "ligament", "fracture"]
 KW_MATCH = ["victoire", "defaite", "match nul", "s'impose", "battu", "bat ", "remporte", "renverse", "derby",
@@ -125,6 +127,9 @@ def strip_crumbs(t, source=""):
                r"Bundesliga|Liga Portugal|National League|NL|Mercato|Transferts?|Transfer|Exclu|Exclusif|Exclusive|Officiel|Official|"
                r"Breaking|Update|Info)\s*[:|]\s+(?=\S)", "", t, flags=re.I)
     t = re.sub(r"\s+[–-]\s+(rapport|report|reports|exclusif|exclusive|officiel|official|vid[eé]o|live)\s*$", "", t, flags=re.I)
+    m = re.match(r"^([A-ZÀ-Ý0-9'’ .&-]{3,32})\s+[–-]\s+(?=\S)(.{20,})$", t)
+    if m and m.group(1).upper() == m.group(1) and any(ch.isalpha() for ch in m.group(1)):
+        t = m.group(2)  # « ZSC LIONS – », « NATIONAL LEAGUE – », « GENÈVE – »
     src = norm(source)
     for _ in range(3):
         m = re.match(r"^(.*\S)\s+[-–|]\s+([^-–|]{2,30})$", t)
@@ -555,6 +560,11 @@ ALIAS = {"ajoulots": "ajoie", "jurassiens": "ajoie", "zug": "zoug", "zougois": "
          "luganesi": "lugano", "bianconeri": "lugano", "leventins": "ambri", "piotta": "ambri", "grisons": "davos",
          "lakers": "rapperswil", "saint": "st", "lausannois": "lausanne", "vaudois": "lausanne", "zurich": "zsc",
          "zurichois": "zsc", "munchen": "munich", "muenchen": "munich", "spurs": "tottenham", "aguias": "benfica"}
+# meme histoire racontee avec d'autres mots (ex. « police attrape des ultras » = « debordements, interpellations »)
+for _w in ("ultras", "hooligans", "interpellations", "interpelles", "interpellation", "arrestations", "arretes", "police",
+           "policiere", "detention", "debordements", "debordement", "violences", "violence", "emeute", "emeutes",
+           "perquisitions", "perquisition", "casseurs", "krawalle", "randale", "fans", "chaoten"):
+    ALIAS[_w] = "violence"
 
 VIDEO_PATHS = ["/play/", "/video/", "/videos/", "/video-", "/multimedia/", "/tv/"]  # pages video : rien a lire
 
@@ -610,6 +620,8 @@ def match_key(n, ev):
 def same_story(a, b, team_words):
     if a.get("_mk") and a.get("_mk") == b.get("_mk"):
         return True
+    if "violence" in a["_tk"] and "violence" in b["_tk"] and abs(a.get("_ts", 0) - b.get("_ts", 0)) < 7 * 86400:
+        return True  # debordements de supporters : une seule histoire (police, ultras, interpellations...)
     if a.get("team") == b.get("team") == "ski" and abs(a.get("_ts", 0) - b.get("_ts", 0)) < 36 * 3600:
         # meme skieur, meme course : une seule news (sauf si les disciplines sont differentes)
         names = ski_names()
@@ -640,9 +652,19 @@ def same_story(a, b, team_words):
 def matches_group(n, host, w):
     return any(same_story(n, m, w) for m in [host] + host.get("_mem", []))
 
+def club_words(t):
+    """Mots qui designent le club lui-meme (pas ses joueurs : « Carrick » doit rester un nom pour regrouper les news)."""
+    base = {norm(w) for w in re.findall(r"\w+", t["name"])} | {norm(t.get("ab", ""))}
+    out = set(base)
+    for k in t.get("cluster_ignore", []) + t.get("kw", []):
+        ws = {norm(w) for w in re.findall(r"\w+", k)}
+        if ws & base or len(k) <= 4:
+            out |= ws
+    return {w for w in out if w}
+
 def merge_by_summary(news, teams):
     """Deux news du meme club dont les resumes racontent la meme chose (memes noms propres) : un seul article."""
-    tw = {t["id"]: {norm(w) for w in re.findall(r"\w+", " ".join([t["name"]] + t.get("cluster_ignore", t.get("kw", []))))} for t in teams}
+    tw = {t["id"]: club_words(t) for t in teams}
     def ts(n):
         try:
             return datetime.fromisoformat(n["date"].replace("Z", "+00:00")).timestamp()
@@ -682,7 +704,7 @@ def merge_by_summary(news, teams):
 
 def cluster(news, teams):
     """Fusionne les news d'un meme club qui racontent la meme chose (48 h d'ecart max)."""
-    tw = {t["id"]: {norm(w) for w in re.findall(r"\w+", " ".join([t["name"]] + t.get("cluster_ignore", t.get("kw", []))))} for t in teams}
+    tw = {t["id"]: club_words(t) for t in teams}
     dedupe = {t["id"]: t.get("dedupe_with", []) for t in teams}
     def ts(n):
         try:
@@ -710,11 +732,12 @@ def cluster(news, teams):
     for n in order:
         w = tw.get(n["team"], set())
         # deja dans la carte d'un club suivi -> pas besoin dans la carte generale
-        if any(same_story(n, h, w | tw.get(o, set())) and abs(n["_ts"] - h["_ts"]) < 172800
+        win = 7 * 86400 if "violence" in n["_tk"] else 172800
+        if any(same_story(n, h, w | tw.get(o, set())) and abs(n["_ts"] - h["_ts"]) < win
                for o in dedupe.get(n["team"], []) for h in heads.get(o, [])):
             dropped += 1
             continue
-        host = next((h for h in heads.get(n["team"], []) if abs(n["_ts"] - h["_ts"]) < 172800 and matches_group(n, h, w)), None)
+        host = next((h for h in heads.get(n["team"], []) if abs(n["_ts"] - h["_ts"]) < win and matches_group(n, h, w)), None)
         if host is None:
             heads.setdefault(n["team"], []).append(n)
             out.append(n)
@@ -2249,6 +2272,8 @@ def main():
         for d in news:
             if d.get("summary"):
                 d["summary"] = polish_summary(d, twp.get(d["team"], set())) or None
+            if d.get("title") and len(d["title"]) > 95 and re.search(r"[a-z]\. [A-ZÀ-Ý]", d["title"][:95]):
+                d["title"] = re.split(r"(?<=[a-z])\. (?=[A-ZÀ-Ý])", d["title"], 1)[0]  # titre en 2 phrases : la 1re suffit
             if d.get("title") and d["title"][:1].islower():
                 d["title"] = d["title"][:1].upper() + d["title"][1:]
                 if not d["summary"]:
