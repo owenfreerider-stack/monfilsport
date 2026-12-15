@@ -1501,7 +1501,7 @@ def gemini_call(prompt):
                        "generationConfig": {"temperature": 0.3, "responseMimeType": "application/json"}}).encode()
     for model in list(GEM_MODELS):
         try:
-            raw = get(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent", timeout=40,
+            raw = get(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent", timeout=25,
                       data=body, headers={"x-goog-api-key": GEM_KEY, "content-type": "application/json"})
         except urllib.error.HTTPError as e:
             if e.code in (404, 400) and len(GEM_MODELS) > 1:
@@ -1509,6 +1509,14 @@ def gemini_call(prompt):
                 continue
             if e.code == 429:
                 raise AIBusy("quota Gemini atteint pour le moment")
+            if e.code in (500, 502, 503, 504) and len(GEM_MODELS) > 1:
+                GEM_MODELS.append(GEM_MODELS.pop(GEM_MODELS.index(model)))  # modele surcharge : le suivant d'abord
+                continue
+            raise
+        except (TimeoutError, OSError) as e:
+            if len(GEM_MODELS) > 1:
+                GEM_MODELS.append(GEM_MODELS.pop(GEM_MODELS.index(model)))
+                continue
             raise
         out = json.loads(raw)
         txt = "".join(p.get("text", "") for c in out.get("candidates", [])[:1] for p in c.get("content", {}).get("parts", []))
@@ -1532,11 +1540,11 @@ def ai_rewrite(news, cache, teams, limit=60):
     if not AI_KEY and not GEM_KEY:
         return news
     if not AI_KEY:
-        limit = min(limit, 30)  # Gemini gratuit : ~30 news par passage, une toutes les 5 s
+        limit = min(limit, 25)  # Gemini gratuit : ~25 news par passage, une toutes les 4 s
     names = {t["id"]: t["name"] for t in teams}
     done = errs = 0
     for d in news:
-        if done >= limit or errs >= 4 or AI_STATE["blocked"] or time_left() < 3 * 60:
+        if done >= limit or errs >= 6 or AI_STATE["blocked"] or time_left() < -5 * 60:  # l'IA a 5 min en plus du budget
             break
         parts = []
         for m in [d] + d.get("more", [])[:3]:
@@ -1578,7 +1586,7 @@ def ai_rewrite(news, cache, teams, limit=60):
         if len(sm) >= 60:
             d["summary"] = sm
             d.pop("noread", None)
-        time.sleep(0.3 if AI_KEY else 4.5)
+        time.sleep(0.3 if AI_KEY else 4)
     print(f"IA ({'Claude' if AI_KEY else 'Gemini ' + (GEM_MODELS[0] if GEM_MODELS else '?')}): {done} news reecrites")
     return [d for d in news if not d.get("drop")]
 
@@ -2508,7 +2516,6 @@ def main():
                 mm.append(m)
             if "more" in d:
                 d["more"] = mm[:8]
-        news = ai_rewrite(news, cache, teams)
         n_img = 0  # photo des articles deja lus avant (une vingtaine par passage)
         for d in news:
             if n_img >= 25 or time_left() < 3 * 60:
@@ -2537,6 +2544,9 @@ def main():
         save("matches.json", nl_matches(espn_matches(update_matches(teams, load("matches.json", {}), ids))))
         save("tables.json", update_tables(load("tables.json", {})))
         save("tsdb_ids.json", ids)
+    if os.environ.get("ONLY") != "matches" and (AI_KEY or GEM_KEY):
+        # a la fin (apres les matchs) : l'IA reecrit titres et resumes avec le temps qui reste
+        save("news.json", ai_rewrite(load("news.json", []), load("articles.json", {}), teams))
     save_caches()
     save("status.json", {"updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")})
 
