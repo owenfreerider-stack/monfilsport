@@ -1,5 +1,31 @@
 [
  {
+  "id": "bayern-639c9d922b",
+  "team": "bayern",
+  "title": "Au lieu d'étoiles, le dernier adversaire de Müller s'appuie sur une autre force",
+  "source": "tz",
+  "site": "tz.de",
+  "url": "https://www.tz.de/sport/fc-bayern/mls-cup-gehalts-ueberraschung-bei-thomas-muellers-finalgegner-94639378.html",
+  "date": "2026-12-15T06:59:27Z",
+  "added": 1797318006459,
+  "cat": "club",
+  "lang": "de",
+  "link": "https://www.tz.de/sport/fc-bayern/mls-cup-gehalts-ueberraschung-bei-thomas-muellers-finalgegner-94639378.html",
+  "desc": "Thomas Müller greift mit Vancouver nach dem MLS Cup. Finalgegner New England Revolution zahlt jedoch mehr Gehalt als die Kanadier.",
+  "feed_all": 1,
+  "tr": 1,
+  "orig": "Statt Stars setzt Müllers Finalgegner auf eine andere Stärke",
+  "from": "de",
+  "cv": 2,
+  "dchk": 1,
+  "summary": "Thomas Müller vise la Coupe MLS : L'adversaire final du New England Revolution dans l'équipe vérifie la valeur marchande, le salaire et des stars comme Gil, Turner et Harrison. Vancouver – Le rêve du premier titre de champion nord-américain est à portée de main pour Thomas Müller. Avec le New England Revolution, les Canadiens affrontent un adversaire qui ne dégage pas le glamour éblouissant des autres clubs de la ligue, qui est une équipe de premier plan en termes de sport, mais qui n'est que dans le classement supérieur financièrement.",
+  "mix": 1,
+  "sumsrc": [
+   "bayern-639c9d922b"
+  ],
+  "sv": 4
+ },
+ {
   "id": "bayern-88372d2679",
   "team": "bayern",
   "title": "FC Bayern : Kompany, prenez cet avertissement de Hamann au sérieux !",
@@ -13,7 +39,15 @@
   "tr": 1,
   "orig": "FC Bayern: Kompany, nimm diese Hamann-Warnung ernst!",
   "from": "de",
-  "cv": 2
+  "cv": 2,
+  "link": "https://sportbild.bild.de/fussball/fc-bayern-muenchen/fc-bayern-kompany-nimm-diese-hamann-warnung-ernst-6b1fd9abf2ae1d5916e08f8c",
+  "dchk": 1,
+  "summary": "Cette fois, la chronique du légendaire journaliste de SPORT BILD Raimund Hinko sur le Bayern traite du contexte de la crise actuelle à Munich. Vraiment tout le monde, y compris le vôtre. Les fans en tête avec Herbert Hainer, Jan-Christian Dreesen, Max Eberl, Karl-Heinz Rummenigge, Uli Hoeneß. Vous aviez tellement épuisé l'équipe que le réservoir était désormais vide, a fait remarquer le redoutable expert de Sky Didi Hamann dans l'Abendzeitung.",
+  "mix": 1,
+  "sumsrc": [
+   "bayern-88372d2679"
+  ],
+  "sv": 4
  },
  {
   "id": "bayern-ece52f0ba0",
@@ -65,29 +99,6 @@
   ],
   "sv": 4,
   "more": []
- },
- {
-  "id": "bayern-417dc31058",
-  "team": "bayern",
-  "title": "« Le plus menacé ! » Une légende du Bayern imagine un scénario catastrophe en Ligue des champions : actualités et rumeurs sur le Bayern Munich",
-  "source": "Goal.com",
-  "site": "goal.com",
-  "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOSzRxQWxSYlVCeTNDczVnM2NHZGRJUFI2akJGRlBQTXJjemtucGRCeUVCWWZ3dmtVeEZrQVZUaW9VR3A4UGJ6ZDA1LVJfS1JJTFdkejcxSGd5bldSdUJSWGcyRGJ3MndEeW0yWDFpSlFDWGNxbFRaNFZLR3hwSW43TEplalkzU0xDYWZpdzMzR3pVMElRT3QxNWNybERQSUQtODRNdVlDYmIwSlRwT0V4cENKZmR2dU5zT1ZoeHlrVlQ3ekJ1OWc0WEFUT182RXowSlEtUm10THJ2bUVxbkN4Y2wwV2QzZGtpaWJjNUVjZzh5ZkxTVVJFWmFUeHl0NTB5clFEOWNEQzM0TkU2Z0FidA?oc=5",
-  "date": "2026-12-15T05:41:57Z",
-  "added": 1797315068763,
-  "cat": "transfert",
-  "lang": "fr",
-  "rumeur": true,
-  "tr": 1,
-  "cv": 2,
-  "link": "https://www.goal.com/fr/news/le-plus-menace-une-legende-du-bayern-imagine-un-scenario-catastrophe-en-ligue-des-champions-actualites-et-rumeurs-sur-le-bayern-munich/blt09caa491e34a828d",
-  "dchk": 1,
-  "summary": "Lothar Matthäus reproche au Bayern de ne pas avoir fait ses devoirs en Ligue des champions et craint le pire. S’il dresse un bilan globalement positif des clubs allemands engagés dans les compétitions européennes, il se montre nettement plus critique envers son ancien club. Le Borussia Dortmund peut se qualifier directement pour les huitièmes de finale.",
-  "mix": 1,
-  "sumsrc": [
-   "bayern-417dc31058"
-  ],
-  "sv": 4
  },
  {
   "id": "benfica-6b7a129a5e",
@@ -379,26 +390,6 @@
   "from": "pt-PT",
   "cv": 2,
   "link": "https://www.cmjornal.pt/cmtv/programas/futebol/detalhe/jesualdo-quer-pontuar-cmtv/LoadMore?contentStartIndex=5717&friendlyUrl=cmtv%2Fprogramas%2Ffutebol%2Fdetalhe%2Fjesualdo-quer-pontuar-cmtv&urlRefParameters=&lastContentId=1504109",
-  "dchk": 1,
-  "noread": 1
- },
- {
-  "id": "bayern-a228919e5c",
-  "team": "bayern",
-  "title": "Données",
-  "source": "Sky.de",
-  "site": "sport.sky.de",
-  "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOY05KQUU0Tmc0aHdMZE5NN29YTkducVNXMTVIRy13bUFmWEJCdGRTRWZveFJJSGJSVHRpdmQxYVMwYUpoMEZWSnk1cXZ5M2VBeUxxQ2kzU2lyblJrSXFhVGxTREYxSXAxb2ZDLUkydm5ENG5CNUF4NUszVHpSUk9fclJPRTJjdw?oc=5",
-  "date": "2026-12-14T22:49:41Z",
-  "added": 1797316867370,
-  "cat": "club",
-  "lang": "de",
-  "tr": 1,
-  "orig": "Daten | Man United - FC Bayern",
-  "from": "de",
-  "cv": 2,
-  "more": [],
-  "link": "https://sport.sky.de/fussball/man-united-vs-fc-bayern/daten/6408668595743020232",
   "dchk": 1,
   "noread": 1
  },
@@ -695,7 +686,10 @@
   "tr": 1,
   "orig": "VfB Stuttgart führt konkrete Gespräche über Verpflichtung von Abwehrtalent Stefan Kapor vom FC Toronto",
   "from": "de",
-  "cv": 2
+  "cv": 2,
+  "link": "https://tribuna.com/de/news/2026-12-14-vfb-stuttgart-fuhrt-konkrete-gesprache-uber-verpflichtung-von-abwehrtalent-stefan-kapor-v/",
+  "dchk": 1,
+  "noread": 1
  },
  {
   "id": "spurs-3cf9dd982f",
@@ -836,54 +830,6 @@
   "noread": 1
  },
  {
-  "id": "bayern-9c9421cd34",
-  "team": "bayern",
-  "title": "FC Bayern : Club en crise – annonce de Jonathan Tah pour le dernier match de 2026 contre Brême !",
-  "source": "BILD",
-  "site": "bild.de",
-  "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOV3J1MjhaZk5XblROQ1o1Ym84Znprdm04anBZWDJmeWpVM01qTmJQNHZnWGYxOFM3ZHZ4Z1ktMFVUYnV6MkFWY3NrNGFjRXJfZjM5QzZhZTZWTzR0Q2d1UFNkejZUWmk2SUEycGk0eE9RcHFQNVJQeGxrVzh4M2RzMlZLVjlCV1M3am1uTnNkdVd0amhrRUx6Y292WkM1VUVSYkpUZ0IwdFFPczBwblFRV1BfMVZYNnJIMnRZYzlXVHpoYVRMZktIM2g2NU9KQVJZOUUyY1R6cGRRdnhYTnc?oc=5",
-  "date": "2026-12-14T19:06:12Z",
-  "added": 1797317733972,
-  "cat": "club",
-  "lang": "de",
-  "tr": 1,
-  "orig": "FC Bayern: Krisen-Klub – Ansage von Jonathan Tah fürs letzte Spiel in 2026 gegen Bremen!",
-  "from": "de",
-  "cv": 2,
-  "link": "https://www.bild.de/sport/fussball/fc-bayern-krisen-klub-ansage-von-jonathan-tah-fuers-letzte-spiel-in-2026-gegen-bremen-6b1fd98cf68742fe093ee7ab",
-  "dchk": 1,
-  "summary": "Ces déclarations de Jonathan Tah donnent un peu de confiance aux fans du FC Bayern : la star fait une annonce pour le dernier match de l'année contre Brême ! Après la défaite 3-1 face au TSG Hoffenheim en Bundesliga dimanche, Jonathan Tah (30 ans) a d'abord reconnu : « Nous n'avons tout simplement pas été assez bons. Le Bayern est épuisé par les nombreuses blessures (actuellement Neuer, Urbig, Laimer, Saibari, Musiala, Olise, Kane) et le grand nombre de matchs disputés ces dernières semaines.",
-  "mix": 1,
-  "sumsrc": [
-   "bayern-9c9421cd34"
-  ],
-  "sv": 4
- },
- {
-  "id": "bayern-c26ef4cea1",
-  "team": "bayern",
-  "title": "Commentaire sur le FC Bayern : Cet effectif est trop maigre !",
-  "source": "BILD",
-  "site": "bild.de",
-  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMFdodW5xeEVNeUV6N0RzeDV4Mi0wQ2xwOXhQdDJmWmFieUJ4bk9zOUFpSVJLWG55SUdMX2o1WWp3dGJjRWVsMW9QejRVRnl6d0RLUEVSN0hFbkhPYnh2Z3ZVbkNVU05OS2VyM2lEaDg5THNVOW1HS1FnMWxqU2ZvYkpXbGc1OGl6bXU2QzRSYTNOUnBXTXN4NGU1UlI0U0paaGRUbzFmTlA2VzkzMUE?oc=5",
-  "date": "2026-12-14T18:29:13Z",
-  "added": 1797317733962,
-  "cat": "club",
-  "lang": "de",
-  "tr": 1,
-  "orig": "Kommentar zum FC Bayern: Dieser Kader ist zu dünn!",
-  "from": "de",
-  "cv": 2,
-  "link": "https://www.bild.de/sport/fussball/kommentar-zum-fc-bayern-dieser-kader-ist-zu-duenn-6b1ef23e8324fcf23b743606",
-  "dchk": 1,
-  "summary": "Le FC Bayern est actuellement en proie à la malchance avec des blessures, cela ne fait aucun doute. Néanmoins, les responsables du Bayern ne peuvent pas se mentir dans la crise actuelle, qui culmine avec le 1:3 à Hoffenheim après le 3:5 contre Prague : l'équipe pour cette saison était dès le départ un risque ! Au lieu de cela, Ismael Saibari (25 ans), également actuellement blessé, est venu et décrit le poste de meneur de jeu comme son rôle préféré. Avec Lennart Karl (18 ans), derrière Michael Olise (25 ans), ils s'appuient également sur un talent de leur jeunesse qui n'a fait sa percée que l'année dernière.",
-  "mix": 1,
-  "sumsrc": [
-   "bayern-c26ef4cea1"
-  ],
-  "sv": 4
- },
- {
   "id": "benfica-9ddebf8c70",
   "team": "benfica",
   "title": "Benfica renonce à faire appel et Jhon Durán est suspendu aujourd'hui",
@@ -960,6 +906,32 @@
   "more": []
  },
  {
+  "id": "bayern-a9882cb7f0",
+  "team": "bayern",
+  "title": "Un joyau offensif de 17 ans bouscule la formation du Bayern",
+  "source": "tz",
+  "site": "tz.de",
+  "url": "https://www.tz.de/sport/fc-bayern/fc-bayern-17-jaehriges-talent-trainiert-bei-profis-mit-94639157.html",
+  "date": "2026-12-14T17:58:35Z",
+  "added": 1797318006462,
+  "cat": "club",
+  "lang": "de",
+  "link": "https://www.tz.de/sport/fc-bayern/fc-bayern-17-jaehriges-talent-trainiert-bei-profis-mit-94639157.html",
+  "desc": "An der Säbener Straße sorgte ein neuer Name für Aufsehen: Der 17-jährige Matous Srb durfte bei den Bayern-Profis von Vincent Kompany mittrainieren.",
+  "feed_all": 1,
+  "tr": 1,
+  "orig": "17-jähriges Offensiv-Juwel mischt Bayern-Training auf",
+  "from": "de",
+  "cv": 2,
+  "dchk": 1,
+  "summary": "Un jeune talent de 17 ans participe à l'entraînement secret du FC Bayern. Un nouveau nom a fait sensation dans la Säbener Straße : Matous Srb, 17 ans, a été autorisé à s'entraîner avec les professionnels du Bayern de Vincent Kompany. Comme l'a observé Bild, l'entraîneur Vincent Kompany a eu une conversation personnelle avec l'adolescent pendant quelques minutes en marge de la séance. Srb peut être utilisé de manière flexible en attaque et peut jouer au milieu de terrain ainsi que sur les deux flancs.",
+  "mix": 1,
+  "sumsrc": [
+   "bayern-a9882cb7f0"
+  ],
+  "sv": 4
+ },
+ {
   "id": "bayern-e7d294d08a",
   "team": "bayern",
   "title": "Kai Havertz dans le viseur du Bayern : Arsenal voudrait 65 millions",
@@ -991,15 +963,25 @@
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQnVjUXVDOHgweDNnMldXS09QMlVkLXZsbF9PYVlNQVpSNXZpbHlrOEx1OEJLTVFDWWFITjhfWXZGZUtYWm8yMTRwX2syYWJ1RU5QNU9VU1ctZW9mcWduT2xZdm9idVI0WllHTVVsODV4Y3NzQjNnR05ZOXlmVVVfM2phV0ZjWDU0SGw2aV9ZNndOTnZSVHNZTkUxNnhfWW9oNUtnWG9RMExSLWkzZExnQUw1Q2FlYnc?oc=5",
     "date": "2026-12-15T00:17:02Z",
     "link": "https://karlobag.eu/fr/sport/le-bayern-vise-kai-havertz-arsenal-pourrait-reclamer-environ-60-millions-d-euros-jx7b2/"
+   },
+   {
+    "id": "bayern-76001797d3",
+    "title": "Moins cher que prévu : le Bayern Munich guette l'occasion de chiper Kai Havertz !",
+    "source": "Yahoo Actualités",
+    "site": "fr.news.yahoo.com",
+    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPMzNvd2hDRExvZmZla2RzTGgyZFNob2NEdlBURExBVGxnYnFkdnk2aDFIMEZkMjRrMmJEWEttSjRnV1NvNGllNC1QVU55MW5lYmVGZGxhX2huV0VWb0YwRS0wYjNwWTdwRm03WmpnVS1YRkE3OUhmdHp4UXVBSHNXMWNOTkN6OHlpV3c?oc=5",
+    "date": "2026-12-14T18:47:05Z",
+    "link": "https://fr.news.yahoo.com/sport/moins-cher-pr%C3%A9vu-bayern-munich-184705893.html"
    }
   ],
   "link": "https://www.tufutbolero.com/fr/actualites/kai-havertz-dans-le-viseur-du-bayern-arsenal-voudrait-65-2e1608",
   "dchk": 1,
-  "summary": "Le Bayern discute en interne de l'opération ; le contrat de l'Allemand avec Arsenal court jusqu'en 2028 et la presse allemande l'évalue à environ 60 millions d'euros. Le Bayern Munich suivrait l'attaquant d'Arsenal Kai Havertz en vue d'un transfert à 60 millions d'euros à l'été 2027, lorsqu'il entrera dans sa dernière année de contrat. Vous allez être redirigé vers la page d'accueil. Selon BILD, le Bayern suit de près la situation de Havertz dans le nord de Londres.",
-  "mix": 3,
+  "summary": "Le Bayern Munich suivrait l'attaquant d'Arsenal Kai Havertz en vue d'un transfert à 60 millions d'euros à l'été 2027, lorsqu'il entrera dans sa dernière année de contrat. L'avenir de Havertz à Arsenal suscite désormais l'intérêt de plusieurs grands clubs européens, l'international allemand n'étant pas parvenu à un accord avec la direction du club londonien au sujet d'une prolongation de son contrat, qui court jusqu'en 2028.",
+  "mix": 4,
   "sumsrc": [
    "bayern-2162bd7404",
    "bayern-660c762bf9",
+   "bayern-76001797d3",
    "bayern-e7d294d08a"
   ],
   "sv": 4
@@ -1039,7 +1021,7 @@
   "link": "https://planetehockey.com/coupe-spengler-chris-baltisberger-zsc-retrouve-son-frere-sous-les-couleurs-de-langnau/",
   "dchk": 1,
   "summary": "L’attaquant de 35 ans des ZSC Lions retrouvera ainsi son frère cadet Phil, le temps de cette parenthèse grisonne. nLangnau pourra compter sur l’expérience et le tempérament d’un joueur au palmarès étoffé. Chris Baltisberger renforcera les Tigres de la SCL lors de la Coupe Spengler 2026. L'attaquant des Lions du ZSC, âgé de 35 ans, rejoint l'équipe de l'Emmental pour le traditionnel tournoi international de Davos. Avec l'équipe zurichoise, Baltisberger a remporté cinq titres de champion de Suisse et la Ligue des champions de hockey.",
-  "mix": 3,
+  "mix": 4,
   "sumsrc": [
    "zsc-23af7780b5",
    "zsc-541816fb06",
@@ -1048,13 +1030,15 @@
   "sv": 4,
   "more": [
    {
-    "id": "zsc-541816fb06",
-    "title": "L'attaquant du ZSC Chris Baltisberger jouera également pour l'Emmental",
+    "id": "zsc-1626d30bfe",
+    "title": "Le héros champion du ZSC renforce Langnau lors de la Coupe Spengler",
     "source": "Blick",
     "site": "blick.ch",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbnN2U0dzbF8tTXE3SEwyek9EWlh4dGFZa1NySW1PazQ3RERzZG1xR25Sbng2UzlyWVI0ZkVjSVVSR29hU0VLUHdsWFVwMzJrVnBlNGxURXlhZVQ2SXVqak1EMTh5QzNhUXFodHd1eUw4ZEFmSGZuYU9sYTBhSzZzWERDOXhwSU5sbVZJ?oc=5",
+    "url": "https://www.blick.ch/sport/eishockey/nl/klub-news-neuigkeiten-zu-scl-tigers/y46g7nn",
     "link": "https://www.blick.ch/sport/eishockey/nl/klub-news-neuigkeiten-zu-scl-tigers/y46g7nn",
-    "date": "2026-12-14T14:19:32Z"
+    "date": "2026-12-14T13:18:44Z",
+    "desc": "Die SCL Tigers haben ihre Verstärkungen für den Spengler Cup komplett. Neu wird auch ZSC-Stürmer Chris Baltisberger für die Emmentaler auflaufen.",
+    "summary": "Les Tigres SCL ont complété leurs renforts pour la Coupe Spengler. L'attaquant du ZSC Chris Baltisberger jouera également pour l'Emmental. En 2018, il faisait également partie de l'équipe nationale suisse qui a remporté l'argent à la Coupe du monde. A Davos, il y a une réunion de famille."
    },
    {
     "id": "zsc-23af7780b5",
@@ -1065,7 +1049,8 @@
     "link": "https://www.plattformj.ch/artikel/249487/",
     "date": "2026-12-14T15:28:00Z"
    }
-  ]
+  ],
+  "summary1": "L’attaquant de 35 ans des ZSC Lions retrouvera ainsi son frère cadet Phil, le temps de cette parenthèse grisonne. nLangnau pourra compter sur l’expérience et le tempérament d’un joueur au palmarès étoffé. Chris Baltisberger renforcera les Tigres de la SCL lors de la Coupe Spengler 2026. L'attaquant des Lions du ZSC, âgé de 35 ans, rejoint l'équipe de l'Emmental pour le traditionnel tournoi international de Davos. Avec l'équipe zurichoise, Baltisberger a remporté cinq titres de champion de Suisse et la Ligue des champions de hockey."
  },
  {
   "id": "palace-b7e1f1ed89",
@@ -1088,7 +1073,18 @@
   "sumsrc": [
    "palace-b7e1f1ed89"
   ],
-  "sv": 4
+  "sv": 4,
+  "more": [
+   {
+    "id": "palace-1aaa2e64a3",
+    "title": "Crystal Palace est prêt à écourter la période de prêt d’Evann Guessand en janvier",
+    "source": "The New York Times",
+    "site": "nytimes.com",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVGNadDJkZWgwSmFUeVdmYXNzY2lTMUVnemNyZ1JqbExWbmYxOUd2UjdQU2YzWlRSS0txalJGbi01UXA4Y0dVN2p1ajVfbkd5X1N1UU9hSUZybS1MdTB5Y0gtdl9pUW9fUmR1MXZjdWl4LXZwMDZHVnB4RGE5M1Q2OWVReVctaWswd2YwODhHYWpueDNTNnV2REdB?oc=5",
+    "link": "https://www.nytimes.com/athletic/7863005/2026/12/14/crystal-palace-evann-guessand-loan-future/",
+    "date": "2026-12-14T14:46:02Z"
+   }
+  ]
  },
  {
   "id": "spurs-be30f49727",
@@ -1248,26 +1244,6 @@
    "bayern-6c281fa10d"
   ],
   "sv": 4
- },
- {
-  "id": "palace-1aaa2e64a3",
-  "team": "palace",
-  "title": "Crystal Palace est prêt à écourter la période de prêt d’Evann Guessand en janvier",
-  "source": "The New York Times",
-  "site": "nytimes.com",
-  "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNVGNadDJkZWgwSmFUeVdmYXNzY2lTMUVnemNyZ1JqbExWbmYxOUd2UjdQU2YzWlRSS0txalJGbi01UXA4Y0dVN2p1ajVfbkd5X1N1UU9hSUZybS1MdTB5Y0gtdl9pUW9fUmR1MXZjdWl4LXZwMDZHVnB4RGE5M1Q2OWVReVctaWswd2YwODhHYWpueDNTNnV2REdB?oc=5",
-  "date": "2026-12-14T14:46:02Z",
-  "added": 1797268167575,
-  "cat": "transfert",
-  "lang": "en",
-  "rumeur": true,
-  "tr": 1,
-  "orig": "Crystal Palace open to cutting Evann Guessand loan spell short in January",
-  "from": "en",
-  "cv": 2,
-  "link": "https://www.nytimes.com/athletic/7863005/2026/12/14/crystal-palace-evann-guessand-loan-future/",
-  "dchk": 1,
-  "noread": 1
  },
  {
   "id": "spurs-8a9e049f08",
@@ -1434,6 +1410,29 @@
   }
  },
  {
+  "id": "bayern-102e0638a0",
+  "team": "bayern",
+  "title": "Osimhen reste à Galatasaray malgré l'intérêt du Bayern",
+  "source": "KarloBag.eu",
+  "site": "karlobag.eu",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNc1JYYV9BU1ZrU3UtYTRaLXR5TWZNdmk0RVB5RldtZFd6aWhFMnhwRzhETV9DQ29Qd3h6cHI5ejU2Si02VWtnWkI0QXEyYm11bmptWkVQbkNTV29ob3Z3WFdzbVI2NXdwODBtVGVjcVRNdEdTUmZGcHpmcldKcFNXaHdXNUt0bkJSaE1aaktIVG1DbXpGdUFMajFzOTFaeDlzNGNFazhpWGEzLTFDLTFldEtkSkxvQQ?oc=5",
+  "date": "2026-12-14T14:19:39Z",
+  "added": 1797318007992,
+  "cat": "transfert",
+  "lang": "fr",
+  "rumeur": true,
+  "tr": 1,
+  "cv": 2,
+  "link": "https://karlobag.eu/fr/sport/galatasaray-veut-conserver-victor-osimhen-malgre-l-interet-de-manchester-united-ks88h/",
+  "dchk": 1,
+  "summary": "Galatasaray ne prévoit pas de vendre Victor Osimhen cet hiver malgré l'intérêt de Manchester United et du Bayern et les contacts signalés avec son entourage.",
+  "mix": 1,
+  "sumsrc": [
+   "bayern-102e0638a0"
+  ],
+  "sv": 4
+ },
+ {
   "id": "zsc-73e10f569d",
   "team": "zsc",
   "title": "Cependant, Müller a été impliqué dans les deux buts marqués par les stars du ZSC lors du match contre la Suède",
@@ -1522,31 +1521,6 @@
   "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/vale-apresenta-accao-contra-benfica?ref=Saber%20Mais_BlocoSaberMais",
   "dchk": 1,
   "noread": 1
- },
- {
-  "id": "zsc-1626d30bfe",
-  "team": "zsc",
-  "title": "Le héros champion du ZSC renforce Langnau lors de la Coupe Spengler",
-  "source": "Blick",
-  "site": "blick.ch",
-  "url": "https://www.blick.ch/sport/eishockey/nl/klub-news-neuigkeiten-zu-scl-tigers/y46g7nn",
-  "date": "2026-12-14T13:18:44Z",
-  "added": 1797317805426,
-  "cat": "club",
-  "lang": "de",
-  "link": "https://www.blick.ch/sport/eishockey/nl/klub-news-neuigkeiten-zu-scl-tigers/y46g7nn",
-  "desc": "Die SCL Tigers haben ihre Verstärkungen für den Spengler Cup komplett. Neu wird auch ZSC-Stürmer Chris Baltisberger für die Emmentaler auflaufen.",
-  "tr": 1,
-  "orig": "ZSC-Meisterheld verstärkt Langnau am Spengler Cup",
-  "from": "de",
-  "cv": 2,
-  "dchk": 1,
-  "summary": "Les Tigres SCL ont complété leurs renforts pour la Coupe Spengler. L'attaquant du ZSC Chris Baltisberger jouera également pour l'Emmental. En 2018, il faisait également partie de l'équipe nationale suisse qui a remporté l'argent à la Coupe du monde. A Davos, il y a une réunion de famille.",
-  "mix": 1,
-  "sumsrc": [
-   "zsc-1626d30bfe"
-  ],
-  "sv": 4
  },
  {
   "id": "spurs-dd2488311c",
@@ -2089,7 +2063,7 @@
   ],
   "link": "https://www.standard.co.uk/sport/football/mateta-transfer-latest-frank-crystal-palace-b1308876.html",
   "dchk": 1,
-  "summary": "Manchester United a atteint un nouveau plus bas alors que le club inférieur Crystal Palace les a battus 2-1 pour laisser les deux équipes à égalité de points au pied du classement de la Premier League. Le doublé de Jean-Philippe Mateta a permis à Thomas Frank de remporter sa première victoire en championnat en tant qu'entraîneur des Eagles - mais c'est surtout un résultat dû à United. Il a désormais trouvé le chemin des filets à six reprises lors de ses cinq dernières apparitions.",
+  "summary": "Le doublé de Jean-Philippe Mateta a permis à Thomas Frank de remporter sa première victoire en championnat en tant qu'entraîneur des Eagles - mais c'est surtout un résultat dû à United. Il a désormais trouvé le chemin des filets à six reprises lors de ses cinq dernières apparitions.",
   "mix": 4,
   "sumsrc": [
    "palace-0d2eaa82e6",
@@ -2196,7 +2170,15 @@
   "tr": 1,
   "orig": "VfB Stuttgart: Alexander Wehrle zur Trainer-Frage: „Dann wären wir ja wahnsinnig“",
   "from": "de",
-  "cv": 2
+  "cv": 2,
+  "link": "https://www.stuttgarter-nachrichten.de/sport/sport-mix/vfb-stuttgart-alexander-wehrle-zur-trainer-frage-dann-waeren-wir-ja-wahnsinnig-79854275.html",
+  "dchk": 1,
+  "summary": "Bien sûr, car après la victoire 2-1 contre l'Union Berlin, l'excitation au VfB Stuttgart s'est quelque peu apaisée. Et selon Alexander Wehrle, les débats à l’extérieur du club-house au toit rouge étaient plus bruyants qu’à l’intérieur. Hoeneß est entraîneur du VfB depuis début avril 2023. Il a d'abord sauvé Stuttgart de la relégation, puis l'a mené au deuxième rang, à la victoire en Coupe DFB et à deux reprises en Ligue des champions.",
+  "mix": 1,
+  "sumsrc": [
+   "stuttgart-037d4080b2"
+  ],
+  "sv": 4
  },
  {
   "id": "spurs-f49982f6c2",
@@ -3015,29 +2997,6 @@
   ]
  },
  {
-  "id": "lhc-5b323201ba",
-  "team": "lhc",
-  "title": "Jesper Frödén blessé avec la Suède",
-  "source": "Planète Hockey",
-  "site": "planetehockey.com",
-  "url": "https://planetehockey.com/zsc-lions-jesper-froden-blesse-avec-la-suede/",
-  "date": "2026-12-13T12:47:00Z",
-  "added": 1797178167050,
-  "cat": "blessure",
-  "lang": "fr",
-  "link": "https://planetehockey.com/zsc-lions-jesper-froden-blesse-avec-la-suede/",
-  "desc": "Inquiétude autour de Jesper Frödén. L’attaquant des ZSC Lions s’est blessé lors de la rencontre entre la Suède et la Finlande (3-0), disputée aux SWISS Ice Hockey Games à Zurich, en ce début d’après-midi. Victime d’un violent choc contre la bande après seulement trois minutes de jeu, l’ailier a dû abandonner ses coéquipiers. Touché au ...",
-  "tr": 1,
-  "cv": 2,
-  "dchk": 1,
-  "summary": "L’attaquant des ZSC Lions s’est blessé lors de la rencontre entre la Suède et la Finlande (3-0), disputée aux SWISS Ice Hockey Games à Zurich, en ce début d’après-midi. Victime d’un violent choc contre la bande après seulement trois minutes de jeu, l’ailier a dû abandonner ses coéquipiers. Touché au bas du dos après cette collision à pleine vitesse, le Suédois a nécessité des soins sur la glace. Une mauvaise nouvelle pour la Tre Kronor, mais également pour Zurich, qui devra suivre attentivement l’évolution de l’état de santé de son attaquant.",
-  "mix": 1,
-  "sumsrc": [
-   "lhc-5b323201ba"
-  ],
-  "sv": 4
- },
- {
   "id": "lhc-4d7ef9487d",
   "team": "lhc",
   "title": "Zoug fesse Lausanne, Fribourg d’une courte tête sur Zurich",
@@ -3049,7 +3008,10 @@
   "cat": "club",
   "lang": "fr",
   "tr": 1,
-  "cv": 2
+  "cv": 2,
+  "link": "https://planetehockey.com/womens-league-zoug-fesse-lausanne-fribourg-dune-courte-tete-sur-zurich/",
+  "dchk": 1,
+  "noread": 1
  },
  {
   "id": "palace-8a28e7f83a",
@@ -3967,21 +3929,6 @@
   "sv": 4
  },
  {
-  "id": "palace-ca3d86eab9",
-  "team": "palace",
-  "title": "Le montant XXL que Pierre Sage va toucher après son départ de Crystal Palace",
-  "source": "Onze Mondial",
-  "site": "onzemondial.com",
-  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQelZHT0FtUXA2RHRnZWxFRjdydVMzbXhVWnFOaVFuVEdhczM0VkNmUENBOE5wZjJySFpPTjQyQ3RfcE42TFBMdXNuNWNoWEU0Q3hIdnNOUDVQNjlsQXA1SWVjSUhZVGhVRW9WcFhRYW9PQVpXTUN0enhtRVByM3h5bEE5dk1zOWh2dHI5WUVYUklKTVAtWkxQbXd4TjFVWXV5QXpfMklCN3JpeWtOSFJJLVNkWl9wVDZ3SUNxLWsxVVNPb0RSbVE?oc=5",
-  "date": "2026-12-12T07:33:21Z",
-  "added": 1797317824103,
-  "cat": "transfert",
-  "lang": "fr",
-  "rumeur": true,
-  "tr": 1,
-  "cv": 2
- },
- {
   "id": "nl-f0351f606d",
   "team": "nl",
   "title": "HC Davos U14-Elit contre SC Rapperswil-Jona Lakers",
@@ -3998,7 +3945,21 @@
   "cv": 2,
   "link": "https://www.hcd.ch/game/u14-elit/regular-season/2026-12-12_hc-davos-u14-elit_sc-rapperswil-jona-lakers",
   "dchk": 1,
-  "noread": 1
+  "noread": 1,
+  "more": [
+   {
+    "id": "nl-f494f7639f",
+    "title": "Rapperswil-Jona a sécurisé l’avenir de quatre joueurs de son contingent",
+    "source": "Planète Hockey",
+    "site": "planetehockey.com",
+    "url": "https://planetehockey.com/rapperswil-quatre-prolongations-et-un-premier-contrat-professionnel/",
+    "link": "https://planetehockey.com/rapperswil-quatre-prolongations-et-un-premier-contrat-professionnel/",
+    "date": "2026-12-11T11:53:07Z",
+    "desc": "Les Lakers avancent dans la construction de leur effectif pour les prochaines saisons. Rapperswil-Jona a sécurisé l’avenir de quatre joueurs de son contingent, tandis que le jeune Matej Hamr franchit une nouvelle étape en décrochant son premier contrat professionnel. Une stratégie qui mêle expérience, continuité et promotion de la relève. La prolongation de Victor Rask ...",
+    "summary": "Une stratégie qui mêle expérience, continuité et promotion de la relève. Le centre suédois de 33 ans, désormais dans sa quatrième saison avec les Lakers, a signé pour une année supplémentaire, jusqu’en 2028. Actuellement éloigné de la glace en raison d’une blessure au genou contractée fin octobre, il devrait encore manquer environ deux mois."
+   }
+  ],
+  "summary": "Une stratégie qui mêle expérience, continuité et promotion de la relève. Le centre suédois de 33 ans, désormais dans sa quatrième saison avec les Lakers, a signé pour une année supplémentaire, jusqu’en 2028. Actuellement éloigné de la glace en raison d’une blessure au genou contractée fin octobre, il devrait encore manquer environ deux mois."
  },
  {
   "id": "nl-9b3b863793",
@@ -4015,21 +3976,39 @@
   "cv": 2,
   "link": "https://www.blick.ch/fr/sport/hockey/national-league/ambri-fait-appel-contre-la-non-suspension-dandrea-glauser/shhbrjx",
   "dchk": 1,
-  "noread": 1
- },
- {
-  "id": "lhc-facf8a5f44",
-  "team": "lhc",
-  "title": "Voyager aux couleurs du LHC, c’est désormais possible",
-  "source": "Planète Hockey",
-  "site": "planetehockey.com",
-  "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOV3Y3SVJZb3hYQ1Zabk9ET0h0YWxXWWl5SnRrM2FkUTUwMjlOYlpNbjNibTN0ZXAwN0NKRFZCQmhMOE5vUXhuQ0MybjVFYXpFYm9URFVGV0VCS3U2LUpRcDlDWkIzX1FBSmZiQXVzRUhpM0d5N0d3WmhDR0Qwbks3dElsU0t1RS0zcXFhd3ZKdTI?oc=5",
-  "date": "2026-12-11T18:30:00Z",
-  "added": 1797317778721,
-  "cat": "club",
-  "lang": "fr",
-  "tr": 1,
-  "cv": 2
+  "noread": 1,
+  "more": [
+   {
+    "id": "nl-3e1b1f68e2",
+    "title": "Affaire Järventie: Ambrì conteste la décision de la justice sportive",
+    "source": "Planète Hockey",
+    "site": "planetehockey.com",
+    "url": "https://planetehockey.com/national-league-affaire-jarventie-ambri-conteste-la-decision-de-la-justice-sportive/",
+    "link": "https://planetehockey.com/national-league-affaire-jarventie-ambri-conteste-la-decision-de-la-justice-sportive/",
+    "date": "2026-12-11T11:37:39Z",
+    "desc": "Le HC Ambri-Piotta ne compte pas en rester là. Le club léventin a décidé de porter l’affaire Roby Järventie devant le Tribunal du sport de la Fédération suisse de hockey sur glace (VSG). Un recours a été déposé ce jeudi à la suite de la décision de ne pas sanctionner Andrea Glauser pour son intervention ...",
+    "summary": "Le HC Ambri-Piotta ne compte pas en rester là. Le club léventin a décidé de porter l’affaire Roby Järventie devant le Tribunal du sport de la Fédération suisse de hockey sur glace (VSG). Un recours a été déposé ce jeudi à la suite de la décision de ne pas sanctionner Andrea Glauser pour son intervention lors du match face à Fribourg-Gottéron, le 6 décembre dernier. Au cœur de la contestation figure une charge du défenseur fribourgeois qui avait provoqué une blessure aux vertèbres cervicales de l’attaquant finlandais."
+   },
+   {
+    "id": "nl-541c3e44e4",
+    "title": "National League : le HC Ambri-Piotta fait recours dans l'affaire Järventie",
+    "source": "SwissHabs",
+    "site": "swisshabs.ch",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNajdTMFd1YXdhc1BOZHVWRWdhM0x0LWhkR3YyaTRkS0hWdURyX2hJOUhXYXBzOXBGdUZ1NGFCMXdUXzVqa2Y0QVJQMGV4Qmh5ZWV6bXVEUnlKTFZSaDlwSUJyeG9xeVo4OU91QWZtNFMtaC1RSnE2czdNQ0dYS2Y2TU1wejRNNkdOd2hSQXNZU2pDdjlSM19TaEJMZkdHWWpBT29FUVI4SnVoSUFU?oc=5",
+    "date": "2026-12-11T10:22:06Z",
+    "link": "https://www.swisshabs.ch/fr/article/national-league-le-hc-ambri-piotta-fait-recours-dans-l-affaire-jarventie"
+   },
+   {
+    "id": "nl-b1f8f3bd3b",
+    "title": "Le HC Ambri-Piotta porte l'affaire Roby Järventie devant le tribunal des sports de l'Association",
+    "source": "sport.ch",
+    "site": "sport.ch",
+    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbmZ3Q1hobFd6MXdxV2c4elNsLXNQbzQ3YUdVRWdZTm5lb2RTc21OLVJUcGxEZzhGd0RvN09seWg2LVpXVFN2WFM3ZzlpTHlXUGFNS1ZoM1B0Y0Q3YjlNX2d2dVdyU3h0eTZKY2JMWHloZk41UE13emE5aDlpTXc5THBnQlJKaDFWOGgxWUFjQlhnTlQtWFZjbUJlU0tKTFFUTW93?oc=5",
+    "date": "2026-12-11T10:53:37Z",
+    "link": "https://sport.ch/hc-ambri-piotta/1680642/ambri-zieht-den-fall-jaerventie-vor-das-verbandssportgericht"
+   }
+  ],
+  "summary": "Un recours a été déposé ce jeudi à la suite de la décision de ne pas sanctionner Andrea Glauser pour son intervention lors du match face à Fribourg-Gottéron, le 6 décembre dernier. Au cœur de la contestation figure une charge du défenseur fribourgeois qui avait provoqué une blessure aux vertèbres cervicales de l’attaquant finlandais."
  },
  {
   "id": "benfica-fb4327ba63",
@@ -4145,7 +4124,15 @@
   "cat": "club",
   "lang": "fr",
   "tr": 1,
-  "cv": 2
+  "cv": 2,
+  "link": "https://planetehockey.com/womens-league-coup-darret-pour-laura-desboeufs-lhc/",
+  "dchk": 1,
+  "summary": "Le Lausanne HC féminin perd l’une de ses joueuses pour la fin de l’exercice. Laura Desboeufs ne retrouvera plus la glace cette saison, la faute à une blessure ligamentaire au poignet. Touchée lors d’une rencontre à Davos, la joueuse vaudoise a dû se soumettre à des examens médicaux approfondis. Le verdict est tombé : une opération est nécessaire pour soigner les ligaments atteints.",
+  "mix": 1,
+  "sumsrc": [
+   "lhc-f848564420"
+  ],
+  "sv": 4
  },
  {
   "id": "nl-3a53b2fb7e",
@@ -4216,7 +4203,7 @@
   "url": "https://planetehockey.com/scl-tigers-matteo-wagner-signe-jusquen-2029/",
   "date": "2026-12-11T14:05:37Z",
   "added": 1797000819122,
-  "cat": "transfert",
+  "cat": "club",
   "lang": "fr",
   "rumeur": true,
   "link": "https://planetehockey.com/scl-tigers-matteo-wagner-signe-jusquen-2029/",
@@ -4263,115 +4250,6 @@
    }
   ],
   "title0": "Matteo Wagner signe jusqu’en 2029"
- },
- {
-  "id": "nl-f494f7639f",
-  "team": "nl",
-  "title": "Rapperswil-Jona a sécurisé l’avenir de quatre joueurs de son contingent",
-  "source": "Planète Hockey",
-  "site": "planetehockey.com",
-  "url": "https://planetehockey.com/rapperswil-quatre-prolongations-et-un-premier-contrat-professionnel/",
-  "date": "2026-12-11T11:53:07Z",
-  "added": 1796992207720,
-  "cat": "transfert",
-  "lang": "fr",
-  "rumeur": true,
-  "link": "https://planetehockey.com/rapperswil-quatre-prolongations-et-un-premier-contrat-professionnel/",
-  "desc": "Les Lakers avancent dans la construction de leur effectif pour les prochaines saisons. Rapperswil-Jona a sécurisé l’avenir de quatre joueurs de son contingent, tandis que le jeune Matej Hamr franchit une nouvelle étape en décrochant son premier contrat professionnel. Une stratégie qui mêle expérience, continuité et promotion de la relève. La prolongation de Victor Rask ...",
-  "tr": 1,
-  "cv": 2,
-  "dchk": 1,
-  "summary": "Une stratégie qui mêle expérience, continuité et promotion de la relève. Le centre suédois de 33 ans, désormais dans sa quatrième saison avec les Lakers, a signé pour une année supplémentaire, jusqu’en 2028. Actuellement éloigné de la glace en raison d’une blessure au genou contractée fin octobre, il devrait encore manquer environ deux mois.",
-  "mix": 1,
-  "sumsrc": [
-   "nl-f494f7639f"
-  ],
-  "sv": 4,
-  "title0": "Quatre prolongations et un premier contrat professionnel"
- },
- {
-  "id": "lhc-7923487bdc",
-  "team": "lhc",
-  "title": "Débordements après Lausanne vs Fribourg: 14 interpellations, six demandes de détention",
-  "source": "Planète Hockey",
-  "site": "planetehockey.com",
-  "url": "https://planetehockey.com/national-league-debordements-apres-lausanne-vs-fribourg-14-interpellations-six-demandes-de-detention/",
-  "date": "2026-12-11T11:45:41Z",
-  "added": 1796992197769,
-  "cat": "club",
-  "lang": "fr",
-  "link": "https://planetehockey.com/national-league-debordements-apres-lausanne-vs-fribourg-14-interpellations-six-demandes-de-detention/",
-  "desc": "L’enquête sur les violences survenues en marge du derby entre Lausanne et Fribourg-Gottéron, le 24 octobre dernier, a connu une avancée importante. Une vaste opération policière, menée les 9 et 10 décembre dans trois cantons, a abouti à l’interpellation de 14 personnes soupçonnées d’avoir participé aux débordements et à l’agression de supporters lausannois. Coordonnée par ...",
-  "tr": 1,
-  "cv": 2,
-  "dchk": 1,
-  "summary": "Une opération coordonnée a été menée dans quatre cantons suite aux violences commises fin octobre après le match entre le Lausanne HC et Fribourg-Gottéron. Des supporters fribourgeois ont vu leur domicile perquisitionné. Elles sont soupçonnées d'émeute et d'agression contre des supporters lausannois. Les personnes interpellées sont des membres des ultras de Gottéron, âgés de 19 à 37 ans.",
-  "mix": 4,
-  "sumsrc": [
-   "lhc-30180b2eb7",
-   "lhc-7923487bdc",
-   "lhc-7925f12827",
-   "lhc-9fb97330cb"
-  ],
-  "sv": 4,
-  "more": [
-   {
-    "id": "lhc-9fb97330cb",
-    "title": "L'après-match dégénère à Lausanne: ultras arrêtés et armes saisies",
-    "source": "watson",
-    "site": "watson.ch",
-    "url": "https://www.watson.ch/fr/suisse/sport/984653387-heurts-apres-lhc-gotteron-ultras-arretes-et-armes-saisies",
-    "link": "https://www.watson.ch/fr/suisse/sport/984653387-heurts-apres-lhc-gotteron-ultras-arretes-et-armes-saisies",
-    "date": "2026-12-11T09:38:46Z",
-    "desc": "Une vaste opération de police a été menée en lien avec les violents heurts survenus après la rencontre LHC-Gottéron fin octobre. Des supporters fribourgeois ont vu leur domicile perquisitionné. Quatorze personnes ont été interpellées par la police après les débordements du match de hockey sur glace entre Lausanne et Fribourg-Gottéron, le 24 octobre dernier. Elles sont soupçonnées d'émeute et d'agression contre des supporters lausannois. Ces personnes ont été arrêtées mercredi et jeudi au matin lors d'une vaste opération de police, impliquant 80 intervenants issus des polices cantonales vaudoise, fribourgeoise, bernoise et valaisanne. Les personnes interpellées sont des membres des ultras de Gottéron, âgés de 19 à 37 ans. De nationalité suisse, les prévenus résident dans les cantons de Fribourg et de Berne, indique vendredi la police vaudoise dans un communiqué. Parallèlement, 19 perquisi"
-   },
-   {
-    "id": "lhc-7925f12827",
-    "title": "Débordements en hockey sur glace: Quatorze ultras de Gottéron interpellés après les violences d’octobre à Lausanne",
-    "source": "24 Heures",
-    "site": "24heures.ch",
-    "url": "https://www.24heures.ch/gotteron-14-ultras-interpelles-apres-les-violences-a-lausanne-807129171530",
-    "link": "https://www.24heures.ch/gotteron-14-ultras-interpelles-apres-les-violences-a-lausanne-807129171530",
-    "date": "2026-12-11T09:28:27Z",
-    "desc": "Soupçonnés d’émeute et d’agression en marge du derby face au LHC, les suspects ont été arrêtés lors d’une opération menée dans trois cantons."
-   },
-   {
-    "id": "lhc-30180b2eb7",
-    "title": "Une opération coordonnée a été menée dans quatre cantons suite aux violences commises fin octobre après le match…",
-    "source": "Le Matin",
-    "site": "lematin.ch",
-    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOdlc4TkZOeDJPcmgzcUVoVHVzUFU1YXhoWUFXMHVrdGZlOHE1UkJLdWhvU3dDbG5SS3Z1ZGxKR1kzbHFPR0JLbFppRXo2T1JZMEI2NjhQQzhNVXExc0ZwaEpMN21QbDhkdzdoTjVBUHU1WGFMZGlCMmQ5eHAyTUdKN2FkVWxQVkw3TTNVZmNZV1ZyYjJMZjhzcWQ0ckVlUlI3bnloRVpDa1haYjJUcGthRTFzUkJZamdWa09XeFZXTFFrcFBW?oc=5",
-    "link": "https://www.lematin.ch/story/vaudfribourgbernevalais-vaste-operation-avec-80-policiers-14-ultras-de-gotteron-arretes-103683262",
-    "date": "2026-12-11T08:37:03Z"
-   },
-   {
-    "id": "lhc-f235a67c93",
-    "title": "Après le derby LHC-Gottéron, la police fait tomber quatorze ultras fribourgeois",
-    "source": "24 Heures",
-    "site": "24heures.ch",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaUpJSFZvRXdxVFQ4dVhTWERrcU51UkRDcW5ZaTZGOWU4TVk2V2VZQ01rT25GNlR2bFJneHBUTlU2cHhPUVQtaWkyeHhwT2NCTlF1Q3lrYjlTUW5rQzNJVkpaemxKS0Qzb0VZckpoOFZBeXlWN3lFeDNPczV5WFlTbm5TTVRWTlVsTUpzVVRoOXJlaGN0NWlZY3cwbkM?oc=5",
-    "date": "2026-12-11T17:09:58Z",
-    "link": "https://www.24heures.ch/derby-lhc-gotteron-quatorze-ultras-fribourgeois-interpelles-161297629419"
-   },
-   {
-    "id": "lhc-d24e8b446b",
-    "title": "Des ultras de Gottéron arrêtés pour les violences à Lausanne",
-    "source": "Frapp",
-    "site": "frapp.ch",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc0dSLWhaZGRJcEJVOVFVYTduWFpSZ1NRelFKbEFpbDFZcU1QYXVWZlhTODFVajFMVEF4Rm95TlFhd2xTV0I4ZzgxV0toRTJTcmQyRHM4SGpVTXU2OWNzaGJFUEc3LTMtRHpJcThfZlF6enJWeEEtYmVMM0pocFdXbE9sOWV6ZXoyejczZWlSanlpbGlmQ01zNFVYbXZZUQ?oc=5",
-    "date": "2026-12-11T14:00:13Z",
-    "link": "https://frapp.ch/fr/articles/stories/des-ultras-de-gotteron-arretes-pour-les-violences-a-lausanne"
-   },
-   {
-    "id": "lhc-7fa7c76387",
-    "title": "LHC-Gottéron: 14 ultras ont été interpellés",
-    "source": "RFJ",
-    "site": "rfj.ch",
-    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQamMtNUpUbXhOZVlMMmUwNFJyRkJUaUZRdVpUczFTdGx2aEVCalpRVkY2SDNON1Zjd1ZTRmxHWWtWTXYzdkF1UXZIOVRTb2hGdFdFbU13Ry1uQ203V0xvTWFoUWpKUEplNWdCSnctUkNCTU1UTXdybm5yMnIwNlMxdDVkVFVzMEh0dUMzeFZ2c0dlYmxBWXY4?oc=5",
-    "date": "2026-12-11T08:42:00Z",
-    "link": "https://www.rfj.ch/rfj/Sport/Hockey/20261211-LHC-Gotteron-14-ultras-ont-ete-interpelles.html"
-   }
-  ]
  },
  {
   "id": "nl-9a30367746",
@@ -4457,49 +4335,6 @@
   "title0": "Yanick Sablatnig prolonge jusqu’en 2029"
  },
  {
-  "id": "nl-3e1b1f68e2",
-  "team": "nl",
-  "title": "Affaire Järventie: Ambrì conteste la décision de la justice sportive",
-  "source": "Planète Hockey",
-  "site": "planetehockey.com",
-  "url": "https://planetehockey.com/national-league-affaire-jarventie-ambri-conteste-la-decision-de-la-justice-sportive/",
-  "date": "2026-12-11T11:37:39Z",
-  "added": 1796992207722,
-  "cat": "club",
-  "lang": "fr",
-  "link": "https://planetehockey.com/national-league-affaire-jarventie-ambri-conteste-la-decision-de-la-justice-sportive/",
-  "desc": "Le HC Ambri-Piotta ne compte pas en rester là. Le club léventin a décidé de porter l’affaire Roby Järventie devant le Tribunal du sport de la Fédération suisse de hockey sur glace (VSG). Un recours a été déposé ce jeudi à la suite de la décision de ne pas sanctionner Andrea Glauser pour son intervention ...",
-  "tr": 1,
-  "cv": 2,
-  "dchk": 1,
-  "summary": "Le HC Ambri-Piotta ne compte pas en rester là. Le club léventin a décidé de porter l’affaire Roby Järventie devant le Tribunal du sport de la Fédération suisse de hockey sur glace (VSG). Un recours a été déposé ce jeudi à la suite de la décision de ne pas sanctionner Andrea Glauser pour son intervention lors du match face à Fribourg-Gottéron, le 6 décembre dernier. Au cœur de la contestation figure une charge du défenseur fribourgeois qui avait provoqué une blessure aux vertèbres cervicales de l’attaquant finlandais.",
-  "mix": 1,
-  "sumsrc": [
-   "nl-3e1b1f68e2"
-  ],
-  "sv": 4,
-  "more": [
-   {
-    "id": "nl-541c3e44e4",
-    "title": "National League : le HC Ambri-Piotta fait recours dans l'affaire Järventie",
-    "source": "SwissHabs",
-    "site": "swisshabs.ch",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNajdTMFd1YXdhc1BOZHVWRWdhM0x0LWhkR3YyaTRkS0hWdURyX2hJOUhXYXBzOXBGdUZ1NGFCMXdUXzVqa2Y0QVJQMGV4Qmh5ZWV6bXVEUnlKTFZSaDlwSUJyeG9xeVo4OU91QWZtNFMtaC1RSnE2czdNQ0dYS2Y2TU1wejRNNkdOd2hSQXNZU2pDdjlSM19TaEJMZkdHWWpBT29FUVI4SnVoSUFU?oc=5",
-    "date": "2026-12-11T10:22:06Z",
-    "link": "https://www.swisshabs.ch/fr/article/national-league-le-hc-ambri-piotta-fait-recours-dans-l-affaire-jarventie"
-   },
-   {
-    "id": "nl-b1f8f3bd3b",
-    "title": "Le HC Ambri-Piotta porte l'affaire Roby Järventie devant le tribunal des sports de l'Association",
-    "source": "sport.ch",
-    "site": "sport.ch",
-    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbmZ3Q1hobFd6MXdxV2c4elNsLXNQbzQ3YUdVRWdZTm5lb2RTc21OLVJUcGxEZzhGd0RvN09seWg2LVpXVFN2WFM3ZzlpTHlXUGFNS1ZoM1B0Y0Q3YjlNX2d2dVdyU3h0eTZKY2JMWHloZk41UE13emE5aDlpTXc5THBnQlJKaDFWOGgxWUFjQlhnTlQtWFZjbUJlU0tKTFFUTW93?oc=5",
-    "date": "2026-12-11T10:53:37Z",
-    "link": "https://sport.ch/hc-ambri-piotta/1680642/ambri-zieht-den-fall-jaerventie-vor-das-verbandssportgericht"
-   }
-  ]
- },
- {
   "id": "zsc-e93a07091d",
   "team": "zsc",
   "title": "Jeudi, l'équipe nationale a disputé à Zurich son premier match international depuis cette amère soirée dans le cadre…",
@@ -4551,20 +4386,27 @@
   ]
  },
  {
-  "id": "nl-2e055df30c",
+  "id": "nl-9fb97330cb",
   "team": "nl",
-  "title": "Ivars Punnenovs de retour aux Lakers",
-  "source": "eishockey-magazin.com",
-  "site": "eishockey-magazin.com",
-  "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZzFDTVdNWkJKZExfeVoybXl3U216NENJMWJiazJEMGp1UDJCaEZ5Y2ZDbm8wT3cxY3JLazRrMzJFWHU1RWQ0UUtUdmxOdFd0aWtkNUdpdnZWMGRkS1JnNkI3OTNZXzdjdzdlTWJXQzVUQ3M0dWFTZTA0bEtNRVA2MGJQejZjT0pFTEc4?oc=5",
-  "date": "2026-12-11T08:00:00Z",
-  "added": 1797317793399,
+  "title": "L'après-match dégénère à Lausanne: ultras arrêtés et armes saisies",
+  "source": "watson",
+  "site": "watson.ch",
+  "url": "https://www.watson.ch/fr/suisse/sport/984653387-heurts-apres-lhc-gotteron-ultras-arretes-et-armes-saisies",
+  "date": "2026-12-11T09:38:46Z",
+  "added": 1797318033004,
   "cat": "club",
-  "lang": "de",
+  "lang": "fr",
+  "link": "https://www.watson.ch/fr/suisse/sport/984653387-heurts-apres-lhc-gotteron-ultras-arretes-et-armes-saisies",
+  "desc": "Une vaste opération de police a été menée en lien avec les violents heurts survenus après la rencontre LHC-Gottéron fin octobre. Des supporters fribourgeois ont vu leur domicile perquisitionné. Quatorze personnes ont été interpellées par la police après les débordements du match de hockey sur glace entre Lausanne et Fribourg-Gottéron, le 24 octobre dernier. Elles sont soupçonnées d'émeute et d'agression contre des supporters lausannois. Ces personnes ont été arrêtées mercredi et jeudi au matin lors d'une vaste opération de police, impliquant 80 intervenants issus des polices cantonales vaudoise, fribourgeoise, bernoise et valaisanne. Les personnes interpellées sont des membres des ultras de Gottéron, âgés de 19 à 37 ans. De nationalité suisse, les prévenus résident dans les cantons de Fribourg et de Berne, indique vendredi la police vaudoise dans un communiqué. Parallèlement, 19 perquisi",
   "tr": 1,
-  "orig": "Ivars Punnenovs zurück zu den Lakers",
-  "from": "de",
-  "cv": 2
+  "cv": 2,
+  "dchk": 1,
+  "summary": "Quatorze personnes ont été interpellées par la police après les débordements du match de hockey sur glace entre Lausanne et Fribourg-Gottéron, le 24 octobre dernier. Elles sont soupçonnées d'émeute et d'agression contre des supporters lausannois. Parallèlement, 19 perquisitions aux domiciles des individus ainsi que dans un local du groupe des ultras fribourgeois ont été menées. Plusieurs objets ont été saisis tels que des armes de types soft-air et de chasse, des poings américains, des engins pyrotechniques et des cagoules.",
+  "mix": 1,
+  "sumsrc": [
+   "nl-9fb97330cb"
+  ],
+  "sv": 4
  },
  {
   "id": "lhc-42a7216bf7",
@@ -5274,6 +5116,30 @@
   "dchk": 1,
   "sumsrc": [
    "lhc-c4bd6c3054"
+  ],
+  "sv": 4
+ },
+ {
+  "id": "ski-9060345403",
+  "team": "ski",
+  "title": "Odermatt a un atout majeur dans la course au gros globe",
+  "source": "watson",
+  "site": "watson.ch",
+  "url": "https://www.watson.ch/fr/sport/etats-unis/207559894-odermatt-a-un-atout-majeur-dans-la-course-au-gros-globe",
+  "date": "2026-12-07T18:00:57Z",
+  "added": 1797318037091,
+  "cat": "club",
+  "lang": "fr",
+  "link": "https://www.watson.ch/fr/sport/etats-unis/207559894-odermatt-a-un-atout-majeur-dans-la-course-au-gros-globe",
+  "desc": "Avec deux victoires et une deuxième place à Beaver Creek, le Nidwaldien a fait taire les critiques et revient à huit points de Lucas Pinheiro Braathen. Sa régularité pourrait faire la différence. Une fois encore, on l’avait enterré trop vite. Après une 3e place pour lancer sa saison à Sölden, puis un 8e rang en géant à Copper Mountain, où deux grosses erreurs lui avaient coûté cher, les premiers doutes n’avaient pas tardé à surgir autour de Marco Odermatt. Le Nidwaldien avait-il encore suffisamment faim de victoires et de mordant pour s’imposer au plus haut niveau? La concurrence avait-elle désormais les armes pour rivaliser avec lui, voire le dépasser? «Odi» allait-il perdre le classement général de la Coupe du monde au profit de Lucas Pinheiro Braathen? Cette dernière interrogation tenait peut-être moins aux doutes suscités par Odermatt qu’à l’état de grâce de son rival brésilo-norvégi",
+  "tr": 1,
+  "cv": 2,
+  "more": [],
+  "dchk": 1,
+  "summary": "Une fois encore, on l’avait enterré trop vite. Après une 3e place pour lancer sa saison à Sölden, puis un 8e rang en géant à Copper Mountain, où deux grosses erreurs lui avaient coûté cher, les premiers doutes n’avaient pas tardé à surgir autour de Marco Odermatt. À cela s’ajoute un calendrier de la FIS particulièrement favorable à Pinheiro Braathen: cet hiver, les slaloms et les géants sont nettement plus nombreux que les descentes et les super-G. Mais ce week-end à Beaver Creek a rappelé une vérité que l’on aurait tort d’oublier: miser contre Marco Odermatt, c’est souvent prendre le risque de perdre.",
+  "mix": 1,
+  "sumsrc": [
+   "ski-9060345403"
   ],
   "sv": 4
  },
