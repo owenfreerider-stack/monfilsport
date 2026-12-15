@@ -1461,6 +1461,83 @@ def name_in_title(d, tw):
     low = title[:1].lower() + title[1:] if re.match(r"^(Un|Une|Ce|Cet|Cette|Le|La|Les|L'|L’|Son|Sa|Deux|Trois)\b", title) else title
     return f"{best} : {low}"
 
+# ---------- titres et resumes ecrits par Claude (si une cle API est configuree dans GitHub) ----------
+AI_KEY = os.environ.get("ANTHROPIC_API_KEY", "").strip()
+AI_MODEL = os.environ.get("AI_MODEL", "claude-haiku-5-5")
+AI_PROMPT = """Tu es redacteur d'un fil d'actualite sportive en francais (Suisse romande), au style clair et sobre.
+Club ou sujet suivi : {team}.
+Voici un titre et des extraits d'un ou plusieurs articles (souvent en allemand, anglais ou portugais) :
+
+TITRE D'ORIGINE : {title}
+
+EXTRAITS :
+{texts}
+
+Ecris en francais naturel, comme un journaliste francophone (jamais du mot a mot) :
+- "titre" : 60 a 95 caracteres, informatif, qui dit qui et quoi (nomme le joueur ou l'entraineur concerne s'il est connu), sans putaclic, sans point final, sans nom de journal.
+- "resume" : 2 a 4 phrases courtes et factuelles, uniquement avec ce que disent les extraits (n'invente rien), la plus importante en premier.
+- "garder" : false si l'info ne concerne pas l'equipe premiere actuelle de {team} (ancien joueur, joueur prete ailleurs, equipe feminine ou jeunes, autre sport) ou n'a aucun interet ; sinon true.
+Garde les noms propres exactement comme dans les textes (ne traduis jamais un nom de joueur ou de club). Ecris les montants et dates en francais.
+Reponds uniquement avec un objet JSON : {{"titre": "...", "resume": "...", "garder": true}}"""
+
+def ai_call(prompt):
+    body = json.dumps({"model": AI_MODEL, "max_tokens": 500, "messages": [{"role": "user", "content": prompt}]}).encode()
+    raw = get("https://api.anthropic.com/v1/messages", timeout=40, data=body,
+              headers={"x-api-key": AI_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json"})
+    out = json.loads(raw)
+    txt = "".join(b.get("text", "") for b in out.get("content", []) if b.get("type") == "text")
+    m = re.search(r"\{.*\}", txt, re.S)
+    return json.loads(m.group(0)) if m else None
+
+def ai_rewrite(news, cache, teams, limit=60):
+    """Chaque news (nouvelle ou modifiee) : titre et resume rediges par Claude a partir des articles d'origine."""
+    if not AI_KEY:
+        return news
+    names = {t["id"]: t["name"] for t in teams}
+    done = errs = 0
+    for d in news:
+        if done >= limit or errs >= 4 or time_left() < 3 * 60:
+            break
+        parts = []
+        for m in [d] + d.get("more", [])[:3]:
+            src = cache.get(m.get("id") or m.get("url")) or []
+            src = [x for x in src if x != OLD_MARK]
+            if src:
+                parts.append(f"[{m.get('source', 'journal')}] " + " ".join(src)[:1400])
+            elif m.get("desc"):
+                parts.append(f"[{m.get('source', 'journal')}] " + m["desc"][:600])
+        if not parts and d.get("summary"):
+            parts.append(d["summary"])
+        if not parts:
+            continue
+        key = hashlib.sha1((d.get("orig") or d["title"]).encode() + "|".join(parts).encode()).hexdigest()[:12]
+        if d.get("ai") == key:
+            continue
+        try:
+            r = ai_call(AI_PROMPT.format(team=names.get(d["team"], d["team"]), title=d.get("orig") or d["title"],
+                                         texts="\n\n".join(parts)[:4500]))
+        except Exception as e:
+            errs += 1
+            print(f"  ! Claude: {e}", file=sys.stderr)
+            continue
+        done += 1
+        d["ai"] = key
+        if not r:
+            continue
+        if r.get("garder") is False:
+            d["drop"] = 1
+            continue
+        t, sm = str(r.get("titre") or "").strip(), str(r.get("resume") or "").strip()
+        if 25 <= len(t) <= 140:
+            d.setdefault("orig", d["title"])
+            d["title"] = t.rstrip(".")
+        if len(sm) >= 60:
+            d["summary"] = sm
+            d.pop("noread", None)
+        time.sleep(0.3)
+    print(f"Claude: {done} news reecrites")
+    return [d for d in news if not d.get("drop")]
+
 def fix_cut_title(cur, path):
     """'Inquietude a Benfica ... de Len…' + adresse '.../inquietude-a-benfica-...-de-lenglet' -> titre complet."""
     base = re.sub(r"\s*(…|\.\.\.)\s*$", "", cur).strip()
@@ -2387,6 +2464,7 @@ def main():
                 mm.append(m)
             if "more" in d:
                 d["more"] = mm[:8]
+        news = ai_rewrite(news, cache, teams)
         n_img = 0  # photo des articles deja lus avant (une vingtaine par passage)
         for d in news:
             if n_img >= 25 or time_left() < 3 * 60:
