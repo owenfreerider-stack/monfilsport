@@ -604,6 +604,14 @@ body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area
 .dg h3{margin:0 0 6px;font:800 13px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--soft)}
 .dg p{margin:0;font-size:16px;line-height:1.5;font-weight:500}
 .dg small{display:block;margin-top:7px;font-size:12px;color:var(--soft)}
+.cred{margin:0 0 16px;padding:12px 14px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+.cred[hidden]{display:none}
+.cred-t{display:flex;justify-content:space-between;align-items:baseline;font-weight:700}
+.cred-t b{font:800 22px/1 "Barlow Condensed",sans-serif;color:var(--acc)}
+.cred-bar{height:8px;border-radius:99px;background:color-mix(in srgb,var(--ink) 10%,transparent);margin:9px 0 7px;overflow:hidden}
+.cred-bar i{display:block;height:100%;border-radius:99px;background:var(--acc)}
+.cred small{font-size:12.5px;color:var(--soft)}
+.cred.low .cred-t b{color:#f59e0b}.cred.low .cred-bar i{background:#f59e0b}
 .aiw{margin:8px 0 0;padding:9px 12px;border-radius:12px;font-size:13.5px;line-height:1.4;background:color-mix(in srgb,#f59e0b 18%,var(--card));border:1px solid color-mix(in srgb,#f59e0b 45%,transparent)}
 .aiw[hidden]{display:none}
 /* À la une */
@@ -661,6 +669,7 @@ body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area
 <div id="wall" aria-hidden="true"></div>
 <div class="set" id="set" hidden role="dialog" aria-modal="true" aria-label="Réglages"><div class="set-back" data-sclose></div><div class="set-card">
   <div class="set-head"><h2>Réglages</h2><button class="sh-x" data-sclose aria-label="Fermer">✕</button></div>
+  <div class="cred" id="cred" hidden></div>
   <h3 class="set-t">Mes joueurs</h3>
   <p class="set-note" style="text-align:left;margin:0 0 8px">Leurs news sont mises en avant avec une ⭐ et un filtre « Mes joueurs ».</p>
   <form class="plf" id="plf"><input id="plIn" maxlength="40" placeholder="Ex. Harry Kane, Connor Carrick, Marco Odermatt" autocomplete="off" aria-label="Nom du joueur"><button>Ajouter</button></form>
@@ -803,6 +812,12 @@ let digest={};
 function renderDigest(){const el=$('digest');const id=sport==='ski'?'ski':(team&&!team.startsWith('g:')?team:'');const D=id&&digest[id];
  if(!D||!D.text||view!=='news'||sport==='all'||q){el.innerHTML='';return}const t=tOf(id)||{col:'#555'};const d=toD(D.at);
  el.innerHTML=`<section class="dg" style="--c:${col(t.col)}"><h3>Le résumé du jour</h3><p>${esc(D.text)}</p>${d?`<small>D'après ${esc(D.n||'')} news · ${esc(hm(d))}</small>`:''}</section>`}
+// credit Claude restant (estime par le site a chaque mise a jour)
+function renderCred(sp,st){const el=$('cred');if(!el)return;if(!sp||!sp.credit){el.hidden=true;return}
+ const f=x=>(+x||0).toFixed(2).replace('.',',')+' $';const used=+sp.total||0,left=Math.max(0,sp.credit-used),pct=Math.max(0,Math.min(100,left/sp.credit*100));
+ const m=new Date().toISOString().slice(0,7);const off=st&&st.claudeOff;
+ el.hidden=false;el.className='cred'+(off||left<0.5?' low':'');
+ el.innerHTML=`<div class="cred-t"><span>Crédit Claude</span><b>${off?'Épuisé':'≈ '+f(left)}</b></div><div class="cred-bar"><i style="width:${off?0:pct}%"></i></div><small>${off?'Recharge sur platform.claude.com → Facturation. En attendant, les résumés passent par Gemini (gratuit).':`Sur ${f(sp.credit)} achetés · dépensé ce mois : ${f(sp[m])}`}</small>`}
 function renderPlayers(){const el=$('pll');if(!el)return;el.innerHTML=players.length?players.map((p,k)=>`<span class="plc">⭐ ${esc(p)}<button data-pdel="${k}" aria-label="Retirer ${esc(p)}">✕</button></span>`).join(''):'<p class="set-note" style="text-align:left;margin:0">Aucun joueur pour le moment.</p>'}
 function bubble(n){return n?`<span class="n">${n>99?'99+':n}</span>`:''}
 // ---------- photo sur la carte d'un club (gardee sur ce telephone) ----------
@@ -1073,7 +1088,7 @@ const upd=$('upd');
 const getJ=async f=>{const r=await fetch('data/'+f+'?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error(f);return r.json()};
 async function load(){
  try{
-  const [tm,nw,mt,st,sk,tb,dg]=await Promise.all([getJ('teams.json'),getJ('news.json').catch(()=>[]),getJ('matches.json').catch(()=>({})),getJ('status.json').catch(()=>null),getJ('skiers.json').catch(()=>[]),getJ('tables.json').catch(()=>({})),getJ('digest.json').catch(()=>({}))]);digest=dg&&typeof dg==='object'?dg:{};
+  const [tm,nw,mt,st,sk,tb,dg,sp0]=await Promise.all([getJ('teams.json'),getJ('news.json').catch(()=>[]),getJ('matches.json').catch(()=>({})),getJ('status.json').catch(()=>null),getJ('skiers.json').catch(()=>[]),getJ('tables.json').catch(()=>({})),getJ('digest.json').catch(()=>({})),getJ('ai_spend.json').catch(()=>null)]);renderCred(sp0,st);digest=dg&&typeof dg==='object'?dg:{};
   tables=tb&&typeof tb==='object'?tb:{};teams=Array.isArray(tm)?tm:[];items=Array.isArray(nw)?nw:[];matches=mt||{};skiers=Array.isArray(sk)?sk:[];
   const d=st&&st.updatedAt&&new Date(st.updatedAt);
   {const an=$('aiNote');if(an){an.textContent=st&&st.claudeOff?"⚠️ Le crédit Claude est épuisé : les titres et résumés sont écrits par Gemini (gratuit, un peu moins bien) en attendant. Pour revenir à Claude : platform.claude.com → Facturation → Acheter des crédits. Ça repart tout seul à la mise à jour suivante.":(st&&st.ai==='Claude'?"✅ Écrits par Claude. Crédit OK.":st&&st.ai==='Gemini'?"Écrits par Gemini (gratuit).":"Écrits automatiquement à chaque mise à jour.")}
