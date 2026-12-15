@@ -316,7 +316,7 @@ def low_value(text):
 WOMEN = ["frauen", "damen", "spielerin", "spielerinnen", "nationalspielerin", "frauen-bundesliga", "women's", "womens", "wsl",
          "liga bpi", "feminino", "feminina", "feminine", "feminines", "joueuse", "joueuses", "equipe feminine", "lionesses",
          "dfb-frauen", "women's super league", "championnat feminin", "d1 arkema"]
-FLUFF = ["instagram", "memes", "meme prefere", "tiktok", "programme du football", "programme du week-end", "quiz", "horoscope"]
+FLUFF = ["weihnachtsmarkt", "marche de noel", "newsblog", "news-blog", "liveblog", "live-blog", "blog d'actualite", "fan-shop", "instagram", "memes", "meme prefere", "tiktok", "programme du football", "programme du week-end", "quiz", "horoscope"]
 def excluded(nt, t):
     """Mots exclus du club (mots entiers, ex. 'volley', 'benfica b') + bruit general (pronostics...)."""
     global NOISE_N
@@ -1646,7 +1646,8 @@ def ai_rewrite(news, cache, teams, limit=60):
                     t = str(r2["titre"]).strip()
                     sm = str(r2.get("resume") or sm).strip()
                 else:
-                    t = ""
+                    d["drop"] = 1  # rien de precis a dire (blog, page d'actualites) : on retire la news
+                    continue
             except Exception:
                 t = ""
             time.sleep(0.3 if AI_KEY else 4)
