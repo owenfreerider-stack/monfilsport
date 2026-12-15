@@ -97,8 +97,56 @@ def classify(title):
         return "match", None
     return "club", None
 
+CRUMBS = {"sport", "sports", "fussball", "football", "foot", "bundesliga", "fussball-bundesliga", "premier league",
+          "news", "actualite", "actualites", "nachrichten", "desporto", "futebol", "bayern", "vfb", "hockey", "eishockey"}
+MEDIA = {"sky sport", "sky sports", "sky sport news", "sky.de", "kicker", "bild", "sport bild", "sport1", "tz", "abendzeitung",
+         "transfermarkt", "90min", "goal", "goal.com", "the athletic", "football.london", "football london", "bbc sport",
+         "record", "a bola", "o jogo", "maisfutebol", "l'equipe", "rmc sport", "foot mercato", "le matin", "blick", "watson",
+         "24 heures", "rts", "srf", "nzz", "mundo deportivo", "marca", "as", "sport", "the guardian", "the independent",
+         "evening standard", "london evening standard", "daily mail", "mirror", "the sun", "espn", "fcbinside", "tribuna"}
+# erreurs de traduction connues (jargon du foot traduit mot a mot)
+TR_FIX = [(r"\bgr[eè]ve\b", "strike", "offensive"), (r"\bfrappe de transfert\b", "strike", "offensive de transfert"),
+          (r"\bOG\b", "OG", "csc"), (r"\ble patron\b", "boss", "l'entraîneur"), (r"\bpatron des Spurs\b", "boss", "entraîneur des Spurs"),
+          (r"\bdéchirante\b", "", "fracassante"), (r"\bclubber\b", "", "joueur de club"),
+          (r"\bFraude\b", "Swindon", "Swindon"), (r"\b([Ll]e) Bayer\b(?! Leverkusen)", "Bayer", r"\1 Bayer Leverkusen")]
+def tr_fix(orig, out):
+    for pat, need, rep in TR_FIX:
+        if not need or need.lower() in (orig or "").lower():
+            out = re.sub(pat, rep, out)
+    out = re.sub(r"Bayer Leverkusen Leverkusen", "Bayer Leverkusen", out)
+    return out
+
+def strip_crumbs(t, source=""):
+    """'Titre - Bayern - SZ.de' / 'Bundesliga - Titre' / 'Ang. : Titre' -> 'Titre'."""
+    t = re.sub(r"^(Ang|All|Esp|Ita|Por|Fra|Ned|Hol|Tur|Sui|Bel|Arg|Bré|Bre|Mex|Eco|Sco|Aut|Gre|Rus|Ukr|USA|Mon)\.?\s*:\s*", "", t)
+    src = norm(source)
+    for _ in range(3):
+        m = re.match(r"^(.*\S)\s+[-–|]\s+([^-–|]{2,30})$", t)
+        if not m:
+            break
+        seg = norm(m.group(2)).strip(" .")
+        if (src and (seg == src or seg in src or src in seg)) or seg in CRUMBS or seg in MEDIA or re.search(r"\.(de|ch|fr|com|pt|co\.uk|net)$", seg):
+            t = m.group(1)
+        else:
+            break
+    m = re.match(r"^(.{2,28}?)\s+[-–]\s+(.{25,})$", t)
+    if m and norm(m.group(1)).replace("ß", "ss").strip() in CRUMBS | {"fussball-bundesliga", "2. bundesliga", "champions league", "liga portugal"}:
+        t = m.group(2)
+    return t.strip()
+
+# anciens joueurs, joueurs pretes, ex-stars : pas l'equipe premiere actuelle
+EX_PLAYER = re.compile(r"(?<![a-z])(ex-[a-z]|ex [a-z]+-?(spieler|star|profi|joueur|jogador)|ehemalige[rn]?|leihspieler|"
+                       r"leihgabe|verliehene[rn]?|ancien(ne)?s? (joueur|joueuse|star|pro|professionnel|capitaine|gardien|attaquant|"
+                       r"defenseur|milieu|international|pensionnaire|lion|aigle|du |de l)|joueur prete|joueurs pretes|prete par|"
+                       r"former [a-z]+ (star|player|striker|midfielder|defender|keeper|captain|boss|manager)|former (star|player)|"
+                       r"ex-?(tottenham|spurs|bayern|benfica|vfb|palace)|antigo (jogador|avancado|medio|defesa|guarda-redes|capitao)|"
+                       r"emprestado|cedido)")
+def ex_player(text):
+    return bool(EX_PLAYER.search(norm(text)))
+
 def clean_title(t):
     t = re.sub(r"\s+", " ", t).strip()
+    t = strip_crumbs(t)
     t = re.sub(r"^(video|vid[ée]o|direct|live|exclu|officiel|info|breaking|urgent)\s*[:\-–|.]\s*", "", t, flags=re.I)
     t = re.sub(r"\s*[|•]\s*[^|•]{2,40}$", "", t)
     t = re.sub(r"[\U0001F300-\U0001FAFF☀-➿]+", "", t).strip(" -–:|")
@@ -249,6 +297,8 @@ def excluded(nt, t):
     global NOISE_N
     if NOISE_N is None:
         NOISE_N = [norm(x) for x in NOISE]
+    if t.get("sport") in ("foot", "hockey") and ex_player(nt):
+        return True
     return has_kw(nt, [norm(x).strip() for x in t.get("exclude", [])] + [norm(x) for x in HORS_SPORT]) or any(x in nt for x in NOISE_N) or low_value(nt)
 
 OTHER_PATHS = ["/modalidades", "/basquetebol", "/basket", "/hoquei", "/futsal", "/voleibol", "/volei", "/andebol",
@@ -301,6 +351,22 @@ def update_news(teams, old):
         own = [norm(x) for x in t.get("own", [])]
         excl = [norm(x) for x in t.get("exclude", []) + NOISE]
         # les mots exclus se testent sur le titre d'origine (la traduction peut ajouter "espoirs", "dames"...)
+        n["title"] = strip_crumbs(n["title"], n.get("source", "") + " " + n.get("site", "")) or n["title"]
+        if n.get("orig"):
+            n["title"] = tr_fix(n["orig"], n["title"])
+        if n.get("orig"):
+            n["orig"] = strip_crumbs(n["orig"], n.get("source", "") + " " + n.get("site", "")) or n["orig"]
+        if t.get("sport") in ("foot", "hockey") and ex_player(n["title"]):
+            del by_id[nid]
+            continue
+        if t["id"] == "lhc" and not has_kw(norm(n.get("orig") or n["title"]), ["lausanne", "lhc", "lions", "lausanne-hc", "vaudoise arena", "malley"]) \
+                and has_kw(norm(n["title"]), ["geneve-servette", "servette", "gshc", "aigles", "grenats", "gotteron", "sierre", "viege", "berne", "zoug", "davos",
+                                               "lugano", "ambri", "bienne", "kloten", "langnau", "ajoie", "rapperswil", "zsc", "ehc", "hc sierre"]):
+            n["team"] = "nl"  # parle d'un autre club : c'est une news du hockey suisse, pas du LHC
+            n["id"] = "nl-" + n["id"].split("-", 1)[-1]
+            by_id.pop(nid, None)
+            by_id[n["id"]] = n
+            continue
         if excluded(norm(n.get("orig") or n["title"]), t) or not (team_match(nt, t) or n.get("feed_all") or (n.get("body_ok") and t.get("rescue")) or (own and any(o in src for o in own) and (not t.get("rescue") or n.get("summary")))):
             del by_id[nid]
             continue
@@ -490,7 +556,46 @@ def ski_names():
                 _SKI.append(k[-1])
     return _SKI
 
+OPP_SKIP = {"city", "united", "fc", "hotspur", "sc", "hc", "club", "sv", "tsg", "vfl", "vfb", "1899", "afc", "cf", "sl", "sad",
+            "fk", "ac", "as", "ssc", "rb", "borussia", "1.", "town", "athletic", "albion", "rovers", "wanderers", "county", "ev", "ehc"}
+OPP_ALIAS = {"bremen": ["breme"], "munchen": ["munich"], "koln": ["cologne"], "mainz": ["mayence"], "porto": ["fc porto"],
+             "gotteron": ["fribourg"], "servette": ["geneve"], "bern": ["berne"], "zug": ["zoug"], "biel": ["bienne"],
+             "lisboa": ["lisbonne"], "sporting": ["sporting"], "praha": ["prague"], "london": ["londres"]}
+
+def match_events():
+    ev = {}
+    for tid, m in load("matches.json", {}).items():
+        if not isinstance(m, dict):
+            continue
+        for g in (m.get("results") or [])[:4] + ([m["next"]] if m.get("next") else []):
+            try:
+                ko = datetime.fromisoformat(str(g["date"]).replace("Z", "+00:00"))
+                if ko.tzinfo is None:
+                    ko = ko.replace(tzinfo=timezone.utc)
+            except Exception:
+                continue
+            words = [w for w in re.findall(r"[a-z0-9]+", norm(g.get("opp", ""))) if len(w) >= 4 and w not in OPP_SKIP]
+            words += [a for w in words for a in OPP_ALIAS.get(w, [])]
+            if words:
+                ev.setdefault(tid, []).append((ko.timestamp(), words, f"{tid}:{words[0]}:{ko.date()}"))
+    return ev
+
+def match_key(n, ev):
+    """Avant-match, compte rendu, reactions du meme match : la meme cle -> un seul article."""
+    if n.get("cat") == "transfert":
+        return None
+    text = norm(" ".join([n["title"], n.get("orig", ""), (n.get("desc") or n.get("summary") or "")[:300]]))
+    for ko, words, key in ev.get(n["team"], []):
+        d = n["_ts"] - ko
+        if -36 * 3600 < d < 30 * 3600 and has_kw(text, words):
+            return key
+        if 0 < d < 20 * 3600 and not n["_en"] and n.get("cat") in ("match", "club", "blessure"):
+            return key  # « Tottenham retombe dans ses travers » le soir du match
+    return None
+
 def same_story(a, b, team_words):
+    if a.get("_mk") and a.get("_mk") == b.get("_mk"):
+        return True
     if a.get("team") == b.get("team") == "ski" and abs(a.get("_ts", 0) - b.get("_ts", 0)) < 36 * 3600:
         # meme skieur, meme course : une seule news (sauf si les disciplines sont differentes)
         names = ski_names()
@@ -573,10 +678,14 @@ def cluster(news, teams):
         if n.get("cv") != 2:
             n.pop("more", None)
         n["cv"] = 2
+    ev = match_events()
     for n in news:
         n["_tk"] = al(tokens(n["title"]))
         n["_en"] = al(entities(n["title"], tw.get(n["team"], set())))
         n["_ts"] = ts(n)
+        n["_mk"] = match_key(n, ev)
+        if n["_mk"] and n.get("cat") in ("club", "blessure") and not has_kw(norm(n["title"]), [norm(x) for x in KW_INJURY if x != "rechute"]):
+            n["cat"] = "match"
     skiers = load("skiers.json", [])
     skier_kw = [norm(x.get("search") or x.get("name", "")) for x in skiers if x.get("search") or x.get("name")]
     later = {t for t, d in dedupe.items() if d}
@@ -595,7 +704,7 @@ def cluster(news, teams):
             out.append(n)
             continue
         fused += 1
-        host.setdefault("_mem", []).append({k: n[k] for k in ("title", "_tk", "_en", "_ts", "cat")})
+        host.setdefault("_mem", []).append({k: n.get(k) for k in ("title", "_tk", "_en", "_ts", "cat", "_mk", "team")})
         more = host.setdefault("more", [])
         for m in [n] + n.get("more", []):
             if m.get("source") and m.get("source") in [host.get("source")] + [x.get("source") for x in more]:
@@ -609,7 +718,7 @@ def cluster(news, teams):
         if not host.get("summary") and n.get("summary"):
             host["summary"] = n["summary"]
     for n in news:
-        for k in ("_tk", "_en", "_ts", "_mem"):
+        for k in ("_tk", "_en", "_ts", "_mem", "_mk"):
             n.pop(k, None)
         if "more" in n:
             n["more"].sort(key=lambda m: m.get("dup", 0))
@@ -703,6 +812,7 @@ def translate(text):
     _caches()
     out, src = _raw_tr(text)
     if out:
+        out = tr_fix(text, out)
         try:
             out = fix_names(text, out)
         except Exception as e:
@@ -1153,6 +1263,38 @@ def lines_to_french(lines):
         return None
     out = [l.strip() for l in fr.split("\n") if l.strip()]
     return out or None
+
+OTHER_HINT = re.compile(r"\b(der|die|das|und|nicht|ist|mit|auf|den|dem|ein|eine|noch|wird|hat|sich|the|and|with|has|was|for|that|his|their|they|have|been|os|em|com|nao|uma|para|foi|pelo|pela|dos|das)\b")
+def foreign_sent(snt):
+    n = norm(snt)
+    o = len(OTHER_HINT.findall(n))
+    return o >= 2 and o > len(FR_HINT.findall(n))
+
+def fix_summary_lang(news, limit=40):
+    """Resumes melanges (une phrase en allemand ou en anglais au milieu) : on traduit les phrases restees en langue etrangere."""
+    done = 0
+    for d in news:
+        for key in ("summary",):
+            txt = d.get(key)
+            if not txt or done >= limit or TR["blocked"] or time_left() < 3 * 60:
+                continue
+            parts = re.split(r"(?<=[.!?»…])\s+", txt)
+            bad = [i for i, x in enumerate(parts) if foreign_sent(x)]
+            if not bad:
+                continue
+            done += 1
+            try:
+                for i in bad:
+                    tr, src = translate(parts[i])
+                    if tr and not (src or "").startswith("fr"):
+                        parts[i] = tr
+                    elif not tr:
+                        parts[i] = ""
+                    time.sleep(0.3)
+                d[key] = " ".join(x for x in parts if x).strip()
+            except Exception as e:
+                print(f"  ! traduction resume melange: {e}", file=sys.stderr)
+    print(f"resumes corriges (langue): {done}")
 
 def fix_cut_title(cur, path):
     """'Inquietude a Benfica ... de Len…' + adresse '.../inquietude-a-benfica-...-de-lenglet' -> titre complet."""
@@ -2036,6 +2178,7 @@ def main():
                 except Exception as e:
                     print(f"  ! noms titre: {e}", file=sys.stderr)
         news = merge_by_summary(news, teams)
+        fix_summary_lang(news)
         for d in news:  # liens « la meme info ailleurs » : sans doublon, 8 au maximum
             seen, mm = {title_key(d["title"])[:60]}, []
             for m in sorted(d.get("more", []), key=lambda m: (not m.get("link"), not m.get("summary"))):

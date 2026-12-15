@@ -290,7 +290,7 @@ body{overscroll-behavior-y:none}
 .race .who span{padding:2px 8px;border-radius:6px;background:var(--chip)}
 .race .who span.H{background:#dbeafe;color:#1e3a8a}.race .who span.F{background:#fce7f3;color:#9d174d}
 /* l'essentiel du jour */
-.ess{margin:16px 0 4px;padding:14px 16px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
+.ess{margin:12px 0 14px;padding:14px 16px;border-radius:14px;background:var(--card);border:1px solid var(--line)}
 .ess h3{margin:0 0 6px;font:800 21px/1.1 "Barlow Condensed",sans-serif;display:flex;align-items:baseline;gap:8px}
 .ess h3 small{font:500 13px Barlow,sans-serif;color:var(--soft)}
 .ess ol{list-style:none;margin:0;padding:0;counter-reset:e}
@@ -299,7 +299,8 @@ body{overscroll-behavior-y:none}
 .ess li:first-child button{border-top:0}
 .ess button::before{content:counter(e);font:800 20px/1 "Barlow Condensed",sans-serif;color:var(--acc)}
 .ess .bb{--c:var(--cc);margin-top:-2px}
-.ess button span{font-weight:600}
+.ess button span{font-weight:600;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ess button{font-size:14.5px;padding:7px 0}
 .tag.rel{color:#1f7a3a;border-color:#1f7a3a}
 .tag.unrel{color:#b45309;border-color:#b45309;border-style:dashed}
 @media(prefers-color-scheme:dark){.tag.rel{color:#6fdc8c;border-color:#6fdc8c}.tag.unrel{color:#fbbf24;border-color:#fbbf24}}
@@ -506,13 +507,13 @@ body{overscroll-behavior-y:none}
   <div class="agenda" id="agenda" aria-label="Prochains matchs et courses"></div>
   <div id="todayBox"></div>
   <div class="clubs" id="clubs"></div>
+  <div class="ess" id="ess" hidden></div>
   <div id="hero"></div>
   <div class="views" id="views" role="tablist"></div>
   <div class="subs" id="subs"></div>
   <section id="vTable" hidden><div class="tbls" id="tbls"></div></section>
   <section id="vGames" hidden><div class="gms" id="gms"></div></section>
   <section id="vNews">
-  <div class="ess" id="ess" hidden></div>
   <div class="tools" id="tools">
     <div class="chips" id="cats"></div>
     <div class="srch closed" id="srch"><button class="loupe" id="loupe" aria-label="Chercher">🔍</button><input id="q" type="search" placeholder="Chercher un joueur, un skieur…" aria-label="Chercher dans les news"><button class="btn" id="allread" hidden>Tout lu</button></div>
@@ -832,8 +833,8 @@ const ESS_NO=/composition|compos |onze probable|probables|en direct|\blive\b|pro
 function renderEss(){const now=Date.now();const ok=i=>known(i)&&inSel(i)&&!ESS_NO.test(i.title);let pool=items.filter(i=>ok(i)&&now-(+(toD(i.date)||0))<26*36e5);
  if(pool.length<3)pool=items.filter(i=>ok(i)&&now-(+(toD(i.date)||0))<48*36e5);
  const top=pool.sort((a,b)=>weight(b)-weight(a)||String(b.date).localeCompare(String(a.date))).slice(0,5);
- $('ess').hidden=top.length<2||!!q;if($('ess').hidden)return;
- $('ess').innerHTML=`<h3>L'essentiel <small>les news qui comptent le plus${pool.length?'':''}</small></h3><ol>${top.map(i=>{const t=tOf(i.team);return `<li><button data-open="${esc(i.id)}" style="--cc:${col(t.col)}">${bandBadge(t)}<span>${esc(i.title)}</span></button></li>`}).join('')}</ol>`}
+ $('ess').hidden=top.length<2||!!q||view!=='news';if($('ess').hidden)return;
+ $('ess').innerHTML=`<h3>L'essentiel <small>en 30 secondes</small></h3><ol>${top.map(i=>{const t=tOf(i.team);return `<li><button data-open="${esc(i.id)}" style="--cc:${col(t.col)}">${bandBadge(t)}<span>${esc(i.title)}</span></button></li>`}).join('')}</ol>`}
 // classements
 const TBL_OF={yverdon:['challenge'],bayern:['bundesliga'],stuttgart:['bundesliga'],spurs:['premier'],palace:['premier'],benfica:['liga_pt'],lhc:['nl'],zsc:['nl'],nl:['nl']};
 let skG='M',skD='ALL';
@@ -848,7 +849,7 @@ function renderTables(){if(view!=='table'){return}
  if(sport==='ski'){const T=tables['ski_'+skG];const favs=skiers.map(x=>norm(String(x.name||'').split(' ').slice(-1)[0])).filter(Boolean);
   const tog=`<div class="sktgl">${[['M','Hommes'],['W','Femmes']].map(([k,l])=>`<button class="chip" data-skg="${k}" aria-pressed="${skG===k}">${l}</button>`).join('')}</div><div class="sktgl">${DISC.map(([k,l])=>`<button class="chip" data-skd="${k}" aria-pressed="${skD===k}">${l}</button>`).join('')}</div>`;
   const rows=T&&T.disc&&Array.isArray(T.disc[skD])?T.disc[skD]:[];
-  $('tbls').innerHTML=tog+(rows.length?`<div class="tbl ski-t"><h3>${esc(DISC.find(d=>d[0]===skD)[1])} · ${skG==='M'?'Hommes':'Femmes'}<small>${esc(T.info||'')}</small></h3><table><thead><tr><th class="c-rk">#</th><th>Skieur</th><th class="c-x">Points</th></tr></thead><tbody>${rows.map(r=>{const f=favs.some(x=>x&&norm(r.name).split(' ').includes(x));return `<tr class="${f?'fav':''}"><td class="rk">${esc(r.rank)}</td><td class="tm"><span><em>${esc(r.name)}</em><b class="${esc(r.nat)}">${esc(r.nat)}</b></span></td><td class="pt">${esc(r.pts)}</td></tr>`}).join('')}</tbody></table><p>★ = tes skieurs et skieuses. Les 15 premiers.</p></div>`:'<p class="empty">Pas encore de classement pour cette discipline.</p>');return}
+  $('tbls').innerHTML=tog+(rows.length?`<div class="tbl ski-t"><h3>${esc(DISC.find(d=>d[0]===skD)[1])} · ${skG==='M'?'Hommes':'Femmes'}<small>${esc(String(T.info||'').replace(/Après (\d+) courses sur (\d+)/,'Saison : $1 courses sur $2, toutes disciplines'))}</small></h3><table><thead><tr><th class="c-rk">#</th><th>Skieur</th><th class="c-x">Points</th></tr></thead><tbody>${rows.map(r=>{const f=favs.some(x=>x&&norm(r.name).split(' ').includes(x));return `<tr class="${f?'fav':''}"><td class="rk">${esc(r.rank)}</td><td class="tm"><span><em>${esc(r.name)}</em><b class="${esc(r.nat)}">${esc(r.nat)}</b></span></td><td class="pt">${esc(r.pts)}</td></tr>`}).join('')}</tbody></table><p>★ = tes skieurs et skieuses. Les 15 premiers.</p></div>`:'<p class="empty">Pas encore de classement pour cette discipline.</p>');return}
  let keys=Object.keys(tables).filter(k=>tables[k]&&Array.isArray(tables[k].rows)&&(sport==='all'||tables[k].sport===sport));
  if(team){const ids=team.startsWith('g:')?teams.filter(t=>t.group===team.slice(2)&&okSport(t)).map(t=>t.id):[team];const want=[...new Set(ids.flatMap(id=>(TBL_OF[id]||[]).concat(Object.keys(tables).filter(k=>tables[k]&&Array.isArray(tables[k].rows)&&tables[k].rows.some(r=>r.club===id)))))];if(want.length)keys=want.filter(k=>keys.includes(k))}
  const order=['nl','bundesliga','premier','liga_pt','challenge','ucl','uel','uecl'];keys.sort((a,b)=>order.indexOf(a)-order.indexOf(b));
