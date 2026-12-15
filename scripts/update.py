@@ -130,6 +130,7 @@ def strip_crumbs(t, source=""):
     m = re.match(r"^([A-ZÀ-Ý0-9'’ .&-]{3,32})\s+[–-]\s+(?=\S)(.{20,})$", t)
     if m and m.group(1).upper() == m.group(1) and any(ch.isalpha() for ch in m.group(1)):
         t = m.group(2)  # « ZSC LIONS – », « NATIONAL LEAGUE – », « GENÈVE – »
+    t = re.sub(r"\s*[:–-]\s*(actualit[ée]s|news|nouvelles)( et rumeurs| and rumou?rs| und ger[üu]chte)? (sur|on|zu|about) [^:]{3,40}$", "", t, flags=re.I)
     src = norm(source)
     for _ in range(3):
         m = re.match(r"^(.*\S)\s+[-–|]\s+([^-–|]{2,30})$", t)
@@ -2258,7 +2259,7 @@ def main():
         gone = [d["id"] for d in news if d.get("drop")]
         if gone:  # news retirees (vieil article, autre sport...) : on s'en souvient pour ne pas les reprendre
             save("checked.json", sorted(set(load("checked.json", [])) | set(gone))[-4000:])
-        news = [d for d in news if not d.get("drop")]
+        news = [d for d in news if not d.get("drop") and len(re.findall(r"\w+", d.get("title", ""))) >= 4]  # « Données » : titre vide
         for d in news:  # titres traduits avant qu'on connaisse le nom du joueur (Zaragoza -> Saragosse) : on corrige
             if d.get("orig") and not TR["blocked"]:
                 try:
