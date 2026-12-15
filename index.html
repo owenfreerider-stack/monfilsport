@@ -573,6 +573,25 @@ body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area
 .item.nc.seen .nc-img{opacity:.75}
 .one .item.nc .nc-club{display:none}
 .item.nc .gpill{margin:2px 0 8px}
+/* choix du club : une rangee de logos, comme des stories */
+.subs{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;padding:4px 0 10px;margin:0 calc(-1*max(5vw,16px));padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.rl{all:unset;cursor:pointer;flex:none;width:66px;display:grid;justify-items:center;gap:5px;-webkit-tap-highlight-color:transparent}
+.rl-c{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:#fff;box-shadow:0 0 0 2px var(--line);transition:box-shadow .15s,transform .15s;overflow:hidden}
+.rl-c img{width:36px;height:36px;object-fit:contain}
+.rl-c b{font:800 15px/1 "Barlow Condensed",sans-serif;color:var(--cc)}
+.rl[data-sub=""] .rl-c{background:var(--card)}.rl[data-sub=""] .rl-c b{color:var(--ink);font-size:20px}
+.rl-n{font-size:12px;font-weight:600;color:var(--soft);max-width:66px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rl[aria-pressed=true] .rl-c{box-shadow:0 0 0 3px var(--bg),0 0 0 5.5px var(--cc);transform:scale(1.04)}
+.rl[aria-pressed=true] .rl-n{color:var(--ink)}
+.h-nav{display:none!important}
+.nl-mini{margin-top:12px;display:grid;gap:4px;background:rgba(0,0,0,.18);border-radius:12px;padding:8px 10px}
+.nl-r{display:grid;grid-template-columns:22px 22px minmax(0,1fr) auto;gap:8px;align-items:center;font-size:14px;padding:3px 4px;border-radius:7px}
+.nl-r b{font:800 15px/1 "Barlow Condensed",sans-serif;opacity:.8}
+.nl-r img{width:20px;height:20px;object-fit:contain;background:#fff;border-radius:50%;padding:1px}
+.nl-r i{width:20px;height:20px}
+.nl-r span{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.nl-r em{font-style:normal;font-weight:700;font-size:13px}
+.nl-r.me{background:rgba(255,255,255,.2)}
 /* À la une */
 .ess{padding:0;background:none;border:0;margin:10px 0 6px}
 .ess h3{font:800 15px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--soft);margin:0 0 10px}
@@ -600,13 +619,13 @@ body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area
   <div class="agenda" id="agenda" aria-label="Prochains matchs et courses"></div>
   <div id="todayBox"></div>
   <div class="clubs" id="clubs"></div>
-  <div class="ess" id="ess" hidden></div>
+  <div class="subs" id="subs"></div>
   <div id="hero"></div>
   <div class="views" id="views" role="tablist"></div>
-  <div class="subs" id="subs"></div>
   <section id="vTable" hidden><div class="tbls" id="tbls"></div></section>
   <section id="vGames" hidden><div class="gms" id="gms"></div></section>
   <section id="vNews">
+  <div class="ess" id="ess" hidden></div>
   <div class="tools" id="tools">
     <div class="chips" id="cats"></div>
     <div class="srch closed" id="srch"><button class="loupe" id="loupe" aria-label="Chercher">🔍</button><input id="q" type="search" placeholder="Chercher un joueur, un skieur…" aria-label="Chercher dans les news"><button class="btn" id="allread" hidden>Tout lu</button></div>
@@ -717,7 +736,7 @@ function clubMini(t){const x=rankOf(t.id);const f=formOf(t.id);const m=matches[t
 function skiMini(){const m=matches.ski||{};const r=(Array.isArray(m.races)?m.races:[]).filter(x=>upcoming(x.date,'ski')).sort((a,b)=>String(a.date).localeCompare(String(b.date)))[0];const d=r&&toD(r.date);
  return r&&d?`<span class="nx2">${esc(until(d,hasTime(r.date)))} · ${esc(r.label)}</span>`:''}
 // noms courts, comme sur un tableau d'affichage : « TSG Hoffenheim » -> « Hoffenheim »
-const SHORT={'borussia dortmund':'Dortmund','werder bremen':'Werder','bayer leverkusen':'Leverkusen','borussia monchengladbach':'Gladbach','eintracht frankfurt':'Francfort','fc bayern':'Bayern','bayern munich':'Bayern','fc bayern munich':'Bayern','manchester united':'Man United','manchester city':'Man City','tottenham hotspur':'Tottenham','wolverhampton wanderers':'Wolves','brighton & hove albion':'Brighton','brighton and hove albion':'Brighton','nottingham forest':'Nottingham','crystal palace':'Palace','newcastle united':'Newcastle','west ham united':'West Ham','vfb stuttgart':'Stuttgart','lausanne hc':'Lausanne','scl tigers':'Langnau','hc fribourg-gotteron':'Fribourg','fribourg-gotteron':'Fribourg','geneve-servette hc':'Genève','hc ambri-piotta':'Ambri','sc rapperswil-jona lakers':'Rapperswil','ehc biel-bienne':'Bienne','ehc biel':'Bienne','sporting cp':'Sporting','sl benfica':'Benfica','fc porto':'Porto','sc braga':'Braga','vitoria guimaraes':'Guimarães','union berlin':'Union Berlin','1. fc union berlin':'Union Berlin','1. fc koln':'Cologne','fc koln':'Cologne','hamburger sv':'Hambourg','hamburg sv':'Hambourg','sc paderborn 07':'Paderborn','paderborn 07':'Paderborn','1899 hoffenheim':'Hoffenheim','rb leipzig':'Leipzig','vfl wolfsburg':'Wolfsburg','sc freiburg':'Fribourg-en-B.','1. fsv mainz 05':'Mayence','fsv mainz 05':'Mayence','fc augsburg':'Augsbourg','fc st. pauli':'St. Pauli','1. fc heidenheim':'Heidenheim','paris saint-germain':'PSG','olympique de marseille':'Marseille','olympique lyonnais':'Lyon'};
+const SHORT={'ev zug':'Zoug','sc bern':'Berne','hc davos':'Davos','hc lugano':'Lugano','hc ajoie':'Ajoie','ehc kloten':'Kloten','zsc lions':'ZSC Lions','scl tigers':'Langnau','hc ambri-piotta':'Ambri','genève-servette hc':'Genève','geneve-servette hc':'Genève','borussia dortmund':'Dortmund','werder bremen':'Werder','bayer leverkusen':'Leverkusen','borussia monchengladbach':'Gladbach','eintracht frankfurt':'Francfort','fc bayern':'Bayern','bayern munich':'Bayern','fc bayern munich':'Bayern','manchester united':'Man United','manchester city':'Man City','tottenham hotspur':'Tottenham','wolverhampton wanderers':'Wolves','brighton & hove albion':'Brighton','brighton and hove albion':'Brighton','nottingham forest':'Nottingham','crystal palace':'Palace','newcastle united':'Newcastle','west ham united':'West Ham','vfb stuttgart':'Stuttgart','lausanne hc':'Lausanne','scl tigers':'Langnau','hc fribourg-gotteron':'Fribourg','fribourg-gotteron':'Fribourg','geneve-servette hc':'Genève','hc ambri-piotta':'Ambri','sc rapperswil-jona lakers':'Rapperswil','ehc biel-bienne':'Bienne','ehc biel':'Bienne','sporting cp':'Sporting','sl benfica':'Benfica','fc porto':'Porto','sc braga':'Braga','vitoria guimaraes':'Guimarães','union berlin':'Union Berlin','1. fc union berlin':'Union Berlin','1. fc koln':'Cologne','fc koln':'Cologne','hamburger sv':'Hambourg','hamburg sv':'Hambourg','sc paderborn 07':'Paderborn','paderborn 07':'Paderborn','1899 hoffenheim':'Hoffenheim','rb leipzig':'Leipzig','vfl wolfsburg':'Wolfsburg','sc freiburg':'Fribourg-en-B.','1. fsv mainz 05':'Mayence','fsv mainz 05':'Mayence','fc augsburg':'Augsbourg','fc st. pauli':'St. Pauli','1. fc heidenheim':'Heidenheim','paris saint-germain':'PSG','olympique de marseille':'Marseille','olympique lyonnais':'Lyon'};
 function shortName(n){n=String(n||'');const k=norm(n);if(SHORT[k])return SHORT[k];let x=n.replace(/^(1\.\s*)?(FC|SC|SV|TSG|VfL|VfB|RB|AFC|AS|SL|HC|EV|EHC|FSV|SSC|ACF|CF)\s+/,'').replace(/\s+(FC|HC|AFC|SAD|CF|SC|\d{2,4})$/,'');return x.length>14&&x.includes(' ')?x.split(' ').sort((a,b)=>b.length-a.length)[0]:x}
 const COMPS={'Ligue des champions':'C1','Ligue Europa':'C3','Ligue Conférence':'C4',"Coupe d'Allemagne":'DFB-Pokal','Coupe de la Ligue':'Carabao Cup','Coupe du Portugal':'Taça','Premier League':'Premier League'};
 const compShort=c=>COMPS[c]||c||'';
@@ -737,7 +756,10 @@ function renderHero(){const el=$('hero');const done=()=>{$('agenda').classList.t
   ${m.podium&&(m.podium.Hommes||m.podium.Femmes)?`<div class="h-two p2">${['Hommes','Femmes'].map(w=>{const P=m.podium[w];if(!P)return '<div class="h-box"><i>Dernière course</i>—</div>';const dP=toD(P.date);
    return `<div class="h-box"><i>${esc(P.label)}${dP?' · '+esc(wd(dP,{day:'numeric',month:'short'})):''}</i><ol class="podium pd">${(P.podium||[]).map(x=>`<li><b>${['🥇','🥈','🥉'][x.rank-1]||x.rank}</b><span>${esc(String(x.name).replace(/^(\S)\S*\s+/,'$1. '))}${x.nat==='SUI'?' 🇨🇭':''}</span><em>${esc(x.rank===1?'':x.time)}</em></li>`).join('')}</ol></div>`}).join('')}</div>`:''}
   <div class="h-two p2"><div class="h-box"><i>Général hommes</i><ol class="podium">${lead('M')||'<li>—</li>'}</ol></div><div class="h-box"><i>Général femmes</i><ol class="podium">${lead('W')||'<li>—</li>'}</ol></div></div></section>`;return}
- const t=team&&!team.startsWith('g:')&&tOf(team);if(!t||sport==='all'||t.sport==='ski'||t.id==='nl'){el.innerHTML='';return}
+ const t=team&&!team.startsWith('g:')&&tOf(team);if(!t||sport==='all'||t.sport==='ski'){el.innerHTML='';return}
+ if(t.id==='nl'){const T=tables.nl;const rows=T&&Array.isArray(T.rows)?T.rows:[];const top=rows.slice(0,6);rows.filter(r=>r.club&&!top.includes(r)).forEach(r=>top.push(r));
+  el.innerHTML=`<section class="hero" style="--c:${col(t.col)};--c2:${col(t.col2||t.col)}"><div class="h-top"><span class="crest"><b style="font-size:26px">🇨🇭</b></span><div><h2>Hockey suisse</h2><p>National League · Équipe de Suisse</p></div></div>
+  ${top.length?`<div class="nl-mini">${top.map(r=>`<div class="nl-r${r.club?' me':''}"><b>${esc(r.rank)}</b>${safeUrl(r.logo)?`<img src="${esc(r.logo)}" alt="" onerror="this.style.visibility='hidden'">`:'<i></i>'}<span>${esc(shortName(r.team))}</span><em>${esc(r.pts)} pts</em></div>`).join('')}</div>`:''}</section>`;return}
  const m=matches[t.id]||{};const x=rankOf(t.id);const f=formOf(t.id);const L=m.last&&m.last.opp?m.last:null;const N=m.next&&m.next.opp&&upcoming(m.next.date,t.sport)?m.next:null;
  const ld=L&&toD(L.date),nd=N&&toD(N.date);const live=N&&phase(N.date,t.sport)==='live';const me={name:t.name,logo:(x&&x.r.logo)||'',col:col(t.col)};
  const pair=(home,opp,oppLogo)=>home===false?[teamTile(opp,oppLogo,'#555'),teamTile(me.name,me.logo,me.col)]:[teamTile(me.name,me.logo,me.col),teamTile(opp,oppLogo,'#555')];
@@ -746,7 +768,7 @@ function renderHero(){const el=$('hero');const done=()=>{$('agenda').classList.t
  let nextH='<span class="none">Pas encore annoncé</span>';if(N&&nd){const p=pair(N.home,N.opp,logoOf(N.opp));
   nextH=`<div class="vs3">${p[0]}<b class="sc t">${live?'<em class="liv">EN DIRECT</em>':hasTime(N.date)?hm(nd):'—'}</b>${p[1]}</div><span class="h-meta"><strong>${esc(until(nd,false))}</strong></span>${N.tv?`<span class="tvb">📺 ${esc(N.tv)}</span>`:''}`}
  const sl=swipeList();const si=sl.findIndex(z=>z.id===t.id);
- const nav=sl.length>1?`<div class="h-nav"><button data-step="-1" aria-label="Club précédent">‹</button><span>${sl.map((z,k)=>`<i class="${k===si?'on':''}" style="--d:${col(z.col)}"></i>`).join('')}</span><button data-step="1" aria-label="Club suivant">›</button></div>`:'';
+ const nav=false?`<div class="h-nav"><button data-step="-1" aria-label="Club précédent">‹</button><span>${sl.map((z,k)=>`<i class="${k===si?'on':''}" style="--d:${col(z.col)}"></i>`).join('')}</span><button data-step="1" aria-label="Club suivant">›</button></div>`:'';
  el.innerHTML=`<section class="hero" style="--c:${col(t.col)};--c2:${col(t.col2||t.col)}"><div class="h-top">${crestHTML(t)}<div><h2>${esc(t.name)}</h2><p>${esc(t.league||'')}${x?` · <b>${ord(x.r.rank)}</b> · ${esc(x.r.pts)} pts`:''}</p>${f.length?`<p class="h-frm">Forme ${formHTML(f)}</p>`:''}</div></div>
  <div class="h-two sm"><div class="h-box"><i>Dernier</i>${lastH}</div><div class="h-box"><i>Prochain</i>${nextH}</div></div>${nav}</section>`}
 function bubble(n){return n?`<span class="n">${n>99?'99+':n}</span>`:''}
@@ -923,7 +945,8 @@ function viewsFor(){return sport==='ski'?[['news','News'],['games','Courses'],['
 // sous-rubriques : un bouton par club du sport choisi
 function renderSubs(){const el=$('subs');const show=(sport==='foot'||sport==='hockey')&&view!=='skiers';el.hidden=!show;if(!show)return;
  const list=teams.filter(t=>okSport(t)&&t.sport!=='ski');
- el.innerHTML=`<button class="sub2 all" data-sub="" aria-pressed="${!team}">Tous</button>`+list.map(t=>`<button class="sub2" data-sub="${esc(t.id)}" style="--cc:${col(t.col)}" aria-pressed="${team===t.id}">${clubLogo(t.id)?`<img class="sl" src="${esc(clubLogo(t.id))}" alt="" onerror="this.remove()">`:'<i></i>'}${esc(t.name)}</button>`).join('')}
+ const one=(id,label,inner,c)=>`<button class="rl" data-sub="${esc(id)}" style="--cc:${c}" aria-pressed="${(team||'')===id}"><span class="rl-c">${inner}</span><span class="rl-n">${esc(label)}</span></button>`;
+ el.innerHTML=one('','Tout','<b>★</b>','var(--ink)')+list.map(t=>{const lg=clubLogo(t.id);return one(t.id,t.id==='nl'?'Suisse':shortName(t.name),lg?`<img src="${esc(lg)}" alt="" onerror="this.replaceWith(Object.assign(document.createElement('b'),{textContent:'${esc(t.ab||'')}'}))">`:`<b>${t.id==='nl'?'🇨🇭':esc(t.ab||'')}</b>`,col(t.col))}).join('')}
 function renderViews(){const vs=viewsFor();if(!vs.some(v=>v[0]===view))view='news';
  $('views').innerHTML=vs.map(([id,l])=>`<button class="vw" role="tab" data-vw="${id}" aria-pressed="${view===id}" aria-selected="${view===id}">${l}</button>`).join('');
  $('vNews').hidden=view!=='news';$('vTable').hidden=view!=='table';$('vGames').hidden=view!=='games'}
@@ -992,7 +1015,7 @@ $('sports').addEventListener('click',e=>{const b=e.target.closest('[data-sp]');i
  if(team){const t=team.startsWith('g:')?teams.find(x=>x.group===team.slice(2)&&okSport(x)):tOf(team);if(!okSport(t))team=null}
  if(!team&&(sport==='foot'||sport==='hockey')){const l=swipeList();if(l.length)team=l[0].id}cat='all';shown=PAGE;all();window.scrollTo({top:0})});
 // glisser la fiche du club vers la gauche ou la droite : club suivant / precedent
-function swipeList(){return teams.filter(t=>okSport(t)&&t.sport!=='ski'&&t.id!=='nl')}
+function swipeList(){return teams.filter(t=>okSport(t)&&t.sport!=='ski')}
 function stepClub(d){const l=swipeList();if(!l.length)return;let i=l.findIndex(t=>t.id===team);i=i<0?0:(i+d+l.length)%l.length;team=l[i].id;cat='all';shown=PAGE;
  const h=$('hero');h.classList.remove('sl','sr');void h.offsetWidth;all();h.classList.add(d>0?'sl':'sr')}
 (()=>{let x0=null,y0=null;const h=$('hero');

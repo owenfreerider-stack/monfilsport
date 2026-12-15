@@ -734,6 +734,26 @@ def merge_by_summary(news, teams):
                     a["summary"] = c["summary"]
             ea, ba = ea | eb, ba | bb
         out.append(a)
+    # titre vague sans resume (« ce defenseur a convaincu le LHC ») : on le range sous l'article qui nomme le joueur
+    def vague_role(n):
+        m = VAGUE.search(norm(n["title"]))
+        return m and m.group(2)
+    keep = []
+    for a in out:
+        role = vague_role(a) if not a.get("summary") else None
+        if role:
+            cands = [b for b in out if b is not a and b["team"] == a["team"] and b.get("summary")
+                     and abs(ts(a) - ts(b)) < 48 * 3600 and role in norm(b["title"] + " " + b["summary"])
+                     and not vague_role(b)]
+            if len(cands) == 1:
+                b = cands[0]
+                c = {k: a[k] for k in ("id", "title", "source", "site", "url", "link", "date", "desc") if a.get(k)}
+                b.setdefault("more", []).append(c)
+                b["more"].extend(a.get("more", []))
+                merged += 1
+                continue
+        keep.append(a)
+    out = keep
     print(f"regroupees grace aux resumes: {merged}")
     return out
 
