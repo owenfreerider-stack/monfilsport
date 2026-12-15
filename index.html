@@ -315,12 +315,12 @@ body{overscroll-behavior-y:none}
 .ess h3 small{font:500 13px Barlow,sans-serif;color:var(--soft)}
 .ess ol{list-style:none;margin:0;padding:0;counter-reset:e}
 .ess li{counter-increment:e}
-.ess button{all:unset;cursor:pointer;display:grid;grid-template-columns:22px auto minmax(0,1fr);gap:9px;align-items:start;padding:8px 0;border-top:1px solid var(--line);width:100%;font-size:15px;line-height:1.35}
+.ess ol button{all:unset;cursor:pointer;display:grid;grid-template-columns:22px auto minmax(0,1fr);gap:9px;align-items:start;padding:8px 0;border-top:1px solid var(--line);width:100%;font-size:15px;line-height:1.35}
 .ess li:first-child button{border-top:0}
-.ess button::before{content:counter(e);font:800 20px/1 "Barlow Condensed",sans-serif;color:var(--acc)}
-.ess .bb{--c:var(--cc);margin-top:-2px}
-.ess button span{font-weight:600;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.ess button{font-size:14.5px;padding:7px 0}
+.ess ol button::before{content:counter(e);font:800 20px/1 "Barlow Condensed",sans-serif;color:var(--acc)}
+.ess ol .bb{--c:var(--cc);margin-top:-2px}
+.ess ol button span{font-weight:600;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.ess ol button{font-size:14.5px;padding:7px 0}
 .tag.rel{color:#1f7a3a;border-color:#1f7a3a}
 .tag.unrel{color:#b45309;border-color:#b45309;border-style:dashed}
 @media(prefers-color-scheme:dark){.tag.rel{color:#6fdc8c;border-color:#6fdc8c}.tag.unrel{color:#fbbf24;border-color:#fbbf24}}
@@ -529,12 +529,70 @@ html,body{overscroll-behavior-y:none}
 .cup .rs{font-style:normal;font:800 11px/1 "Barlow Condensed",sans-serif;padding:2px 5px;border-radius:4px;background:var(--chip);margin-right:3px}
 .cup .rs.V{background:#5fd068;color:#0e1512}.cup .rs.D{background:#ff7b6b;color:#0e1512}.cup .rs.N{background:#d7dbe0;color:#0e1512}
 .cup .out{color:var(--soft);font-style:italic}
+/* ===== look appli sport ===== */
+body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:41}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;margin:-8px calc(-1*max(5vw,16px)) 8px;padding:10px max(5vw,16px);background:color-mix(in srgb,var(--bg) 86%,transparent);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border-bottom:1px solid color-mix(in srgb,var(--line) 60%,transparent)}
+.top h1{font:italic 800 27px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.01em}
+.top h1 span{color:var(--acc)}
+.top .today{font-size:13px;margin-top:2px}
+.top .gear{width:34px;height:34px}
+.day{font:800 15px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--soft);margin:24px 0 10px}
+.feed{gap:12px}
+.item.nc{display:block;border-radius:16px;border:1px solid var(--line);overflow:hidden;position:relative}
+.item.nc::before{display:none}
+.item.nc .lk{padding:0;display:block}
+.item.nc .lk::after{display:none}
+.nc-img{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--c),color-mix(in srgb,var(--c) 45%,#000))}
+.nc-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.nc-img .ph,.u-img .ph{position:absolute;inset:0;display:grid;place-items:center;font:italic 800 34px/1 "Barlow Condensed",sans-serif;color:rgba(255,255,255,.35);letter-spacing:.04em}
+.nc-img img+.ph,.u-img img+.ph{display:none}
+.item.nc.big .nc-img{aspect-ratio:16/9}
+.item.nc.big .nc-b{padding:12px 14px 14px}
+.item.nc.big h3{font:800 23px/1.12 "Barlow Condensed",sans-serif;letter-spacing:-.005em}
+.item.nc.big .ex{-webkit-line-clamp:2;margin-top:6px;font-size:15px}
+.nc-tag{position:absolute;top:10px;left:10px;font:800 12px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.06em;padding:5px 8px;border-radius:6px;background:rgba(0,0,0,.6);color:#fff;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.nc-tag.c-transfert{background:var(--acc);color:var(--accInk)}.nc-tag.c-blessure{background:#c2410c}.nc-tag.c-match{background:#1d4ed8}
+.item.nc.row .lk{display:grid;grid-template-columns:minmax(0,1fr) 104px;gap:12px;padding:12px}
+.item.nc.row .nc-img{order:2;width:104px;height:78px;border-radius:10px;align-self:start}
+.item.nc.row .nc-img .ph{font-size:20px}
+.item.nc.row .nc-b{order:1;min-width:0}
+.item.nc.row h3{font:700 16.5px/1.28 Barlow,sans-serif;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.nc-meta{display:flex;align-items:center;gap:7px;margin-bottom:6px;font-size:12.5px;color:var(--soft);min-width:0}
+.nc-meta .bb{flex:none;transform:scale(.9);transform-origin:left center}
+.nc-club{font-weight:700;color:var(--ink);white-space:nowrap;flex:0 1 auto;max-width:48%;overflow:hidden;text-overflow:ellipsis}
+.nc-src{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0;flex:1 1 auto}
+.nc-n{flex:none;font-weight:700;font-size:11.5px;padding:1px 6px;border-radius:99px;background:var(--chip,color-mix(in srgb,var(--ink) 10%,transparent));color:var(--ink)}
+.nc-foot{display:flex;align-items:center;gap:7px;margin-top:7px;font-size:12px;color:var(--soft);min-width:0}
+.nc-foot span:not(.nc-cat):not(.nc-n){white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.nc-foot .nc-cat{margin:0;flex:none}
+.item.nc.row .nc-club{max-width:100%}
+.nc-cat{display:inline-block;margin-top:7px;font:700 11.5px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--soft)}
+.nc-cat.c-transfert{color:var(--acc)}.nc-cat.c-blessure{color:#e8735f}.nc-cat.c-match{color:#7aa2ff}
+.item.nc.new h3::before{width:8px;height:8px;margin-right:7px}
+.item.nc.seen h3{color:color-mix(in srgb,var(--ink) 58%,var(--bg))}
+.item.nc.seen .nc-img{opacity:.75}
+.one .item.nc .nc-club{display:none}
+.item.nc .gpill{margin:2px 0 8px}
+/* À la une */
+.ess{padding:0;background:none;border:0;margin:10px 0 6px}
+.ess h3{font:800 15px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--soft);margin:0 0 10px}
+.une{display:grid;grid-auto-flow:column;grid-auto-columns:82%;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(-1*max(5vw,16px));padding:0 max(5vw,16px) 4px;scroll-padding:0 max(5vw,16px);scrollbar-width:none}
+.une::-webkit-scrollbar{display:none}
+@media(min-width:760px){.une{grid-auto-columns:minmax(300px,32%)}}
+.u-card{all:unset;cursor:pointer;position:relative;scroll-snap-align:start;border-radius:18px;overflow:hidden;aspect-ratio:4/3.1;min-width:0;display:block;-webkit-tap-highlight-color:transparent}
+.u-img{position:absolute;inset:0;background:linear-gradient(135deg,var(--c),color-mix(in srgb,var(--c) 40%,#000))}
+.u-img img{width:100%;height:100%;object-fit:cover;display:block}
+.u-img .ph{font-size:64px}
+.u-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35) 0%,rgba(0,0,0,0) 30%,rgba(0,0,0,.25) 50%,rgba(0,0,0,.88) 100%)}
+.u-top{position:absolute;top:10px;left:10px;right:10px;display:flex;align-items:center;gap:8px}
+.u-top em{font:800 12px/1 "Barlow Condensed",sans-serif;font-style:normal;text-transform:uppercase;letter-spacing:.06em;padding:5px 8px;border-radius:6px;background:rgba(0,0,0,.55);color:#fff}
+.u-t{position:absolute;left:14px;right:14px;bottom:13px;color:#fff;font:800 22px/1.1 "Barlow Condensed",sans-serif;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;text-shadow:0 1px 8px rgba(0,0,0,.4)}
 </style>
 </head>
 <body>
 <div class="band"><div class="wrap">
   <div class="top">
-    <div><h1>Mon fil sport</h1><div class="today" id="today"></div></div>
+    <div><h1>Mon fil <span>sport</span></h1><div class="today" id="today"></div></div>
     <div class="tright"><div class="upd" id="upd">Chargement…</div><button class="gear" id="gear" aria-label="Réglages" title="Réglages"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M19.4 13a7.5 7.5 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.2h-4l-.4 2.7a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.5 7.5 0 0 0 0 2l-2.2 1.6 2 3.5 2.5-1c.5.4 1.1.7 1.7 1l.4 2.7h4l.4-2.7c.6-.3 1.2-.6 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></button></div>
   </div>
   <div class="ptr" id="ptr" aria-hidden="true"><span>↓</span><b>Tire pour actualiser</b></div>
@@ -736,16 +794,22 @@ function renderFeed(){
  lastList=list;
  const tm=team&&(team.startsWith('g:')?{name:team.slice(2),col:'#2b3640'}:tOf(team));
  const banner=tm?`<div class="fband" style="--c:${col(tm.col)}"><span>Les news de ${esc(tm.name)}</span><button id="clrTeam">Tout voir</button></div>`:'';
- let html='',cur='';
+ let html='',cur='',curBig='';
  for(const i of list.slice(0,shown)){const t=tOf(i.team);const d=toD(i.date)||new Date();const lab=dayLabel(d);
   if(lab!==cur){if(cur)html+='</ul>';html+=`<h3 class="day">${esc(lab)}</h3><ul class="feed">`;cur=lab}
-  html+=`<li class="item${isNew(i)?' new':''}${read[i.id]?' seen':''}" style="--c:${col(t.col)}" data-id="${esc(i.id)}"><button class="lk" data-open="${esc(i.id)}">
-   <div class="club-band">${bandBadge(t)}<span>${esc(t.name)}</span><small>${SPORTI[t.sport]||''}</small></div>
-   <div class="meta">${metaHTML(i,t,d,false)}</div>
-   ${gameHTML(i,t)}${imgOk(i.img)?`<div class="thumb"><img src="${esc(i.img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.remove()"></div>`:''}<h3>${esc(i.title)}</h3>${i.summary?`<p class="ex">${esc(sents(i.summary)[0]||'')}</p>`:i.noread?`<p class="ex nr">Article à lire sur ${esc(i.source||'le journal')} ↗</p>`:''}</button></li>`}
+  const big=lab!==curBig;curBig=lab;
+  html+=ncHTML(i,t,d,big)}
  $('feed').innerHTML=banner+html+'</ul>';
 }
 const SPORTI={foot:'⚽',hockey:'🏒',ski:'⛷️'};
+// carte d'article, style appli sport : grande photo pour la 1re news du jour, puis photo a gauche
+function catLabel(i){return i.cat==='transfert'?(i.rumeur===false?'Officiel':'Rumeur'):(i.cat==='club'?'Actu':(CATNAME[i.cat]||''))}
+function picHTML(i,t,cls){return imgOk(i.img)?`<div class="${cls}"><img src="${esc(i.img)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><b class="ph">${esc(t.ab||'')}</b></div>`:`<div class="${cls} noimg"><b class="ph">${esc(t.ab||'')}</b></div>`}
+function ncHTML(i,t,d,big){const cl=catLabel(i);const n=nMore(i);
+ return `<li class="item nc ${big?'big':'row'}${isNew(i)?' new':''}${read[i.id]?' seen':''}" style="--c:${col(t.col)}" data-id="${esc(i.id)}"><button class="lk" data-open="${esc(i.id)}">
+  ${picHTML(i,t,'nc-img')}${big&&cl?`<span class="nc-tag c-${esc(i.cat||'')}${i.rumeur===false?' off':''}">${esc(cl)}</span>`:''}
+  <div class="nc-b">${big?`<div class="nc-meta">${bandBadge(t)}<span class="nc-club">${esc(t.name)}</span><span class="nc-src">${esc(i.source||'')}${hasTime(i.date)?' · '+esc(ago(d)):''}</span>${n?`<span class="nc-n">+${n}</span>`:''}</div>`:`<div class="nc-meta">${bandBadge(t)}<span class="nc-club">${esc(t.name)}</span></div>`}
+  ${gameHTML(i,t)}<h3>${esc(i.title)}</h3>${big&&i.summary?`<p class="ex">${esc(sents(i.summary)[0]||'')}</p>`:''}${!big?`<div class="nc-foot">${cl?`<span class="nc-cat c-${esc(i.cat||'')}${i.rumeur===false?' off':''}">${esc(cl)}</span>`:''}<span>${esc(i.source||'')}${hasTime(i.date)?' · '+esc(ago(d)):''}</span>${n?`<span class="nc-n">+${n}</span>`:''}</div>`:''}</div></button></li>`}
 const imgOk=u=>typeof u==='string'&&/^https:\/\/[^\s"'<>]+$/.test(u);
 // phrases d'un resume (pour la phrase d'accroche et les points cles)
 function sents(x){return String(x||'').split(/(?<=[.!?»…])\s+(?=[A-ZÀ-Ý«"“0-9])/).map(s=>s.trim()).filter(Boolean)}
@@ -875,7 +939,7 @@ function renderEss(){const now=Date.now();const ok=i=>known(i)&&inSel(i)&&!ESS_N
  if(pool.length<3)pool=items.filter(i=>ok(i)&&now-(+(toD(i.date)||0))<48*36e5);
  const top=pool.sort((a,b)=>weight(b)-weight(a)||String(b.date).localeCompare(String(a.date))).slice(0,5);
  $('ess').hidden=top.length<2||!!q||view!=='news';if($('ess').hidden)return;
- $('ess').innerHTML=`<h3>L'essentiel <small>en 30 secondes</small></h3><ol>${top.map(i=>{const t=tOf(i.team);return `<li><button data-open="${esc(i.id)}" style="--cc:${col(t.col)}">${bandBadge(t)}<span>${esc(i.title)}</span></button></li>`}).join('')}</ol>`}
+ $('ess').innerHTML=`<h3>À la une</h3><div class="une">${top.map(i=>{const t=tOf(i.team);return `<button class="u-card" data-open="${esc(i.id)}" style="--c:${col(t.col)}">${picHTML(i,t,'u-img')}<span class="u-shade"></span><span class="u-top">${bandBadge(t)}${catLabel(i)?`<em>${esc(catLabel(i))}</em>`:''}</span><span class="u-t">${esc(i.title)}</span></button>`}).join('')}</div>`}
 // classements
 const TBL_OF={yverdon:['challenge'],bayern:['bundesliga'],stuttgart:['bundesliga'],spurs:['premier'],palace:['premier'],benfica:['liga_pt'],lhc:['nl'],zsc:['nl'],nl:['nl']};
 let skG='M',skD='ALL';
