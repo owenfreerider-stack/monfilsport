@@ -1,9 +1,21 @@
 {
  "bayern": {
-  "text": "Défaite 1-3 contre Hoffenheim et crise offensive aggravée par les blessures. Linda Dallmann prolonge jusqu'en 2026. Le Bayern cible Gouiri et Cherki pour le mercato.",
-  "at": "2026-12-15T09:52:35Z",
-  "key": "67c42102c2",
-  "n": 10
+  "text": "Le Bayern a perdu 3-1 contre Hoffenheim dans un contexte de crise et de blessures. Face aux absences de Harry Kane et Ismael Saibari, le club lorgne sur Kai Havertz et Rayan Cherki, tandis que l'OM bloque le départ d'Amine Gouiri.",
+  "at": "2026-12-15T10:53:13Z",
+  "key": "3eb9749bbe",
+  "n": 10,
+  "ids": [
+   "bayern-d0274b0a2f",
+   "bayern-82cabfe3d7",
+   "bayern-1410d81dbe",
+   "bayern-613e5db73b",
+   "bayern-764aed48fa",
+   "bayern-c74a936495",
+   "bayern-77572b4a8f",
+   "bayern-cd0cdf2a9f",
+   "bayern-5b8fc9aae2",
+   "bayern-639c9d922b"
+  ]
  },
  "spurs": {
   "text": "Tottenham s'est incliné 2-0 à Hull City. Sur le marché, les Spurs ciblent l'arrière Adrien Truffert et le jeune Séga Fall Mbodji, tandis que Dragusin se rapproche de la Fiorentina pour 21 millions de livres.",
@@ -12,9 +24,75 @@
   "n": 7
  },
  "ski": {
-  "text": "Lucas Pinheiro Braathen a gagné le géant de Val-d'Isère devant Loïc Meillard. Romane Miradoli souffre d'une fracture du tibia après une lourde chute en super G à Beaver Creek. Lindsey Vonn a été opérée d'un cancer de la peau à l'œil.",
-  "at": "2026-12-15T09:52:35Z",
-  "key": "82228ba33d",
-  "n": 3
+  "text": "Lucas Pinheiro Braathen a gagné le géant de Val-d'Isère devant Loïc Meillard. En super-G à Beaver Creek, Romane Miradoli a lourdement chuté et souffre d'une fracture du tibia droit.",
+  "at": "2026-12-15T10:53:13Z",
+  "key": "efe340f137",
+  "n": 2,
+  "ids": [
+   "ski-db7b9e57ea",
+   "ski-4afd962ac0"
+  ]
+ },
+ "benfica": {
+  "text": "Schjelderup est tout proche de Benfica et Jhon Durán est suspendu ce soir face à Braga. Par ailleurs, le club craint des pertes financières massives avec la centralisation des droits TV.",
+  "at": "2026-12-15T10:53:13Z",
+  "key": "91ba131db9",
+  "n": 10,
+  "ids": [
+   "benfica-987727dac5",
+   "benfica-76d65dbbf0",
+   "benfica-6b7a129a5e",
+   "benfica-c35e28f15e",
+   "benfica-2829742c95",
+   "benfica-571b8271dd",
+   "benfica-b24ff74607",
+   "benfica-9ddebf8c70",
+   "benfica-ff3640c05c",
+   "benfica-6c6f7fdea9"
+  ]
+ },
+ "nl": {
+  "text": "Le SCB hésite encore à prolonger Tristan Scherwey. Zoug perd Andreas Wingerli blessé pour plusieurs semaines. Davos doit remonter trois buts face à Mannheim.",
+  "at": "2026-12-15T10:53:13Z",
+  "key": "9a3d095776",
+  "n": 10,
+  "ids": [
+   "nl-7c352ceecd",
+   "nl-f9a3342b0e",
+   "nl-1aacf0ec32",
+   "nl-73601c1d9e",
+   "nl-17b6b81445",
+   "nl-ef7764a7c5",
+   "nl-73349e3650",
+   "nl-a39082d350",
+   "nl-e1042c7ba1",
+   "nl-1626d30bfe"
+  ]
+ },
+ "stuttgart": {
+  "text": "Le VfB Stuttgart surveille Ole Werner, Ralf Kettemann et Vincent Wagner comme entraîneurs potentiels. En Ligue des champions, le club affronte le PSV Eindhoven. Par ailleurs, Deniz Undav est critiqué pour sa méforme, et le VfB affrontera Holstein Kiel en Coupe DFB.",
+  "at": "2026-12-15T10:53:13Z",
+  "key": "83183d214e",
+  "n": 6,
+  "ids": [
+   "stuttgart-4aafed03c4",
+   "stuttgart-02eb6a1a82",
+   "stuttgart-6995da231e",
+   "stuttgart-61319f2524",
+   "stuttgart-759774c6e9",
+   "stuttgart-0131adc2b2"
+  ]
+ },
+ "palace": {
+  "text": "Mateta brille avec un doublé, offrant la victoire face à United. En vue du choc, Man Utd sera privé de Cunha, Martinez et de Ligt. Enfin, Palace envisage de rompre le prêt de Guessand dès janvier.",
+  "at": "2026-12-15T10:53:13Z",
+  "key": "858aca40ff",
+  "n": 4,
+  "ids": [
+   "palace-4541ca1749",
+   "palace-43d78da35f",
+   "palace-600b54cb0a",
+   "palace-0d2eaa82e6"
+  ]
  }
 }
