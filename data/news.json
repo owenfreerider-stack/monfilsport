@@ -48,43 +48,6 @@
   "ai": "e036c7245fad"
  },
  {
-  "id": "bayern-3f4324eaac",
-  "team": "bayern",
-  "title": "Le Bayern prolonge avec Dallmann",
-  "source": "SPORT1",
-  "site": "sport1.de",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM3FqOG1NZDJUalFHX3JXc0ViSUdJdUMxRWVlUElNZzJkTE9ucFFZWHNHc3lnam0yeDJmYlJMVl9YbE0tcmRpTzNOakNGS3BOSHNTYVM2RWI5YUt5VjlhRTl6ZW9oT2djZDJvMU9tYk5CU0tyYkRvWTRsNTl3YVlrMXZHQjdVRUxfbENXTngtaE9iZw?oc=5",
-  "date": "2026-12-15T09:26:00Z",
-  "added": 1797327151525,
-  "cat": "transfert",
-  "lang": "de",
-  "tr": 1,
-  "orig": "Bayern verlängern mit Dallmann",
-  "from": "de",
-  "rumeur": true,
-  "cv": 2,
-  "link": "https://www.sport1.de/news/fussball/bundesliga/2026/12/bayern-verlaengern-mit-dallmann-2",
-  "img": "https://reshape.sport1.de/c/t/e0e7524b-35a8-4b43-b0dc-d2ae1f72c0af/1290x726",
-  "dchk": 1,
-  "summary": "Les footballeurs du FC Bayern ont envoyé un signal avant le choc de la Ligue des Champions contre le FC Barcelone : le double vainqueur a prolongé jusqu'au 30 mars le contrat de la joueuse nationale Linda Dallmann, qui expirait cet été. L'avenir des joueuses les plus performantes telles que Klara Bühl, Giulia Gwinn et Franziska Kett, dont les contrats expirent également en 2027, reste toutefois ouvert. Le FC Bayern, a déclaré Dallmann, \"était mon club depuis que je suis enfant, et le fait d'avoir pu jouer ici pendant tant d'années signifie énormément pour moi. Au fil du temps, Munich est devenue ma maison.",
-  "mix": 1,
-  "sumsrc": [
-   "bayern-3f4324eaac"
-  ],
-  "sv": 4,
-  "more": [
-   {
-    "id": "bayern-bb3420a3ad",
-    "title": "\"Notre faim est grande\": Dallmann prolonge son contrat avec le FC Bayern jusqu'en 2029",
-    "source": "Kicker",
-    "site": "kicker.de",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPekRhWmYwUGUwMHRsOXVEX0JNRkdrSmNHMXBmNEJRdzdtblVqWlpjdTZSSjJSaTd2UERpZGxpLVZvR0w3RGEwV3RKNnN2YzcxZlFQTzhtU0hWanQxQnFiRFJZUjZ3RDEzak52WWRvZEhRYTJqMzJ4Mmp5bDZOVDRpNXZJUXl5eGxVMldtY1I3X19ndWRmQndFT2RYWjhsSUxDR0pyc2d4Mk4?oc=5",
-    "date": "2026-12-15T09:37:34Z",
-    "link": "https://www.kicker.de/unser-hunger-ist-gross-dallmann-verlaengert-bis-2029-beim-fc-bayern-1281291/artikel"
-   }
-  ]
- },
- {
   "id": "bayern-d0274b0a2f",
   "team": "bayern",
   "title": "Le Bayern subit encore les conséquences d’un triple recrutement ! Jan-Christian Dressen a-t-il raison de s’inquiéter des transferts ?",
@@ -107,7 +70,8 @@
    "bayern-d0274b0a2f"
   ],
   "sv": 4,
-  "ai": "26341622516b"
+  "ai": "26341622516b",
+  "more": []
  },
  {
   "id": "bayern-82cabfe3d7",
@@ -132,33 +96,6 @@
    "bayern-82cabfe3d7"
   ],
   "sv": 4
- },
- {
-  "id": "stuttgart-dfb64a5d62",
-  "team": "stuttgart",
-  "title": "Point sur la situation de Leonidas Stergiou au VfB Stuttgart cet hiver",
-  "source": "Stuttgarter Zeitung",
-  "site": "stuttgarter-zeitung.de",
-  "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcnh4U0xoT3B6Wm16VEZwS3o2aVNxUzQ4bmpxYktDcU1uaEhDalhfNm1iTVpWRGRmMXdEOE93bF9aVXpfekIyNTFQZHk2N2tIUGJTMW9tQ2dWbGdrM0xkMEVLT2o1X2J2T3A2ODhVUHJXbGtFbm5Yc05aRENXamhWTHRJWkJ4WlQ2eVk0NnZ1cWtFR2NMRks1OG1KZWEtTGwyWHQtRVRFeVJYa2Z6Z3pGUFkxTjhOREl3YV9QY1FkcVdsNU14SmhpS3NFX3NHQQ?oc=5",
-  "date": "2026-12-15T09:02:53Z",
-  "added": 1797325464247,
-  "cat": "transfert",
-  "lang": "de",
-  "rumeur": true,
-  "tr": 1,
-  "orig": "VfB Stuttgart Transfermarkt: Winter-Wechsel von Leonidas Stergiou?",
-  "from": "de",
-  "cv": 2,
-  "link": "https://www.stuttgarter-zeitung.de/sport/vfb-stuttgart/vfb-stuttgart-transfermarkt-winter-wechsel-von-leonidas-stergiou-79190929.html",
-  "img": "https://cdn.stuttgarter-zeitung.de/2026/09/24/7809f55c-40e6-4aa7-9a23-7bea7fae0663.jpg?width=1200&crop=4199%2C2362%2C26%2C0&format=webp&token=867429c7d7de2564b6128282147cb71d803dbb42339cddd8ddae40dd11d01ddf",
-  "dchk": 1,
-  "summary": "Le VfB Stuttgart fait le point sur les mouvements de son effectif à l'approche du mercato hivernal. Le club rhéno-suabe analyse l'ensemble des dossiers en cours concernant ses joueurs. L'actualité des transferts reste active autour de l'équipe première.",
-  "mix": 1,
-  "sumsrc": [
-   "stuttgart-dfb64a5d62"
-  ],
-  "sv": 4,
-  "ai": "d4586176209c"
  },
  {
   "id": "stuttgart-4aafed03c4",
@@ -380,6 +317,52 @@
   "sv": 4
  },
  {
+  "id": "bayern-c74a936495",
+  "team": "bayern",
+  "title": "Le Bayern Munich va tenter de recruter Kai Havertz",
+  "source": "Foot Mercato",
+  "site": "footmercato.net",
+  "url": "https://www.footmercato.net/a8112584501436755328-le-bayern-munich-va-tenter-de-recruter-kai-havertz",
+  "date": "2026-12-15T07:51:48Z",
+  "added": 1797328513783,
+  "cat": "club",
+  "lang": "fr",
+  "link": "https://www.footmercato.net/a8112584501436755328-le-bayern-munich-va-tenter-de-recruter-kai-havertz",
+  "desc": "Confronté à une avalanche de blessures et à une pénurie de résultats, le Bayern Munich réfléchit à l’idée de se renforcer durant le mercato hivernal. Et la presse allemande annonce que le club (…)",
+  "tr": 1,
+  "cv": 2,
+  "more": [
+   {
+    "id": "bayern-660c762bf9",
+    "title": "Le Bayern étudie la piste Kai Havertz à 60 millions",
+    "source": "KarloBag.eu",
+    "site": "karlobag.eu",
+    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQnVjUXVDOHgweDNnMldXS09QMlVkLXZsbF9PYVlNQVpSNXZpbHlrOEx1OEJLTVFDWWFITjhfWXZGZUtYWm8yMTRwX2syYWJ1RU5QNU9VU1ctZW9mcWduT2xZdm9idVI0WllHTVVsODV4Y3NzQjNnR05ZOXlmVVVfM2phV0ZjWDU0SGw2aV9ZNndOTnZSVHNZTkUxNnhfWW9oNUtnWG9RMExSLWkzZExnQUw1Q2FlYnc?oc=5",
+    "date": "2026-12-15T00:17:02Z",
+    "link": "https://karlobag.eu/fr/sport/le-bayern-vise-kai-havertz-arsenal-pourrait-reclamer-environ-60-millions-d-euros-jx7b2/"
+   },
+   {
+    "id": "bayern-2162bd7404",
+    "title": "Le dilemme à 85 millions d'euros d'Arsenal : le Bayern Munich vise Kai Havertz à prix réduit pour l'été 2027",
+    "source": "Goal.com",
+    "site": "goal.com",
+    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQLVFMTmwzd1JUeTJla3NsUGg4ZmhVM1V3ZFA5aTJCcEhPS3ZUd0xLN3pxT1ppYmZaZUZqdnRUVS1BcjI3RXp1eE9uMEdDRW1HQjZNNUFlNkx5cXpSSVBGd0xnaE9ZTUJkNy1zYjM3clpKMXFQUEF6aG5mMmhSOG9mOE5rZFpaTk9rb2lmc3ZfcUxSOHZSVXFXVWFHZTNsTGJieDJLY2M4NUtOakJ2Yjk2RHRxRUhNa1prdmdiSUl6b0dXenQ1VHdDc2M2bGhHYnUzT3pvWDJzOGpQVjVqT0tYSjl2MXlBbW9jU2I4?oc=5",
+    "date": "2026-12-14T16:01:27Z",
+    "link": "https://www.goal.com/fr/news/le-dilemme-a-85-millions-d-euros-d-arsenal-le-bayern-munich-vise-kai-havertz-a-prix-reduit-pour-l-ete-2027/blt5de9d515b36a4786"
+   }
+  ],
+  "img": "https://assets-fr.imgfoot.com/media/cache/1200x675/kai-havertz-2526-69a4bb7826750.jpg",
+  "dchk": 1,
+  "summary": "Le Bayern Munich étudie la piste Kai Havertz. Crise de résultats, avec la première défaite de la saison en Bundesliga, et crise de confiance, avec des dirigeants qui enchaînent les bourdes (sur le cas Musiala par exemple) et des déclarations qui ne convainquent pas grand-monde. Arsenal pourrait réclamer 60 millions d'euros pour l'attaquant allemand, apprécié pour sa polyvalence. Le club allemand estime pouvoir recruter l'attaquant polyvalent pour une somme nettement réduite lorsqu'il entrera dans les douze derniers mois de son contrat à l'Emirates Stadium.",
+  "mix": 3,
+  "sumsrc": [
+   "bayern-2162bd7404",
+   "bayern-660c762bf9",
+   "bayern-c74a936495"
+  ],
+  "sv": 4
+ },
+ {
   "id": "zsc-568cff610f",
   "team": "zsc",
   "title": "Champions Hockey League : les ZSC Lions mentionnés parmi les récents triomphateurs suisses",
@@ -506,31 +489,6 @@
   "ai": "722971124444"
  },
  {
-  "id": "benfica-fa39595da9",
-  "team": "benfica",
-  "title": "Par ici : \"João Palhão\" déchaîne la \"folie\" à Benfica",
-  "source": "Notícias ao Minuto",
-  "site": "noticiasaominuto.com",
-  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWkVRZUxvVC1EZk1xUWJQeU9MT3RwVXc1bldxMHVxRklnLUQ2SWFVSFdQUklxVXRUNW5OXzNRSEl4QkVfZlhxTHZkdlp4Y096Q2VPdnhpWTRIR1ExQU5fMjRObUhkOU9sZjg1Mi1hblN5ZXBic01TM2FVRWI0X2F3d3dkamdnZzNsVUhKMVZqTGJJRUFEc0pzQ3NXSG8?oc=5",
-  "date": "2026-12-15T07:30:00Z",
-  "added": 1797328112418,
-  "cat": "club",
-  "lang": "pt",
-  "tr": 1,
-  "orig": "Por cá: \"João Palhão\" desata a \"loucura\" no Benfica",
-  "from": "pt-PT",
-  "cv": 2,
-  "link": "https://www.noticiasaominuto.com/desporto/3099689/por-ca-joao-palhao-desata-a-loucura-no-benfica",
-  "img": "https://media-manager.noticiasaominuto.com/1280/naom_6b20eb740aa86.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjo3MjgsImNyb3BIZWlnaHQiOjQxMCwiY3JvcFgiOjAsImNyb3BZIjozNDV9fQ==",
-  "dchk": 1,
-  "summary": "Ce mardi, la presse sportive nationale concentre toute son attention sur le triomphe \"fou\" remporté par Benfica sur le Sporting de Braga, au Estádio da Luz, 3-2, grâce à un but de João Palhinha, cinq minutes après les 90, qui a redonné l'écart de trois points au leader de la I League, le FC Porto. \"C'est fou ! - Un jeu de haute qualité, de superbes buts et de l'excitation jusqu'à la fin.\" \"Pedro Lima jette un œil aux onze - Paulo Fonseca prépare déjà le marché d'hiver\". \"Dragon en est déjà au cinquième 'tour' de la saison - Froholdt s'est lancé pour surpasser les chiffres de la saison dernière\".",
-  "mix": 1,
-  "sumsrc": [
-   "benfica-fa39595da9"
-  ],
-  "sv": 4
- },
- {
   "id": "bayern-cd0cdf2a9f",
   "team": "bayern",
   "title": "Luis Díaz et le Bayern secoués après la défaite sur la pelouse de Hoffenheim",
@@ -610,7 +568,7 @@
   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSVZzZ3UyYXJ0LUZSY0JFZWhWWVVJOG1mUzlSLU9uZFlQRlNjNzRPeUJ6T04zQkpNeXNYTG94Z0xuVlB4bTBGS0JIelc4N0hiWWJiSzdRR1NPYkJpRF9Qemp1ZU5jRlJBZkVDX3Z4cnRCNmtWS09xR1RIUzl6cFE1RFNMRDJqTkNiUldEOVQtOE1LQlVh?oc=5",
   "date": "2026-12-15T07:20:00Z",
   "added": 1797327151528,
-  "cat": "transfert",
+  "cat": "club",
   "lang": "de",
   "tr": 1,
   "orig": "FC Bayern: Daum-Affäre: \"Da war Uli eigentlich tot“",
@@ -708,7 +666,7 @@
   "cv": 2,
   "img": "https://www.tz.de/asset/thomas-mueller-sorgt-bei-den-vancouver-whitecaps-fuer-begeisterung-14pjs4rksa1v9wdic5btv20.webp",
   "dchk": 1,
-  "summary": "Thomas Müller vise la Coupe MLS : L'adversaire final du New England Revolution dans l'équipe vérifie la valeur marchande, le salaire et des stars comme Gil, Turner et Harrison. Vancouver – Le rêve du premier titre de champion nord-américain est à portée de main pour Thomas Müller. Avec le New England Revolution, les Canadiens affrontent un adversaire qui ne dégage pas le glamour éblouissant des autres clubs de la ligue, qui est une équipe de premier plan en termes de sport, mais qui n'est que dans le classement supérieur financièrement.",
+  "summary": "Thomas Müller vise la Coupe MLS : L'adversaire final du New England Revolution dans l'équipe vérifie la valeur marchande, le salaire et des stars comme Gil, Turner et Harrison. Vancouver – Le rêve du premier titre de champion nord-américain est à portée de main pour Thomas Müller.",
   "mix": 1,
   "sumsrc": [
    "bayern-639c9d922b"
@@ -858,7 +816,7 @@
   "link": "https://www.goal.com/fr/news/le-bayern-munich-a-perdu-gros-avec-lui-un-flop-du-mercato-devient-un-heros/bltaebf653827c678f2",
   "img": "https://assets.goal.com/images/v3/imago-sport-1087217333/crop/MM5DIMBXGY5DEMRZGM5G433XMU5DAORSGEZA====/imago-image.jpeg",
   "dchk": 1,
-  "summary": "Le journal sportif portugais A Bola a évoqué « la folie à l'Estadio da Luz ». Palhinha a quitté le Bayern Munich pour Benfica cet été contre 14 millions d'euros. Le FC Porto compte actuellement trois points d'avance, tandis que Benfica est deuxième, avec déjà sept points d'avance sur son rival lisboète, le Sporting Lisbonne.",
+  "summary": "Palhinha a quitté le Bayern Munich pour Benfica cet été contre 14 millions d'euros. Le FC Porto compte actuellement trois points d'avance, tandis que Benfica est deuxième, avec déjà sept points d'avance sur son rival lisboète, le Sporting Lisbonne.",
   "mix": 1,
   "sumsrc": [
    "bayern-473eb243f3"
@@ -884,33 +842,6 @@
   "dchk": 1,
   "noread": 1,
   "imgtry": 1
- },
- {
-  "id": "bayern-4ad5d6fd23",
-  "team": "bayern",
-  "title": "Le Bayern ne voulait pas le garder : l'ancien attaquant du FCB fait vraiment monter la pression en Premier League",
-  "source": "tz",
-  "site": "tz.de",
-  "url": "https://www.tz.de/sport/fc-bayern/bayern-verpasste-kaufoption-ex-fcb-stuermer-jackson-glaenzt-94639321.html",
-  "date": "2026-12-15T05:15:46Z",
-  "added": 1797328077985,
-  "cat": "club",
-  "lang": "de",
-  "link": "https://www.tz.de/sport/fc-bayern/bayern-verpasste-kaufoption-ex-fcb-stuermer-jackson-glaenzt-94639321.html",
-  "desc": "Nicolas Jackson glänzt bei Aston Villa mit einem Dreierpack. Beim FC Bayern, wo man die Kaufoption verstreichen ließ, schmerzt die Tor-Gala angesichts der Kane-Verletzung.",
-  "feed_all": 1,
-  "tr": 1,
-  "orig": "Bayern wollte ihn nicht behalten: Ex-FCB-Stürmer dreht in der Premier League richtig auf",
-  "from": "de",
-  "cv": 2,
-  "img": "https://www.tz.de/asset/ex-bayern-stuermer-nicolas-jackson-im-trikot-von-aston-villa-14pjs4rqkmlv9wdic5btv20.webp",
-  "dchk": 1,
-  "summary": "L'ancien attaquant du Bayern Nicolas Jackson brille avec un triplé à Aston Villa. Alors que Munich doit compenser la défaite de Kane, Jackson marque trois fois. Et pendant ce temps, un ancien attaquant anglais prend simplement des photos. L'attaquant sénégalais de 25 ans a réussi un triplé et a propulsé presque à lui seul son équipe vers une victoire nette à l'extérieur en Premier League.",
-  "mix": 1,
-  "sumsrc": [
-   "bayern-4ad5d6fd23"
-  ],
-  "sv": 4
  },
  {
   "id": "benfica-6b7a129a5e",
@@ -1096,6 +1027,23 @@
   "sv": 4,
   "imgtry": 1,
   "ai": "b610b1ff96e8"
+ },
+ {
+  "id": "stuttgart-02eb6a1a82",
+  "team": "stuttgart",
+  "title": "PSV Eindhoven - VfB Stuttgart. Ligue des champions de l'UEFA, premier tour.",
+  "source": "Sky.de",
+  "site": "sport.sky.de",
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE94cjRpQnE0RTJBbmJNMVc4SnQ2VXpfQWt3eUF1eTZaWWdRQ0xFNnNPRG5pU3FTNHM2eTBXT1FtbjhWX2lEdEZwRE1SaDlmWEtkUzBRa1Fhd1hGOEVWaXB4bjAzcTU1d1lQTXQ5LVAxRWxxbVByRVh1S1oySXY?oc=5",
+  "date": "2026-12-14T23:49:42Z",
+  "added": 1797328644486,
+  "cat": "club",
+  "lang": "de",
+  "tr": 1,
+  "orig": "PSV Eindhoven - VfB Stuttgart. UEFA Champions League Round 1.",
+  "from": "de",
+  "cv": 2,
+  "imgtry": 1
  },
  {
   "id": "benfica-b24ff74607",
@@ -1431,63 +1379,6 @@
   "ai": "fbe62225d0e3"
  },
  {
-  "id": "spurs-28c65f8735",
-  "team": "spurs",
-  "title": "Chelsea rejoint Manchester United et Tottenham dans la course à Séga Fall Mbodji",
-  "source": "Senego.com",
-  "site": "senego.com",
-  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORTY2eElKNVdmdjlFT1JVa201YldNYThUWFRkRmd6Uy1JS09UNGR3NDVvNnRSVGVDTzdycGhTb3dZb2Y5LUJKOXJyYzFzZGpVMUFLb1VxM1NaRFUycHFuWWZYdmwwMnhPSnJkMG1QeHBqYU4tNklWSDE0SlJMOGlXZEpfNFVqQTJUa21mT1RaR0ZKX0NObnE2UURyUjBHeThBNEJZMHFzRmRXejQ3bjRkUHdR?oc=5",
-  "date": "2026-12-14T19:39:19Z",
-  "added": 1797287346629,
-  "cat": "transfert",
-  "lang": "fr",
-  "rumeur": true,
-  "tr": 1,
-  "cv": 2,
-  "more": [
-   {
-    "id": "spurs-b38f0e2b06",
-    "title": "Mercato : Après Manchester United et Tottenham, Chelsea fonce sur Séga Fall Mbodji",
-    "source": "wiwsport",
-    "site": "wiwsport.com",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWGdzQ3M1SkNsTHozZS0yaENGUHBuRy1jZmkybVAzMU4tVDBfQlZtdmhDeDJaang2aHBDY2VITUtJQVdfZ1J4UkoxSUJYbkIwWnJkQnRNZXV1eUFPeURsbE5tckpmaUhDWkZnQmtaNTNOSm94dTlSOXM5dHdMb2lQajl4akdROHVmY0EtcXNPWS0tdmRwRmVCUUFMWjNwMzlMXzgtWk1rOUxXTW00eldUcnRIUzdrOGpIU1NESTh6c1g?oc=5",
-    "date": "2026-12-14T19:32:00Z",
-    "link": "https://wiwsport.com/2026/12/14/coupe-du-monde-u17-apres-manchester-united-et-tottenham-chelsea-fonce-sur-sega-fall-mbodji/"
-   },
-   {
-    "id": "spurs-ff4818187b",
-    "title": "Manchester United et Tottenham reçoivent un message clair sur le mercato après le triplé d'un attaquant en Ligue Europa",
-    "source": "Lente Desportiva",
-    "site": "lentedesportiva.com",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVmpmUE56M3hEb2d6d19xTEZXa1NaUnBaaW4xbkkyYWlpMVZoWnFTaEpjYXNfeWd5MnFTV1gyMkRhOEdoTFY3TS1leDAzNDZqc0FudGxhWnRjZU5XQTJpQXZnMXVCVVV1RFFXQkRmUTJ3NXgyNDBxTVprcEl2eWk5cGlGNHZMbjNPOHZxSlNTVWFsaXBiYWtNbTVoZDJiYzFEc2daMkh0Z3hYSEtOQndlVE9wMWNxVVN5ZXYxcXYwVmF3UEs4dThNUC0wV0o3TklSQk1DRkkzQThuTzlQM0hYMzNYSEc?oc=5",
-    "date": "2026-12-14T19:45:00Z",
-    "link": "https://lentedesportiva.com/fr/manchester-united-et-tottenham-recoivent-un-message-clair-sur-le-mercato-apres-le-triple-dun-attaquant-en-ligue-europa/"
-   },
-   {
-    "id": "spurs-1f732b0677",
-    "title": "Manchester United et Tottenham Hotspur souhaitent recruter l'ailier de Chelsea Estevao Willian",
-    "source": "Football-Talk",
-    "site": "football-talk.co.uk",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaXhwb3ZocC15cXZYQlllTXNCZjlVSy1hOHNqa0VZTU81RHlDTlFsR2VUa1JsM3pyMWJndDU0cDFPejB1dGdpV3B4cXZnMVZ2UUdYMWtYSHgtaGVkakMwSmpmLWJ4YU5GamxlRkthc0pGRVBXd3M0VlRHdlYzUHI5TW5BQ09WcXJNNDdIUmZtTkNaRE5QNU5CdGZaaFBIX08zMnVLa0xqczFLN2F2NEVKWHdyM1JrYjNwTy15Vm80TQ?oc=5",
-    "date": "2026-12-15T07:23:28Z",
-    "link": "https://football-talk.co.uk/240823/manchester-united-and-tottenham-hotspur-keen-on-signing-chelsea-winger-estevao-willian/"
-   }
-  ],
-  "link": "https://senego.com/chelsea-rejoint-manchester-united-et-tottenham-dans-la-course-a-sega-fall-mbodji_2034941.html",
-  "dchk": 1,
-  "summary": "Tottenham et Manchester United figurent parmi les clubs en contact avec l'entourage de Séga Fall Mbodji, attaquant sénégalais de 17 ans formé à Génération Foot. Courtisé par de nombreuses formations européennes après son triomphe au Mondial U17, le joueur ne pourra toutefois rejoindre l'Europe qu'en janvier 2028. Par ailleurs, des recruteurs de Tottenham ont également observé l'attaquant d'Hoffenheim Fisnik Asllani en Ligue Europa.",
-  "mix": 4,
-  "sumsrc": [
-   "spurs-1f732b0677",
-   "spurs-28c65f8735",
-   "spurs-b38f0e2b06",
-   "spurs-ff4818187b"
-  ],
-  "sv": 4,
-  "img": "https://lentedesportiva.com/wp-content/uploads/2026/12/lente-e671a888-6f51-4c49-a457-c7ae37fbd0d1.jpg",
-  "ai": "1c7efb98c1fe"
- },
- {
   "id": "stuttgart-6995da231e",
   "team": "stuttgart",
   "title": "Voici la liste secrète des entraîneurs du VfB Stuttgart",
@@ -1702,31 +1593,6 @@
   "ai": "2a65474750a7"
  },
  {
-  "id": "stuttgart-023d61402f",
-  "team": "stuttgart",
-  "title": "Commando Cannstatt : De nouveaux graffitis sont apparus sur le vignoble – les ultras du VfB pulvérisent à nouveau",
-  "source": "Stuttgarter Zeitung",
-  "site": "stuttgarter-zeitung.de",
-  "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMlhXN3p6dVItS0RQQUNwMjV3eUJyZl9BdkRwZGkzelFQR1pHeTVPeXAxN2dFalJUQ2dhV1Jtd3NQUHhZT1Zra2ctZXFQajNCR0sxYnpCaERnZVdHY3hTUUtTSTVMSnN6QVN3bEhCWGRpTlF0Ti1BV2hWaEdOYVJrWnZJWWVmemhCbS1HQkNQSnlQZTNKelRGN09FS041LTdqcXdRMDRuSWwtblJWN1VGMEFHZlNEbVYwaURpWEF2T01DTlg0RTNVSEhlZ2k?oc=5",
-  "date": "2026-12-14T17:01:05Z",
-  "added": 1797328189207,
-  "cat": "club",
-  "lang": "de",
-  "tr": 1,
-  "orig": "Commando Cannstatt: Neues Graffiti am Weinberg aufgetaucht – VfB-Ultras sprayen wieder",
-  "from": "de",
-  "cv": 2,
-  "link": "https://www.stuttgarter-zeitung.de/lokales/stuttgart/commando-cannstatt-graffiti-am-weinberg-vfb-ultras-sprayen-wieder-79856500.html",
-  "img": "https://cdn.stuttgarter-zeitung.de/2026/12/14/c5ce2db4-ad90-4dab-8066-8109c5a090a9.jpg?width=1200&crop=5168%2C2907%2C0%2C534&format=webp&token=8becd05766db860ca17520fffc09ad4f20327a4de550b9fd40589cf29772b38b",
-  "dchk": 1,
-  "summary": "Selon la police, les enquêteurs de la Youth Crime Unit n'ont pas encore parlé au propriétaire. Toutefois, les pulvérisateurs auraient frappé en deux temps. \"L'ampleur des dégâts\", explique le porte-parole de la police Widmann, \"dépend probablement de l'effort nécessaire pour enlever la peinture\". Lors de la recherche des propriétaires concernés, les responsables du district ont d'abord interrogé le Weinfactum Bad Cannstatt sur la Rommelstrasse, comme cela a été confirmé à la demande de notre journal.",
-  "mix": 1,
-  "sumsrc": [
-   "stuttgart-023d61402f"
-  ],
-  "sv": 4
- },
- {
   "id": "stuttgart-759774c6e9",
   "team": "stuttgart",
   "title": "VfB Stuttgart : Deniz Undav sous le feu des critiques en raison de sa méforme",
@@ -1799,35 +1665,6 @@
   ],
   "sv": 4,
   "imgtry": 1
- },
- {
-  "id": "bayern-6c281fa10d",
-  "team": "bayern",
-  "title": "Joshua Kimmich suspendu pendant que le FC Bayern traverse une période difficile",
-  "source": "tz",
-  "site": "tz.de",
-  "url": "https://www.tz.de/sport/fc-bayern/ehefrau-von-bayern-star-kimmich-teilt-ski-foto-mit-ihren-kindern-94638416.html",
-  "date": "2026-12-14T14:47:42Z",
-  "added": 1797260372272,
-  "cat": "coulisses",
-  "lang": "de",
-  "link": "https://www.tz.de/sport/fc-bayern/ehefrau-von-bayern-star-kimmich-teilt-ski-foto-mit-ihren-kindern-94638416.html",
-  "desc": "Joshua Kimmich fehlt dem FC Bayern gerade gesperrt. Während sein Team kriselt, war Ehefrau Lina mit dem Nachwuchs auf der Piste zu sehen.",
-  "feed_all": 1,
-  "tr": 1,
-  "orig": "Lina Kimmich teilt Skifotos ihrer Kinder – doch wo steckt der gesperrte Bayern-Star Joshua?",
-  "from": "de",
-  "cv": 2,
-  "dchk": 1,
-  "summary": "Suspendu après un carton rouge reçu contre le Hamburger SV, Joshua Kimmich manque cruellement au milieu de terrain du FC Bayern. Pendant que son équipe connaît une phase délicate, son épouse Lina a partagé sur les réseaux sociaux des images d'un séjour au ski avec leurs enfants. L'entraîneur Vincent Kompany n'a pas souhaité confirmer si le capitaine s'était vu accorder des vacances anticipées.",
-  "mix": 1,
-  "sumsrc": [
-   "bayern-6c281fa10d"
-  ],
-  "sv": 4,
-  "img": "https://www.tz.de/asset/endlich-wieder-auf-der-piste-unterwegs-der-kimmich-nachwuchs-cd9c40m050admcy5li43jvu.webp",
-  "imgtry": 1,
-  "ai": "6d05349b410e"
  },
  {
   "id": "spurs-8a9e049f08",
@@ -2121,6 +1958,32 @@
   "dchk": 1,
   "noread": 1,
   "imgtry": 1
+ },
+ {
+  "id": "nl-1626d30bfe",
+  "team": "nl",
+  "title": "Le héros champion du ZSC renforce Langnau lors de la Coupe Spengler",
+  "source": "Blick",
+  "site": "blick.ch",
+  "url": "https://www.blick.ch/sport/eishockey/nl/klub-news-neuigkeiten-zu-scl-tigers/y46g7nn",
+  "date": "2026-12-14T13:18:44Z",
+  "added": 1797328603406,
+  "cat": "club",
+  "lang": "de",
+  "link": "https://www.blick.ch/sport/eishockey/nl/klub-news-neuigkeiten-zu-scl-tigers/y46g7nn",
+  "desc": "Die SCL Tigers haben ihre Verstärkungen für den Spengler Cup komplett. Neu wird auch ZSC-Stürmer Chris Baltisberger für die Emmentaler auflaufen.",
+  "tr": 1,
+  "orig": "ZSC-Meisterheld verstärkt Langnau am Spengler Cup",
+  "from": "de",
+  "cv": 2,
+  "img": "https://images.blick.ch/1/agxktnYaHR0cHM6Ly9pbWFnZXMuYmxpY2suY2gvMS9GeWxrOW1FYUhSMGNITTZMeTl2WTJSdUxtVjFMM0IxYkhOamJYTXRkSEpoYm5ObWIzSnRjeTh4TDJveU1tdDBhM1ZVVlZKQ1dIazViRTVIVlhoWlZFazFUa013TTA1SFZYZE1WRkY0VG5wVmRFOUVWbXhPUXpBeVdWUm5kMDVxVlhwWmJVcHBUVmRWZFdGdVFteGFOVXRVUkUwd1MzQk5NRVp2U2xWRVFVMTZkWHBTUTNsNlVXeHJrSUdoTUFjkZUCzQfQAMPD",
+  "dchk": 1,
+  "summary": "Les Tigres SCL ont complété leurs renforts pour la Coupe Spengler. L'attaquant du ZSC Chris Baltisberger jouera également pour l'Emmental. En 2018, il faisait également partie de l'équipe nationale suisse qui a remporté l'argent à la Coupe du monde. A Davos, il y a une réunion de famille.",
+  "mix": 1,
+  "sumsrc": [
+   "nl-1626d30bfe"
+  ],
+  "sv": 4
  },
  {
   "id": "spurs-dd2488311c",
@@ -2733,8 +2596,7 @@
     "url": "https://www.blick.ch/sport/eishockey/nati/nati-verspielt-turniersieg-in-zuerich/h8vkyl9",
     "link": "https://www.blick.ch/sport/eishockey/nati/nati-verspielt-turniersieg-in-zuerich/h8vkyl9",
     "date": "2026-12-13T17:31:32Z",
-    "desc": "Der zweite Erfolg bei einem Turnier der Euro Hockey Tour ist für die Schweiz zum Greifen nah. Doch am Schluss bleibt gegen Finnland trotz Sieg (4:3 n.V.) nur der Frust.",
-    "summary": "Match de l'Euro Hockey Tour contre la République tchèque après un début faible avec 1:3. L'équipe de l'entraîneur Jan Cadieux a été longtemps dominée par la République tchèque et a dû s'incliner 3-1 devant son public. À peine deux minutes se sont écoulées que Michael Fora lance une contre-attaque, que le buteur Nicolas Baechler et Miles Müller exploitent parfaitement et terminent par un superbe une-deux. Comme les Suédois jeudi, les Finlandais ne semblent pas particulièrement inspirés et ne font aucun échec avant, ce qui rend difficile à entendre et à voir. En avantage numérique, les Suisses ont porté le score à 2-0. C'est le trio du ZSC avec Denis Malgin, Dean Kukan et le buteur Sven Andrighetto qui démonte la box finlandaise."
+    "desc": "Der zweite Erfolg bei einem Turnier der Euro Hockey Tour ist für die Schweiz zum Greifen nah. Doch am Schluss bleibt gegen Finnland trotz Sieg (4:3 n.V.) nur der Frust."
    },
    {
     "id": "nl-cf5c05c716",
@@ -2767,15 +2629,16 @@
   ],
   "img": "https://www.watson.ch/fr/imgdb/5316/Z1200,675,2155,1163,607,608/1753438515550961",
   "dchk": 1,
-  "summary": "Lors des Swiss Ice Hockey Games, la Nati a laissé entrevoir le visage que Jan Cadieux souhaite donner à son équipe: un hockey rapide, offensif et agressif. Michael Fora récupère le puck en imposant sa présence physique dans sa propre zone et, aussitôt, les cinq joueurs de champ suisses se projettent vers l’avant. Au terme d’un une-deux avec Miles Müller, Nicolas Baechler ouvre le score. Lors de la victoire 4-3 après prolongation face aux champions du monde, qui avaient privé la Suisse du titre mondial en mai dernier, cette philosophie a longtemps porté ses fruits.",
-  "mix": 4,
+  "summary": "Lors des Swiss Ice Hockey Games, la Nati a laissé entrevoir le visage que Jan Cadieux souhaite donner à son équipe: un hockey rapide, offensif et agressif. Match de l'Euro Hockey Tour contre la République tchèque après un début faible avec 1:3. Sven Andrighetto double la mise en supériorité numérique, avant que Damien Riat ne porte le score à 3-0 au terme d’une longue séquence de domination. En avantage numérique, les Suisses ont porté le score à 2-0.",
+  "mix": 5,
   "sumsrc": [
    "nl-5a5f9517e7",
    "nl-97501581f3",
-   "nl-cf5c05c716"
+   "nl-b86168e5eb",
+   "nl-cf5c05c716",
+   "nl-dbf72d3b05"
   ],
-  "sv": 4,
-  "summary1": "Lors des Swiss Ice Hockey Games, la Nati a laissé entrevoir le visage que Jan Cadieux souhaite donner à son équipe: un hockey rapide, offensif et agressif. Michael Fora récupère le puck en imposant sa présence physique dans sa propre zone et, aussitôt, les cinq joueurs de champ suisses se projettent vers l’avant. Au terme d’un une-deux avec Miles Müller, Nicolas Baechler ouvre le score. Lors de la victoire 4-3 après prolongation face aux champions du monde, qui avaient privé la Suisse du titre mondial en mai dernier, cette philosophie a longtemps porté ses fruits. «Nous devons être plus matures, lance-t-il. «Nous avons montré beaucoup de bonnes choses», avait relevé Philipp Kurashev à l’issue de la rencontre, tout en reconnaissant quelques imprécisions dans les passes et de petits problèmes de coordination."
+  "sv": 4
  },
  {
   "id": "nl-3d1ca7e04b",
@@ -3334,33 +3197,6 @@
   "imgtry": 1
  },
  {
-  "id": "nl-88df6f6e5f",
-  "team": "nl",
-  "title": "17e journée de Super League – Après une erreur du gardien de Thoune: Lugano de retour au classement",
-  "source": "SRF",
-  "site": "srf.ch",
-  "url": "https://www.srf.ch/sport/fussball/super-league/17-runde-in-der-super-league-nach-patzer-von-thuns-goalie-lugano-zurueck-auf-dem-leaderthron",
-  "date": "2026-12-13T17:31:06Z",
-  "added": 1797185254466,
-  "cat": "club",
-  "lang": "de",
-  "link": "https://www.srf.ch/sport/fussball/super-league/17-runde-in-der-super-league-nach-patzer-von-thuns-goalie-lugano-zurueck-auf-dem-leaderthron",
-  "desc": "Lugano siegt gegen Thun 2:1 und ist wieder Leader. Renato Steffen und Tim Spycher spielen die Hauptrollen.",
-  "tr": 1,
-  "orig": "17. Runde in der Super League – Nach Patzer von Thuns Goalie: Lugano zurück auf dem Leaderthron",
-  "from": "de",
-  "cv": 2,
-  "dchk": 1,
-  "summary": "Après deux récents nuls en Super League, Lugano a retrouvé le chemin de la victoire. Les jambes fatiguées des deux équipes sont également devenues visibles par la suite. Le jeu est resté décousu, les joueurs ont échangé quelques plaisanteries au lieu de gourmandises footballistiques. Thoune a failli égaliser à la 90e minute.",
-  "mix": 1,
-  "sumsrc": [
-   "nl-88df6f6e5f"
-  ],
-  "sv": 4,
-  "img": "https://www.srf.ch/static/cms/images/960w/aeec37.jpg",
-  "imgtry": 1
- },
- {
   "id": "yverdon-a49e0eb0d7",
   "team": "yverdon",
   "title": "Schéma de jeu | Yverdon Sport FC - FC Rapperswil-Jona 1:1",
@@ -3393,7 +3229,14 @@
   ],
   "sv": 4,
   "img": "https://c.nau.ch/i/8k9aNo/1360/680/yverdon-sport-fc-rapperswil-jona.jpg",
-  "imgtry": 1
+  "imgtry": 1,
+  "game": {
+   "opp": "Rapperswil-Jona",
+   "score": "1-1",
+   "result": "N",
+   "home": true,
+   "comp": "Challenge League"
+  }
  },
  {
   "id": "nl-566fa17007",
@@ -3559,6 +3402,31 @@
   "imgtry": 1
  },
  {
+  "id": "nl-0160eba4da",
+  "team": "nl",
+  "title": "Simon Knak : un cadre de la Nati s'en va, un autre s'affirme de plus en plus",
+  "source": "Blick",
+  "site": "blick.ch",
+  "url": "https://www.blick.ch/fr/sport/hockey/hockey-un-cadre-de-la-nati-sen-va-un-autre-saffirme-de-plus-en-plus/y3kyzqd",
+  "date": "2026-12-13T10:22:22Z",
+  "added": 1797328602330,
+  "cat": "club",
+  "lang": "fr",
+  "link": "https://www.blick.ch/fr/sport/hockey/hockey-un-cadre-de-la-nati-sen-va-un-autre-saffirme-de-plus-en-plus/y3kyzqd",
+  "desc": "Gaëtan Haas fera ses adieux à la Nati dimanche. Une page se tourne pour l'ancien pilier de la sélection suisse. Pendant ce temps, Simon Knak prend toujours davantage d'importance au sein de l'équipe nationale.",
+  "tr": 1,
+  "cv": 2,
+  "img": "https://images.blick.ch/1/QUHktnXaHR0cHM6Ly9pbWFnZXMuYmxpY2suY2gvMS85X1drOW1EYUhSMGNITTZMeTl2WTJSdUxtVjFMM0IxYkhOamJYTXRkSEpoYm5ObWIzSnRjeTh4TDBSRk5tdDBhM1ZVVlZKQ1dIazRNazVVWjNkT2VtZDRUV2t3ZDFsVWFHMU1WRkpxVDBSRmRGbFhXVEpPYVRGcFRXcFZkMWxYVFhkWmJVa3pUWHBWZFdGdVFteGFOVXRVUkUwd1NXTnpNRVZGTlZWRVFVRkVUa1UwYWs1RGRqQ1FnYUV3QneRlQLNB9AAw8M",
+  "dchk": 1,
+  "summary": "Pendant ce temps, Simon Knak prend toujours davantage d'importance au sein de l'équipe nationale. Battue 1-3 par la Tchéquie samedi, la Nati a montré deux visages. Puis celui d'une formation nettement plus entreprenante. Dès le deuxième tiers, les Suisses ont pris le jeu à leur compte, sans toutefois parvenir à refaire leur retard, faute d'efficacité devant le but.",
+  "mix": 1,
+  "sumsrc": [
+   "nl-0160eba4da"
+  ],
+  "sv": 4,
+  "named": 1
+ },
+ {
   "id": "ski-ddc0329107",
   "team": "ski",
   "title": "Gravement blessé, Timon Haugan ,la star du slalom, doit mettre fin à sa saison",
@@ -3689,6 +3557,24 @@
   ],
   "sv": 4,
   "more": [],
+  "imgtry": 1
+ },
+ {
+  "id": "benfica-422ca77fdc",
+  "team": "benfica",
+  "title": "La rumeur de la semaine : Benfica convainc Alan Lescano de quitter Pedro Emanuel ?",
+  "source": "Notícias ao Minuto",
+  "site": "noticiasaominuto.com",
+  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcEtOdVdJYy1jbXhUd1NPQTY5WGlVaXN0Y0hlZ1F6WTdZMUtQRGNQOUstcnVjQWxVeS1saUh1UHE0R0hPY3IxUmJZMU5sN0xLNUc1TGJPVVozLUlsRF90dHVKN1Y1Z1AyRzA1SlFGV05hMDE0THRPQWswblU2eWZlU1NqQTI2WjdLUVE4dWtBOG1vdkVCcnhJV2ZXaUR2UTZGZzRFa3c2ajc2cHRscGdlMkdjS3JVa2ZwdWllNA?oc=5",
+  "date": "2026-12-13T07:19:00Z",
+  "added": 1797328550370,
+  "cat": "transfert",
+  "lang": "pt",
+  "tr": 1,
+  "orig": "O rumor da semana: Benfica convence Alan Lescano a deixar Pedro Emanuel?",
+  "from": "pt-PT",
+  "rumeur": true,
+  "cv": 2,
   "imgtry": 1
  },
  {
