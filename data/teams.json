@@ -605,6 +605,7 @@
    "judo",
    "juniores",
    "juniors",
+   "lfm",
    "liga bpi",
    "m15",
    "m16",
@@ -694,7 +695,7 @@
    "\"Yverdon Sport\"",
    "\"Yverdon-Sport\" football",
    "Yverdon Challenge League",
-   "\"Yverdon Sport\" site:24heures.ch OR site:blick.ch OR site:laregion.ch OR site:rts.ch OR site:lematin.ch OR site:lfm.ch",
+   "\"Yverdon Sport\" site:24heures.ch OR site:blick.ch OR site:laregion.ch OR site:rts.ch OR site:lematin.ch",
    "de:\"Yverdon\" Challenge League",
    "\"Yverdon\" Abascal",
    "\"Yverdon-Sport\" OR \"Yverdon Sport\" transfert OR blessure OR match"
@@ -708,11 +709,6 @@
    {
     "name": "Blick",
     "url": "https://www.blick.ch/fr/sport/football/rss.xml",
-    "lang": "fr"
-   },
-   {
-    "name": "LFM",
-    "url": "https://www.lfm.ch/feed/",
     "lang": "fr"
    },
    {
@@ -737,7 +733,7 @@
    "LHC hockey Lausanne",
    "\"Lausanne HC\" site:24heures.ch OR site:rts.ch OR site:blick.ch OR site:lematin.ch",
    "\"Lausanne HC\" transfert OR prolongation OR contrat OR blessé",
-   "\"Lausanne HC\" site:hockeyfans.ch OR site:sport.ch OR site:planetehockey.com OR site:lfm.ch OR site:watson.ch",
+   "\"Lausanne HC\" site:hockeyfans.ch OR site:sport.ch OR site:planetehockey.com OR site:watson.ch",
    "de:\"Lausanne HC\" Eishockey",
    "\"Lausanne HC\" tifo OR supporters OR chorégraphie",
    "\"Lausanne HC\" rumeur OR intéressé OR piste OR \"selon nos informations\"",
@@ -828,6 +824,7 @@
    "juniors",
    "lausanne sport",
    "lausanne-sport",
+   "lfm",
    "lhc academy",
    "lionnes",
    "lions de zurich",
@@ -990,11 +987,6 @@
     "name": "watson",
     "url": "https://www.watson.ch/fr/api/2.0/rss/index.xml?tag=Sport",
     "lang": "fr"
-   },
-   {
-    "name": "LFM",
-    "url": "https://www.lfm.ch/feed/",
-    "lang": "fr"
    }
   ]
  },
@@ -1085,6 +1077,7 @@
    "hcfg",
    "juniors",
    "khl",
+   "lfm",
    "ligue nationale de football",
    "lionnes",
    "lucarne grenat",

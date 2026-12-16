@@ -75,7 +75,7 @@ NOISE = ["pronostic", "prognostico", "vorhersage", "prediction", "tipp ", "palpi
          "emprego", "offre d'emploi", "oferta de emprego", "telepizza", "apartamento", "moradia", "imobiliario"]
 BAD_SOURCES = ["facebook", "youtube", "instagram", "tiktok", "twitter", "reddit", "pinterest", "sportskeeda",
                "newsnow", "dailymotion", "bettingexpert", "oddschecker", "flashscore", "sofascore", "livescore"]
-TRUSTED = ["swisshabs", "hockeyfans", "planete hockey", "planetehockey", "rts", "lfm", "equipe", "rmc", "eurosport", "footmercato", "foot mercato", "le parisien", "20 minutes", "24 heures", "blick",
+TRUSTED = ["swisshabs", "hockeyfans", "planete hockey", "planetehockey", "rts", "equipe", "rmc", "eurosport", "footmercato", "foot mercato", "le parisien", "20 minutes", "24 heures", "blick",
            "le matin", "rts.ch", "rts sport", "watson", "le temps", "la region", "planete hockey", "kicker", "sport bild", "bild",
            "abendzeitung", "tz.de", "merkur", "sky", "sport1", "suddeutsche", "sueddeutsche", "fcbinside", "spox",
            "bbc", "guardian", "football.london", "evening standard", "athletic", "independent", "telegraph",
@@ -339,7 +339,7 @@ OTHER_SPORTS = ["hoquei", "hoquei em patins", "basquetebol", "basket", "basketba
                 "feminino", "feminina", "women's", "frauen", "basquete", "pallavolo", "pallacanestro", "rugby", "raguebi",
                 "rugbi", "vrac"]
 
-LOW_SRC = ["fcbinside", "fcinside", "tribuna", "fichajes", "sportwitness", "sport witness", "teamtalk", "caughtoffside",
+LOW_SRC = ["lfm", "lfm.ch", "fcbinside", "fcinside", "tribuna", "fichajes", "sportwitness", "sport witness", "teamtalk", "caughtoffside",
            "footballinsider", "hitc", "givemesport", "footballfancast", "tottenhamhotspurnews", "spurs-web", "glorioso1904",
            "africafoot", "90min", "fussballtransfers", "eplindex", "canoticias", "dailystar", "express.co.uk", "senego",
            "rdcsport", "footnews.be", "score.fr", "football-talk", "sport-ivoire", "ysscores", "tufutbolero", "footballtransfers"]
