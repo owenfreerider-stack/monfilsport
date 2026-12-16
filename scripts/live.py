@@ -77,7 +77,7 @@ def notify():
     if extra > 0:
         lines.append(f"+ {extra} autre{'s' if extra > 1 else ''} news dans l'appli")
     body = {"topic": topic, "title": f"News Sport · {names[str(slot)]}", "message": "\n".join(lines),
-            "click": SITE, "tags": ["newspaper"], "priority": 3}
+            "tags": ["newspaper"], "priority": 3}
     try:
         req = urllib.request.Request("https://ntfy.sh/", data=json.dumps(body).encode("utf-8"),
                                      headers={"Content-Type": "application/json", "User-Agent": UA})
@@ -162,7 +162,7 @@ def hockey_live():
 
 def test_notif():
     topic = load("notif.json", {}).get("topic")
-    body = {"topic": topic, "title": "News Sport · Test", "click": SITE, "tags": ["newspaper"],
+    body = {"topic": topic, "title": "News Sport · Test", "tags": ["newspaper"],
             "message": "Ça marche ! Tu recevras le point des news à 8h, 12h, 16h et 20h."}
     req = urllib.request.Request("https://ntfy.sh/", data=json.dumps(body).encode("utf-8"),
                                  headers={"Content-Type": "application/json", "User-Agent": UA})
