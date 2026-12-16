@@ -1666,6 +1666,72 @@ def ai_rewrite(news, cache, teams, limit=60):
     print(f"IA ({'Claude' if AI_KEY else 'Gemini ' + (GEM_MODELS[0] if GEM_MODELS else '?')}): {done} news reecrites")
     return [d for d in news if not d.get("drop")]
 
+DEDUPE_PROMPT = """Voici des news recentes sur {team}, numerotees :
+
+{items}
+
+Trouve les news qui racontent LA MEME information (meme fait, meme match, meme transfert, meme blessure), meme si elles
+sont ecrites differemment ou dans d'autres langues. Deux news sur le meme joueur mais avec des faits differents ne sont
+PAS la meme information. Reponds uniquement avec un objet JSON : {{"groupes": [[numeros des news identiques], ...]}}
+(seulement les groupes d'au moins 2 news ; {{"groupes": []}} s'il n'y a aucun doublon)."""
+
+def ai_dedupe(news, teams):
+    """Dernier filet contre les doublons : l'IA lit les titres de chaque club et regroupe ceux qui disent la meme chose."""
+    seen = load("dedupe.json", {})
+    now = datetime.now(timezone.utc)
+    merged = 0
+    for t in teams:
+        if AI_STATE["blocked"] or time_left() < -4 * 60:
+            break
+        mine = []
+        for d in news:
+            try:
+                dt = datetime.fromisoformat(d["date"].replace("Z", "+00:00"))
+            except Exception:
+                continue
+            if d["team"] == t["id"] and not d.get("drop") and now - dt < timedelta(hours=72):
+                mine.append(d)
+        mine = mine[:35]
+        if len(mine) < 2:
+            continue
+        key = hashlib.sha1("|".join(sorted(d["id"] for d in mine)).encode()).hexdigest()[:10]
+        if seen.get(t["id"]) == key:
+            continue
+        items = "\n".join(f"{k + 1}. {d['title']}" + (f" — {(d.get('summary') or '')[:160]}" if d.get("summary") else "")
+                          for k, d in enumerate(mine))
+        try:
+            r = ai_call(DEDUPE_PROMPT.format(team=t["name"], items=items))
+        except AIBusy:
+            AI_STATE["blocked"] = True
+            break
+        except Exception as e:
+            print(f"  ! doublons {t['id']}: {e}", file=sys.stderr)
+            continue
+        seen[t["id"]] = key
+        for g in (r or {}).get("groupes", []) if isinstance(r, dict) else []:
+            try:
+                idx = sorted({int(x) - 1 for x in g if 0 < int(x) <= len(mine)})
+            except Exception:
+                continue
+            grp = [mine[i] for i in idx if not mine[i].get("drop")]
+            if len(grp) < 2:
+                continue
+            head = max(grp, key=lambda d: (bool(d.get("summary")), len(d.get("more", [])), bool(d.get("img"))))
+            for b in grp:
+                if b is head:
+                    continue
+                c = {k: b[k] for k in ("id", "title", "source", "site", "url", "link", "date", "desc") if b.get(k)}
+                head.setdefault("more", []).append(c)
+                head["more"].extend(b.get("more", []))
+                if not head.get("img") and b.get("img"):
+                    head["img"] = b["img"]
+                b["drop"] = 1
+                merged += 1
+        time.sleep(0.3 if AI_KEY else 4)
+    save("dedupe.json", seen)
+    print(f"doublons regroupes par l'IA: {merged}")
+    return [d for d in news if not d.get("drop")]
+
 DIGEST_PROMPT = """Tu ecris pour un fan de {team} qui n'a que 10 secondes. Voici les news des dernieres 24 heures sur {team} :
 
 {items}
@@ -2723,6 +2789,10 @@ def main():
         save("tsdb_ids.json", ids)
     if os.environ.get("ONLY") != "matches" and (AI_KEY or GEM_KEY):
         # a la fin (apres les matchs) : l'IA ecrit le resume du jour de chaque club, puis reecrit titres et resumes
+        try:
+            save("news.json", ai_dedupe(load("news.json", []), teams))
+        except Exception as e:
+            print(f"  ! doublons IA: {e}", file=sys.stderr)
         try:
             daily_digest(load("news.json", []), teams)
         except Exception as e:
