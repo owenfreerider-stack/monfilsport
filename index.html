@@ -733,7 +733,7 @@ body.clubbed .top{border-bottom-color:color-mix(in srgb,var(--club) 45%,transpar
 .lr small{display:block;font-size:10.5px;opacity:.6;margin-top:4px}
 .lsc{font:800 22px/1 "Barlow Condensed",sans-serif;font-style:normal;letter-spacing:.02em;padding:4px 9px;border-radius:9px;background:color-mix(in srgb,var(--c) 22%,transparent);white-space:nowrap}.lsc small{opacity:.6;margin:0 3px}.lsc.on{box-shadow:0 0 0 1px #e11d48 inset}
 .lclk{display:block;font:700 12px/1.2 system-ui,sans-serif;color:#ff6b81;margin-top:4px}.lfin{font:700 12px system-ui,sans-serif;color:var(--soft)}
-.ntf{border-radius:14px;padding:10px 14px;margin:0 0 14px;background:color-mix(in srgb,var(--gold,#d4af37) 10%,transparent);border:1px solid color-mix(in srgb,var(--gold,#d4af37) 45%,transparent);font-size:14px}.ntf p{margin:2px 0 6px}.ntf ol{margin:0;padding-left:20px}.ntf li{margin:4px 0}.ntf code{font-weight:700;user-select:all;padding:1px 6px;border-radius:6px;background:rgba(127,127,127,.18)}.ntf-c{margin-left:6px;font:600 12px system-ui;border:0;border-radius:8px;padding:3px 9px;background:var(--acc,#b6f23a);color:#111;cursor:pointer}
+.ntf{border-radius:14px;padding:10px 14px;margin:0 0 14px;background:color-mix(in srgb,var(--gold,#d4af37) 10%,transparent);border:1px solid color-mix(in srgb,var(--gold,#d4af37) 45%,transparent);font-size:14px}.ntf p{margin:2px 0 6px}.ntf ol{margin:0;padding-left:20px}.ntf li{margin:4px 0}.ntf code{font-weight:700;user-select:all;padding:1px 6px;border-radius:6px;background:rgba(127,127,127,.18)}.allr.done{background:color-mix(in srgb,var(--acc,#b6f23a) 25%,transparent)}.ntf-c{margin-left:6px;font:600 12px system-ui;border:0;border-radius:8px;padding:3px 9px;background:var(--acc,#b6f23a);color:#111;cursor:pointer}
 </style>
 </head>
 <body>
@@ -779,8 +779,10 @@ body.clubbed .top{border-bottom-color:color-mix(in srgb,var(--club) 45%,transpar
   <div class="set-head"><h2>Réglages</h2><button class="sh-x" data-sclose aria-label="Fermer">✕</button></div>
   <div class="cred" id="cred" hidden></div>
   <h3 class="set-t">Notifications</h3>
-  <div class="ntf"><p>Le point des news à <b>8h · 12h · 16h · 20h</b>, gratuit. Il faut l'appli gratuite <b>ntfy</b>.</p>
-  <ol><li>Installe <b>ntfy</b> depuis l'App Store.</li><li>Dans ntfy, touche <b>+</b> et entre le nom : <code id="ntfT">newssport-1fc91f05</code> <button type="button" class="ntf-c" id="ntfC">Copier</button></li><li>Autorise les notifications. C'est tout.</li></ol></div>
+  <div class="ntf"><p>Le point des news à <b>8h · 12h · 16h · 20h</b>, directement dans News Sport. Gratuit.</p>
+  <button type="button" class="allr big" id="pushOn">🔔 Activer les notifications</button>
+  <p class="set-note" id="pushMsg" style="text-align:left;margin:6px 0 0"></p>
+  <details style="margin-top:8px"><summary style="font-size:13px;opacity:.75">Ou avec l'appli ntfy</summary><p style="font-size:13px;margin:6px 0 0">Dans ntfy, touche <b>+</b> et entre : <code id="ntfT">newssport-1fc91f05</code> <button type="button" class="ntf-c" id="ntfC">Copier</button></p></details></div>
   <h3 class="set-t">News lues</h3>
   <button class="allr big" id="allread">✓ Tout marquer comme lu</button>
   <label class="tgl"><input type="checkbox" id="hideReadT"><span>Cacher les news déjà vues</span></label>
@@ -895,6 +897,22 @@ function teamTile(name,logo,col){return `<span class="tt">${logo?`<img src="${es
 // sur Tout : les matchs et courses du jour, en un coup d'oeil
 function countdown(d){const m=Math.round((d-Date.now())/6e4);if(m<=0)return'';if(m<60)return`dans ${m} min`;const h=Math.floor(m/60),r=m%60;return`dans ${h} h${r?' '+String(r).padStart(2,'0'):''}`}
 document.addEventListener('click',e=>{if(e.target&&e.target.id==='ntfC'){const t=document.getElementById('ntfT').textContent;try{navigator.clipboard.writeText(t).then(()=>{e.target.textContent='Copié ✓'}).catch(()=>{})}catch(_){}}});
+const VAPID='BF9OXpJA5ibT_H327iOfgD6taRrfl_Mkk83kgGP7Eg4PDrl06Qw-r4KSPiBqkXVZyxB4XllXgXcDGFDuWvCtzAE',PUSH_T='newssport-1fc91f05-sub';
+function pushUI(){const b=$('pushOn'),m=$('pushMsg');if(!b)return;const st=window.matchMedia&&matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+ if(!('serviceWorker' in navigator)||!('PushManager' in window)||!('Notification' in window)){b.hidden=true;m.textContent=st?"Ton téléphone ne permet pas les notifications ici. Mets à jour iOS (16.4 ou plus).":"Ouvre News Sport depuis son icône sur l'écran d'accueil, puis reviens ici.";return}
+ let on=false;try{on=localStorage.getItem('pushOn')==='1'}catch(e){}
+ if(on&&Notification.permission==='granted'){b.textContent='✓ Notifications activées';b.classList.add('done');m.textContent="Tu recevras le point des news à 8h, 12h, 16h et 20h. Touche le bouton pour réactiver si besoin."}
+ else if(Notification.permission==='denied'){m.textContent="Les notifications sont bloquées. Réglages de l'iPhone → Notifications → News Sport → Autoriser."}}
+async function pushSub(){const b=$('pushOn'),m=$('pushMsg');try{b.disabled=true;m.textContent='Activation…';
+ const p=await Notification.requestPermission();if(p!=='granted'){m.textContent="Il faut autoriser les notifications. Réglages de l'iPhone → Notifications → News Sport.";b.disabled=false;return}
+ const reg=await navigator.serviceWorker.ready;const k=Uint8Array.from(atob(VAPID.replace(/-/g,'+').replace(/_/g,'/')+'='.repeat((4-VAPID.length%4)%4)),c=>c.charCodeAt(0));
+ let sub=await reg.pushManager.getSubscription();if(!sub)sub=await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:k});
+ const body=JSON.stringify(sub);let ok=false;try{const r=await fetch('https://ntfy.sh/'+PUSH_T,{method:'POST',body});ok=r.ok}catch(e){}
+ if(!ok){try{await fetch('https://ntfy.sh/'+PUSH_T,{method:'POST',body,mode:'no-cors'});ok=true}catch(e){}}
+ if(!ok){m.textContent="Pas réussi à envoyer l'inscription. Vérifie ta connexion et réessaie.";b.disabled=false;return}
+ try{localStorage.setItem('pushOn','1')}catch(e){}b.disabled=false;pushUI();m.textContent="C'est fait ✓ Une notification d'essai arrive dans les 10 minutes."}
+ catch(e){m.textContent='Erreur : '+(e&&e.message||e);b.disabled=false}}
+document.addEventListener('click',e=>{if(e.target&&e.target.id==='pushOn')pushSub()});setTimeout(pushUI,500);
 const LIVE={};const ESPN_T={bayern:'132',stuttgart:'134',spurs:'367',palace:'384',benfica:'1929'};
 async function pollLive(){try{const now=Date.now();const want={foot:[],hockey:[]};
  for(const t of teams){const n=(matches[t.id]||{}).next;const d=n&&toD(n.date);if(!d||!hasTime(n.date))continue;if(now<d-6e5||now>+d+(t.sport==='hockey'?3.5:2.6)*36e5)continue;if(t.sport==='foot')want.foot.push(t);else if(t.id==='lhc'||t.id==='zsc')want.hockey.push(t)}

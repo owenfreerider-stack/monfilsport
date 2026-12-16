@@ -79,9 +79,10 @@ def notify():
     body = {"topic": topic, "title": f"News Sport · {names[str(slot)]}", "message": "\n".join(lines),
             "tags": ["newspaper"], "priority": 3}
     try:
-        req = urllib.request.Request("https://ntfy.sh/", data=json.dumps(body).encode("utf-8"),
-                                     headers={"Content-Type": "application/json", "User-Agent": UA})
-        urllib.request.urlopen(req, timeout=20).read()
+        if send_push(body["title"], body["message"]) == 0:  # pas (encore) de notif dans l'appli : ntfy
+            req = urllib.request.Request("https://ntfy.sh/", data=json.dumps(body).encode("utf-8"),
+                                         headers={"Content-Type": "application/json", "User-Agent": UA})
+            urllib.request.urlopen(req, timeout=20).read()
         st["last"] = int(now.timestamp() * 1000)
         print(f"notif {slot}h envoyee ({len(pick)} news)")
     except Exception as e:
@@ -160,17 +161,89 @@ def hockey_live():
     return False
 
 
+# ---------- notifications dans l'appli (Web Push, gratuit) ----------
+def collect_subs():
+    """L'appli depose son inscription sur ntfy (gardee 12h) ; on la range dans data/push.json."""
+    topic = load("notif.json", {}).get("topic")
+    if not topic:
+        return []
+    db = load("push.json", {"subs": []})
+    known = {x.get("endpoint") for x in db["subs"]}
+    new = []
+    try:
+        raw = get(f"https://ntfy.sh/{topic}-sub/json?poll=1&since=12h", timeout=20).decode("utf-8")
+    except Exception as e:
+        print(f"! inscriptions: {e}", file=sys.stderr)
+        return []
+    for line in raw.splitlines():
+        try:
+            ev = json.loads(line)
+            sub = json.loads(ev.get("message") or "")
+        except Exception:
+            continue
+        ep = sub.get("endpoint") if isinstance(sub, dict) else None
+        keys = sub.get("keys") if isinstance(sub, dict) else None
+        if not ep or not str(ep).startswith("https://") or not isinstance(keys, dict) or ep in known:
+            continue
+        known.add(ep)
+        new.append({"endpoint": ep, "keys": {"p256dh": keys.get("p256dh", ""), "auth": keys.get("auth", "")}})
+    if new:
+        db["subs"] = db["subs"] + new
+        save("push.json", db)
+        print(f"{len(new)} nouvelle(s) inscription(s)")
+    return new
+
+
+def send_push(title, body, subs=None):
+    key = os.environ.get("VAPID_PRIVATE", "").strip()
+    db = load("push.json", {"subs": []})
+    subs = db["subs"] if subs is None else subs
+    if not key or not subs:
+        return 0
+    try:
+        from pywebpush import webpush, WebPushException
+    except Exception as e:
+        print(f"! pywebpush: {e}", file=sys.stderr)
+        return 0
+    ok, dead = 0, set()
+    data = json.dumps({"title": title, "body": body, "url": "./"}, ensure_ascii=False)
+    for sub in subs:
+        try:
+            webpush(sub, data, vapid_private_key=key, ttl=6 * 3600,
+                    vapid_claims={"sub": "mailto:actions@users.noreply.github.com"})
+            ok += 1
+        except WebPushException as e:
+            code = getattr(getattr(e, "response", None), "status_code", 0)
+            print(f"! push {code}: {str(e)[:160]}", file=sys.stderr)
+            if code in (404, 410):
+                dead.add(sub.get("endpoint"))
+        except Exception as e:
+            print(f"! push: {e}", file=sys.stderr)
+    if dead:
+        db["subs"] = [x for x in db["subs"] if x.get("endpoint") not in dead]
+        save("push.json", db)
+    print(f"push : {ok} envoye(s)")
+    return ok
+
+
 def test_notif():
     topic = load("notif.json", {}).get("topic")
     body = {"topic": topic, "title": "News Sport · Test", "tags": ["newspaper"],
             "message": "Ça marche ! Tu recevras le point des news à 8h, 12h, 16h et 20h."}
-    req = urllib.request.Request("https://ntfy.sh/", data=json.dumps(body).encode("utf-8"),
-                                 headers={"Content-Type": "application/json", "User-Agent": UA})
-    urllib.request.urlopen(req, timeout=20).read()
+    if send_push(body["title"], body["message"]) == 0:
+        req = urllib.request.Request("https://ntfy.sh/", data=json.dumps(body).encode("utf-8"),
+                                     headers={"Content-Type": "application/json", "User-Agent": UA})
+        urllib.request.urlopen(req, timeout=20).read()
     print("notif test envoyee")
 
 
 if __name__ == "__main__":
+    try:
+        fresh_subs = collect_subs()
+        if fresh_subs:  # bienvenue : une notif d'essai pour le nouveau telephone
+            send_push("News Sport", "Notifications activées ✓ Le point des news arrive à 8h, 12h, 16h et 20h.", fresh_subs)
+    except Exception as e:
+        print(f"! push: {e}", file=sys.stderr)
     if os.environ.get("NOTIF_TEST"):
         test_notif()
     for f in (notify, hockey_live):
