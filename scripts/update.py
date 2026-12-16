@@ -1564,9 +1564,12 @@ def ai_call(prompt):
             raise AIBusy("credit Claude epuise et pas de cle Gemini")
         AI_STATE["engine"] = "Gemini"
         return gemini_call(prompt)
-    body = json.dumps({"model": AI_MODEL, "max_tokens": 1200,
-                       "system": "Tu reponds uniquement avec l'objet JSON demande, sans aucun texte avant ou apres.",
-                       "messages": [{"role": "user", "content": prompt}]}).encode()
+    req = {"model": AI_MODEL, "max_tokens": 700,
+           "system": "Tu reponds uniquement avec l'objet JSON demande, court, sans aucun texte avant ou apres, sans reflexion ecrite.",
+           "messages": [{"role": "user", "content": prompt}]}
+    if not AI_STATE.get("no_think_param"):
+        req["thinking"] = {"type": "disabled"}  # pas de reflexion payante : on veut juste le JSON
+    body = json.dumps(req).encode()
     try:
         raw = get("https://api.anthropic.com/v1/messages", timeout=40, data=body,
                   headers={"x-api-key": AI_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json"})
@@ -1575,6 +1578,9 @@ def ai_call(prompt):
             msg = e.read().decode("utf-8", "replace")[:300]
         except Exception:
             msg = ""
+        if e.code == 400 and "thinking" in msg and not AI_STATE.get("no_think_param"):
+            AI_STATE["no_think_param"] = True  # parametre refuse par ce modele : on refait sans
+            return ai_call(prompt)
         if e.code in (400, 401, 402, 403) and (e.code != 400 or re.search(r"credit|balance|billing", msg, re.I)):
             # plus de credit (ou cle refusee) : on continue avec Gemini gratuit jusqu'a la recharge
             AI_STATE["claude_off"] = f"HTTP {e.code}: {msg[:120]}"
@@ -1583,6 +1589,9 @@ def ai_call(prompt):
         raise
     AI_STATE["engine"] = "Claude"
     out = json.loads(raw)
+    if not AI_STATE.get("logged"):
+        AI_STATE["logged"] = True
+        print(f"  IA: blocs {[b.get('type') for b in out.get('content', [])]}, fin {out.get('stop_reason')}, usage {out.get('usage')}")
     u = out.get("usage") or {}
     AI_STATE["in"] = AI_STATE.get("in", 0) + int(u.get("input_tokens") or 0)
     AI_STATE["out"] = AI_STATE.get("out", 0) + int(u.get("output_tokens") or 0)
