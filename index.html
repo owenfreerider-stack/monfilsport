@@ -781,7 +781,7 @@ body.clubbed .top{border-bottom-color:color-mix(in srgb,var(--club) 45%,transpar
   <h3 class="set-t">Notifications</h3>
   <div class="ntf"><p>Le point des news à <b>8h · 12h · 16h · 20h</b>, directement dans News Sport. Gratuit.</p>
   <button type="button" class="allr big" id="pushOn">🔔 Activer les notifications</button>
-  <p class="set-note" id="pushMsg" style="text-align:left;margin:6px 0 0"></p><p class="set-note" style="text-align:left;margin:4px 0 0;opacity:.5;font-size:11px">Version 28</p>
+  <p class="set-note" id="pushMsg" style="text-align:left;margin:6px 0 0"></p><p class="set-note" style="text-align:left;margin:4px 0 0;opacity:.5;font-size:11px">Version 29</p>
   <details style="margin-top:8px"><summary style="font-size:13px;opacity:.75">Ou avec l'appli ntfy</summary><p style="font-size:13px;margin:6px 0 0">Dans ntfy, touche <b>+</b> et entre : <code id="ntfT">newssport-1fc91f05</code> <button type="button" class="ntf-c" id="ntfC">Copier</button></p></details></div>
   <h3 class="set-t">News lues</h3>
   <button class="allr big" id="allread">✓ Tout marquer comme lu</button>
@@ -909,11 +909,11 @@ async function pushSub(){const b=$('pushOn'),m=$('pushMsg');try{b.disabled=true;
  const p=await Notification.requestPermission();if(p!=='granted'){m.textContent="Il faut autoriser les notifications. Réglages de l'iPhone → Notifications → News Sport.";b.disabled=false;return}
  const reg=await navigator.serviceWorker.ready;const k=Uint8Array.from(atob(VAPID.replace(/-/g,'+').replace(/_/g,'/')+'='.repeat((4-VAPID.length%4)%4)),c=>c.charCodeAt(0));
  let sub=await reg.pushManager.getSubscription();if(!sub)sub=await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:k});
- const body=JSON.stringify(sub);let ok=false;
- if(!ok){try{localStorage.setItem('pushOn','1')}catch(e){}m.textContent="Une page blanche va s'ouvrir une seconde : touche « OK » ou « Terminé » pour revenir. Une notification d'essai arrive ensuite dans les 10 minutes.";
-  setTimeout(()=>{location.href='https://ntfy.sh/'+PUSH_T+'/publish?message='+encodeURIComponent(body)},2500);b.disabled=false;return}
- try{localStorage.setItem('pushOn','1')}catch(e){}b.disabled=false;pushUI();m.textContent="C'est fait ✓ Une notification d'essai arrive dans les 10 minutes."}
+ const body=JSON.stringify(sub);try{localStorage.setItem('pushOn','1')}catch(e){}b.disabled=false;pushUI();
+ m.innerHTML='Dernière étape : copie ce code et envoie-le à Claude dans le chat.<textarea id="pushCode" readonly style="width:100%;height:70px;margin:6px 0;font:11px ui-monospace,monospace;border-radius:8px"></textarea><button type="button" class="ntf-c" id="pushCopy">Copier le code</button>';
+ $('pushCode').value=body;return}
  catch(e){m.textContent='Erreur : '+(e&&e.message||e);b.disabled=false}}
+document.addEventListener('click',e=>{if(e.target&&e.target.id==='pushCopy'){const t=$('pushCode');t.select();try{navigator.clipboard.writeText(t.value).then(()=>{e.target.textContent='Copié ✓'}).catch(()=>{document.execCommand('copy');e.target.textContent='Copié ✓'})}catch(_){}}});
 document.addEventListener('click',e=>{if(e.target&&e.target.id==='pushOn')pushSub()});setTimeout(pushUI,500);
 const LIVE={};const ESPN_T={bayern:'132',stuttgart:'134',spurs:'367',palace:'384',benfica:'1929'};
 async function pollLive(){try{const now=Date.now();const want={foot:[],hockey:[]};
