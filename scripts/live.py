@@ -175,7 +175,9 @@ def collect_subs():
     except Exception as e:
         print(f"! inscriptions: {e}", file=sys.stderr)
         return []
-    for line in raw.splitlines():
+    lines = [x for x in raw.splitlines() if x.strip()]
+    print(f"inscriptions recues sur ntfy (12h) : {len(lines)}")
+    for line in lines:
         try:
             ev = json.loads(line)
             sub = json.loads(ev.get("message") or "")
