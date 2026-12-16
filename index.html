@@ -910,8 +910,8 @@ async function pushSub(){const b=$('pushOn'),m=$('pushMsg');try{b.disabled=true;
  const reg=await navigator.serviceWorker.ready;const k=Uint8Array.from(atob(VAPID.replace(/-/g,'+').replace(/_/g,'/')+'='.repeat((4-VAPID.length%4)%4)),c=>c.charCodeAt(0));
  let sub=await reg.pushManager.getSubscription();if(!sub)sub=await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:k});
  const body=JSON.stringify(sub);let ok=false;try{const r=await fetch('https://ntfy.sh/'+PUSH_T,{method:'POST',body});ok=r.ok}catch(e){}
- if(!ok){try{await fetch('https://ntfy.sh/'+PUSH_T,{method:'POST',body,mode:'no-cors'});ok=true}catch(e){}}
- if(!ok){m.textContent="Pas réussi à envoyer l'inscription. Vérifie ta connexion et réessaie.";b.disabled=false;return}
+ if(!ok){try{localStorage.setItem('pushOn','1')}catch(e){}m.textContent="Une page blanche va s'ouvrir une seconde : touche « OK » ou « Terminé » pour revenir. Une notification d'essai arrive ensuite dans les 10 minutes.";
+  setTimeout(()=>{location.href='https://ntfy.sh/'+PUSH_T+'/publish?message='+encodeURIComponent(body)},2500);b.disabled=false;return}
  try{localStorage.setItem('pushOn','1')}catch(e){}b.disabled=false;pushUI();m.textContent="C'est fait ✓ Une notification d'essai arrive dans les 10 minutes."}
  catch(e){m.textContent='Erreur : '+(e&&e.message||e);b.disabled=false}}
 document.addEventListener('click',e=>{if(e.target&&e.target.id==='pushOn')pushSub()});setTimeout(pushUI,500);
