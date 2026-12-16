@@ -319,7 +319,8 @@ def low_value(text):
 
 WOMEN = ["frauen", "damen", "spielerin", "spielerinnen", "nationalspielerin", "frauen-bundesliga", "women's", "womens", "wsl",
          "liga bpi", "feminino", "feminina", "feminine", "feminines", "joueuse", "joueuses", "equipe feminine", "lionesses",
-         "dfb-frauen", "women's super league", "championnat feminin", "d1 arkema"]
+         "dfb-frauen", "women's super league", "championnat feminin", "d1 arkema", "jogadoras", "uwcl", "women's champions league", "champions league feminina",
+         "liga dos campeoes feminina", "ligue des champions feminine", "frauen-champions-league", "futebol feminino", "frauenfussball"]
 FLUFF = ["schema de jeu", "spielschema", "liveticker", "live-ticker", "feuille de match", "spielbericht", "match sheet", "ficha de jogo", "audioconference", "audio-conference", "medienkonferenz", "weihnachtsmarkt", "marche de noel", "newsblog", "news-blog", "liveblog", "live-blog", "blog d'actualite", "fan-shop", "instagram", "memes", "meme prefere", "tiktok", "programme du football", "programme du week-end", "quiz", "horoscope"]
 def excluded(nt, t):
     """Mots exclus du club (mots entiers, ex. 'volley', 'benfica b') + bruit general (pronostics...)."""
@@ -1511,6 +1512,8 @@ AI_PROMPT = """Tu es redacteur d'un fil d'actualite sportive en francais (Suisse
 Club ou sujet suivi : {team}.
 Voici un titre et des extraits d'un ou plusieurs articles (souvent en allemand, anglais ou portugais) :
 
+MATCHS DE L'EQUIPE PREMIERE MASCULINE DE {team} (recents et a venir) : {games}
+
 TITRE D'ORIGINE : {title}
 
 EXTRAITS :
@@ -1519,7 +1522,7 @@ EXTRAITS :
 Ecris en francais naturel, comme un journaliste francophone (jamais du mot a mot) :
 - "titre" : 60 a 95 caracteres, reformule librement (pas la traduction mot a mot du titre d'origine), avec le fait precis (jamais un titre vague comme « actualite », « coulisses », « point sur », « les dernieres nouvelles »), informatif, qui dit qui et quoi (nomme le joueur ou l'entraineur concerne s'il est connu), sans putaclic, sans point final, sans nom de journal.
 - "resume" : 2 a 4 phrases courtes et factuelles, uniquement avec ce que disent les extraits (n'invente rien), la plus importante en premier.
-- "garder" : false si l'info ne concerne pas l'equipe premiere actuelle de {team} (ancien joueur, joueur prete ailleurs, equipe feminine ou jeunes, autre sport) ou n'a aucun interet ; sinon true. Les tifos et choregraphies des supporters de {team} sont interessants (garder true).
+- "garder" : false si l'info ne concerne pas l'equipe premiere MASCULINE actuelle de {team} (ancien joueur, joueur prete ailleurs, equipe feminine, joueuses, jeunes / equipe B / formation, autre sport) ou n'a aucun interet ; sinon true. Attention au foot et hockey feminin : beaucoup de clubs ont une equipe feminine qui joue aussi en Ligue des champions ou en championnat. Si l'article raconte un match de {team} contre un adversaire qui n'est PAS dans la liste des matchs de l'equipe masculine ci-dessous, c'est tres souvent l'equipe feminine ou les jeunes : garder false. Les tifos et choregraphies des supporters de {team} sont interessants (garder true).
 Garde les noms propres exactement comme dans les textes (ne traduis jamais un nom de joueur ou de club). Ecris les montants et dates en francais.
 Reponds uniquement avec un objet JSON : {{"titre": "...", "resume": "...", "garder": true}}"""
 
@@ -1621,6 +1624,23 @@ def vague_title(t):
     t = t or ""
     return bool(GENERIC_T.search(t)) and not re.search(r"\d|[A-ZÀ-Ý][a-zà-ÿ]+\s+[A-ZÀ-Ý][a-zà-ÿ]+", re.sub(r"^\S+\s*", "", t).replace("VfB Stuttgart", "").replace("FC Bayern", "").replace("Lausanne HC", "").replace("Crystal Palace", "").replace("ZSC Lions", ""))
 
+MEN_GAMES = None
+def men_games(tid):
+    """Liste courte des adversaires de l'equipe premiere masculine (pour reperer le foot / hockey feminin)."""
+    global MEN_GAMES
+    if MEN_GAMES is None:
+        try:
+            with open(os.path.join(DATA, "matches.json"), encoding="utf-8") as fh:
+                MEN_GAMES = json.load(fh)
+        except Exception:
+            MEN_GAMES = {}
+    m = MEN_GAMES.get(tid) or {}
+    out = []
+    for g in (m.get("results") or [])[:8] + (m.get("fixtures") or [])[:4]:
+        if g.get("opp"):
+            out.append(f"{str(g.get('date',''))[:10]} {g['opp']}" + (f" {g['score']}" if g.get("score") else ""))
+    return " ; ".join(out) or "(inconnus)"
+
 def ai_rewrite(news, cache, teams, limit=30):
     """Chaque news (nouvelle ou modifiee) : titre et resume rediges par Claude a partir des articles d'origine."""
     if not AI_KEY and not GEM_KEY:
@@ -1651,10 +1671,10 @@ def ai_rewrite(news, cache, teams, limit=30):
             d["orig"] = d["title"]  # le titre du journal, avant reecriture (sert aussi de cle stable)
         # cle stable : le titre d'origine + les articles regroupes (pas le resume, que l'IA vient elle-meme de reecrire)
         key = hashlib.sha1((d.get("orig") or "").encode()).hexdigest()[:12]  # une seule fois par article
-        if d.get("ai") and not vague_title(d["title"]):
-            continue  # deja ecrit par l'IA : on ne repaie pas
+        if d.get("ai") and d.get("aiv") == 2 and not vague_title(d["title"]):
+            continue  # deja ecrit par l'IA (version actuelle) : on ne repaie pas
         try:
-            r = ai_call(AI_PROMPT.format(team=names.get(d["team"], d["team"]), title=d.get("orig") or d["title"],
+            r = ai_call(AI_PROMPT.format(team=names.get(d["team"], d["team"]), games=men_games(d["team"]), title=d.get("orig") or d["title"],
                                          texts="\n\n".join(parts)[:3000]))
         except AIBusy as e:
             AI_STATE["blocked"] = True
@@ -1669,13 +1689,14 @@ def ai_rewrite(news, cache, teams, limit=30):
             continue  # reponse vide : on reessaiera au prochain passage
         done += 1
         d["ai"] = key
+        d["aiv"] = 2
         if r.get("garder") is False:
             d["drop"] = 1
             continue
         t, sm = str(r.get("titre") or "").strip(), str(r.get("resume") or "").strip()
         if vague_title(t):  # titre trop vague : on redemande une fois, avec un fait precis
             try:
-                r2 = ai_call(AI_PROMPT.format(team=names.get(d["team"], d["team"]), title=d.get("orig") or d["title"],
+                r2 = ai_call(AI_PROMPT.format(team=names.get(d["team"], d["team"]), games=men_games(d["team"]), title=d.get("orig") or d["title"],
                                               texts="\n\n".join(parts)[:4500]) +
                              f"\nATTENTION : le titre « {t} » est trop vague. Donne un titre avec le fait precis le plus important "
                              "(qui, quoi : un nom de joueur, un score, un transfert, une blessure...).")
