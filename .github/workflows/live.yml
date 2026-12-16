@@ -1,0 +1,33 @@
+name: Notifications et hockey en direct
+
+on:
+  schedule:
+    # Toutes les 5 minutes de 6h a minuit (heure suisse). Rapide et sans IA : gratuit.
+    - cron: "*/5 5-23 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: live
+  cancel-in-progress: false
+
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Notifications et scores
+        run: python3 scripts/live.py
+      - name: Enregistrer
+        run: |
+          git config user.name "mon-fil-sport"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/notif.json data/live.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Direct / notifications"
+          for i in 1 2 3 4; do git pull --rebase -X theirs origin main && git push && break; sleep 8; done

@@ -1,0 +1,168 @@
+#!/usr/bin/env python3
+"""Petit script rapide (toutes les 5 minutes) :
+1. notifications du matin, midi, apres-midi et soir (8h, 12h, 16h, 20h heure suisse) via ntfy.sh (gratuit) ;
+2. scores en direct du hockey (National League) pendant les matchs du LHC et du ZSC.
+Aucune IA ici : ca ne coute rien."""
+import json, os, sys, urllib.request
+from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+D = lambda f: os.path.join(ROOT, "data", f)
+TZ = ZoneInfo("Europe/Zurich")
+SITE = "https://owenfreerider-stack.github.io/monfilsport/"
+SLOTS = [8, 12, 16, 20]
+SHORT = {"bayern": "Bayern", "spurs": "Tottenham", "benfica": "Benfica", "yverdon": "Yverdon", "lhc": "LHC",
+         "nl": "Hockey suisse", "ski": "Ski", "zsc": "ZSC", "stuttgart": "Stuttgart", "palace": "Palace"}
+CAT_W = {"transfert": 0, "blessure": 1, "match": 2, "club": 3, "tifo": 3, "coulisses": 4}
+UA = "Mozilla/5.0 (NewsSport)"
+
+
+def load(f, dflt):
+    try:
+        with open(D(f), encoding="utf-8") as fh:
+            return json.load(fh)
+    except Exception:
+        return dflt
+
+
+def save(f, obj):
+    with open(D(f), "w", encoding="utf-8") as fh:
+        json.dump(obj, fh, ensure_ascii=False, indent=1)
+
+
+def get(url, timeout=20):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read()
+
+
+# ---------- 1. notifications ----------
+def notify():
+    st = load("notif.json", {})
+    topic = st.get("topic")
+    if not topic:
+        return False
+    now = datetime.now(TZ)
+    today = now.strftime("%Y-%m-%d")
+    due = [h for h in SLOTS if now.hour >= h and now.hour < h + 2]  # on rattrape un retard de GitHub, max 2h
+    sent = st.get("sent", {}).get(today, [])
+    slot = next((h for h in reversed(due) if h not in sent), None)
+    if slot is None:
+        return False
+    news = load("news.json", [])
+    since = st.get("last") or int((now - timedelta(hours=4)).timestamp() * 1000)
+    if slot == 8:  # le matin : tout ce qui est arrive depuis la veille au soir
+        since = min(since, int((now - timedelta(hours=12)).timestamp() * 1000))
+    fresh = [n for n in news if isinstance(n, dict) and (n.get("added") or 0) > since and n.get("title")]
+    fresh.sort(key=lambda n: (CAT_W.get(n.get("cat"), 5), -(n.get("added") or 0)))
+    pick, per = [], {}
+    for n in fresh:
+        t = n.get("team", "")
+        if per.get(t, 0) >= 2:
+            continue
+        per[t] = per.get(t, 0) + 1
+        pick.append(n)
+        if len(pick) >= 5:
+            break
+    st.setdefault("sent", {})[today] = sent + [slot]
+    st["sent"] = {k: v for k, v in st["sent"].items() if k >= (now - timedelta(days=3)).strftime("%Y-%m-%d")}
+    if not pick:  # rien de neuf : pas de notification inutile
+        save("notif.json", st)
+        print(f"notif {slot}h : rien de neuf")
+        return True
+    names = {"8": "Le point du matin", "12": "Le point de midi", "16": "Le point de l'après-midi", "20": "Le point du soir"}
+    lines = [f"• {SHORT.get(n.get('team'), '')} : {n['title']}" for n in pick]
+    extra = len(fresh) - len(pick)
+    if extra > 0:
+        lines.append(f"+ {extra} autre{'s' if extra > 1 else ''} news dans l'appli")
+    body = {"topic": topic, "title": f"News Sport · {names[str(slot)]}", "message": "\n".join(lines),
+            "click": SITE, "tags": ["newspaper"], "priority": 3}
+    try:
+        req = urllib.request.Request("https://ntfy.sh/", data=json.dumps(body).encode("utf-8"),
+                                     headers={"Content-Type": "application/json", "User-Agent": UA})
+        urllib.request.urlopen(req, timeout=20).read()
+        st["last"] = int(now.timestamp() * 1000)
+        print(f"notif {slot}h envoyee ({len(pick)} news)")
+    except Exception as e:
+        print(f"! notif: {e}", file=sys.stderr)
+        st["sent"][today] = sent  # on reessaiera au prochain passage
+    save("notif.json", st)
+    return True
+
+
+# ---------- 2. hockey en direct ----------
+NL_IDS = {"lhc": "lausanne", "zsc": "zsc"}
+
+
+def norm(s):
+    import unicodedata
+    s = unicodedata.normalize("NFKD", str(s or "")).encode("ascii", "ignore").decode().lower()
+    return " ".join(s.replace("-", " ").split())
+
+
+def hockey_live():
+    matches = load("matches.json", {})
+    now = datetime.now(timezone.utc)
+    want = []
+    for tid in NL_IDS:
+        n = (matches.get(tid) or {}).get("next") or {}
+        try:
+            dt = datetime.fromisoformat(str(n.get("date", "")).replace("Z", "+00:00"))
+        except Exception:
+            continue
+        if dt.tzinfo and dt - timedelta(minutes=10) <= now <= dt + timedelta(hours=3, minutes=30):
+            want.append(tid)
+    old = load("live.json", {})
+    if not want:
+        if old:  # on vide apres le match
+            save("live.json", {})
+            return True
+        return False
+    try:
+        games = json.loads(get("https://www.nationalleague.ch/api/games?lang=fr-CH", timeout=25).decode("utf-8"))
+    except Exception as e:
+        print(f"! hockey live: {e}", file=sys.stderr)
+        return False
+    if isinstance(games, dict):
+        games = games.get("games") or []
+    out = {}
+    for tid in want:
+        key = NL_IDS[tid]
+        best = None
+        for g in games:
+            h, a = g.get("homeTeamName", ""), g.get("awayTeamName", "")
+            if key not in norm(h) and key not in norm(a):
+                continue
+            try:
+                dt = datetime.fromisoformat(g["date"]).astimezone(timezone.utc)
+            except Exception:
+                continue
+            if abs((dt - now).total_seconds()) < 5 * 3600 and (best is None or abs(dt - now) < abs(best[0] - now)):
+                best = (dt, g)
+        if not best:
+            continue
+        dt, g = best
+        stt = str(g.get("status", "")).lower()
+        done = stt == "finished"
+        started = done or dt <= now
+        out[tid] = {"home": g.get("homeTeamName", ""), "away": g.get("awayTeamName", ""),
+                    "h": g.get("homeTeamResult"), "a": g.get("awayTeamResult"),
+                    "state": "post" if done else ("in" if started else "pre"), "status": g.get("status", ""),
+                    "ot": bool(g.get("isOvertime")), "so": bool(g.get("isShootout")),
+                    "date": dt.strftime("%Y-%m-%dT%H:%M:%SZ"), "at": now.strftime("%Y-%m-%dT%H:%M:%SZ")}
+    cmp_old = {k: {kk: vv for kk, vv in v.items() if kk != "at"} for k, v in old.items()}
+    cmp_new = {k: {kk: vv for kk, vv in v.items() if kk != "at"} for k, v in out.items()}
+    if cmp_old != cmp_new:
+        save("live.json", out)
+        print("hockey live:", json.dumps(cmp_new, ensure_ascii=False))
+        return True
+    return False
+
+
+if __name__ == "__main__":
+    for f in (notify, hockey_live):
+        try:
+            f()
+        except Exception as e:
+            print(f"! {f.__name__}: {e}", file=sys.stderr)
