@@ -1,44 +1,44 @@
 {
  "bayern": {
-  "text": "Crise au Bayern : seulement quatre victoires sur les dix derniers matchs et une quatrième place en Bundesliga. Harry Kane est blessé et travaille à son retour, Jamal Musiala visé pour février, et le club cherche déjà des renforts offensifs. Lewandowski a proposé son aide, mais Max Eberl rejette clairement son retour.",
-  "at": "2026-12-16T23:09:45Z",
-  "key": "5156e08d17",
+  "text": "Le Bayern a battu le Barça 4-2 et se qualifie directement pour les quarts de finale de la Ligue des Champions. Harry Kane vise un retour pour les barrages, Musiala pourrait revenir vers février, et le club étudie la piste Kai Havertz pour 2028.",
+  "at": "2026-12-16T23:39:41Z",
+  "key": "f68726f926",
   "n": 10,
   "ids": [
+   "bayern-7073fd05fb",
+   "bayern-2fcc7b021d",
    "bayern-f095156954",
    "bayern-e03f6b0246",
-   "bayern-db845b482a",
    "bayern-bbf4029eb8",
    "bayern-896ece6c5d",
    "bayern-1fa48a6f29",
+   "bayern-b094764e83",
    "bayern-cc60611b81",
-   "bayern-7b76f6743a",
-   "bayern-fbfcde15f3",
-   "bayern-4778c0e096"
+   "bayern-7b76f6743a"
   ]
  },
  "spurs": {
-  "text": "Tottenham subit un revers à Hull (défaite 2-0) et la piste Samu, conditionnée à une clause de 83,7 millions de livres, anime le mercato. Des pistes concurrentes sont évoquées: Osimhen (Galatasaray), Alex Freeman (Villarreal) et Ollie Watkins, avec Arsenal et Manchester United également intéressés pour Freeman.",
-  "at": "2026-12-16T20:48:37Z",
-  "key": "e0ead164ad",
+  "text": "Tottenham rumeurs mercato : Richarlison prêt à quitter le club, il n'a joué que 2 matchs cette saison. Samu (Porto) ne partira que contre 83,7 millions de livres. Truffert ne devrait pas quitter Bournemouth en janvier.",
+  "at": "2026-12-16T23:39:41Z",
+  "key": "24aea18247",
   "n": 10,
   "ids": [
-   "spurs-03772f7dc5",
+   "spurs-7fe5e3435f",
    "spurs-d2d3b266e7",
    "spurs-9fe53d5c06",
+   "spurs-0adfbe06ef",
    "spurs-9b6672d783",
    "spurs-b5bcc28a42",
+   "spurs-585ca339c3",
    "spurs-cca972b75d",
    "spurs-5a2e3c358d",
-   "spurs-62083c9c06",
-   "spurs-57d57476fe",
-   "spurs-1c56342005"
+   "spurs-62083c9c06"
   ]
  },
  "benfica": {
-  "text": "Benfica se qualifie pour les barrages de la Ligue des champions et dépasse le Sporting. Le club attaque la Ligue portugaise en justice contre la centralisation des droits TV, estimant perdre plusieurs millions d'euros par an. Ricardo Costa promet une stratégie pour battre Benfica à la Luz en Coupe du Portugal.",
-  "at": "2026-12-16T22:43:35Z",
-  "key": "c494592752",
+  "text": "Benfica se qualifie pour les barrages de la Ligue des champions. Ibrahim Rabbaj serait désormais en position de force pour Benfica face au Sporting. Benfica attaque la Ligue portugaise en justice sur la centralisation des droits TV.",
+  "at": "2026-12-16T23:39:41Z",
+  "key": "e97bf98c03",
   "n": 10,
   "ids": [
    "benfica-15ab4baa9f",
@@ -46,29 +46,27 @@
    "benfica-3963d04709",
    "benfica-6ec07e8ec0",
    "benfica-bec5df4d7b",
-   "benfica-48ad611682",
    "benfica-7563481099",
    "benfica-ed383c1921",
    "benfica-e1d3c8c625",
-   "benfica-b42d8b5578"
+   "benfica-b42d8b5578",
+   "benfica-ecb34d1434"
   ]
  },
  "nl": {
-  "text": "Genève-Servette s'impose 3-1 face aux ZSC Lions grâce à un doublé de Kneubuehler, et Zurich enchaîne une troisième défaite consécutive. Ajoie bat Ambri 4-3 aux tirs au but, Dario Rohrbach ayant marqué deux buts.",
-  "at": "2026-12-16T23:09:45Z",
-  "key": "7522a8439c",
-  "n": 10,
+  "text": "Ajoie s'impose 4-3 aux tirs au but à Ambri-Piotta (3-3 après le temps réglementaire), grâce aux arrêts décisifs de Noah Patenaude. Davos s'incline 3-2 face à Mannheim et est éliminé en quarts de finale de la Champions Hockey League (battu 4-1 à l'aller). La Suisse disputera la Coupe du monde en février 2028.",
+  "at": "2026-12-16T23:39:41Z",
+  "key": "fb15d81ee9",
+  "n": 8,
   "ids": [
-   "nl-cb0f61fe4f",
-   "nl-db8bac3c59",
    "nl-32e54686cd",
    "nl-8b502111f7",
-   "nl-67fa15ae11",
-   "nl-a04f3d6f0c",
+   "nl-90254ae215",
    "nl-b1c2d104d5",
    "nl-94e8a01508",
    "nl-2c7dfe0435",
-   "nl-343d8dd6e0"
+   "nl-343d8dd6e0",
+   "nl-934fc48d73"
   ]
  },
  "stuttgart": {
@@ -108,22 +106,24 @@
   ]
  },
  "zsc": {
-  "text": "Battus par Davos et Langnau, les ZSC Lions voient Zug se rapprocher au sommet, premières fissures dans leur domination avant la pause internationale. Le Hallenstadion renonce au hockey sur glace olympique à Zurich.",
-  "at": "2026-12-16T17:33:03Z",
-  "key": "2ef1ecd35f",
-  "n": 2,
+  "text": "Troisième défaite consécutive pour les ZSC Lions, battus 1:3 par Servette, alors que Zoug se rapproche au sommet après sa victoire 6-1 à Davos. Malgin écope d'une pénalité d'inconduite pour un contrôle du coude.",
+  "at": "2026-12-16T23:39:41Z",
+  "key": "c396990ba3",
+  "n": 4,
   "ids": [
+   "zsc-db8bac3c59",
+   "zsc-0eda4cf151",
    "zsc-c9c9e8f388",
    "zsc-a5342ac2ea"
   ]
  },
  "ski": {
-  "text": "Aurélie Richard remporte la descente de Santa Caterina en Coupe du monde de para ski alpin, sa troisième victoire de la saison, devant Claire Petit (plus de trois secondes) ; Arthur Bauchet termine deuxième. Romane Miradoli est opérée du genou droit après sa chute à Beaver Creek et sa saison est terminée. À Val Gardena, Vincent Kriechmayr est en tête du 2e entraînement, Cyprien Sarrazin chute sans gravité.",
-  "at": "2026-12-16T20:48:37Z",
-  "key": "45a0dc9a3f",
+  "text": "Loïc Meillard, en tête après la première manche du slalom de Val d'Isère, a chuté à quelques encablures de l'arrivée sur la seconde. Romane Miradoli, victime d'une chute en super-G à Beaver Creek, est opérée du genou et voit sa saison terminée. À Val Gardena, Vincent Kriechmayr a pris la tête du 2e entraînement.",
+  "at": "2026-12-16T23:39:41Z",
+  "key": "f99abecb55",
   "n": 4,
   "ids": [
-   "ski-499f8e3deb",
+   "ski-b8b1510e19",
    "ski-6228a2583b",
    "ski-606070b12c",
    "ski-566467edd8"
