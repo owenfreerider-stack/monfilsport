@@ -1,19 +1,20 @@
 {
  "bayern": {
-  "text": "Le FC Bayern traverse une crise : Lennart Karl pourrait quitter le club dès l'été prochain, son prix de départ ayant été fixé. Michael Olise est frustré et le PSG pourrait le recruter. En Coupe d'Allemagne, le FC Bayern affrontera le FC Augsburg en quarts de finale, en février.",
-  "at": "2026-12-16T16:47:58Z",
-  "key": "977e4468a2",
-  "n": 9,
+  "text": "Le Bayern a fixé le prix de départ de Lennart Karl, tandis que Michael Olise frustré attire l'intérêt du PSG, qui pourrait faire de lui le joueur le plus cher de l'histoire. Le club suit aussi Kai Havertz et prépare le quart de finale de Coupe d'Allemagne face à l'FC Augsburg en février.",
+  "at": "2026-12-16T17:33:03Z",
+  "key": "89e3bebf0a",
+  "n": 10,
   "ids": [
    "bayern-cc60611b81",
+   "bayern-fbfcde15f3",
    "bayern-4778c0e096",
+   "bayern-4db33015df",
+   "bayern-5bae5509be",
+   "bayern-c9ca732dcb",
    "bayern-c943624e66",
    "bayern-8c89549964",
-   "bayern-451d054917",
-   "bayern-f032ae2b6c",
-   "bayern-249bb28d83",
-   "bayern-e8aa131f4a",
-   "bayern-11ef807ebe"
+   "bayern-ce113377b9",
+   "bayern-451d054917"
   ]
  },
  "spurs": {
@@ -35,34 +36,36 @@
   ]
  },
  "benfica": {
-  "text": "Ricardo Costa, entraîneur de Tondela, prépare une stratégie pour battre Benfica jeudi à la Luz en Coupe du Portugal. Schmidt salue Gonçalo Ramos, « mon meilleur joueur à Benfica ». Octávio Lopes estime que Benfica s'essouffle.",
-  "at": "2026-12-16T16:47:58Z",
-  "key": "da71d300bf",
+  "text": "João Palhinha a offert la victoire à Benfica face à Braga (3-2), en marquant à la 90e+5 pour ses débuts avec l'aigle sur la poitrine. Ricardo Costa prévoit de jouer pour battre Benfica à la Luz en Coupe du Portugal, et Nuno Encarnação souhaite le départ de Ramos.",
+  "at": "2026-12-16T17:33:03Z",
+  "key": "e8e570d3f4",
   "n": 10,
   "ids": [
+   "benfica-ed383c1921",
    "benfica-8f2e899c19",
    "benfica-e1d3c8c625",
    "benfica-c8b879f157",
    "benfica-f71312a2ec",
    "benfica-f006cb98a9",
-   "benfica-2446ed2f89",
-   "benfica-c57abc989a",
    "benfica-ecb34d1434",
    "benfica-264c68f6c8",
-   "benfica-4fe0c6eb04"
+   "benfica-4fe0c6eb04",
+   "benfica-7778185ba1"
   ]
  },
  "nl": {
-  "text": "Davos s'incline 3-2 face à Mannheim au retour et est éliminé de la Champions Hockey League. Sandro Rizzi devient directeur sportif junior de l'EHC Chur dès mai. À Ajoie, l'avenir de Julien Vauclair reste incertain à la fin de son contrat.",
-  "at": "2026-12-16T12:18:02Z",
-  "key": "c5a312f2f5",
-  "n": 5,
+  "text": "Davos s'incline 3-2 face à Mannheim au retour et est éliminé en quarts de la Champions Hockey League. La Suisse disputera la Coupe du monde en février 2028, avec une pause de quinze jours en National League. Sandro Rizzi devient directeur sportif junior de l'EHC Chur dès mai.",
+  "at": "2026-12-16T17:33:03Z",
+  "key": "c0a6155697",
+  "n": 7,
   "ids": [
+   "nl-94e8a01508",
+   "nl-5df036b0d7",
+   "nl-2c7dfe0435",
    "nl-343d8dd6e0",
+   "nl-0c0dd02f14",
    "nl-934fc48d73",
-   "nl-55b823622a",
-   "nl-b31ee42d5b",
-   "nl-909fe34373"
+   "nl-b31ee42d5b"
   ]
  },
  "stuttgart": {
@@ -101,13 +104,13 @@
   ]
  },
  "zsc": {
-  "text": "Les GSHC reçoivent les ZSC Lions mercredi à 19h45 aux Vernets, eux qui ont perdu leurs deux duels précédents cette saison. Septième avec 42 points en 28 matchs, Genève est à égalité avec Lausanne.",
-  "at": "2026-12-16T11:26:50Z",
-  "key": "30acf1bab2",
+  "text": "Battus par Davos et Langnau, les ZSC Lions voient Zug se rapprocher au sommet, premières fissures dans leur domination avant la pause internationale. Le Hallenstadion renonce au hockey sur glace olympique à Zurich.",
+  "at": "2026-12-16T17:33:03Z",
+  "key": "2ef1ecd35f",
   "n": 2,
   "ids": [
-   "zsc-a5342ac2ea",
-   "zsc-bd7323b3e4"
+   "zsc-c9c9e8f388",
+   "zsc-a5342ac2ea"
   ]
  },
  "ski": {
