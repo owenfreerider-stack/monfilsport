@@ -1634,6 +1634,8 @@ def ai_rewrite(news, cache, teams, limit=30):
             parts.append(d["summary"])
         if not parts:
             continue
+        if not d.get("orig"):
+            d["orig"] = d["title"]  # le titre du journal, avant reecriture (sert aussi de cle stable)
         # cle stable : le titre d'origine + les articles regroupes (pas le resume, que l'IA vient elle-meme de reecrire)
         key = hashlib.sha1(((d.get("orig") or "") + "|" + "|".join(sorted(m.get("id") or m.get("url") or "" for m in [d] + d.get("more", [])))).encode()).hexdigest()[:12]
         if d.get("ai") == key and not vague_title(d["title"]):
