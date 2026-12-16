@@ -699,6 +699,14 @@ body.clubbed .top{border-bottom-color:color-mix(in srgb,var(--club) 45%,transpar
 .td-r{grid-template-columns:56px minmax(0,1fr) auto!important}
 .cd{font-style:normal;font-size:12px;font-weight:700;color:var(--acc);white-space:nowrap;padding:3px 8px;border-radius:99px;background:color-mix(in srgb,var(--acc) 14%,transparent)}
 .sh-share{all:unset;cursor:pointer;position:absolute;top:8px;right:60px;z-index:3;font-weight:700;font-size:14px;padding:9px 15px;border-radius:99px;background:var(--chip);color:var(--ink);white-space:nowrap}
+/* ===== liseré or ===== */
+:root{--gold:#d8b45a;--gold2:#f3dc8f}
+.hero,.u-card,.tday,.dg,.cred,.item.nc.big{position:relative}
+.hero::after,.u-card::after,.tday::after,.dg::after,.cred::after,.item.nc.big::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:4;padding:1.2px;
+ background:linear-gradient(135deg,var(--gold2),var(--gold) 35%,rgba(216,180,90,.25) 60%,var(--gold2));
+ -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
+.top h1 span{background:linear-gradient(180deg,var(--acc),var(--acc));-webkit-background-clip:text}
+.top::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:linear-gradient(90deg,transparent,var(--gold) 20%,var(--gold2) 50%,var(--gold) 80%,transparent);opacity:.55}
 </style>
 </head>
 <body>
