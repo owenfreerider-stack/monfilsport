@@ -4,7 +4,12 @@ on:
   schedule:
     # Toutes les 5 minutes de 6h a minuit (heure suisse). Rapide et sans IA : gratuit.
     - cron: "*/5 5-23 * * *"
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      test:
+        description: "Envoyer une notification d'essai"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -22,6 +27,8 @@ jobs:
         with:
           fetch-depth: 1
       - name: Notifications et scores
+        env:
+          NOTIF_TEST: ${{ github.event.inputs.test }}
         run: python3 scripts/live.py
       - name: Enregistrer
         run: |

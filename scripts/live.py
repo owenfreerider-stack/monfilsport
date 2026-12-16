@@ -160,7 +160,19 @@ def hockey_live():
     return False
 
 
+def test_notif():
+    topic = load("notif.json", {}).get("topic")
+    body = {"topic": topic, "title": "News Sport · Test", "click": SITE, "tags": ["newspaper"],
+            "message": "Ça marche ! Tu recevras le point des news à 8h, 12h, 16h et 20h."}
+    req = urllib.request.Request("https://ntfy.sh/", data=json.dumps(body).encode("utf-8"),
+                                 headers={"Content-Type": "application/json", "User-Agent": UA})
+    urllib.request.urlopen(req, timeout=20).read()
+    print("notif test envoyee")
+
+
 if __name__ == "__main__":
+    if os.environ.get("NOTIF_TEST"):
+        test_notif()
     for f in (notify, hockey_live):
         try:
             f()
