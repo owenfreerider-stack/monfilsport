@@ -679,9 +679,10 @@ body{-webkit-font-smoothing:antialiased;font-feature-settings:"tnum" 1,"ss01" 1;
 .tvi{vertical-align:-2px;margin-right:2px;opacity:.85}
 .allr{all:unset;cursor:pointer;font-weight:700;font-size:13px;padding:8px 12px;border-radius:99px;background:var(--acc);color:var(--accInk);white-space:nowrap;-webkit-tap-highlight-color:transparent}
 .allr[hidden]{display:none}
+.allr.big{display:block;text-align:center;padding:12px 16px;font-size:15px;margin:2px 0 12px;border-radius:14px}
 .allr:disabled{background:var(--chip);color:var(--soft);cursor:default}
 .allr:active{transform:scale(.96)}
-@media(max-width:420px){.tright .upd{display:none}}
+
 /* ===== effet waouh ===== */
 body.clubbed{background-image:radial-gradient(130% 520px at 50% -140px,color-mix(in srgb,var(--club) 42%,transparent),transparent 72%);background-repeat:no-repeat}
 body.clubbed .top{border-bottom-color:color-mix(in srgb,var(--club) 45%,transparent)}
@@ -704,7 +705,7 @@ body.clubbed .top{border-bottom-color:color-mix(in srgb,var(--club) 45%,transpar
 <div class="band"><div class="wrap">
   <div class="top">
     <div><h1>News <span>sport</span></h1><div class="today" id="today"></div></div>
-    <div class="tright"><button class="allr" id="allread" hidden aria-label="Tout marquer comme lu">✓ Tout lu</button><div class="upd" id="upd">Chargement…</div><button class="gear" id="gear" aria-label="Réglages" title="Réglages"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M19.4 13a7.5 7.5 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.2h-4l-.4 2.7a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.5 7.5 0 0 0 0 2l-2.2 1.6 2 3.5 2.5-1c.5.4 1.1.7 1.7 1l.4 2.7h4l.4-2.7c.6-.3 1.2-.6 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></button></div>
+    <div class="tright"><div class="upd" id="upd">Chargement…</div><button class="gear" id="gear" aria-label="Réglages" title="Réglages"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M19.4 13a7.5 7.5 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.2h-4l-.4 2.7a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.5 7.5 0 0 0 0 2l-2.2 1.6 2 3.5 2.5-1c.5.4 1.1.7 1.7 1l.4 2.7h4l.4-2.7c.6-.3 1.2-.6 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></button></div>
   </div>
   <div class="ptr" id="ptr" aria-hidden="true"><span>↓</span><b>Tire pour actualiser</b></div>
   <nav class="sports" id="sports" aria-label="Choisir un sport"></nav>
@@ -741,6 +742,7 @@ body.clubbed .top{border-bottom-color:color-mix(in srgb,var(--club) 45%,transpar
   <div class="set-head"><h2>Réglages</h2><button class="sh-x" data-sclose aria-label="Fermer">✕</button></div>
   <div class="cred" id="cred" hidden></div>
   <h3 class="set-t">News lues</h3>
+  <button class="allr big" id="allread">✓ Tout marquer comme lu</button>
   <label class="tgl"><input type="checkbox" id="hideReadT"><span>Cacher les news déjà vues</span></label>
   <p class="set-note" style="text-align:left;margin:4px 0 14px">Une news compte comme vue quand elle passe à l'écran, pas besoin de cliquer.</p>
   <h3 class="set-t">Mes joueurs</h3>
@@ -930,7 +932,7 @@ function renderCats(){
  const pool=items.filter(i=>known(i)&&inSel(i)&&isNew(i));
  const cs=players.length?[CATS[0],['joueurs','⭐ Mes joueurs'],...CATS.slice(1)]:CATS;if(cat==='joueurs'&&!players.length)cat='all';
  $('cats').innerHTML=cs.map(([id,l])=>{const n=pool.filter(i=>catOk(i,id)).length;return `<button class="chip" data-c="${id}" aria-pressed="${cat===id}">${l}${n?`<span class="cn">${n}</span>`:''}</button>`}).join('');
- {const b=$('allread');b.hidden=false;b.disabled=!pool.length;b.textContent=pool.length?(sport==='all'?'✓ Tout lu':'✓ Tout lu ici'):'✓ À jour'}
+ {const b=$('allread');if(b){const n=items.filter(i=>known(i)&&isNew(i)).length;b.disabled=!n;b.textContent=n?`✓ Tout marquer comme lu (${n})`:'✓ Tout est lu'}}
 }
 function renderFeed(){
  const nq=norm(q);
@@ -1039,7 +1041,7 @@ function renderWalls(){const w=wallGet();const cur=w?(w.type==='photo'||w.type==
   teams.map(t=>`<button class="wopt" data-w="${esc(t.id)}" aria-pressed="${cur===t.id}"><span class="sw" style="--sw:${wallBg(t)}">${ICON[t.animal]||ICON[t.sport]||ICON.star}${esc(t.ab||'')}</span>${esc(t.name)}</button>`).join('')+
   (cur==='photo'&&/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(w.data)?`<button class="wopt" data-w="photo" aria-pressed="true"><span class="sw" style="--sw:url('${w.data}') center/cover">&nbsp;</span>Ma photo</button>`:'')+
   (cur==='logo'&&IMGOK.test(w.logo||'')?`<button class="wopt" data-w="logo" aria-pressed="true"><span class="sw" style="--sw:${logoBg(w.bg)}">${logoHTML(w,false)}</span>Mon logo</button>`:'')}
-function openSet(){mk=null;renderWalls();renderMk();renderCardPh();$('wnote').textContent="Le fond reste sur ce téléphone.";$('set').hidden=false}
+function openSet(){mk=null;try{renderCats()}catch(e){}renderWalls();renderMk();renderCardPh();$('wnote').textContent="Le fond reste sur ce téléphone.";$('set').hidden=false}
 $('gear').addEventListener('click',openSet);
 $('set').addEventListener('click',e=>{if(e.target.closest('[data-sclose]')){$('set').hidden=true;return}
  const cp=e.target.closest('[data-cph]');if(cp){cardTarget=cp.dataset.cph;$('cfile').click();return}
@@ -1175,7 +1177,7 @@ $('feed').addEventListener('click',e=>{if(e.target.closest('#clrTeam')){team=nul
 $('loupe').addEventListener('click',()=>{const el=$('srch');const c=el.classList.toggle('closed');if(!c)$('q').focus();else if(q){q='';$('q').value='';shown=PAGE;renderFeed()}});
 $('q').addEventListener('input',e=>{q=e.target.value;shown=PAGE;renderFeed()});
 $('morebtn').addEventListener('click',()=>{shown+=PAGE;renderFeed()});
-$('allread').addEventListener('click',()=>{const now=Date.now();items.forEach(i=>{if(known(i)&&isNew(i)&&inSel(i))read[i.id]=now});saveRead();all()});
+$('allread').addEventListener('click',()=>{const now=Date.now();items.forEach(i=>{if(known(i)&&isNew(i))read[i.id]=now});saveRead();all()});
 $('sktabs').addEventListener('click',e=>{const b=e.target.closest('[data-sx]');if(!b)return;skSex=b.dataset.sx;renderSkiers()});
 $('skgrid').addEventListener('click',e=>{const b=e.target.closest('[data-q]');if(!b)return;q=b.dataset.q;$('q').value=q;$('srch').classList.remove('closed');team=null;cat='all';view='news';shown=PAGE;all();$('q').scrollIntoView({behavior:'smooth',block:'center'})});
 const upd=$('upd');
