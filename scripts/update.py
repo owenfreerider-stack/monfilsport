@@ -1712,8 +1712,14 @@ def ai_dedupe(news, teams):
         if len(mine) < 2:
             continue
         key = hashlib.sha1("|".join(sorted(d["id"] for d in mine)).encode()).hexdigest()[:10]
-        if seen.get(t["id"]) == key:
+        last = seen.get(t["id"] + ":at", "2000-01-01T00:00:00+00:00")
+        try:
+            recent = now - datetime.fromisoformat(last) < timedelta(hours=2)
+        except Exception:
+            recent = False
+        if seen.get(t["id"]) == key or recent:  # au plus une verification toutes les 2 h par club (economie)
             continue
+        seen[t["id"] + ":at"] = now.isoformat()
         items = "\n".join(f"{k + 1}. {d['title']}" + (f" — {(d.get('summary') or '')[:160]}" if d.get("summary") else "")
                           for k, d in enumerate(mine))
         try:
@@ -1786,7 +1792,7 @@ def daily_digest(news, teams):
             age = timedelta(days=1)
         alive = {d["id"] for d in news}
         removed = any(x not in alive for x in old.get("ids", []))  # une news du resume a ete retiree : on le refait
-        if old.get("key") == key or (old.get("text") and age < timedelta(hours=3) and not removed and old.get("ids")):
+        if old.get("key") == key or (old.get("text") and age < timedelta(hours=4) and not removed and old.get("ids")):
             continue
         items = "\n".join(f"- {d['title']}" + (f" : {(d.get('summary') or '')[:260]}" if d.get("summary") else "") for d in mine)
         try:
