@@ -1,5 +1,30 @@
 [
  {
+  "id": "nl-5df036b0d7",
+  "team": "nl",
+  "title": "Zoug vs Bienne: le EHCB cherche le déclic",
+  "source": "Planète Hockey",
+  "site": "planetehockey.com",
+  "url": "https://planetehockey.com/national-league-zoug-vs-bienne-le-ehcb-cherche-le-declic/",
+  "date": "2026-12-16T15:27:02Z",
+  "added": 1797435870387,
+  "cat": "club",
+  "lang": "fr",
+  "link": "https://planetehockey.com/national-league-zoug-vs-bienne-le-ehcb-cherche-le-declic/",
+  "desc": "National League – Saison régulière EV Zug – EHC Biel-Bienne: 19h45 L’avant-match La reprise du championnat après la pause internationale propose une affiche aux enjeux bien différents. Deuxième de National League, l’EV Zug accueille un EHC Biel-Bienne en difficulté, qui occupe l’avant-dernier rang. Mais les Seelandais ont déjà démontré cette saison qu’ils pouvaient faire dérailler ...",
+  "tr": 1,
+  "cv": 2,
+  "img": "https://planetehockey.com/wp-content/uploads/2026/12/EVZ-EHCB_affiche-1200x675.png",
+  "dchk": 1,
+  "summary": "Deuxième de National League, l’EV Zug accueille un EHC Biel-Bienne en difficulté, qui occupe l’avant-dernier rang. Mais les Seelandais ont déjà démontré cette saison qu’ils pouvaient faire dérailler les ambitions zougoises. Leur victoire 5-0 lors du premier affrontement constitue un avertissement suffisamment sérieux pour que les hommes de Lauri Marjamäki abordent ce rendez-vous avec méfiance. Une réaction a rapidement suivi avec un succès 4-3 après prolongation sur la glace du Lausanne HC.",
+  "mix": 1,
+  "sumsrc": [
+   "nl-5df036b0d7"
+  ],
+  "sv": 4,
+  "orig": "Zoug vs Bienne: le EHCB cherche le déclic"
+ },
+ {
   "id": "benfica-e1d3c8c625",
   "team": "benfica",
   "title": "Ricardo Costa veut faire tomber Benfica à la Luz en Coupe du Portugal",
@@ -8,7 +33,7 @@
   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPN3ZxSDVMbXRmQUhjelJPc0hzYnkzT09oUnRJb3RDelk1aDJkNW5RdEtzRkNKbENpQzNIa2I2VE1XLUh3LVFmbGNkTHpYb29xN3hyN2Zjdzl6Tm82ZTljUHdPUTBJRG11ZEZXV09HTFUwYnNXWUFVRi15cXo0NWxod3RxTS1nNUR5cDd1aVNzcDB5YW8yTElWeWVQWWoxWDVmYlp6VFEtVVhwRjJXcnNhRXU2eDNGc3dUTk12cjZ6NA?oc=5",
   "date": "2026-12-16T14:40:00Z",
   "added": 1797432798010,
-  "cat": "club",
+  "cat": "match",
   "lang": "pt",
   "tr": 1,
   "orig": "\"Neste tipo de jogos, somos os pequenos e o Benfica é o gigante\"",
@@ -17,13 +42,63 @@
   "link": "https://www.noticiasaominuto.com/desporto/3100642/taca-de-portugal-tondela-vai-a-luz-com-estrategia-para-vencer-ao-benfica",
   "img": "https://media-manager.noticiasaominuto.com/1280/naom_6a39a770bbc7d.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoxMTQwLCJjcm9wSGVpZ2h0Ijo2NDEsImNyb3BYIjowLCJjcm9wWSI6MH0sInBvcnRyYWl0Ijp7ImNyb3BXaWR0aCI6MzYxLCJjcm9wSGVpZ2h0Ijo2NDEsImNyb3BYIjozMDgsImNyb3BZIjowfX0=",
   "dchk": 1,
-  "summary": "Le Tondela se rend jeudi à l'Estádio da Luz avec l'ambition de battre Benfica et de se qualifier pour les quarts de finale de la Coupe du Portugal. Son entraîneur, Ricardo Costa, reconnaît que la tâche est très difficile, mais affirme qu'il n'y a pas d'impossible dans le football. Il rappelle que Tondela a déjà battu Benfica 2-1 en championnat, lors de la saison 2017/2018. La rencontre des huitièmes de finale, fixée à 20h45, sera arbitrée par Miguel Fonseca.",
-  "mix": 1,
+  "summary": "L'entraîneur de Tondela a supposé aujourd'hui que l'équipe se rendrait jeudi au stade de Luz avec une \"stratégie pour battre\" Benfica et atteindre les quarts de finale de la Coupe du Portugal de football. Comme c'est l'habitude pour certains matchs de la Coupe du Portugal, RTP a obtenu les droits de diffusion et Sport TV diffuse tous les matchs de ces étapes de la compétition. Miguel Fonseca sera chargé de diriger le match à l'Estádio da Luz.",
+  "mix": 3,
   "sumsrc": [
+   "benfica-3010bb4e79",
+   "benfica-b24ff74607",
    "benfica-e1d3c8c625"
   ],
   "sv": 4,
-  "ai": "ace2fd7868fb"
+  "ai": "ace2fd7868fb",
+  "more": [
+   {
+    "id": "benfica-3010bb4e79",
+    "title": "Benfica reçoit Tondela en huitièmes de finale de la Coupe du Portugal au stade de la Luz",
+    "source": "Observador",
+    "site": "observador.pt",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBrcHpQa0ZoRV9zSWNpbmxybk1zelNlc0N2WWVBS1NJVUZFR1p0SXZ1Vk92SS0xUnAyejc3d0FrZDlhUWFlSzEwTmM3cjFGYXQxYS1TMFJqeExNd1NoNDFIYmN1OUpGRGlGT1F2aFJjNzVjaGYtVEl2a1ZSSQ?oc=5",
+    "link": "https://observador.pt/prognosticos/onde-assistir-benfica-tondela-17-12/",
+    "date": "2026-12-16T12:09:17Z"
+   },
+   {
+    "id": "benfica-b24ff74607",
+    "title": "Miguel Fonseca arbitrera Benfica-Tondela en Coupe du Portugal",
+    "source": "Record",
+    "site": "record.pt",
+    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQS1dFY0U0eEdpMG8yQVVQY2gzd0JTUzcxUHZuRmVvaTllY0NqNy1kOE1Hbzk5c0NRZEt4cUJRUlBVcG44N0xhTjJOSlFtcnh0eHQ4VTJnWlVGNS12c2piTFVfWUNUR3pkWEhVS3g3aEcxVGdveWg2NTQtSG9RRG5IcUlpN0dGaDdDVFJCNmpZMXpLbHlHVDRyM2xjSDViQ2xTUjltMkV5dE94Ukt6ZWN3YUJRQmMxd3RTVnpFY2NDRTFGRk9oNV9ILVdwQy1UQnBBeFg2TkJMV3FEQksyQVF6X9IB4AFBVV95cUxQS1dFY0U0eEdpMG8yQVVQY2gzd0JTUzcxUHZuRmVvaTllY0NqNy1kOE1Hbzk5c0NRZEt4cUJRUlBVcG44N0xhTjJOSlFtcnh0eHQ4VTJnWlVGNS12c2piTFVfWUNUR3pkWEhVS3g3aEcxVGdveWg2NTQtSG9RRG5IcUlpN0dGaDdDVFJCNmpZMXpLbHlHVDRyM2xjSDViQ2xTUjltMkV5dE94Ukt6ZWN3YUJRQmMxd3RTVnpFY2NDRTFGRk9oNV9ILVdwQy1UQnBBeFg2TkJMV3FEQksyQVF6Xw?oc=5",
+    "link": "https://www.record.pt/futebol/futebol-nacional/taca-de-portugal/amp/ja-ha-arbitros-para-os-jogos-de-sporting-fc-porto-e-benfica-na-taca-de-portugal",
+    "date": "2026-12-14T22:48:59Z"
+   }
+  ],
+  "game": {
+   "opp": "Tondela",
+   "home": true,
+   "comp": "Coupe du Portugal"
+  }
+ },
+ {
+  "id": "ski-6228a2583b",
+  "team": "ski",
+  "title": "Ski alpin - Coupe du monde. Opération du genou et saison terminée pour Romane Miradoli",
+  "source": "Le Dauphiné Libéré",
+  "site": "ledauphine.com",
+  "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbDJxenhMbm1HVUJsem5IRDBPcjlpT1pPWTBZS01ucWdubGdmM252bkRJVFFGSUtRa2tISHpYZXpiOU9MdFk5OUVJY3pCXzhRNDlpSHl4VHhQR20xX2tLWUJkY1hLSmdaNXNUcVFhUFViZndjWlJPaVpCSTM1WjRYYTlZcFhrZW9SS0dPTWxERDRrMENaLUNycDBEMi12bURuQ2lZaFlMVFZQUQ?oc=5",
+  "date": "2026-12-16T14:39:32Z",
+  "added": 1797435890536,
+  "cat": "blessure",
+  "lang": "fr",
+  "tr": 1,
+  "cv": 2,
+  "dchk": 1,
+  "summary": "Victime d'une chute en super-G dimanche à Beaver Creek, Romane Miradoli a passé des examens complémentaires ce mercredi à Lyon. Pour pouvoir enregistrer un article, un compte est nécessaire. Un premier diagnostic réalisé aux Etats-Unis faisait état « d’une fracture du tibia non déplacée ». Selon un communiqué fédéral, touchée au genou droit, « Romane Miradoli souffre d’une lésion du ligament croisé antérieur, du ligament latéral interne, d’une fracture du plateau tibial et de lésions méniscales ».",
+  "mix": 1,
+  "sumsrc": [
+   "ski-6228a2583b"
+  ],
+  "sv": 4,
+  "imgtry": 1,
+  "orig": "Ski alpin - Coupe du monde. Opération du genou et saison terminée pour Romane Miradoli"
  },
  {
   "id": "bayern-c9ca732dcb",
@@ -47,7 +122,7 @@
  {
   "id": "spurs-9b6672d783",
   "team": "spurs",
-  "title": "« Endroit parfait » – Ollie Watkins reçoit les conseils de transfert de Tottenham par Jermain Defoe alors que l’attaquant anglais voit le retour…",
+  "title": "Defoe conseille Ollie Watkins de rejoindre Tottenham pour renforcer une attaque en manque de finisseur",
   "source": "Goal.com",
   "site": "goal.com",
   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPdEZ1VWNMOFNEcHNwY2I4M3U2WmhweTVibHFLMjRjc092YWNrZDJWMzN3ZEJlWXB3VklzRlJ4RWlQU3FSZEE5ZURVTlNwYVNNdjlmWm9Pbldpc2NndXl0QWtxVU44QTNrcXZ5Zkl3TFlqRjZDVmxQNUVpeVdLZkRkWkVPcWVWTEYtZUxPdEtnYXVfX0diaWtla3hpN2l0SHlPTjlsSy1faG9LMlpwRmdncXFqRW1FbFdjQ3VUc2QzTV9teGYzeTRYbzRtOWhmUWNNdlZ3TVN4NkhFeUxHQVpUSFBnSWRLM3h1NUIw?oc=5",
@@ -63,12 +138,13 @@
   "link": "https://www.goal.com/en-us/news/perfect-place-ollie-watkins-tottenham-transfer-advice-jermain-defoe-england-premier-league-saudi-arabia/bltfd0101a54ca2439f",
   "img": "https://assets.goal.com/images/v3/blt2cc51bf40fa0b36a/GOAL%20-%20Blank%20WEB%20-%20Facebook%20-%202026-12-16T125721.298.png",
   "dchk": 1,
-  "summary": "Tottenham pourrait être « l’endroit parfait » pour Ollie Watkins si l’attaquant international anglais envisage un retour en Premier League depuis l’Arabie saoudite, a déclaré l’ancienne star des Spurs Jermain Defoe à GOAL. Vous n’êtes pas assez vieux pour consulter le contenu des paris. Il faudra beaucoup d’argent pour conclure un accord, mais les Spurs se sont préparés à creuser profondément ces derniers temps – avec plus de 300 millions de livres sterling (383 millions de dollars) dépensés dans la dernière fenêtre pour Sandro Tonali, Mateus Fernandes et Jan Paul van Hecke.",
+  "summary": "L'ancien attaquant de Tottenham Jermain Defoe estime que les Spurs pourraient être le « endroit idéal » pour Ollie Watkins, qui pourrait quitter Al-Hilal pour revenir en Premier League. Le club londonien manque d'un attaquant fiable, Dominic Solanke n'ayant inscrit que trois buts cette saison et Richarlison étant jugé superflu. Des voix réclament donc que Roberto De Zerbi trouve une solution à ce problème.",
   "mix": 1,
   "sumsrc": [
    "spurs-9b6672d783"
   ],
-  "sv": 4
+  "sv": 4,
+  "ai": "3ef10646cb49"
  },
  {
   "id": "bayern-c943624e66",
@@ -111,27 +187,6 @@
   "dchk": 1
  },
  {
-  "id": "bayern-9e26e779b0",
-  "team": "bayern",
-  "title": "Quarts de finale de la Coupe DFB 2027 : toutes les dates et retransmissions télévisées avec le FC Bayern, Francfort et Stuttgart",
-  "source": "Sky.de",
-  "site": "sport.sky.de",
-  "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSHZXVTlWQ2YxRTFXWWNQT0hkekpMSUVjQlVEQ2FITHh3SkZId2N3cVotcU8zSnpYdFBIX2R6b0psQVRRbVRRWUtBSXJxTlVXelFVQTJ4S2Qwd2k0Y25ELURTRnpYMlk4Nm9jSGI1SGMySks5R2FiU1BSaVNKTEhsZlR1TTc4cERlcWFNS1NHWjhDQ0FsdlFuTXhmODdRZmpHVlFZQWVtN1dJNkZGOS1TZFdYMnNlRVFrbmg2eEVFVkxQZXRLNkJjeGRFVkkwamZrZ21CM3pxSW5CWXBWNUtKU2ZOMUM4ZjhZbVE?oc=5",
-  "date": "2026-12-16T13:17:00Z",
-  "added": 1797432776943,
-  "cat": "club",
-  "lang": "de",
-  "tr": 1,
-  "orig": "DFB-Pokal-Viertelfinale 2027: Alle Termine und TV-Übertragungen mit FC Bayern, Frankfurt und Stuttgart",
-  "from": "de",
-  "cv": 2,
-  "more": [],
-  "link": "https://sport.sky.de/fussball/artikel/dfb-pokal-viertelfinale-2027-alle-termine-und-tv-uebertragungen-mit-fc-bayern-frankfurt-und-stuttgart/13624385/34958",
-  "dchk": 1,
-  "noread": 1,
-  "imgtry": 1
- },
- {
   "id": "spurs-b5bcc28a42",
   "team": "spurs",
   "title": "Tottenham pourrait cibler Mahamadou Nagida pour remplacer Destiny Udogie",
@@ -161,9 +216,27 @@
   "ai": "4a70c6475bca"
  },
  {
+  "id": "bayern-454040952d",
+  "team": "bayern",
+  "title": "Informations sur le jeu | FC Bayern Alzenau - Viktoria Griesheim : | 17ème journée | U15 Ligue Association Hesse Groupe Sud 2026/27",
+  "source": "Kicker",
+  "site": "kicker.de",
+  "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4tTXFIenV5a3dxMUtndEVxNnZBRV9VeVVYbHlxdGdTRmU4ei1QVVNRY19NSUREMnVmVXhiRWlLVUVLMlRNZWZ5OG1zMUQ2MjZ5VnpOSDZUZGM?oc=5",
+  "date": "2026-12-16T13:03:28Z",
+  "added": 1797435792191,
+  "cat": "club",
+  "lang": "de",
+  "tr": 1,
+  "orig": "Spielinfo | FC Bayern Alzenau - Viktoria Griesheim : | 17. Spieltag | U15 Verbandsliga Hessen Gruppe Süd 2026/27",
+  "from": "de",
+  "cv": 2,
+  "more": [],
+  "imgtry": 1
+ },
+ {
   "id": "palace-e716640495",
   "team": "palace",
-  "title": "Ismaïla Sarr se rapproche d'un retour à la compétition avec Crystal Palace",
+  "title": "Crystal Palace : Ismaïla Sarr pousse pour retrouver les terrains",
   "source": "wiwsport",
   "site": "wiwsport.com",
   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa0xZSllsSTlrdlZfVVB5MHB5alNtVHFqemVubGRSVjRnRHFONUltVFJkWWc1bi1oQ3hKX05aXzJReGhFdGd6aWNud3ZSUWh2V3ZfVG8tNElLTklQNU5XOGpDWDZrZTNRalFZNEZhU2R3UWdsamxuUURKRUtQaEZoYjRzWWV2NlJpbzM4Snp5OHBGN1dlVURYRzhGRQ?oc=5",
@@ -183,8 +256,23 @@
    "palace-e716640495"
   ],
   "sv": 4,
-  "orig": "Crystal Palace : Ismaïla Sarr pousse pour retrouver les terrains",
-  "ai": "f0e16f4c2c55"
+  "ai": "f0e16f4c2c55",
+  "orig": "Crystal Palace : Ismaïla Sarr pousse pour retrouver les terrains"
+ },
+ {
+  "id": "ski-606070b12c",
+  "team": "ski",
+  "title": "Ski alpin aujourd'hui - Coupe du monde Val Gardena 2026 : Vincent Kriechmayr en tête du 2e entraînement, chute sans gravité pour Cyprien Sarrazin…",
+  "source": "ski-nordique.net",
+  "site": "ski-nordique.net",
+  "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPTTBjTlNSWWRkNGVpY0xGZk1ocjJwbmJ1Y0xGYU1tTHpzczVQb19kYlJnUzNROXdoYlB4a1NxejlPS0dzaWJ5dUJCSk1JalJ5eWVPd2ZxS2FFMk54c2Z5SlFrOHBySFlUUjM5YTRJcU9UQ2daQUdyRHFYODE4Q2tXLWF2UlBkNXRVd0pkeG11Vk5TVndIbXJxRjBmcnVLUk12SkYtOVpuMEtqXzdxVEFjazhWb3Z6eVF0dWlXSkxJakZ0VC05VEp6YS1ZX3ItMlM3SlRGNEZPMW94ZkU1RzhBN3hWcnMzTVVINmY2SVdpYXViUHVMeFVIQmFGWi11d0NWaEpPWVVUM1NRdVV6d1ZkZmRXMWo?oc=5",
+  "date": "2026-12-16T12:59:00Z",
+  "added": 1797435890553,
+  "cat": "match",
+  "lang": "fr",
+  "tr": 1,
+  "cv": 2,
+  "imgtry": 1
  },
  {
   "id": "benfica-f71312a2ec",
@@ -351,58 +439,15 @@
   "ai": "349f255320c2"
  },
  {
-  "id": "benfica-3010bb4e79",
-  "team": "benfica",
-  "title": "Benfica reçoit Tondela en huitièmes de finale de la Coupe du Portugal au stade de la Luz",
-  "source": "Observador",
-  "site": "observador.pt",
-  "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBrcHpQa0ZoRV9zSWNpbmxybk1zelNlc0N2WWVBS1NJVUZFR1p0SXZ1Vk92SS0xUnAyejc3d0FrZDlhUWFlSzEwTmM3cjFGYXQxYS1TMFJqeExNd1NoNDFIYmN1OUpGRGlGT1F2aFJjNzVjaGYtVEl2a1ZSSQ?oc=5",
-  "date": "2026-12-16T12:09:17Z",
-  "added": 1797425721502,
-  "cat": "match",
-  "lang": "pt",
-  "tr": 1,
-  "orig": "Benfica x Tondela: Onde Assistir e Provável 11 Inicial",
-  "from": "pt-PT",
-  "cv": 2,
-  "game": {
-   "opp": "Tondela",
-   "home": true,
-   "comp": "Coupe du Portugal"
-  },
-  "link": "https://observador.pt/prognosticos/onde-assistir-benfica-tondela-17-12/",
-  "img": "https://wm.observador.pt/wm/l/https%3A%2F%2Fbordalo.observador.pt%2Fv2%2Frs%3Afill%3A770%3A403%2Fc%3A4096%3A2299%3Anowe%3A0%3A113%2Fq%3A70%2Ff%3Awebp%2Fplain%2Fhttps%3A%2F%2Fs3.observador.pt%2Fwp-content%2Fuploads%2F2026%2F02%2F01212156%2Fgettyimages-2258876626-scaled.jpg?layer=obslabtop:T",
-  "dchk": 1,
-  "summary": "Leiria-FC Porto et Miguel Fonseca pour Benfica-Tondela. Le match à l'Estádio da Luz devrait être un match à sens unique, Benfica cherchant à marquer en début de match, afin d'éviter toute mauvaise surprise.",
-  "mix": 2,
-  "sumsrc": [
-   "benfica-3010bb4e79",
-   "benfica-b24ff74607"
-  ],
-  "sv": 4,
-  "ai": "fe063169efbc",
-  "more": [
-   {
-    "id": "benfica-b24ff74607",
-    "title": "Miguel Fonseca arbitrera Benfica-Tondela en Coupe du Portugal",
-    "source": "Record",
-    "site": "record.pt",
-    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQS1dFY0U0eEdpMG8yQVVQY2gzd0JTUzcxUHZuRmVvaTllY0NqNy1kOE1Hbzk5c0NRZEt4cUJRUlBVcG44N0xhTjJOSlFtcnh0eHQ4VTJnWlVGNS12c2piTFVfWUNUR3pkWEhVS3g3aEcxVGdveWg2NTQtSG9RRG5IcUlpN0dGaDdDVFJCNmpZMXpLbHlHVDRyM2xjSDViQ2xTUjltMkV5dE94Ukt6ZWN3YUJRQmMxd3RTVnpFY2NDRTFGRk9oNV9ILVdwQy1UQnBBeFg2TkJMV3FEQksyQVF6X9IB4AFBVV95cUxQS1dFY0U0eEdpMG8yQVVQY2gzd0JTUzcxUHZuRmVvaTllY0NqNy1kOE1Hbzk5c0NRZEt4cUJRUlBVcG44N0xhTjJOSlFtcnh0eHQ4VTJnWlVGNS12c2piTFVfWUNUR3pkWEhVS3g3aEcxVGdveWg2NTQtSG9RRG5IcUlpN0dGaDdDVFJCNmpZMXpLbHlHVDRyM2xjSDViQ2xTUjltMkV5dE94Ukt6ZWN3YUJRQmMxd3RTVnpFY2NDRTFGRk9oNV9ILVdwQy1UQnBBeFg2TkJMV3FEQksyQVF6Xw?oc=5",
-    "link": "https://www.record.pt/futebol/futebol-nacional/taca-de-portugal/amp/ja-ha-arbitros-para-os-jogos-de-sporting-fc-porto-e-benfica-na-taca-de-portugal",
-    "date": "2026-12-14T22:48:59Z"
-   }
-  ]
- },
- {
   "id": "bayern-82cabfe3d7",
   "team": "bayern",
-  "title": "Crise au Bayern Munich : les responsables passés en revue après la défaite à Hoffenheim",
+  "title": "L’agacement curieux de Kylian Mbappé contre José Mourinho, les coupables de la crise au Bayern Munich",
   "source": "Foot Mercato",
   "site": "footmercato.net",
   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNDNGeURyOFV3bHZLcmlrNFVKdzlvWVIxOUxxZWc4bkJVbTY1dF80a0xuTWw2TjYzVGVTeWtORDZsUmtMcm5MVGVRNUJsNXpTRWV5NzhkMEpVZU5MdGtFNnltS0dNOFZ2My02NzQ3Q2U1VTU3dnpEZkdWSHhwWnZMSVEyX2xKQVMzOVduVFQxN1RpX3B4QXlJNHVXUjdRczNvR19UNG1FQzN3Q2xpdDQtOGtmQWhhdWNhdEtlREp6RU02bTRDZVZFaWlFX09GV3l6cFZxY3dzWjdUOGhpRFFNLWlR?oc=5",
   "date": "2026-12-16T11:45:02Z",
   "added": 1797432770623,
-  "cat": "club",
+  "cat": "match",
   "lang": "fr",
   "tr": 1,
   "cv": 2,
@@ -415,13 +460,13 @@
    "bayern-82cabfe3d7"
   ],
   "sv": 4,
-  "orig": "L’agacement curieux de Kylian Mbappé contre José Mourinho, les coupables de la crise au Bayern Munich",
-  "ai": "8dcd413fe1f8"
+  "ai": "8dcd413fe1f8",
+  "orig": "L’agacement curieux de Kylian Mbappé contre José Mourinho, les coupables de la crise au Bayern Munich"
  },
  {
   "id": "bayern-874f55b435",
   "team": "bayern",
-  "title": "Lennart Karl en baisse de régime au Bayern, Kompany attend plus de professionnalisme",
+  "title": "Bayern : porte ouverte pour Karl ?",
   "source": "Maxifoot",
   "site": "news.maxifoot.fr",
   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4zeEMtVnVaRXg3R2ZWMlNPQmlTT09UZ2hZczliWVVmYlB2a1g3emVNUG5nSmpoTEhfTW54SG1ZVU1zTzJjRkQtcGZNeXZOUndFaElrUUV3Q2I1U2ktaU9TTXFKSE1uSTN3RC1BcjZSMnk3bW9oR0VlOU5abw?oc=5",
@@ -441,8 +486,33 @@
    "bayern-874f55b435"
   ],
   "sv": 4,
-  "orig": "Bayern : porte ouverte pour Karl ?",
-  "ai": "9685d7ab91b0"
+  "ai": "9685d7ab91b0",
+  "orig": "Bayern : porte ouverte pour Karl ?"
+ },
+ {
+  "id": "benfica-2446ed2f89",
+  "team": "benfica",
+  "title": "Le prince William est d'accord avec Benfica : \"C'est dommage qu'il n'y en ait pas plus\"",
+  "source": "Maisfutebol",
+  "site": "maisfutebol.iol.pt",
+  "url": "https://maisfutebol.iol.pt/inglaterra/principe-william/principe-william-concorda-com-o-benfica-e-pena-que-nao-haja-mais",
+  "date": "2026-12-16T11:37:00Z",
+  "added": 1797435814770,
+  "cat": "transfert",
+  "lang": "pt",
+  "link": "https://maisfutebol.iol.pt/inglaterra/principe-william/principe-william-concorda-com-o-benfica-e-pena-que-nao-haja-mais",
+  "desc": "Herdeiro do trono do Reino Unido falou da ligação ao Aston Villa e... à Villa TV",
+  "tr": 1,
+  "orig": "Príncipe William concorda com o Benfica: \"É pena que não haja mais\"",
+  "from": "pt-PT",
+  "rumeur": true,
+  "cv": 2,
+  "dchk": 1,
+  "sumsrc": [
+   "benfica-2446ed2f89"
+  ],
+  "sv": 4,
+  "imgtry": 1
  },
  {
   "id": "spurs-cca972b75d",
@@ -550,31 +620,6 @@
     "date": "2026-12-15T11:41:13Z"
    }
   ]
- },
- {
-  "id": "benfica-c57abc989a",
-  "team": "benfica",
-  "title": "Une petite voix révèle un rêve non réalisé: «Je rêvais de jouer pour Benfica»",
-  "source": "Diário do Distrito",
-  "site": "diariodistrito.sapo.pt",
-  "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQclNSakNVcnUtVFBTSjZzbEx3Y2ZyMEgyY2lfeko4SDI1Rk02RTVIdWNQNnl5TDZnVFdOUmFOaThObmwyVDRzaTktdExRU2RabS1RV3BxQW1CWDJ6MXRQelByZlo1ekR3RHM2bExNTTh6al96WjVSc2w5RnB5WkZVY1ZDV21MaENpQ2xyU1p4YUtWMEN5YXFaTjlpbWhRcG8?oc=5",
-  "date": "2026-12-16T11:20:47Z",
-  "added": 1797432800924,
-  "cat": "club",
-  "lang": "pt",
-  "tr": 1,
-  "orig": "Vozinha revela sonho por cumprir: «Tinha o sonho de jogar no Benfica»",
-  "from": "pt",
-  "cv": 2,
-  "link": "https://diariodistrito.sapo.pt/vozinha-revela-sonho-por-cumprir-tinha-o-sonho-de-jogar-no-benfica/",
-  "img": "https://diariodistrito.sapo.pt/wp-content/uploads/2026/12/Vozinha-MARCA.jpg",
-  "dchk": 1,
-  "summary": "Cependant, Vozinha a encore un rêve à réaliser dans sa carrière : jouer pour Benfica. Dans une interview accordée au journal espagnol Marca, dans le cadre du calendrier de l'Avent de la publication, l'international capverdien a révélé qu'il aspirait à représenter l'emblème de la Lumière. — Oui, je rêvais de jouer à Benfica, mais à mon âge, ce sera très, très difficile. L'équipe de Barcelos évoluait alors en Deuxième Ligue, après avoir terminé la saison à la 13ème place. Sept ans plus tard, en 2024, il revient défendre le but de Chaves, également en deuxième division portugaise.",
-  "mix": 1,
-  "sumsrc": [
-   "benfica-c57abc989a"
-  ],
-  "sv": 4
  },
  {
   "id": "ski-998babb42a",
@@ -1013,11 +1058,12 @@
   "link": "https://www.cmjornal.pt/cmtv/programas/futebol/liga-douro/detalhe/acima-do-resultado-as-pessoas-que-tiveram-no-estadio-foi-fabuloso-jose-calado-sobre-vitoria-do-benfica",
   "img": "https://cdn.cmjornal.pt/images/2026-12/img_1280x722uu2026-12-16-08-53-21-2328877.jpg",
   "dchk": 1,
-  "summary": "João Palhinha a marqué le but décisif de la victoire de Benfica contre Braga (3-2), à 90'+5, et il ne pouvait cacher sa satisfaction d'avoir fait ses débuts avec un aigle sur la poitrine. L'ancien joueur du Sporting s'est rendu sur les réseaux sociaux pour célébrer ce moment, laissant un message qui pourrait être considéré comme une provocation. Le milieu de terrain a participé en grande partie à la formation d'Alvalade et a même déclaré qu'il était un supporter du Sporting depuis qu'il était petit, ayant également exprimé sa préférence pour les Lions lors d'un éventuel retour au football portugais.",
-  "mix": 3,
+  "summary": "João Palhinha a marqué le but décisif de la victoire de Benfica contre Braga (3-2), à 90'+5, et il ne pouvait cacher sa satisfaction d'avoir fait ses débuts avec un aigle sur la poitrine. José Nunes souligne l'importance de Palhinha, qui a été un héros contre le Sp. L'ancien joueur du Sporting s'est rendu sur les réseaux sociaux pour célébrer ce moment, laissant un message qui pourrait être considéré comme une provocation. Palhinha sifflée par les supporters du Sporting ?",
+  "mix": 4,
   "sumsrc": [
    "benfica-54ee01edf9",
    "benfica-7778185ba1",
+   "benfica-a75d3fbf5a",
    "benfica-c4ba947b36"
   ],
   "sv": 4,
@@ -1039,6 +1085,16 @@
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUmticjNQRHQ5aUJaaXR0OXRZdkt1ZVFzSUlCdXNCNTZpWGRRRnlXRUlYdEs4NWN3T2k1cWlaamlPQjVzTW1YRk9udWRiWm1vZFM5MGxWdEwyTW9XVHU4M190STZWZTlzcjhxQUpVa2JOWVM2UElEUzNlM2NzOXRoTGVjeTJCNTEyTHZpc1VpU0Q?oc=5",
     "date": "2026-12-14T23:20:32Z",
     "link": "https://beninwebtv.com/portugal-benfica-braga-palhinha-septieme-victoire-decembre-2026/"
+   },
+   {
+    "id": "benfica-a75d3fbf5a",
+    "title": "\"Palhinha a été très important à Benfica, c'était une excellente recrue\"",
+    "source": "Record",
+    "site": "record.pt",
+    "url": "https://www.record.pt/multimedia/videos/detalhe/palhinha-tem-sido-muito-importante-no-benfica-foi-uma-excelente-contratacao",
+    "link": "https://www.record.pt/multimedia/videos/detalhe/palhinha-tem-sido-muito-importante-no-benfica-foi-uma-excelente-contratacao",
+    "date": "2026-12-16T15:05:56Z",
+    "desc": "José Nunes destaca números do internacional português"
    }
   ],
   "ai": "0f8ffa178234"
@@ -1063,27 +1119,6 @@
   "link": "https://www.cmjornal.pt/cmtv/programas/futebol/detalhe/derley-no-benfica-cmtv/LoadMore?contentStartIndex=4750&friendlyUrl=cmtv%2Fprogramas%2Ffutebol%2Fdetalhe%2Fderley-no-benfica-cmtv&urlRefParameters=&lastContentId=1656846",
   "dchk": 1,
   "noread": 1
- },
- {
-  "id": "benfica-60c77a98ff",
-  "team": "benfica",
-  "title": "Diamantino Miranda : \"Benfica n'a pas la capacité pour le moment\"",
-  "source": "Correio da Manhã",
-  "site": "cmjornal.pt",
-  "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNaTlQVXJEQ2o5Vms5R1pYaDM2YmphZW1nWml1ZFFQTExCM3p2MXhmWjBCUDhBRDU3NnE1aEo5WXMzQkhiNDZBRDhKa0JRVjBiMFZUWjQ5cy1sUzRhUTFaSUxqbjJyR2dJVVVVaWY4anNMMGZjUEk0VF84WnZKcDZlWUY5VTduY3dDRWplUk1Tdk5nQUhfSEFGNTlKa1BWVkQ3bzhQem9Wb2Q2cHI0ZWhhMUhtYVNyUmZOLUgxZkNtZnV2UGtYRk5XZk1HUFNFMWtEY2ZLQmNXRC1idG9IMElFTTRfVXMtTHAwb1ltNmViNnphVlNSdnpzTGNPdi1RaS15QjhiWXVpenY4VFpIbVJwdUFQQWxMMFluTGYwY0x4MVRKUS1sVjZQRDBUNF9oQlR5SjZuMXFaN2QyWjBKUUl3NERDWENkdw?oc=5",
-  "date": "2026-12-16T07:10:55Z",
-  "added": 1797409816869,
-  "cat": "club",
-  "lang": "pt",
-  "tr": 1,
-  "orig": "Diamantino Miranda: “Benfica não tem capacidade neste momento”",
-  "from": "pt",
-  "cv": 2,
-  "more": [],
-  "link": "https://www.cmjornal.pt/cmtv/programas/futebol/detalhe/derley-no-benfica-cmtv/LoadMore?contentStartIndex=3886&friendlyUrl=cmtv%2Fprogramas%2Ffutebol%2Fdetalhe%2Fderley-no-benfica-cmtv&urlRefParameters=&lastContentId=1730861",
-  "dchk": 1,
-  "noread": 1,
-  "imgtry": 1
  },
  {
   "id": "bayern-249bb28d83",
@@ -1259,22 +1294,32 @@
   "ai": "da3c313d71ec"
  },
  {
-  "id": "spurs-e518a31def",
+  "id": "spurs-62083c9c06",
   "team": "spurs",
-  "title": "Le résumé de Tottenham Hotspur / Fulham",
-  "source": "CANAL+",
-  "site": "canalplus.com",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVE12MDN3TFRUTEh2czJzdEM4SnUtQWlUVC1mUWRrdFpHNmhEWjVlZ0xQU0lPNXhFWmJkTVZHaURiNmtXbzBVc3ZhNkJSenE1bW9BdjlDMmN5Y2pTVXVPSy0yM2xzZ08ySGtNVmhUXzdLU01IN2lIOWtpSmdhaVNVS3MyNmNxTlNfV1lHQktmN3pld3RiOVVJUDZxY1FXdDlvQ0xlUmZzT1Y?oc=5",
-  "date": "2026-12-16T06:48:24Z",
-  "added": 1797415320244,
-  "cat": "club",
-  "lang": "fr",
+  "title": "Tottenham à Anfield : De Zerbi prêt à remanier son onze après la défaite à Hull",
+  "source": "Football London",
+  "site": "football.london",
+  "url": "https://www.football.london/tottenham-hotspur-fc/tottenham-liverpool-lineup-tonali-maddison-35060402",
+  "date": "2026-12-16T06:00:00Z",
+  "added": 1797435803171,
+  "cat": "blessure",
+  "lang": "en",
+  "link": "https://www.football.london/tottenham-hotspur-fc/tottenham-liverpool-lineup-tonali-maddison-35060402",
+  "desc": "Here's an early look towards how Tottenham could line up on Saturday when they travel to Liverpool in Premier League action",
+  "feed_all": 1,
   "tr": 1,
+  "orig": "Three Tottenham changes for Liverpool as Roberto De Zerbi receives double injury boost",
+  "from": "en",
   "cv": 2,
-  "link": "https://www.canalplus.com/bj/sport/le-resume-de-tottenham-hotspur-fulham/h/49162741_50001/resume-casting/",
+  "img": "https://i2-prod.football.london/article35060394.ece/ALTERNATES/s1200d/1_GettyImages-2309981332.jpg",
   "dchk": 1,
-  "noread": 1,
-  "imgtry": 1
+  "summary": "Tottenham doit rebondir vite après sa défaite à Hull City lundi, avant de se rendre à Anfield pour affronter Liverpool en Premier League ce week-end. Roberto De Zerbi, qui a déjà modifié 52 fois son onze de départ en championnat cette saison, devrait procéder à plusieurs changements. Le retour de Jan Paul van Hecke et de Sandro Tonali le permet, Van Hecke reprenant sa place au centre de la défense aux côtés de Micky van de Ven. Antonin Kinsky devrait rester titulaire malgré son erreur à Hull, Pedro Porro débutera à l'arrière droit et Andy Robertson devrait aussi être aligné.",
+  "mix": 1,
+  "sumsrc": [
+   "spurs-62083c9c06"
+  ],
+  "sv": 4,
+  "ai": "01c65ccbef6c"
  },
  {
   "id": "bayern-e8aa131f4a",
@@ -1368,27 +1413,6 @@
   ],
   "ai": "d4d6c879a7eb",
   "orig": "Le Bayern Munich aurait dans son viseur un compatriote de Vincent Kompany : actualités et rumeurs"
- },
- {
-  "id": "benfica-2829742c95",
-  "team": "benfica",
-  "title": "Tiago Silva : \"Benfica a la meilleure attaque et la pire défense des trois grands\"",
-  "source": "Correio da Manhã",
-  "site": "cmjornal.pt",
-  "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNNVdxMmlrZnlaeTNWemhXSFVwMVp3ckxaSWpmS1JiUFJYOHppSllMZEM1cW9oVWRVM3BDWlBTUEdmSldLZENxMERtYjA4bzZISUU3Q1p4Z3N1bUpEcm42ZF95bENXY0hmc09wMzhmZ2JhRURhRkJ2R0lJazFXMTJXeHdPMDd2RUFEUlU3cEktV3ZTUkZUdGtTZ1pqcU5hZUI3WlVSLXlTUkxkWm11dzJiRUhvRGhMUDFzamJfbkQ0eUlEM3hYc2dydHg2MmVyVURRTG82RmdTaUwyV3NVLVAwaENlVUE5SHNWc0xsOVdqWHZpOENoT2xFdmRaVnhGdTBmUlk0U1lHb1EzT0VfeU9Sa1pvdmhULVpUV1VNUkR1ZnBMNk5qcDV3RE54R3lXMEl2MFVFZkpkWGRjYWZxSkdvaWFFMA?oc=5",
-  "date": "2026-12-16T05:03:11Z",
-  "added": 1797404202155,
-  "cat": "club",
-  "lang": "pt",
-  "tr": 1,
-  "orig": "Tiago Silva: \"O Benfica tem o melhor ataque e a pior defesa dos três grandes\"",
-  "from": "pt-PT",
-  "cv": 2,
-  "more": [],
-  "imgtry": 1,
-  "link": "https://www.cmjornal.pt/cmtv/programas/futebol/detalhe/derley-no-benfica-cmtv/LoadMore?contentStartIndex=66&friendlyUrl=cmtv%2Fprogramas%2Ffutebol%2Fdetalhe%2Fderley-no-benfica-cmtv&urlRefParameters=&lastContentId=2578626",
-  "dchk": 1,
-  "noread": 1
  },
  {
   "id": "ski-566467edd8",
@@ -1916,6 +1940,35 @@
   "title0": "River Plate envisage de recruter Marcos Senesi lors du mercato de janvier"
  },
  {
+  "id": "bayern-11ef807ebe",
+  "team": "bayern",
+  "title": "Uli Hoeneß a personnellement signé plus de 307 500 livres - pour un mark chacun",
+  "source": "tz",
+  "site": "tz.de",
+  "url": "https://www.tz.de/sport/fc-bayern/uli-hoeness-signierte-ueber-300-000-buecher-persoenlich-fuer-jeweils-eine-mark-94640283.html",
+  "date": "2026-12-15T20:00:00Z",
+  "added": 1797435786131,
+  "cat": "transfert",
+  "lang": "de",
+  "link": "https://www.tz.de/sport/fc-bayern/uli-hoeness-signierte-ueber-300-000-buecher-persoenlich-fuer-jeweils-eine-mark-94640283.html",
+  "desc": "Uli Hoeneß wollte schon als Profifußballer neben dem maximalen Erfolg eins: den maximalen Profit. Dafür kam der Bayern-Patron auch auf kuriose Ideen.",
+  "feed_all": 1,
+  "tr": 1,
+  "orig": "Uli Hoeneß signierte über 307.500 Bücher persönlich – für jeweils eine Mark",
+  "from": "de",
+  "rumeur": true,
+  "cv": 2,
+  "more": [],
+  "img": "https://www.tz.de/asset/uli-hoeness-beim-unterschreiben-mit-paul-breitner-fxd31j5zzx8p9pwa5tbn1fs.webp",
+  "dchk": 1,
+  "summary": "Le patron du Bayern a également eu des idées étranges. Le futur champion du monde et d'Europe en était déjà enthousiasmé dans sa jeunesse - ce qui l'a finalement conduit à sa femme Susi. Cela a conduit à une étrange anecdote, comme le révèle son futur colocataire Karl-Heinz Rummenigge dans le documentaire. « Ce soir-là, il a écrit 2 000 à 3 000 de ces choses.",
+  "mix": 1,
+  "sumsrc": [
+   "bayern-11ef807ebe"
+  ],
+  "sv": 4
+ },
+ {
   "id": "nl-55b823622a",
   "team": "nl",
   "title": "HC Ajoie: L'avenir de Julien Vauclair s'écrit en pointillés",
@@ -2117,6 +2170,16 @@
    "home": false,
    "comp": "National League"
   },
+  "more": [
+   {
+    "id": "zsc-4d25652a5a",
+    "title": "Genève vs ZSC Lions: les Aigles face aux patrons de la Ligue",
+    "source": "Planète Hockey",
+    "site": "planetehockey.com",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTEdRVXhFam9RdkozNWZzSE1rUi04RmhzM2kxRUs3bnFjZ2VTQTBMcGJoOGluV2tTVFk5c3dQSm51NFFiWFhYQi14cVN3UTdIM0lydzZnZzNYZjIwMnZZdXpSYjh5WTJZak5yNWR1UGNoWUh2M3lCaXNSVm9nSlBtNmpRdjVmYTRES0VsMzFPeGg1aERmUGx0UUdGbmlIdXRjSUpGdA?oc=5",
+    "date": "2026-12-16T15:01:00Z"
+   }
+  ],
   "orig": "L’avant-match : GSHC vs ZSC"
  },
  {
@@ -2478,6 +2541,33 @@
   ]
  },
  {
+  "id": "palace-49c70f3afe",
+  "team": "palace",
+  "title": "Crystal Palace prêt à discuter avec Aston Villa d'une résiliation du prêt d'Evann Guessand",
+  "source": "TheHardTackle.com",
+  "site": "thehardtackle.com",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdnIyRlJ4TkE5b0pZeXFDX3QyVTNsUWsxSFNhZWVabzZpQUVkUDJUVmh3TUV4QXRpM2ZZV1dieW5QdmF0SWx4R0tUcTNmNy1LRFNhRFR3NlNiNjVwUmtoWkJtazM4WVhMaklQZmRQelRhTC00VXk4a2dXQnpETXJCZk96U0s0NTFNS1RfelNaLVhKSHNRMjFZSzczUTJiT05fVk4tTVV1YloxV2lWZ0s3cWNGZkxoVmJCelY4OGRESFhBWUdUTzJpdU9DTlVZeDNq0gHWAUFVX3lxTE5ubDhlbmFPRkR1bnBvaEpDVWwyT1FiRkc3REk1bVNRVFJpcVZ5LTE3UjRjTzNTLXNIb3Z6aWNjOFp1cU5yQzJqeTh6WnZmU3hmYUpwTkxZcVdiRkhxYjVuc1h5NTlJU3VYTy1fOVh3cWlhZjk3YUtFb2ZUVU81U3JGX3B4N0lTSUJlQUdGay1ZbUtWc3VXeW9VR0x4bDJmWjdLb3ZaZU0zNWVwUS1TN3VJYlJTVGpQem9xdUx0TVA1OFgtdnZKN09pZEY5X3JUR2RlSXZneGc?oc=5",
+  "date": "2026-12-15T12:25:01Z",
+  "added": 1797435920216,
+  "cat": "transfert",
+  "lang": "en",
+  "rumeur": true,
+  "tr": 1,
+  "orig": "Crystal Palace set for talks with Aston Villa to terminate Evann Guessand loan deal",
+  "from": "en",
+  "cv": 2,
+  "link": "https://thehardtackle.com/transfer-news/2026/12/15/crystal-palace-set-for-talks-with-aston-villa-to-terminate-evann-guessand-loan-deal/",
+  "img": "https://media.thehardtackle.com/uploads/2026/08/imago1078745596-1024x690.jpg",
+  "dchk": 1,
+  "summary": "Crystal Palace est prêt à discuter avec Aston Villa d'une fin anticipée du prêt d'Evann Guessand lors du mercato de janvier, mais le club ne peut pas rompre l'accord seul. L'attaquant ivoirien de 25 ans n'a plus été convoqué en match depuis la défaite 3-2 face à Hull en novembre. Sans accord entre les deux clubs, il restera à Selhurst Park jusqu'à la fin de la saison.",
+  "mix": 1,
+  "sumsrc": [
+   "palace-49c70f3afe"
+  ],
+  "sv": 4,
+  "ai": "75135f76d342"
+ },
+ {
   "id": "bayern-b71331b1d0",
   "team": "bayern",
   "title": "Laimer vise un retour au Bayern en mars, malgré la prudence de Freund",
@@ -2749,50 +2839,6 @@
   ],
   "ai": "892c973a1578",
   "orig": "Mattheo Reinhard renforce le HC Bienne"
- },
- {
-  "id": "ski-8f66e43180",
-  "team": "ski",
-  "title": "Ski alpin - Coupe du monde",
-  "source": "Le Dauphiné Libéré",
-  "site": "ledauphine.com",
-  "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPU3p6TmhxVDdScnJPazlYb2JUZ3laLWFnQllTRVB2OHhvZ0haMEVIVU5USXdrYWphRUlJczh6UjhBYmhUb0RJMC0tamRDdXYtLWpGWXVTWWpBTmtJLS1CRjEtSXd2SVZBMDJyZm1iVWR4ZFVqUUxhbnpoWU8yY0d1UWNtRHhkWWk1bE1ray12WU4zMUl0SEtnY1hPTmRyejc5YkhrdWdJQ0t0Ym1nU0I1d20yMmxhVVJtMVFhV1dtOWdqZFZFVFNBUE05UUNwRGR2U0R2ckg2MldZMkNFeEFDUHhHMDFjaFJtQldJLUtTTTNCZDJxWEN3cVN4UHRidDdSNDhHT3NSTQ?oc=5",
-  "date": "2026-12-15T06:39:53Z",
-  "added": 1797408006887,
-  "cat": "match",
-  "lang": "fr",
-  "tr": 1,
-  "cv": 2,
-  "more": [],
-  "imgtry": 1,
-  "link": "https://www.ledauphine.com/skichrono/2026/12/15/cyprien-sarrazin-enchaine-axelle-chevrier-et-emy-charbonnier-de-retour-les-selection-pour-val-gardena-saint-moritz-et-alta-badia",
-  "img": "https://cdn-s-www.ledauphine.com/images/027B8555-E111-4DA0-A567-92B97D2F5DE2/FB1200/photo-1797357159.jpg",
-  "dchk": 1,
-  "summary": "La Fédération française de ski a communiqué mardi les sélections pour Val Gardena et Alta Badia chez les hommes, ainsi que pour Saint-Moritz chez les dames. À Val Gardena, Nils Allègre, Nils Alphand, Maxence Muzaton, Cyprien Sarrazin et Blaise Giezendanner figurent au départ, aux côtés de Ken Caillot. Trois places restent à attribuer, en fonction des résultats des entraînements, notamment de la seconde session de mercredi sur la Saslong.",
-  "mix": 1,
-  "sumsrc": [
-   "ski-8f66e43180"
-  ],
-  "sv": 4,
-  "ai": "29bdc5cb3f79",
-  "orig": "Ski alpin - Coupe du monde"
- },
- {
-  "id": "nl-228b9fa6e0",
-  "team": "nl",
-  "title": "HCD bat Ambri avec confiance",
-  "source": "Eishockey.net",
-  "site": "eishockey.net",
-  "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpTU12VDhmb1JuRk9UYnBxM2stWXM4aHBYcERqVW5XeHRCSHYzVWczQldTTXRTR01NY0NVX3ZORC1iTTBTU3VXbDZ4QVBjX3pJXzR0dWwzM0IwNDd2TkpiZGRyckxDYmN6ck9FT1puQTRoemdGMWxkdGI5RnhBQQ?oc=5",
-  "date": "2026-12-15T05:24:26Z",
-  "added": 1797432853894,
-  "cat": "match",
-  "lang": "de",
-  "tr": 1,
-  "orig": "HCD schlägt Ambri souverän",
-  "from": "de",
-  "cv": 2,
-  "imgtry": 1
  },
  {
   "id": "nl-73349e3650",
@@ -3429,7 +3475,7 @@
  {
   "id": "nl-6bc7b87cf2",
   "team": "nl",
-  "title": "Équipe nationale de hockey sur glace : un leader se retire, un autre entre",
+  "title": "À partir du tiers médian, la Nati est devenue plus dominante, mais n'a plus réussi à rattraper l'hypothèque négociée",
   "source": "Blick",
   "site": "blick.ch",
   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSVpaSHRkWlZMNlhhT3JMOTIwZTJTYkhRcDJpSnNwaW1YbmpFN1NBWHp0MjlaUk1WeFI1bURCZDFRX3Y3UlFraGo4MUJPelktNXFnZDJqdWcyd0VzdjhLaktCVnZNRWwyZzFJdkluM2RfbjJhWk9iTFo3SW9ReC12RWJDaHYyYmc3ZjY4ZnpmR295NzZNel9VYV9HZldvcTFHZGtNSFBVa2U?oc=5",
@@ -3444,12 +3490,13 @@
   "link": "https://www.blick.ch/sport/eishockey/nati/eishockey-nati-ein-leader-meldet-sich-ab-ein-anderer-an/6wep7wj",
   "img": "https://images.blick.ch/1/QUHktnXaHR0cHM6Ly9pbWFnZXMuYmxpY2suY2gvMS85X1drOW1EYUhSMGNITTZMeTl2WTJSdUxtVjFMM0IxYkhOamJYTXRkSEpoYm5ObWIzSnRjeTh4TDBSRk5tdDBhM1ZVVlZKQ1dIazRNazVVWjNkT2VtZDRUV2t3ZDFsVWFHMU1WRkpxVDBSRmRGbFhXVEpPYVRGcFRXcFZkMWxYVFhkWmJVa3pUWHBWZFdGdVFteGFOVXRVUkUwd1NXTnpNRVZGTlZWRVFVRkVUa1UwYWs1RGRqQ1FnYUV3QneRlQLNB9AAw8M",
   "dchk": 1,
-  "summary": "Lors de la défaite 1:3 contre la République tchèque samedi, l'équipe nationale a montré deux visages. À partir du tiers médian, la Nati est devenue plus dominante, mais n'a plus réussi à rattraper l'hypothèque négociée, faute de sang-froid. Ils ont été épargnés – comme ils l’ont été lors du rassemblement pour un match de novembre. Pas à la demande des Lions, mais de leur propre initiative.",
+  "summary": "Lors de la défaite 1:3 contre la République tchèque samedi, l'équipe nationale a montré deux visages. Ils ont été épargnés – comme ils l’ont été lors du rassemblement pour un match de novembre. Pas à la demande des Lions, mais de leur propre initiative.",
   "mix": 1,
   "sumsrc": [
    "nl-6bc7b87cf2"
   ],
-  "sv": 4
+  "sv": 4,
+  "title0": "Équipe nationale de hockey sur glace : un leader se retire, un autre entre"
  },
  {
   "id": "palace-600b54cb0a",
@@ -4009,32 +4056,6 @@
   ],
   "img": "https://i2-prod.football.london/article35051400.ece/ALTERNATES/s1200d/0_Screenshot-2026-12-14-at-093027.png",
   "imgtry": 1
- },
- {
-  "id": "nl-fcd34fc59d",
-  "team": "nl",
-  "title": "Adversaires forts, haut niveau – développer la prochaine génération : l’Euro Hockey Tour comme terrain d’entraînement",
-  "source": "SRF",
-  "site": "srf.ch",
-  "url": "https://www.srf.ch/sport/eishockey/nationalmannschaft/starke-gegner-hohes-niveau-naechste-generation-entwickeln-euro-hockey-tour-als-uebungsfeld",
-  "date": "2026-12-14T08:49:42Z",
-  "added": 1797432845814,
-  "cat": "club",
-  "lang": "de",
-  "link": "https://www.srf.ch/sport/eishockey/nationalmannschaft/starke-gegner-hohes-niveau-naechste-generation-entwickeln-euro-hockey-tour-als-uebungsfeld",
-  "desc": "Nationaltrainer Jan Cadieux muss in den kommenden Jahren einen Umbruch vorantreiben.",
-  "tr": 1,
-  "orig": "Starke Gegner, hohes Niveau – Nächste Generation entwickeln: Euro Hockey Tour als Übungsfeld",
-  "from": "de",
-  "cv": 2,
-  "img": "https://www.srf.ch/static/cms/images/960w/1f49db.jpg",
-  "dchk": 1,
-  "summary": "L'entraîneur national Jan Cadieux doit conduire le changement dans les années à venir. Avec son but en prolongation contre le champion du monde finlandais dimanche, Denis Malgin a mis un terme conciliant à une année mouvementée pour le hockey sur glace suisse. Ce sont les Finlandais, entre autres, qui ont brisé le rêve de la Suisse d'une médaille olympique à Milan en février et celui de son premier titre en Coupe du monde à Zurich en mai.",
-  "mix": 1,
-  "sumsrc": [
-   "nl-fcd34fc59d"
-  ],
-  "sv": 4
  },
  {
   "id": "palace-dc4d018823",
