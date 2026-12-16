@@ -1,44 +1,44 @@
 {
  "bayern": {
-  "text": "Défaite 3-1 à Hoffenheim : le Bayern glisse à la 4e place de Bundesliga, et Bild vise plusieurs responsables, dont Kompany. Harry Kane est blessé et Victor Osimhen revient dans les pistes de renfort. Selon Sport Bild, Lennart Karl pourrait partir pour environ 60 millions d'euros.",
-  "at": "2026-12-16T10:58:06Z",
-  "key": "a0b4bee3fe",
+  "text": "Défaite 3-1 à Hoffenheim : le Bayern glisse à la 4e place de Bundesliga. Harry Kane est blessé et Victor Osimhen est de nouveau proposé comme renfort. Lennart Karl pourrait quitter le club pour une offre d'environ 60 M€.",
+  "at": "2026-12-16T11:26:50Z",
+  "key": "52268421f6",
   "n": 10,
   "ids": [
    "bayern-7221e72af0",
    "bayern-08ddd32aa5",
-   "bayern-31ca2c12ec",
+   "bayern-ce113377b9",
+   "bayern-451d054917",
    "bayern-e5c761bd6b",
    "bayern-82cabfe3d7",
    "bayern-249bb28d83",
    "bayern-e8aa131f4a",
    "bayern-11ef807ebe",
-   "bayern-bb03c45f9d",
    "bayern-53e175fb5f"
   ]
  },
  "spurs": {
-  "text": "Tottenham a perdu 2-0 à Hull City lundi en Premier League. Jan Paul van Hecke et Sandro Tonali sont disponibles pour Anfield. Côté mercato, les Spurs suivent Vangelis Pavlidis et Alex Freeman, tandis que River Plate prépare une offensive pour Marcos Senesi.",
-  "at": "2026-12-16T10:58:06Z",
-  "key": "5119f9fb42",
+  "text": "Tottenham s'est incliné 2-0 à Hull City lundi, sans Jan Paul van Hecke ni Sandro Tonali, mais tous deux seront disponibles pour Anfield. Côté mercato, les Spurs s'intéressent à Alex Freeman et Vangelis Pavlidis, tandis que River Plate prépare une offensive pour Marcos Senesi.",
+  "at": "2026-12-16T11:26:50Z",
+  "key": "880215c974",
   "n": 10,
   "ids": [
    "spurs-5a2e3c358d",
-   "spurs-c3bce89853",
-   "spurs-51d047d59c",
    "spurs-e518a31def",
+   "spurs-62083c9c06",
    "spurs-1c56342005",
    "spurs-2677edffd7",
    "spurs-21b513a948",
    "spurs-4f0bcbfbf6",
    "spurs-c69120b48f",
-   "spurs-f927359fe3"
+   "spurs-f927359fe3",
+   "spurs-351095f89f"
   ]
  },
  "benfica": {
-  "text": "João Palhinha a offert la victoire à Benfica face à Braga (3-2) à 90'+5, pour ses débuts sous le maillot aigle. Octávio Machado estime que sans Rafa, Benfica aura moins d'options. Sérgio Krithinas pense que Grimaldo est condamné à rester une saison de plus.",
-  "at": "2026-12-16T10:58:06Z",
-  "key": "92565b174b",
+  "text": "João Palhinha a offert la victoire 3-2 à Benfica face au Braga, à 90'+5, pour ses débuts. Octávio Lopes estime que Benfica s'essouffle, et Sérgio Krithinas pense que Grimaldo restera une saison de plus au club.",
+  "at": "2026-12-16T11:26:50Z",
+  "key": "39b615c166",
   "n": 10,
   "ids": [
    "benfica-2b3e6d03b3",
@@ -47,19 +47,21 @@
    "benfica-7778185ba1",
    "benfica-70551c304e",
    "benfica-60c77a98ff",
-   "benfica-0cee5b6da6",
+   "benfica-7e0a432658",
    "benfica-5ed2b7c325",
    "benfica-2829742c95",
    "benfica-10532e6b82"
   ]
  },
  "nl": {
-  "text": "Le HC Davos est éliminé des quarts de finale de la Ligue des champions après une défaite 2-3 contre Adler Mannheim au match retour. Sandro Rizzi sera directeur sportif junior de l'EHC Chur à partir de mai. Christian Dubé, licencié par Bienne, a rejoint Umeå en Suède.",
-  "at": "2026-12-16T10:15:50Z",
-  "key": "0b8e99dcc0",
-  "n": 6,
+  "text": "Davos est éliminé en quarts de finale de la Champions Hockey League, battu 3-2 au retour par Adler Mannheim (défaite 4-1 à l'aller). La Nati affrontera la Finlande en février 2027 à Zoug, à la salle OYM. Sandro Rizzi devient directeur sportif junior de Chur dès mai 2027.",
+  "at": "2026-12-16T11:26:50Z",
+  "key": "ad188d77b3",
+  "n": 8,
   "ids": [
-   "nl-cd54148c46",
+   "nl-ed2169dafa",
+   "nl-343d8dd6e0",
+   "nl-0c0dd02f14",
    "nl-934fc48d73",
    "nl-55b823622a",
    "nl-b31ee42d5b",
@@ -99,6 +101,26 @@
    "lhc-3f296bb73d",
    "lhc-3680abb683",
    "lhc-533c4f8a21"
+  ]
+ },
+ "ski": {
+  "text": "Lindsey Vonn a été opérée de la paupière à cause de cellules cancéreuses. Odermatt domine moins en géant, à cause de Pinheiro Braathen mais aussi de facteurs mentaux, techniques et physiques. Prochaine étape à Val Gardena avec deux descentes et un super-G.",
+  "at": "2026-12-16T11:26:50Z",
+  "key": "3946ed39ae",
+  "n": 2,
+  "ids": [
+   "ski-998babb42a",
+   "ski-566467edd8"
+  ]
+ },
+ "zsc": {
+  "text": "Les GSHC reçoivent les ZSC Lions mercredi à 19h45 aux Vernets, eux qui ont perdu leurs deux duels précédents cette saison. Septième avec 42 points en 28 matchs, Genève est à égalité avec Lausanne.",
+  "at": "2026-12-16T11:26:50Z",
+  "key": "30acf1bab2",
+  "n": 2,
+  "ids": [
+   "zsc-a5342ac2ea",
+   "zsc-bd7323b3e4"
   ]
  }
 }
