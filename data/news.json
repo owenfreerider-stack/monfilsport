@@ -1,8 +1,33 @@
 [
  {
+  "id": "benfica-2446ed2f89",
+  "team": "benfica",
+  "title": "Le prince William est d'accord avec Benfica : \"C'est dommage qu'il n'y en ait pas plus\"",
+  "source": "Maisfutebol",
+  "site": "maisfutebol.iol.pt",
+  "url": "https://maisfutebol.iol.pt/inglaterra/principe-william/principe-william-concorda-com-o-benfica-e-pena-que-nao-haja-mais",
+  "date": "2026-12-16T11:37:00Z",
+  "added": 1797423319890,
+  "cat": "transfert",
+  "lang": "pt",
+  "link": "https://maisfutebol.iol.pt/inglaterra/principe-william/principe-william-concorda-com-o-benfica-e-pena-que-nao-haja-mais",
+  "desc": "Herdeiro do trono do Reino Unido falou da ligação ao Aston Villa e... à Villa TV",
+  "tr": 1,
+  "orig": "Príncipe William concorda com o Benfica: \"É pena que não haja mais\"",
+  "from": "pt-PT",
+  "rumeur": true,
+  "cv": 2,
+  "dchk": 1,
+  "sumsrc": [
+   "benfica-2446ed2f89"
+  ],
+  "sv": 4,
+  "imgtry": 1
+ },
+ {
   "id": "spurs-cca972b75d",
   "team": "spurs",
-  "title": "Tottenham devra payer 83,7 millions de livres sterling pour Samu Aghehowa",
+  "title": "Tottenham cherche un attaquant en janvier, Samu Omorodion dans le viseur",
   "source": "Football London",
   "site": "football.london",
   "url": "https://www.football.london/tottenham-hotspur-fc/transfer-news/tottenham-transfers-samu-chelsea-pavlidis-35062421",
@@ -20,13 +45,80 @@
   "cv": 2,
   "img": "https://i2-prod.football.london/article35062913.ece/ALTERNATES/s1200d/0_GettyImages-2309255800.jpg",
   "dchk": 1,
-  "summary": "Tottenham envisagerait des offres coûteuses en janvier pour Samu Aghehowa et Vangelis Pavlidis, afin de renforcer une attaque en difficulté. Porto refuse de vendre Samu sans le versement de sa clause libératoire de 83,7 millions de livres sterling. L'attaquant, blessé aux ligaments croisés en février, a inscrit quatre buts et délivré une passe décisive depuis son retour en septembre.",
-  "mix": 1,
+  "summary": "Tottenham envisage de recruter un attaquant lors du mercato de janvier, après la défaite 2-0 face à Hull City qui a mis en lumière son manque de réalisme devant le but. Samu Omorodion, de Porto, figure parmi les cibles, mais son club exige la clause libératoire de 83,7 millions de livres. Le joueur, absent 223 jours après une rupture des ligaments croisés, a inscrit quatre buts depuis son retour en septembre.",
+  "mix": 2,
   "sumsrc": [
    "spurs-cca972b75d"
   ],
   "sv": 4,
-  "ai": "648977be6d19"
+  "ai": "d8d9b7d73266",
+  "more": [
+   {
+    "id": "spurs-ab0c858490",
+    "title": "Tottenham pourrait se pencher sur l'attaquant de Porto Samu Omorodion en janvier",
+    "source": "Football365",
+    "site": "football365.com",
+    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeDRXclFhTXg0ZXAyZHpySFlPcmNwMVdRVjBPLUZkTTcyakdHelhyZEFRMVUtc3l1UFRzMTlhbV9NNHlWNXJ2ODd2bmtSa3hMNTlhZld2dG5oQVF5WVpMMURkb2dnaUx4QVZJTnZRWWtremk5aUhpTUdjc0lGUHpjV2RGcUhUNUlOclNFSF9Eb0Z0WFJMQVlYa1M2MGUtenBIaWxTbW5UYTA1LWgwY0NSTA?oc=5",
+    "link": "https://www.football365.com/news/tottenham-offered-84m-striker-jacobs-chances-january-signing-top-target-chosen",
+    "date": "2026-12-15T07:07:51Z",
+    "summary": "Tottenham, 12e de Premier League et en manque de buts (16 en 15 matchs), chercherait un nouvel attaquant lors du mercato d'hiver. Selon talkSPORT, les Spurs ont eu la possibilité de recruter Samu Omorodion, attaquant de Porto âgé de 22 ans, dont la clause libératoire est de 100 millions d'euros (84 millions de livres). Benfica (Vangelis Pavlidis), Al-Ahli (Ivan Toney), Freiburg (Igor Matanovic) et Bournemouth (Eli Junior Kroupi) sont également cités. Rien n'est encore décidé."
+   },
+   {
+    "id": "spurs-a4252a16d9",
+    "title": "« Surprise massive » – Ben Jacobs abandonne la mise à jour du transfert de Tottenham Striker pour janvier",
+    "source": "GiveMeSport",
+    "site": "givemesport.com",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaXhHNy1JRUl4RGlDQ1plQmZyRGMzdktpTUtpVDVqSFdBQmVsTUUwclNvSGlwLXNNVTRkSGxmem9HZURUbFRGU1hrUktZS2dJSTdiVGVuNENlMWFyMzhxZ0hNUFhGM01Oam5aZ0t6WjNrTjF3ZHQ2OXY1SHdyNmVCSDhRcDJLd05Y?oc=5",
+    "date": "2026-12-15T19:15:13Z",
+    "link": "https://www.givemesport.com/tottenham-striker-transfer-update-january-ben-jacobs/"
+   },
+   {
+    "id": "spurs-692439e93f",
+    "title": "Tottenham : l'attaquant de 28 ans sur la liste de janvier",
+    "source": "Vital Football",
+    "site": "vitalfootball.co.uk",
+    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZnQycEpqa2d1WU1td1N6dDJVZ29LNUxIVDVFUU05cVpwUGxMNXBtMmcyd3FxNElGbFdpWjlQeFEtR19rTW5iWEZndkJXSl9lOHNNYW9lX3Z5YlBRRy1mSXFfOFNzSWRDVm4wcXM1c1pfYTFaX085M3ZSX0dGb2V2ZmM4XzFTZWs?oc=5",
+    "date": "2026-12-16T04:03:44Z",
+    "link": "https://vitalfootball.co.uk/tottenham-transfer-news-28-year-old-striker-january/"
+   },
+   {
+    "id": "spurs-c69120b48f",
+    "title": "Tottenham veut Pavlidis et Aghehowa pour renforcer son attaque en janvier",
+    "source": "SportsView",
+    "site": "sportsview.co.uk",
+    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOc3VidXJnWnlaQlNnM1FjbXJWSjFpdmIwdHJ3MzByZV9Hcnh0MkhVUzNXRGVwU0JKcTgyUEJ6VFEyZkczQXlGRE5DRFNFYl9ObTNXV1otOENOU25fZ183VjFvNktFbzRTd0UzcEJGOE9jbm1kc2h2SHZ3cFhJTHIxc2lGYVBPQzNSQ3VDdlRIeG1hQ0VybzBkNlpQSXBYMzJLckpqLUNiVTd4QWl2QkNiS0NhNDRrc0l1ZlBGV3M0ZHdUN2ZjM0k4VXFxV2ozbEXSAdQBQVVfeXFMTldEZFdpUjJWcHQzaUpYRk92V3RQa3FjN1pOdXZJVUdoSE8xXzNzcjNGT0NyT0Jsb1NmcW1mRUZwVWp5X1p5Nk03c3VUOV95SlhrTWRfaGF2dnNPdi10N1lNU3BqcHpPNjRSVU9ybDdsMzFEWXpXOFFIdTJHSTBvbkNwTm0wRVRUeU9ZWFd3a205bDlHMDR2WUQ2bDRrNm1ub3NVX2FwYnhrRHZYbTZ3X1pwQmlwZGpOVnVtUzVsakJoM1Byb0trV0dOSldhWFV3ZEdsZkI?oc=5",
+    "link": "https://sportsview.co.uk/2026/12/tottenham-hotspur-interested-in-january-deals-for-portos-samu-aghehowa-and-benficas-vangelis-pavlidis",
+    "date": "2026-12-15T16:05:26Z"
+   },
+   {
+    "id": "spurs-8c0e921bf7",
+    "title": "Tottenham s’intéresse à Samu Aghehowa et Vangelis Pavlidis",
+    "source": "Tribuna.com",
+    "site": "tribuna.com",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLXhjU2VXNVdCUHlNMDJPWERRc2RBc2Fpa05odVVaZHZqaUJHek9oTEt2V1BtZWs1SjZiR3VwU2xlejBfNWFEMmFva1JJN1F1QlRWUkRWVHZxbE0wb2FKTXlwTUs2SHhTLUNwUFF1N2FuNEFRM2w3VmtvTjNvMmgyXzZKalU0ODVkMzVwdVpmRGtpZHhuem42ZEZ4NEFtQdIBowFBVV95cUxPZkNjNkNyZFIwVmV1Y0hYWUNhLWlwRTFhcHBGTFlCR3VWNUJaTzNkaTdMX09RS2tsUmlCZHM2b0sxeWFKa1JOaFZfbGxldVo1VjRHcHN5LUJNd3htQmltcU9RMzhNMTk3ZDVveEswcGdLZlpWVElKenZ5WUo5RGJjSm1MYTBXdGgzUGY3a2NVRlAyTUdwMi1OMUNibzVqejRSTjJJ?oc=5",
+    "link": "https://tribuna.com/fr/news/2026-12-15-tottenham-sinteresse-a-samu-aghehowa-et-vangelis-pavlidis/",
+    "date": "2026-12-15T17:54:10Z"
+   },
+   {
+    "id": "spurs-2a1f260f48",
+    "title": "Rumeurs de transfert à Tottenham : Samu Aghehowa, Vangelis Pavlidis",
+    "source": "BBC",
+    "site": "bbc.com",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUkQwLUw5aVE5bU9rc3pJTzVLdDRERWc2SEdxcktIU2tLd05YUlRVVXRZN2hoVUpqUENkN3hSMXNDOGp4NUFWRDlNYnNLSnJGNU5UREIzQkpQNWRZRFhKbVdPZWRQOG9YS05QRnBHaHljR2xreUZIRzNRQzhzQzVqdkhtQmpremJBZ0E3Z3hXSUYwVWM0T2ljcGt0Y1ZCakoxVGRLczQxbkl4Ylp5bHVjV0VVODNzb1B0WlVrY1lJeTkyVkZGRVV2R1dueXhVdzJkZVkwaHpvc0xQVEtjWS1LUEZoaWJHbVBxTTVNdFlQZ0h0dw?oc=5",
+    "link": "https://www.bbc.com/sport/football/articles/c8n50vpzx9vyo?xtor=AL-72-%5Bpartner%5D-%5Byahoo.north.america%5D-%5Bheadline%5D-%5Bsport%5D-%5Bbizdev%5D-%5Bisapi%5D",
+    "date": "2026-12-16T08:04:13Z"
+   },
+   {
+    "id": "spurs-8446e421c2",
+    "title": "Tottenham intéressé par Samu Aghehowa et Vangelis Pavlidis",
+    "source": "The Times",
+    "site": "thetimes.com",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLWN1Vi13NTIzWmZDa3Y5MzhrUlNqcDVHWHp1U3ROekxqSXJDYUJLUnZ4MWFhajFyUjBJVUx1QnM2M0lyWnU3Z0liN2lnU214MnQybTk3T050MktrMDhPNVp6dkRUOE9EVUd3VEc4R01RZjhCeUl2Y1F5UnZiWTRBVDZzVlpnRGl1NURTUUlEYXpQOFZQNEExNXdDbDNURGhSSS1MSF9MMVFMdGI5U2h6QmNldw?oc=5",
+    "link": "https://www.thetimes.com/sport/football/article/tottenham-transfer-news-samu-aghehowa-vangelis-pavlidis-bntc82qvh",
+    "date": "2026-12-15T13:30:00Z"
+   }
+  ],
+  "summary1": "Tottenham envisagerait des offres coûteuses en janvier pour Samu Aghehowa et Vangelis Pavlidis, afin de renforcer une attaque en difficulté. Porto refuse de vendre Samu sans le versement de sa clause libératoire de 83,7 millions de livres sterling. L'attaquant, blessé aux ligaments croisés en février, a inscrit quatre buts et délivré une passe décisive depuis son retour en septembre."
  },
  {
   "id": "zsc-a5342ac2ea",
@@ -37,7 +129,7 @@
   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdGF0ZzYyT2ZrZDFoUjlVY0dIbm5DUjdlZWJZLTlibFFUNWhydVRMLXNlVFd2QnpFcEJmYmpVN0hUZ3lJd0cwZDJSRldEd0VfWlNhaVBkRFlnUTZ5Z0kxSXRydlZiRmxaR2Vuc0ZTU1dBS0wxZ19lQTRJTkwxd2plWW9CXzdrRkpPLXVwNVFGU29oWjUtR1ZISktyS0w1Ym1CQ3ZuZ1JBVjBpZ3VkaEJsY244WlpYU00?oc=5",
   "date": "2026-12-16T11:00:05Z",
   "added": 1797420199304,
-  "cat": "club",
+  "cat": "match",
   "lang": "de",
   "link": "https://www.watson.ch/sport/ev-zug/838625614-national-league-ist-zurueck-das-wuenschen-sich-die-klubs-zu-weihnachten",
   "body_ok": 1,
@@ -54,6 +146,33 @@
   ],
   "sv": 4,
   "ai": "c49cb46af851"
+ },
+ {
+  "id": "bayern-7221e72af0",
+  "team": "bayern",
+  "title": "Anecdotes de la boîte à couture : Connaissez-vous ce président du FCB ?",
+  "source": "tz",
+  "site": "tz.de",
+  "url": "https://www.tz.de/sport/fc-bayern/fc-bayern-neues-buch-enthuellt-irre-anekdoten-der-klub-ikonen-94641690.html",
+  "date": "2026-12-16T10:38:56Z",
+  "added": 1797423308750,
+  "cat": "club",
+  "lang": "de",
+  "link": "https://www.tz.de/sport/fc-bayern/fc-bayern-neues-buch-enthuellt-irre-anekdoten-der-klub-ikonen-94641690.html",
+  "desc": "Vom Fake-Präsidenten bis zur durchzechten Partynacht: Reporter enthüllen in einem neuen Buch die irrsten Anekdoten rund um den FC Bayern.",
+  "feed_all": 1,
+  "tr": 1,
+  "orig": "Anekdoten aus dem Nähkästchen: Kennen Sie diesen FCB-Präsidenten?",
+  "from": "de",
+  "cv": 2,
+  "img": "https://www.tz.de/asset/vinzent-tschirpke-und-kerry-hau-bei-einer-lesung-das-buch-wir-sind-die-bayern-der-echte-fcb-praesident-hainer-mi-mit-reporter-tschirpke-li-und-hau-56ukgp6sx1xbgez9vm38a71.webp",
+  "dchk": 1,
+  "summary": "Du faux président à la soirée arrosée : les journalistes révèlent les anecdotes les plus folles sur le FC Bayern dans un nouveau livre. Munich – Interrogé sur le plus grand défi derrière ces 218 pages, Vinzent Tschirpke n’y réfléchit pas à deux fois. \"Trouver du temps avec Kerry\", a déclaré l'homme de 28 ans à propos de ses co-auteurs lors d'une lecture en début de semaine – les rires du public sont bruyants. Le fait qu’ils racontent tous l’histoire à la première personne donne vie aux choses.",
+  "mix": 1,
+  "sumsrc": [
+   "bayern-7221e72af0"
+  ],
+  "sv": 4
  },
  {
   "id": "bayern-08ddd32aa5",
@@ -80,127 +199,6 @@
   ],
   "sv": 4,
   "ai": "d28c47d32447"
- },
- {
-  "id": "bayern-ce113377b9",
-  "team": "bayern",
-  "title": "Le directeur sportif Max Eberl veut ouvrir de nouvelles discussions pour supprimer ou restructurer cette clause avant…",
-  "source": "SZ.de",
-  "site": "sueddeutsche.de",
-  "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPWTFIN0RQWG1GRVFkenI4NGVvMlhPSklya3QyeFZnUTVTbG90eGdMektyQ2czT3Nsc3ZyX25GV3FnRU1OMVN0OHhJeGRXWG5xeDFSZTJZNW9Pak1JWEpHT1RScm9VZUZVLWxRQkVhblZGZWpGbnRIUVphSXBNbU1CV1NvTTI3THJBU19zY2RmUlZXSTU0UEg0YVBfUGZzQkV5bUpfOHhhZ2pQc3ZpX3RzbjFYcHFqdS1HdEZIZTIzOGx3RmE4OGFuTFVsTEF1ZTUyd3pSUkhJZmU1WHlsa1RCdDJldTlxWEZTR3pDUFNB?oc=5",
-  "date": "2026-12-16T10:28:31Z",
-  "added": 1797420095596,
-  "cat": "transfert",
-  "lang": "de",
-  "tr": 1,
-  "orig": "Spektakulärer Sieg in Madrid - Bayern-Basketballer hoffen auf einen „Boost“",
-  "from": "de",
-  "cv": 2,
-  "more": [
-   {
-    "id": "bayern-f974e4eeaf",
-    "title": "Liverpool, le Real Madrid et le Barça lorgnent un transfert à 65 M€ pendant que le Bayern Munich s'active pour supprimer la clause libératoire",
-    "source": "Lente Desportiva",
-    "site": "lentedesportiva.com",
-    "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOaTlVeVBMQmRyaEFEY0Q2M3RIRDBtSnhybzBJSzB4VFI4SkE2UTNGWjJ3WG1HQmhCQTR2VlpvaXJrSkRWYWpmc0VocGxaSWJCTTZQcHhsZFlLX1Fpa3hUeUNnR2hIWnZaczhrcWQyREY0X3JjMGZfUVVlWlh1VnZrMHkzbjI4aF9NcG5wemk3YWNpci1zUE4tSnhSY1ItdHdNMnVRdE16N21pczA5RENtXzFxRUhmUmtPbjdZRnVPb2RvT1I2WTBEWWVQYktHNmgyZ0hseDU4cVFFeFJoZFV4bVhEUXk3UVFmcGpqaHE4YTd5NXRwNGdGUENNTlZaTC12S2c?oc=5",
-    "date": "2026-12-15T19:15:00Z",
-    "link": "https://lentedesportiva.com/fr/liverpool-le-real-madrid-et-le-barca-lorgnent-un-transfert-a-65-me-pendant-que-le-bayern-munich-sactive-pour-supprimer-la-clause-liberatoire/"
-   },
-   {
-    "id": "bayern-093442c9bc",
-    "title": "FC Bayern : les basketteurs réussissent un coup surprise",
-    "source": "SPORT1",
-    "site": "sport1.de",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdjkwWkZESW1EMjZRRlVTQ1JxbVJhNGNWeUdrdEFfR0NtZmM2NGtNcnFOMUVWT2VGblhZcjA3dlpSSkVfVVVrbjF0eTVxLVp6ZE5ZUy1ZdXdjWmJnWlpvQmdDSkU4UjExQW1BOEI2Z3VheUVSWlpSQjE0ekkxaGhxRVJPZ2llQ0ZGWjVpdGptWFNVX3ZmVWJXZ0liMHhYMTNsSTFvUDI3T3A?oc=5",
-    "date": "2026-12-15T22:02:00Z",
-    "link": "https://www.sport1.de/news/basketball/euroleague/2026/12/obst-show-in-der-euroleague-bayern-schocken-real"
-   }
-  ],
-  "img": "https://lentedesportiva.com/wp-content/uploads/2026/12/lente-bdfbd632-5d14-435b-977e-529979582837.jpg",
-  "summary": "Liverpool, le Real Madrid et le Barça surveillent tous Dayot Upamecano, alors que la clause libératoire à 65 M€ du défenseur central du Bayern Munich doit s’activer lors du mercato estival 2027. Les basketteurs du FC Bayern ont remporté une victoire importante. A Madrid, l'équipe de Munich a une fois de plus réalisé une performance de haut niveau dans la ligue élite européenne, notamment Andreas Obst. « Nous aurions pu terminer le match plus tôt et mieux, mais les circonstances ici n'étaient pas toujours faciles.",
-  "mix": 3,
-  "sumsrc": [
-   "bayern-093442c9bc",
-   "bayern-ce113377b9",
-   "bayern-f974e4eeaf"
-  ],
-  "sv": 4,
-  "ai": "b48b99451554",
-  "rumeur": true,
-  "title0": "Upamecano courtisé par Liverpool, le Real et le Barça, clause de 65 M€ en 2027",
-  "link": "https://www.sueddeutsche.de/bayern/spektakulaerer-sieg-in-madrid-bayern-basketballer-hoffen-auf-einen-boost-dpa.urn-newsml-dpa-com-20090101-261216-930-156579",
-  "dchk": 1
- },
- {
-  "id": "nl-ed2169dafa",
-  "team": "nl",
-  "title": "La Suisse affrontera la Finlande à Zoug en février 2027, une première depuis 2004",
-  "source": "SRF",
-  "site": "srf.ch",
-  "url": "https://www.srf.ch/sport/eishockey/eishockey-allgemein/schweizer-eishockey-news-nach-knapp-23-jahren-eishockey-nati-kehrt-nach-zug-zurueck",
-  "date": "2026-12-16T10:27:57Z",
-  "added": 1797418434006,
-  "cat": "club",
-  "lang": "de",
-  "link": "https://www.srf.ch/sport/eishockey/eishockey-allgemein/schweizer-eishockey-news-nach-knapp-23-jahren-eishockey-nati-kehrt-nach-zug-zurueck",
-  "desc": "Hier finden Sie die wichtigsten Kurzmeldungen des Tages aus dem Schweizer Eishockey-Geschehen.",
-  "tr": 1,
-  "orig": "Schweizer Eishockey-News – Nach knapp 23 Jahren: Eishockey-Nati kehrt nach Zug zurück",
-  "from": "de",
-  "cv": 2,
-  "more": [
-   {
-    "id": "nl-a1c62884c5",
-    "title": "Après 23 ans: l'équipe de hockey revient à Zoug",
-    "source": "www.bote.ch",
-    "site": "bote.ch",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYV9kQjdQMDEyN3gzd0lROU9CdF9yVjJKUThCYVRGT19raDFHS0NIdTl6N3BkUTdueENVSm4xN0c4b2VWRXhJbTY1RDcyVUNGWnFhMFRYVlNPdkxDbzhnTkpsUFlmSlpjaTBhQzFEbndVaUhkWXk4YUVNOWkwdjZJNWRtNEJic0pBT2FHTmZSdVpJdEFOVFhFVEtyWm9QZHBrUGtHR0NKQTYwdw?oc=5",
-    "date": "2026-12-16T10:44:13Z",
-    "link": "https://www.bote.ch/nachrichten/zentralschweiz/schweizer-hockey-nati-spielt-2027-wieder-in-zug-art-1737483"
-   },
-   {
-    "id": "nl-8dfdd280b2",
-    "title": "Un match à Zoug, le premier depuis… 23 ans!",
-    "source": "Planète Hockey",
-    "site": "planetehockey.com",
-    "url": "https://planetehockey.com/suisse-un-match-a-zoug-le-premier-depuis-23-ans/",
-    "link": "https://planetehockey.com/suisse-un-match-a-zoug-le-premier-depuis-23-ans/",
-    "date": "2026-12-16T10:55:20Z",
-    "desc": "A l’occasion du Breakout Game des Beijer Hockey Games, le troisième tournoi de l’Euro Hockey Tour (EHT) contre la Finlande, Zoug accueillera l’équipe nationale suisse pour la première fois depuis le 6 avril 2004. A l’époque, la Suisse, alors dirigée par Ralph Krueger, s’était inclinée face à la Suède sur le score de 2-3 à ..."
-   },
-   {
-    "id": "nl-cd54148c46",
-    "title": "Ligue nationale mercredi – audioconférence avec Zoug – Bienne et Berne – Lugano",
-    "source": "SRF",
-    "site": "srf.ch",
-    "url": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-mittwoch-audio-konferenz-mit-zug-biel-und-bern-lugano",
-    "link": "https://www.srf.ch/sport/eishockey/national-league/national-league-am-mittwoch-audio-konferenz-mit-zug-biel-und-bern-lugano",
-    "date": "2026-12-16T08:47:18Z",
-    "desc": "Verfolgen Sie das Geschehen vom Mittwoch in der National League mit 6 Partien bei SRF in der Audio-Konferenz."
-   },
-   {
-    "id": "nl-5b4f383b5d",
-    "title": "L'équipe nationale suisse de retour à Zoug après près de 23 ans",
-    "source": "SwissHabs",
-    "site": "swisshabs.ch",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSzQ3RGtZNTJ0QzN3Zk5LOEF4MTUzZjVCNVpYTXJTanhuN0Nka0t4VGxBMlEyX0JTZGFLMjV3TnRJZmYzLXQ5bXFCeWJUTG1tdmtGdDRlUkM0UHNMWGNjREd4dTUxSG54bm1jVHhEODg4UDhPRzAtWTMwNkdOY2FNb3NWNUxTYmtfc3dFdmVXSGNzTHpLamRSV1MwaDNibnli?oc=5",
-    "date": "2026-12-16T09:53:38Z",
-    "link": "https://www.swisshabs.ch/fr/article/l-equipe-nationale-suisse-de-retour-a-zoug-apres-pres-de-23-ans"
-   }
-  ],
-  "img": "https://www.srf.ch/static/cms/images/960w/8d09484.jpg",
-  "dchk": 1,
-  "summary": "La équipe nationale suisse affrontera la Finlande, champion du monde en titre, à la OYM hall de Zoug en février 2027, lors du Breakout Game de l'Euro Hockey Tour. Il s'agira du premier match officiel de la Suisse dans cette ville depuis le 6 avril 2004, date d'une défaite 2-3 face à la Suède au Herti, dans le cadre de la préparation aux Mondiaux. La salle modernisée propose désormais un sports-bar agrandi, le « 67 », un nouveau restaurant de stade, le TUGIUM, et une terrasse couverte, le « Kolin's Garden ».",
-  "mix": 5,
-  "sumsrc": [
-   "nl-5b4f383b5d",
-   "nl-8dfdd280b2",
-   "nl-a1c62884c5",
-   "nl-cd54148c46",
-   "nl-ed2169dafa"
-  ],
-  "sv": 4,
-  "ai": "726a91238a0e"
  },
  {
   "id": "nl-343d8dd6e0",
@@ -411,7 +409,7 @@
   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMjdQT0xQdHcxWjRlRGRBaUNTX3VXVHEtUjZXV0locjRvYkZna1Z4eDBQam5rR2hJd0NWbWFEWnQ5UjhUa2RUeEFWWEs1Zk5FeklnMUlSc0VZS1oxempVRjlnemx5WGpMcXRDem5BaWpVeWhoanlrZ1FwaWpJclZOekhZaXBCbVRBTGZKMDdNdEFramNZVHZFYi1WX0x6dFItaWNleWVRRTNqcGNJTkpsVkhTeTJTZEQtdUZ3?oc=5",
   "date": "2026-12-16T09:22:50Z",
   "added": 1797420206969,
-  "cat": "club",
+  "cat": "transfert",
   "lang": "de",
   "tr": 1,
   "orig": "VfB Stuttgart: Trainerliste? Wohlgemuth bezieht Stellung",
@@ -427,7 +425,8 @@
    "stuttgart-ecf9b28b1b"
   ],
   "sv": 4,
-  "ai": "f88821ac713b"
+  "ai": "f88821ac713b",
+  "rumeur": true
  },
  {
   "id": "lhc-3f296bb73d",
@@ -641,33 +640,6 @@
   "ai": "0f8ffa178234"
  },
  {
-  "id": "nl-0c0dd02f14",
-  "team": "nl",
-  "title": "Le défenseur de Gottéron William Worge Kreü, 26 ans",
-  "source": "Blick",
-  "site": "blick.ch",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOFdib3d0bkwyb0hXUkU2VUJfZkdKQ0dkYkdvZTlnQ2hSOXNiaVc2cmpKMW5YYVV2bFVXb1o0UW1kVmlORFFQeHNCY1ktb2d5NjljODlRNnZnTDJzeEYtVUNSRTB6cTVySk16LThraFFOS0Y5ZVlJWEM5R1o2SUVfUE14VGk1R1YyQ1pqOWNQRnJIQjF6TG5vTGlQVkZ1NGJuY3NmZndfVmNKQ3RUZVloMUFhN000QQ?oc=5",
-  "date": "2026-12-16T07:33:30Z",
-  "added": 1797420176525,
-  "cat": "club",
-  "lang": "de",
-  "tr": 1,
-  "orig": "Fribourger dankt Lebensretter – spezielle Ehre für HCD-Ikone",
-  "from": "de",
-  "cv": 2,
-  "link": "https://www.blick.ch/sport/eishockey/nl/liga-inside-worge-kreue-dankt-lebensretter-ambuehl-kommt-ins-museum/srqzjxq",
-  "img": "https://images.blick.ch/1/3mhk9l-aHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMtdHJhbnNmb3Jtcy8xLzJIS2t0a3VUVVJCWHk4eU0yTXdNREkwWkMwM01qYzVMVFJpTm1ZdFltSmlOaTA1TkRreU1UVTVOV1F5WTJVdWFuQmxaNUdWQTgwQ2pNMEJMYzBDN3MwQnBnkIGhMAc",
-  "dchk": 1,
-  "summary": "Le défenseur de Gottéron William Worge Kreü, 26 ans, a été grièvement blessé à la tête lors d'un entraînement après une collision avec un coéquipier. Il a été soigné sur place et a passé une semaine à l'hôpital. Dans le quotidien suédois Expressen, il annonce une longue rééducation et remercie son compatriote Jacob De la Rose, qui « lui a probablement sauvé la vie ».",
-  "mix": 1,
-  "sumsrc": [
-   "nl-0c0dd02f14"
-  ],
-  "sv": 4,
-  "ai": "ca34798afcbe",
-  "title0": "William Worge Kreü remercie Jacob De la Rose, qui lui aurait sauvé la vie"
- },
- {
   "id": "bayern-c655a53aa6",
   "team": "bayern",
   "title": "Matthäus défend Kompany, selon lui non responsable de la crise du Bayern",
@@ -740,7 +712,7 @@
  {
   "id": "bayern-249bb28d83",
   "team": "bayern",
-  "title": "Lennart Karl pourrait quitter le Bayern, ouvert à une offre de 60 millions d'euros",
+  "title": "Lennart Karl pourrait être vendu par le Bayern dès l'été prochain",
   "source": "SPOX",
   "site": "spox.com",
   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOb2NNMXBEcXBYaUh6TUg2YU1lUlh6Y2dqRnMtUFhIT1lnYkhvaDEyVkV4aF9CZlhKWmdyN0h3OF9WSjBZSVloOVQzOHRYT0JxVzN1YjViZ3JWRkJvdFdKRzlyc1NBMGhYOWt5cVVDRm5vaGt6SU92WENTUDVmNGNNMFktYmpKREpuMGpxS19kRnZFanJidnMyR244MUo3Qk5BaGdaZ2NFSGxuYXFkbmhlQWtrMnBrb3BLcWliM0s1M2pKZw?oc=5",
@@ -756,13 +728,26 @@
   "link": "https://www.spox.com/fussball/news/transfer-hammer-fc-bayern-offenbar-bei-lennart-karl-zu-verkauf-bereit/bltbc7158a36cfd982c",
   "img": "https://assets.spox.com/images/v3/blte49d0cda973c9dd5/1600.jpg",
   "dchk": 1,
-  "summary": "Selon Sport Bild, le FC Bayern serait prêt à discuter d'un transfert de Lennart Karl dès l'été prochain, à partir d'offres d'environ 60 millions d'euros. Lié au club jusqu'en 2029, le international allemand de 18 ans est critiqué en interne pour son comportement en dehors du terrain, et les dirigeants jugent qu'il doit se concentrer davantage sur le football. Il a manqué une grande partie de la préparation estivale et reste loin de son niveau de la saison passée, même s'il totalise deux passes décisives en Bundesliga et deux buts en Ligue des champions.",
-  "mix": 1,
+  "summary": "Selon Sport Bild, le Bayern se dit prêt à discuter d'une offre supérieure à 60 millions d'euros pour Lennart Karl, dont le contrat court jusqu'en 2029. Le club reprocherait au international allemand de 18 ans son comportement en dehors du terrain et lui demanderait de se concentrer davantage sur le football. Malgré deux passes décisives en Bundesliga et deux buts en Ligue des champions, le joueur a perdu la légèreté qui le caractérisait la saison passée.",
+  "mix": 2,
   "sumsrc": [
-   "bayern-249bb28d83"
+   "bayern-249bb28d83",
+   "bayern-349642feeb"
   ],
   "sv": 4,
-  "ai": "33b9fd0a37c9"
+  "ai": "5ed8f235373c",
+  "more": [
+   {
+    "id": "bayern-349642feeb",
+    "title": "FC Bayern : repenser les transferts hivernaux ? Lennart Karl disponible pour la valeur marchande",
+    "source": "Transfermarkt",
+    "site": "transfermarkt.de",
+    "url": "https://www.transfermarkt.de/umdenken-bei-wintertransfers-druck-beim-fc-bayern-wachst-karl-verkauf-als-option/view/news/492488",
+    "link": "https://www.transfermarkt.de/umdenken-bei-wintertransfers-druck-beim-fc-bayern-wachst-karl-verkauf-als-option/view/news/492488",
+    "date": "2026-12-16T11:55:00Z",
+    "desc": "Nur vier Siege aus den letzten zehn Spielen, Platz vier in der Bundesliga, Zittern ums Weiterkommen in der Champions League: Beim FC Bayern herrscht Krisenstimmung. Vor dem letzten Spiel des Jahres..."
+   }
+  ]
  },
  {
   "id": "stuttgart-7c2cfcaf4b",
@@ -885,6 +870,34 @@
   "dchk": 1,
   "noread": 1,
   "imgtry": 1
+ },
+ {
+  "id": "spurs-62083c9c06",
+  "team": "spurs",
+  "title": "Tottenham à Anfield : De Zerbi prépare plusieurs changements après Hull",
+  "source": "Football London",
+  "site": "football.london",
+  "url": "https://www.football.london/tottenham-hotspur-fc/tottenham-liverpool-lineup-tonali-maddison-35060402",
+  "date": "2026-12-16T06:00:00Z",
+  "added": 1797423316665,
+  "cat": "blessure",
+  "lang": "en",
+  "link": "https://www.football.london/tottenham-hotspur-fc/tottenham-liverpool-lineup-tonali-maddison-35060402",
+  "desc": "Here's an early look towards how Tottenham could line up on Saturday when they travel to Liverpool in Premier League action",
+  "feed_all": 1,
+  "tr": 1,
+  "orig": "Three Tottenham changes for Liverpool as Roberto De Zerbi receives double injury boost",
+  "from": "en",
+  "cv": 2,
+  "img": "https://i2-prod.football.london/article35060394.ece/ALTERNATES/s1200d/1_GettyImages-2309981332.jpg",
+  "dchk": 1,
+  "summary": "Tottenham doit se remettre rapidement de sa défaite à Hull City avant de se rendre à Anfield pour affronter Liverpool en Premier League ce week-end. Roberto De Zerbi a déjà effectué 52 changements dans son onze de départ cette saison, plus que tout autre entraîneur, et le retour de Jan Paul van Hecke et Sandro Tonali pourrait entraîner de nouveaux ajustements. Antonin Kinsky devrait rester dans les buts malgré son erreur à Hull, Pedro Porro débuterait à droite et Van Hecke reprendrait sa place en défense aux côtés de Micky van de Ven.",
+  "mix": 1,
+  "sumsrc": [
+   "spurs-62083c9c06"
+  ],
+  "sv": 4,
+  "ai": "4c6b8dda2397"
  },
  {
   "id": "benfica-5ed2b7c325",
@@ -1540,7 +1553,7 @@
   "more": [],
   "img": "https://www.tz.de/asset/uli-hoeness-beim-unterschreiben-mit-paul-breitner-fxd31j5zzx8p9pwa5tbn1fs.webp",
   "dchk": 1,
-  "summary": "Le patron du Bayern a également eu des idées étranges. Le futur champion du monde et d'Europe en était déjà enthousiasmé dans sa jeunesse - ce qui l'a finalement conduit à sa femme Susi. Cela a conduit à une étrange anecdote, comme le révèle son futur colocataire Karl-Heinz Rummenigge dans le documentaire. « Ce soir-là, il a écrit 2 000 à 3 000 de ces choses.",
+  "summary": "Le patron du Bayern a également eu des idées étranges. Le futur champion du monde et d'Europe en était déjà enthousiasmé dans sa jeunesse - ce qui l'a finalement conduit à sa femme Susi. Cela a conduit à une étrange anecdote, comme le révèle son futur colocataire Karl-Heinz Rummenigge dans le documentaire.",
   "mix": 1,
   "sumsrc": [
    "bayern-11ef807ebe"
@@ -2271,54 +2284,6 @@
   "ai": "24b79ca053fc"
  },
  {
-  "id": "bayern-444d5c0e19",
-  "team": "bayern",
-  "title": "Le Bayern manque d'un buteur, et Nicolas Jackson fait des ravages en Premier League",
-  "source": "BILD",
-  "site": "bild.de",
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQmZhanhNakpIVHVWNkF6V25iSXk1eDd6ajlVU0lia2RJRFNSSTB5SVZGdXJ4TFcwVzdFaGdUMGV5VzZVUTFobG9OUkhLYXM0N3VUdVF3cE1WZzR1RHNkMWpZcWFYT1RJUWR2VXlvbG5GQVA4RHlKZ2FIeWtHMVMxYTlnNzhYeUw1cXV3Y2VCMThyV2RCTGdQb0Z2VV84bXR3Z1pLY1dBVnJVaDEzNzl3X09DMHM3Z3M?oc=5",
-  "date": "2026-12-15T10:19:16Z",
-  "added": 1797418361807,
-  "cat": "transfert",
-  "lang": "de",
-  "rumeur": true,
-  "tr": 1,
-  "orig": "FC Bayern: War sein Wechsel der große Fehler des Vereins?",
-  "from": "de",
-  "cv": 2,
-  "dchk": 1,
-  "summary": "En crise depuis l'opération d'Harry Kane, le FC Bayern manque particulièrement d'un véritable avant-centre ! Le FC Bayern discute de la signature d'un remplaçant pour Harry Kane, blessé, et maintenant, plus que jamais, l'ancien attaquant de prêt Nicolas Jackson fait monter la pression. L'entraîneur Vincent Kompany a dû expérimenter avec Lennart Karl, Tom Bischof, Aleksandar Pavlovic et Noah Codjo-Evora en attaque - et aucune solution n'a vraiment fonctionné. Le triplé du Sénégalais de 25 ans a permis à Aston Villa de s'imposer 6-0 contre Coventry City dimanche.",
-  "mix": 3,
-  "sumsrc": [
-   "bayern-444d5c0e19",
-   "bayern-7848cd0091",
-   "bayern-842e36eb8e"
-  ],
-  "sv": 4,
-  "imgtry": 1,
-  "ai": "96188148c3d9",
-  "more": [
-   {
-    "id": "bayern-7848cd0091",
-    "title": "Kane blessé, Bayern sans doublure : Nicolas Jackson brille à Aston Villa",
-    "source": "SPOX",
-    "site": "spox.com",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNT29mdDM1ZUlEeVpHaFBOYS1tY01ublBEc09VQ2hNWHUtOEdTM0hmN2VocU5BR0F1RU5PWS1BeHVKT2l0eExlTWxGX3dTcURFX0xsODNxOEVIZWl6eGpfUkRzNlB5Ny1VM29ELXV4ZXhodU5oMUpYbVl1azlLT2tWNkpLODBISkN0bmtmRWNNWHkybVZIaEZpeFZyQlFCZDVROXVqOWZ0a1lSMlhNdVNQY25mVFVDa0U0WTRXR1hVU2xPYjBZSDEzaGktSGhqcXdq?oc=5",
-    "link": "https://www.spox.com/fussball/news/nur-erling-haaland-trifft-besser-bereut-der-fc-bayern-mittlerweile-diesen-abgang/bltc22df238d3959b9e",
-    "date": "2026-12-15T11:37:13Z"
-   },
-   {
-    "id": "bayern-842e36eb8e",
-    "title": "Seul Erling Haaland marque davantage ! Le Bayern Munich regrette-t-il désormais ce départ ?",
-    "source": "Goal.com",
-    "site": "goal.com",
-    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVGIxemVsYnZWTklMTmhoX3RVUjVObm9wWmZJRHdoVXN4b3hjeW91aFJORjhLckM4amJ1RHI4YlRua3F1SVROMzVQWDU5UEJPV0NVU01XdF9ybENwcGNIXy10NFJxa3hGRXpWVE0zc0pIYTZVOWNSMkRES3VGNzhJcWVLVGZjeFVTclNtN3h2aWZxQ2tjMW9xb0JkcG0zQ1g0a2hHQmlaS0E5enFEX3F4ZE1xX0ZoTzdzLTlqNnBraFc0UUR3UzNKcXc4dmlEQkhlMWc?oc=5",
-    "link": "https://www.goal.com/fr/news/seul-erling-haaland-marque-davantage-le-bayern-munich-regrette-t-il-desormais-ce-depart/bltc22df238d3959b9e",
-    "date": "2026-12-15T11:44:32Z"
-   }
-  ]
- },
- {
   "id": "palace-4541ca1749",
   "team": "palace",
   "title": "Evann Guessand vers un départ anticipé de Crystal Palace ?",
@@ -2470,7 +2435,7 @@
   "added": 1797324900874,
   "cat": "transfert",
   "lang": "de",
-  "rumeur": true,
+  "rumeur": false,
   "tr": 1,
   "orig": "Kampf um neuen Vertrag: SCB-Trainer macht Scherwey Mut",
   "from": "de",
@@ -2615,203 +2580,9 @@
   "orig": "Mattheo Reinhard renforce le HC Bienne"
  },
  {
-  "id": "bayern-cd0cdf2a9f",
-  "team": "bayern",
-  "title": "Luis Díaz effacé lors de la défaite à Hoffenheim, Eberl cite d'autres leaders",
-  "source": "SPORT1",
-  "site": "sport1.de",
-  "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPekh4ajBOaVhrVl9zN08yS2dHUzRfVHJIYXVCNDZUenZBOGtibjRNTXdxYWxZSjhkcjVnQm03R1ZhSmQ0anFMbEh6dU9naWx4Mi1rOV9vYXYyMW00MVkyeFBoRGxRZjNZTEh4Z0hjMDluUU5YclRqRG9hVTJkaVZuX1VZLTJtSTE2b3pHOHEyZw?oc=5",
-  "date": "2026-12-15T07:20:12Z",
-  "added": 1797325380290,
-  "cat": "match",
-  "lang": "de",
-  "tr": 1,
-  "orig": "FC Bayern: Luis Díaz' erstaunliche Sonderrolle",
-  "from": "de",
-  "cv": 2,
-  "link": "https://www.sport1.de/news/fussball/bundesliga/2026/12/fc-bayern-luis-diaz-sonderrolle",
-  "img": "https://reshape.sport1.de/c/t/90831a4e-3b59-4fe6-973e-50c8e43e6e8c/1290x726",
-  "dchk": 1,
-  "summary": "Le Bayern s'est incliné 3 à 1 à Hoffenheim, et Luis Díaz a été très discret, provoquant un penalty en retard sur Coufal avant de manquer plusieurs occasions. Max Eberl a cité Dayot Upamecano, Jonathan Tah et Sven Ulreich comme références sur le terrain. Ulreich, qui a arrêté un penalty et multiplié les parades, a été le seul joueur jugé à son niveau.",
-  "mix": 5,
-  "sumsrc": [
-   "bayern-187feca604",
-   "bayern-7c5dcbfdf0",
-   "bayern-cd0cdf2a9f",
-   "bayern-d652f4047d",
-   "bayern-e9a2c8fa72"
-  ],
-  "sv": 4,
-  "ai": "d4f678926b48",
-  "more": [
-   {
-    "id": "bayern-7c5dcbfdf0",
-    "title": "La débâcle à Hoffenheim évitée : le seul point positif du FCB Ulreich",
-    "source": "tz",
-    "site": "tz.de",
-    "url": "https://www.tz.de/sport/fc-bayern/sven-ulreich-beim-fc-bayern-lob-von-eberl-trotz-bei-tsg-94638197.html",
-    "link": "https://www.tz.de/sport/fc-bayern/sven-ulreich-beim-fc-bayern-lob-von-eberl-trotz-bei-tsg-94638197.html",
-    "date": "2026-12-14T13:26:38Z",
-    "desc": "Beim 1:3 in Hoffenheim bewahrt der dritte Torwart die Münchner vor einem Debakel und erhält ein Sonderlob von Max Eberl. Steht er auch gegen Bremen im Tor?"
-   },
-   {
-    "id": "bayern-d652f4047d",
-    "title": "Le FC Bayern sera-t-il toujours champion ?",
-    "source": "Kicker",
-    "site": "kicker.de",
-    "url": "https://www.kicker.de/wird-der-fc-bayern-noch-meister-1281086/artikel#omrss",
-    "link": "https://www.kicker.de/wird-der-fc-bayern-noch-meister-1281086/artikel#omrss",
-    "date": "2026-12-14T11:53:36Z",
-    "desc": "Der FC Bayern stolpert in Richtung Winterpause und hat schon vier Punkte Rückstand auf Spitzenreiter BVB. Wird er trotzdem noch Meister? Hier geht es zu unserer Umfrage."
-   },
-   {
-    "id": "bayern-187feca604",
-    "title": "FC Bayern après 1:3 à Hoffenheim : Kompany est victime de ses propres extrêmes",
-    "source": "SZ.de",
-    "site": "sueddeutsche.de",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeHdmZXhHdEJCRnpNYmFEMmFFZDlfV1pnSUtPN0h5ZzkyUW9FS2RjdXhSdVBjdTVWZkE4bWFHQk5GYUxmNjI2TXdZSUYtMjRrc2lmeEh6Vmt0eXV6cERfUUVkTGVlNnNEOUtSV0l1bzI2dXJaRGZwU05GTGd1Sk1RUHM4US0ycUp0ZVFrRFN2NmNnaWly?oc=5",
-    "date": "2026-12-14T11:31:01Z",
-    "link": "https://www.sueddeutsche.de/sport/fc-bayern-hoffenheim-kompany-plan-b-kommentar-li.3595714"
-   },
-   {
-    "id": "bayern-e9a2c8fa72",
-    "title": "Football européen : les dirigeants de la Lazio remportent le fougueux derby de Rome tandis que le Bayern Munich perd",
-    "source": "The Guardian",
-    "site": "theguardian.com",
-    "url": "https://www.theguardian.com/football/2026/dec/13/lazio-roma-milan-napoli-real-madrid-bayern-munich-european-football",
-    "link": "https://www.theguardian.com/football/2026/dec/13/lazio-roma-milan-napoli-real-madrid-bayern-munich-european-football",
-    "date": "2026-12-13T22:58:55Z",
-    "desc": "Gattuso’s side five points clear after Inter held by Torino Hoffenheim beat Bayern; Vinícius stars for Real Madrid Mattia Zaccagni’s second-half penalty earned Lazio a 2-1 ⁠home victory over Roma on Sunday, sending them six points clear at the top of ⁠Serie A in ⁠a fiery ​Rome derby during which the visiting coach, Gian Piero Gasperini, was sent off. Gennaro Gattuso’s unbeaten Lazio moved to ⁠39 points from 15 matches, with second-placed Roma on 33, level with Inter and Milan, who face ⁠Torino and Napoli respectively later on Sunday. Continue reading..."
-   },
-   {
-    "id": "bayern-60608ec173",
-    "title": "Bayern Munich : 35 M€ pour la doublure de Kane ?",
-    "source": "Howl.Link",
-    "site": "t.co",
-    "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE93Wm5Ocmh4TndtYzJqMzdSQV9VZmJTblhOVEVPTjVMYkZoQkpqQ191azBoT0JERnpaeG5R?oc=5",
-    "link": "https://t.co/7lB2iIs8Oa",
-    "date": "2026-12-16T03:45:00Z"
-   },
-   {
-    "id": "bayern-66dbc4db1a",
-    "title": "La fête de Noël du Bayern se termine en un peu plus d'une heure, Min-jae Kim part après 68 minutes",
-    "source": "AllFootball",
-    "site": "allfootballapp.com",
-    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNX1hHY3VIaHlibjQ5Tkl4dVNjdzFNaDJGS1ZpNC1zaTJ6RGJPajBEZ0cxWDRfUFZHLWJ2UGxrVzdJNXQxLVpMV2JiRVgxaUw1UVhUQnVDT3pYcTJXdG8zempCc1d0QVZZQXhqcGZ1c3p3X0Z1VUpBenBPLUlzdEo4emNB?oc=5",
-    "link": "https://www.allfootballapp.com/fr/articles/6195830-la-fete-de-noel-du-bayern",
-    "date": "2026-12-16T02:20:46Z"
-   },
-   {
-    "id": "bayern-cd7cd12568",
-    "title": "Bayern Munich : première défaite en Bundesliga, 3-1 à Hoffenheim",
-    "source": "Jeunesfooteux",
-    "site": "jeunesfooteux.com",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUkJoLXJiRkRXZjlydEFrWXloWDdKODBhUXVuaGotRTNiYW1jbzRPcW8zN0JaMVpkT2Y5SEpQVjJ0OEFEN3Z3U1lHMG81a0Jad2x4bmFuZEY1THp6eERjTVliWEk2YkJsc1lubVdGUVp3ckZ1Zkw4S3NFSmdkaXBPT3hKRV9GSUhTZi00cQ?oc=5",
-    "date": "2026-12-15T12:05:18Z"
-   },
-   {
-    "id": "bayern-b5998c32e4",
-    "title": "Défaite 1:3 à Hoffenheim : seul Ulreich a évité une débâcle encore pire au Bayern",
-    "source": "Sport Bild",
-    "site": "sportbild.bild.de",
-    "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPZ040czZyR0d6cEhNS19kRXJnc0htbG1GVTJtTGlQbGxOY01RalZjYnRyUFFkZ1NvU2pEdks1Qlo5X0hBUGtHOERvaXBqXzdxQVo4Nml4VjNnXzk0V05XN3BhMFlDcUQxaWY3T3BqMk9ZcjVWbUxScVRFcGxqbE1NX2RvV3d4LXlRY2xYaU8tWW5fV01kUndkYUM3RGZlMnY4bjBjY2FaTEpncGM3akNEaEM4cFAydjh2TmY2V0trUXd4bkpJRHR5NVdiRFFCc2RkSmNyTEEyYkpFcUpvbjc2SmpYa1ptRGF2RnNsaUhPOWx1QjdP?oc=5",
-    "date": "2026-12-13T20:46:29Z"
-   }
-  ],
-  "rumeur": true,
-  "title0": "Luis Díaz muet à Hoffenheim, Max Eberl désigne Upamecano, Tah et Ulreich comme leaders"
- },
- {
-  "id": "spurs-ab0c858490",
-  "team": "spurs",
-  "title": "Tottenham pourrait se pencher sur l'attaquant de Porto Samu Omorodion en janvier",
-  "source": "Football365",
-  "site": "football365.com",
-  "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeDRXclFhTXg0ZXAyZHpySFlPcmNwMVdRVjBPLUZkTTcyakdHelhyZEFRMVUtc3l1UFRzMTlhbV9NNHlWNXJ2ODd2bmtSa3hMNTlhZld2dG5oQVF5WVpMMURkb2dnaUx4QVZJTnZRWWtremk5aUhpTUdjc0lGUHpjV2RGcUhUNUlOclNFSF9Eb0Z0WFJMQVlYa1M2MGUtenBIaWxTbW5UYTA1LWgwY0NSTA?oc=5",
-  "date": "2026-12-15T07:07:51Z",
-  "added": 1797373145929,
-  "cat": "transfert",
-  "lang": "en",
-  "rumeur": true,
-  "tr": 1,
-  "orig": "Tottenham 'offered' £84m striker as Jacobs reveals chances of January signing with top target chosen",
-  "from": "en",
-  "cv": 2,
-  "imgtry": 1,
-  "link": "https://www.football365.com/news/tottenham-offered-84m-striker-jacobs-chances-january-signing-top-target-chosen",
-  "img": "https://d2x51gyc4ptf2q.cloudfront.net/content/uploads/2026/12/11101904/F365-Roberto-De-Zerbi-with-Shadow-Spurs-badge.jpg",
-  "dchk": 1,
-  "summary": "Tottenham, 12e de Premier League et en manque de buts (16 en 15 matchs), chercherait un nouvel attaquant lors du mercato d'hiver. Selon talkSPORT, les Spurs ont eu la possibilité de recruter Samu Omorodion, attaquant de Porto âgé de 22 ans, dont la clause libératoire est de 100 millions d'euros (84 millions de livres). Benfica (Vangelis Pavlidis), Al-Ahli (Ivan Toney), Freiburg (Igor Matanovic) et Bournemouth (Eli Junior Kroupi) sont également cités. Rien n'est encore décidé.",
-  "mix": 4,
-  "sumsrc": [
-   "spurs-692439e93f",
-   "spurs-a4252a16d9",
-   "spurs-ab0c858490",
-   "spurs-c69120b48f"
-  ],
-  "sv": 4,
-  "more": [
-   {
-    "id": "spurs-a4252a16d9",
-    "title": "« Surprise massive » – Ben Jacobs abandonne la mise à jour du transfert de Tottenham Striker pour janvier",
-    "source": "GiveMeSport",
-    "site": "givemesport.com",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaXhHNy1JRUl4RGlDQ1plQmZyRGMzdktpTUtpVDVqSFdBQmVsTUUwclNvSGlwLXNNVTRkSGxmem9HZURUbFRGU1hrUktZS2dJSTdiVGVuNENlMWFyMzhxZ0hNUFhGM01Oam5aZ0t6WjNrTjF3ZHQ2OXY1SHdyNmVCSDhRcDJLd05Y?oc=5",
-    "date": "2026-12-15T19:15:13Z",
-    "link": "https://www.givemesport.com/tottenham-striker-transfer-update-january-ben-jacobs/"
-   },
-   {
-    "id": "spurs-692439e93f",
-    "title": "Tottenham : l'attaquant de 28 ans sur la liste de janvier",
-    "source": "Vital Football",
-    "site": "vitalfootball.co.uk",
-    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZnQycEpqa2d1WU1td1N6dDJVZ29LNUxIVDVFUU05cVpwUGxMNXBtMmcyd3FxNElGbFdpWjlQeFEtR19rTW5iWEZndkJXSl9lOHNNYW9lX3Z5YlBRRy1mSXFfOFNzSWRDVm4wcXM1c1pfYTFaX085M3ZSX0dGb2V2ZmM4XzFTZWs?oc=5",
-    "date": "2026-12-16T04:03:44Z",
-    "link": "https://vitalfootball.co.uk/tottenham-transfer-news-28-year-old-striker-january/"
-   },
-   {
-    "id": "spurs-c69120b48f",
-    "title": "Tottenham veut Pavlidis et Aghehowa pour renforcer son attaque en janvier",
-    "source": "SportsView",
-    "site": "sportsview.co.uk",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOc3VidXJnWnlaQlNnM1FjbXJWSjFpdmIwdHJ3MzByZV9Hcnh0MkhVUzNXRGVwU0JKcTgyUEJ6VFEyZkczQXlGRE5DRFNFYl9ObTNXV1otOENOU25fZ183VjFvNktFbzRTd0UzcEJGOE9jbm1kc2h2SHZ3cFhJTHIxc2lGYVBPQzNSQ3VDdlRIeG1hQ0VybzBkNlpQSXBYMzJLckpqLUNiVTd4QWl2QkNiS0NhNDRrc0l1ZlBGV3M0ZHdUN2ZjM0k4VXFxV2ozbEXSAdQBQVVfeXFMTldEZFdpUjJWcHQzaUpYRk92V3RQa3FjN1pOdXZJVUdoSE8xXzNzcjNGT0NyT0Jsb1NmcW1mRUZwVWp5X1p5Nk03c3VUOV95SlhrTWRfaGF2dnNPdi10N1lNU3BqcHpPNjRSVU9ybDdsMzFEWXpXOFFIdTJHSTBvbkNwTm0wRVRUeU9ZWFd3a205bDlHMDR2WUQ2bDRrNm1ub3NVX2FwYnhrRHZYbTZ3X1pwQmlwZGpOVnVtUzVsakJoM1Byb0trV0dOSldhWFV3ZEdsZkI?oc=5",
-    "link": "https://sportsview.co.uk/2026/12/tottenham-hotspur-interested-in-january-deals-for-portos-samu-aghehowa-and-benficas-vangelis-pavlidis",
-    "date": "2026-12-15T16:05:26Z"
-   },
-   {
-    "id": "spurs-8c0e921bf7",
-    "title": "Tottenham s’intéresse à Samu Aghehowa et Vangelis Pavlidis",
-    "source": "Tribuna.com",
-    "site": "tribuna.com",
-    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNLXhjU2VXNVdCUHlNMDJPWERRc2RBc2Fpa05odVVaZHZqaUJHek9oTEt2V1BtZWs1SjZiR3VwU2xlejBfNWFEMmFva1JJN1F1QlRWUkRWVHZxbE0wb2FKTXlwTUs2SHhTLUNwUFF1N2FuNEFRM2w3VmtvTjNvMmgyXzZKalU0ODVkMzVwdVpmRGtpZHhuem42ZEZ4NEFtQdIBowFBVV95cUxPZkNjNkNyZFIwVmV1Y0hYWUNhLWlwRTFhcHBGTFlCR3VWNUJaTzNkaTdMX09RS2tsUmlCZHM2b0sxeWFKa1JOaFZfbGxldVo1VjRHcHN5LUJNd3htQmltcU9RMzhNMTk3ZDVveEswcGdLZlpWVElKenZ5WUo5RGJjSm1MYTBXdGgzUGY3a2NVRlAyTUdwMi1OMUNibzVqejRSTjJJ?oc=5",
-    "link": "https://tribuna.com/fr/news/2026-12-15-tottenham-sinteresse-a-samu-aghehowa-et-vangelis-pavlidis/",
-    "date": "2026-12-15T17:54:10Z"
-   },
-   {
-    "id": "spurs-2a1f260f48",
-    "title": "Rumeurs de transfert à Tottenham : Samu Aghehowa, Vangelis Pavlidis",
-    "source": "BBC",
-    "site": "bbc.com",
-    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOUkQwLUw5aVE5bU9rc3pJTzVLdDRERWc2SEdxcktIU2tLd05YUlRVVXRZN2hoVUpqUENkN3hSMXNDOGp4NUFWRDlNYnNLSnJGNU5UREIzQkpQNWRZRFhKbVdPZWRQOG9YS05QRnBHaHljR2xreUZIRzNRQzhzQzVqdkhtQmpremJBZ0E3Z3hXSUYwVWM0T2ljcGt0Y1ZCakoxVGRLczQxbkl4Ylp5bHVjV0VVODNzb1B0WlVrY1lJeTkyVkZGRVV2R1dueXhVdzJkZVkwaHpvc0xQVEtjWS1LUEZoaWJHbVBxTTVNdFlQZ0h0dw?oc=5",
-    "link": "https://www.bbc.com/sport/football/articles/c8n50vpzx9vyo?xtor=AL-72-%5Bpartner%5D-%5Byahoo.north.america%5D-%5Bheadline%5D-%5Bsport%5D-%5Bbizdev%5D-%5Bisapi%5D",
-    "date": "2026-12-16T08:04:13Z"
-   },
-   {
-    "id": "spurs-8446e421c2",
-    "title": "Tottenham intéressé par Samu Aghehowa et Vangelis Pavlidis",
-    "source": "The Times",
-    "site": "thetimes.com",
-    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLWN1Vi13NTIzWmZDa3Y5MzhrUlNqcDVHWHp1U3ROekxqSXJDYUJLUnZ4MWFhajFyUjBJVUx1QnM2M0lyWnU3Z0liN2lnU214MnQybTk3T050MktrMDhPNVp6dkRUOE9EVUd3VEc4R01RZjhCeUl2Y1F5UnZiWTRBVDZzVlpnRGl1NURTUUlEYXpQOFZQNEExNXdDbDNURGhSSS1MSF9MMVFMdGI5U2h6QmNldw?oc=5",
-    "link": "https://www.thetimes.com/sport/football/article/tottenham-transfer-news-samu-aghehowa-vangelis-pavlidis-bntc82qvh",
-    "date": "2026-12-15T13:30:00Z"
-   }
-  ],
-  "ai": "dcfba0c2e73e"
- },
- {
   "id": "ski-8f66e43180",
   "team": "ski",
-  "title": "La Fédération française de ski dévoile ses sélections pour Val Gardena et Alta Badia",
+  "title": "Ski alpin - Coupe du monde",
   "source": "Le Dauphiné Libéré",
   "site": "ledauphine.com",
   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPU3p6TmhxVDdScnJPazlYb2JUZ3laLWFnQllTRVB2OHhvZ0haMEVIVU5USXdrYWphRUlJczh6UjhBYmhUb0RJMC0tamRDdXYtLWpGWXVTWWpBTmtJLS1CRjEtSXd2SVZBMDJyZm1iVWR4ZFVqUUxhbnpoWU8yY0d1UWNtRHhkWWk1bE1ray12WU4zMUl0SEtnY1hPTmRyejc5YkhrdWdJQ0t0Ym1nU0I1d20yMmxhVVJtMVFhV1dtOWdqZFZFVFNBUE05UUNwRGR2U0R2ckg2MldZMkNFeEFDUHhHMDFjaFJtQldJLUtTTTNCZDJxWEN3cVN4UHRidDdSNDhHT3NSTQ?oc=5",
@@ -2832,8 +2603,8 @@
    "ski-8f66e43180"
   ],
   "sv": 4,
-  "orig": "Ski alpin - Coupe du monde",
-  "ai": "29bdc5cb3f79"
+  "ai": "29bdc5cb3f79",
+  "orig": "Ski alpin - Coupe du monde"
  },
  {
   "id": "benfica-b24ff74607",
@@ -2844,7 +2615,7 @@
   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQS1dFY0U0eEdpMG8yQVVQY2gzd0JTUzcxUHZuRmVvaTllY0NqNy1kOE1Hbzk5c0NRZEt4cUJRUlBVcG44N0xhTjJOSlFtcnh0eHQ4VTJnWlVGNS12c2piTFVfWUNUR3pkWEhVS3g3aEcxVGdveWg2NTQtSG9RRG5IcUlpN0dGaDdDVFJCNmpZMXpLbHlHVDRyM2xjSDViQ2xTUjltMkV5dE94Ukt6ZWN3YUJRQmMxd3RTVnpFY2NDRTFGRk9oNV9ILVdwQy1UQnBBeFg2TkJMV3FEQksyQVF6X9IB4AFBVV95cUxQS1dFY0U0eEdpMG8yQVVQY2gzd0JTUzcxUHZuRmVvaTllY0NqNy1kOE1Hbzk5c0NRZEt4cUJRUlBVcG44N0xhTjJOSlFtcnh0eHQ4VTJnWlVGNS12c2piTFVfWUNUR3pkWEhVS3g3aEcxVGdveWg2NTQtSG9RRG5IcUlpN0dGaDdDVFJCNmpZMXpLbHlHVDRyM2xjSDViQ2xTUjltMkV5dE94Ukt6ZWN3YUJRQmMxd3RTVnpFY2NDRTFGRk9oNV9ILVdwQy1UQnBBeFg2TkJMV3FEQksyQVF6Xw?oc=5",
   "date": "2026-12-14T22:48:59Z",
   "added": 1797315089778,
-  "cat": "transfert",
+  "cat": "club",
   "lang": "pt",
   "tr": 1,
   "orig": "Já há árbitros para os jogos de Sporting, FC Porto e Benfica na Taça de Portugal",
@@ -2852,21 +2623,21 @@
   "cv": 2,
   "link": "https://www.record.pt/futebol/futebol-nacional/taca-de-portugal/amp/ja-ha-arbitros-para-os-jogos-de-sporting-fc-porto-e-benfica-na-taca-de-portugal",
   "dchk": 1,
-  "summary": "La Fédération portugaise de football a dévoilé lundi les arbitres désignés pour plusieurs rencontres de la 5e tour de la Coupe du Portugal. Miguel Fonseca dirigera la rencontre Benfica-Tondela. Anzhony Rodrigues arbitrera Sporting-Atlético et Gustavo Correia U. Leiria-FC Porto.",
   "mix": 1,
-  "sumsrc": [
-   "benfica-b24ff74607"
-  ],
   "sv": 4,
   "img": "https://cdn.record.pt/images/2026-07/img_1200x721uu2026-07-07-17-05-10-2449652-im-639269958618888227.jpg",
   "imgtry": 1,
   "ai": "291ed609b6f3",
-  "rumeur": true
+  "rumeur": true,
+  "summary": "Ainsi, Anzhony Rodrigues a été choisi pour diriger le Sporting-Atlético, tandis que Gustavo Correia a été affecté à l'U. Leiria-FC Porto et Miguel Fonseca pour Benfica-Tondela.",
+  "sumsrc": [
+   "benfica-b24ff74607"
+  ]
  },
  {
   "id": "nl-73349e3650",
   "team": "nl",
-  "title": "Simon Knak buteur contre la Suède et la Tchéquie, Miles Müller passeur décisif",
+  "title": "Qui sont les gagnants et les perdants de l'équipe de Suisse?",
   "source": "Blick",
   "site": "blick.ch",
   "url": "https://www.blick.ch/fr/sport/hockey/hockey-les-gagnants-et-les-perdants-de-lequipe-nationale-suisse/nq7k2r2",
@@ -2892,7 +2663,7 @@
  {
   "id": "ski-db7b9e57ea",
   "team": "ski",
-  "title": "Corinne Suter sixième du super-G de Beaver Creek après 12 minutes d'attente",
+  "title": "Les nerfs de Corinne Suter mis à rude épreuve à Beaver Creek",
   "source": "Blick",
   "site": "blick.ch",
   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZmdBZWNOdWVxakhYTFRfQTFtZHJ0OGNoOG9NbGZEaDF2eTZBSlBxam5WMTY4cGZadnBGMjlWU044OVFENG9NVFQ4SzNZTTJhMl92RHljV2oyeWV6ZWNFbVRVZVdtM3puWWpOeUJiNTVQWTJtQ3ZDbzg3MTlBOFRtQzlGdzRONjl2VE9ldjAyS08yd0RkcENwU1dFRndNTDRsczRqRTBYY052QQ?oc=5",
@@ -2995,7 +2766,7 @@
  {
   "id": "spurs-3cf9dd982f",
   "team": "spurs",
-  "title": "Aston Villa intéressé par Conor Gallagher pour janvier, un intérêt démenti par le club",
+  "title": "Aston Villa concurrence Crystal Palace pour Conor Gallagher, milieu de Tottenham ciblé par Unai Emery en janvier",
   "source": "Goal.com",
   "site": "goal.com",
   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOdzVuN3Bub3AyZTJHOUZKQnFaZTVjWGowWFFXMHBKSkR4UTMtbmJWdE9QaW5HblEwSTZRUWxqTnhBYWdyalVIbFFaeVJoVGFKUU1VY2tHTjc0M19KX0Uzc3VKcy1EMGwxSktQeWJWaXc4eWJlOGhpalhiaXlEUUFfdDJqS2RJYWd0bGlDV3pBLUhaeWFkUUhKbkttU0hpZkdudGNoU2R3WnJEbHpJMVVUSGU2cGtZQkd3MDhiUXRYUXJJemVPUWVqYjY2cUQ5SWg2ZDBKZE96YmZmSnJqLUhsQzRIU2dBMzJHXzZ3blBraHJSZw?oc=5",
@@ -3044,7 +2815,7 @@
  {
   "id": "spurs-ff4818187b",
   "team": "spurs",
-  "title": "Tottenham suit Fisnik Asllani, mais Hoffenheim refuse de le laisser partir en janvier",
+  "title": "Andreas Schicker : Manchester United et Tottenham reçoivent un message clair sur le mercato après le triplé d'un attaquant en Ligue Europa",
   "source": "Lente Desportiva",
   "site": "lentedesportiva.com",
   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVmpmUE56M3hEb2d6d19xTEZXa1NaUnBaaW4xbkkyYWlpMVZoWnFTaEpjYXNfeWd5MnFTV1gyMkRhOEdoTFY3TS1leDAzNDZqc0FudGxhWnRjZU5XQTJpQXZnMXVCVVV1RFFXQkRmUTJ3NXgyNDBxTVprcEl2eWk5cGlGNHZMbjNPOHZxSlNTVWFsaXBiYWtNbTVoZDJiYzFEc2daMkh0Z3hYSEtOQndlVE9wMWNxVVN5ZXYxcXYwVmF3UEs4dThNUC0wV0o3TklSQk1DRkkzQThuTzlQM0hYMzNYSEc?oc=5",
@@ -3058,15 +2829,15 @@
   "link": "https://lentedesportiva.com/fr/manchester-united-et-tottenham-recoivent-un-message-clair-sur-le-mercato-apres-le-triple-dun-attaquant-en-ligue-europa/",
   "img": "https://lentedesportiva.com/wp-content/uploads/2026/12/lente-e671a888-6f51-4c49-a457-c7ae37fbd0d1.jpg",
   "dchk": 1,
-  "summary": "Hoffenheim a fait savoir qu'il n'entend pas laisser partir en janvier son attaquant Fisnik Asllani, âgé de 24 ans. Après son triplé contre Anderlecht en Ligue Europa, le joueur est suivi par Manchester United, Tottenham et Newcastle, dont des recruteurs ont assisté à la rencontre. Le directeur sportif Andreas Schicker s'attend à un mercato très calme et rejette l'idée que le faible bilan de l'attaquant en Bundesliga, un but en 10 matchs, rendrait une vente plus facile.",
+  "summary": "Après son triplé contre Anderlecht en Ligue Europa, le joueur est suivi par Manchester United, Tottenham et Newcastle, dont des recruteurs ont assisté à la rencontre. Le directeur sportif Andreas Schicker s'attend à un mercato très calme et rejette l'idée que le faible bilan de l'attaquant en Bundesliga, un but en 10 matchs, rendrait une vente plus facile.",
   "mix": 1,
   "sumsrc": [
    "spurs-ff4818187b"
   ],
   "sv": 4,
   "named": 1,
-  "orig": "Andreas Schicker : Manchester United et Tottenham reçoivent un message clair sur le mercato après le triplé d'un attaquant en Ligue Europa",
-  "ai": "b9be3dfda96b"
+  "ai": "b9be3dfda96b",
+  "orig": "Andreas Schicker : Manchester United et Tottenham reçoivent un message clair sur le mercato après le triplé d'un attaquant en Ligue Europa"
  },
  {
   "id": "nl-a39082d350",
@@ -3327,7 +3098,7 @@
  {
   "id": "bayern-725f493d7b",
   "team": "bayern",
-  "title": "Le Bayern battu 3-1 à Hoffenheim, sa deuxième défaite de suite sous Kompany",
+  "title": "Le Bayern Munich s’effondre totalement !",
   "source": "Foot Mercato",
   "site": "footmercato.net",
   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ1JEaVF5MkpSSTVsbDA3V1l6XzBfdHc2QXA3S1VaWXlKSjA3Vm9NaGJsTXlkSVZSeW1Xc01KOTktd1RnUFNQVFlmeTRfU0JvbzNLc3dQM3BCblZiTGdmOC1lR29GLUdCRFYzdUh2eURwRVd5aFJUakRnWDN2blVKNW9YNWVUamltUVh2MEkyaw?oc=5",
@@ -3488,7 +3259,7 @@
  {
   "id": "nl-e1042c7ba1",
   "team": "nl",
-  "title": "Ambrì-Piotta saisit le tribunal des sports après la blessure de Roby Järventie",
+  "title": "Ambri saisit le tribunal sportif après la blessure de Järventie causée par Glauser",
   "source": "Blick",
   "site": "blick.ch",
   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbDg0R2Q1dng3V1liTXJmX2ZpM3dHSVJPQ0puaXYzd0l1X0NUNDdQbHJPTWpOcE9CNkJpUWtTaFhlSDBKczhPLWdBcTJ3MG9waUtFVkMxUVlJQl91aVlVVFlhTHdYaEREMm9MTHlJN3NwY3d4TDBIZGhVZm5KWTQ5V3I5a0ZJcVl3QVg2NEh2SUFQNjJOWnBDMk1uZWd5MGF2Z3dV?oc=5",
@@ -3502,7 +3273,7 @@
   "cv": 2,
   "link": "https://www.blick.ch/sport/eishockey/nl/zwei-minuten-fuer-dino-ambri-verlangt-resultat-justiz/q7xyqhe",
   "dchk": 1,
-  "summary": "Le HC Ambri-Piotta a porté l'affaire auprès du tribunal des sports suite à la grave blessure de son topscorer Roby Järventie, touché lors d'un charge d'Andrea Glauser. Cette démarche des Tessinois suscrit l'incompréhension des observateurs, notamment dans les médias alémaniques.",
+  "summary": "Le HC Ambri-Piotta saisit le tribunal sportif de la fédération après la grave blessure de son meilleur marqueur, Roby Järventie, à la suite d'un check d'Andrea Glauser. Le chef hockey du Blick, Dino Kessler, se dit peu convaincu par la démarche des Tessinois.",
   "mix": 1,
   "sumsrc": [
    "nl-e1042c7ba1"
@@ -3510,7 +3281,7 @@
   "sv": 4,
   "img": "https://images.blick.ch/1/9_0k9l4aHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMtdHJhbnNmb3Jtcy8xLzNJOWt0a3RUVVJCWHk4M1pEWXhOMkkyTUMwd1ltUmhMVFE0WlRNdE9HVTJZaTFqWWpSbE5UTTBNMlE1Wm1FdWNHNW5rWlVEek1nanpRVDN6UUxLkIGhMAc",
   "imgtry": 1,
-  "ai": "c7d9348c1879",
+  "ai": "fb787cf1e91b",
   "more": [
    {
     "id": "nl-f3480d7153",
@@ -3524,62 +3295,9 @@
   ]
  },
  {
-  "id": "nl-1626d30bfe",
-  "team": "nl",
-  "title": "Le héros champion du ZSC renforce Langnau lors de la Coupe Spengler",
-  "source": "Blick",
-  "site": "blick.ch",
-  "url": "https://www.blick.ch/sport/eishockey/spenglercup/klub-news-neuigkeiten-zu-scl-tigers/m8xjkps",
-  "date": "2026-12-14T13:18:44Z",
-  "added": 1797421730068,
-  "cat": "club",
-  "lang": "de",
-  "link": "https://www.blick.ch/sport/eishockey/spenglercup/klub-news-neuigkeiten-zu-scl-tigers/m8xjkps",
-  "desc": "Die SCL Tigers haben ihre Verstärkungen für den Spengler Cup komplett. Neu wird auch ZSC-Stürmer Chris Baltisberger für die Emmentaler auflaufen.",
-  "tr": 1,
-  "orig": "ZSC-Meisterheld verstärkt Langnau am Spengler Cup",
-  "from": "de",
-  "cv": 2,
-  "img": "https://images.blick.ch/1/agxktnYaHR0cHM6Ly9pbWFnZXMuYmxpY2suY2gvMS9GeWxrOW1FYUhSMGNITTZMeTl2WTJSdUxtVjFMM0IxYkhOamJYTXRkSEpoYm5ObWIzSnRjeTh4TDJveU1tdDBhM1ZVVlZKQ1dIazViRTVIVlhoWlZFazFUa013TTA1SFZYZE1WRkY0VG5wVmRFOUVWbXhPUXpBeVdWUm5kMDVxVlhwWmJVcHBUVmRWZFdGdVFteGFOVXRVUkUwd1MzQk5NRVp2U2xWRVFVMTZkWHBTUTNsNlVXeHJrSUdoTUFjkZUCzQfQAMPD",
-  "dchk": 1,
-  "summary": "Les Tigres SCL ont complété leurs renforts pour la Coupe Spengler. L'attaquant du ZSC Chris Baltisberger jouera également pour l'Emmental. En 2018, il faisait également partie de l'équipe nationale suisse qui a remporté l'argent à la Coupe du monde. A Davos, il y a une réunion de famille.",
-  "mix": 1,
-  "sumsrc": [
-   "nl-1626d30bfe"
-  ],
-  "sv": 4
- },
- {
-  "id": "spurs-dd2488311c",
-  "team": "spurs",
-  "title": "Tottenham s'attend à une manne de transfert de 21 millions de livres sterling alors que l'accord se rapproche",
-  "source": "London Evening Standard",
-  "site": "standard.co.uk",
-  "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQW5xZWNtT1lZNFFfM1VXMzJhbnNHYWg1dEVEUG1YZzF1aFRuQnByZ2lnNy11azd6dm9YYzhxQ1pWaVUzUVRkckNGT2NQNWxacWZOcy1TQjJFTmtkMi1xcjNKc010UGZWV255VG9PUzdaZlRSdkdVZHJ4Y3ZXM04tOVNNNFE3eHBBZ1JZcFRBai1sZw?oc=5",
-  "date": "2026-12-14T12:47:42Z",
-  "added": 1797316323127,
-  "cat": "transfert",
-  "lang": "en",
-  "rumeur": true,
-  "tr": 1,
-  "orig": "Tottenham set for £21m transfer windfall as deal moves close",
-  "from": "en",
-  "cv": 2,
-  "link": "https://www.standard.co.uk/sport/football/tottenham-transfer-news-dragusin-b1308920.html",
-  "dchk": 1,
-  "summary": "Radu Dragusin n'est qu'à cinq apparitions de transformer son prêt à la Fiorentina en une sortie permanente de Tottenham. Veuillez cliquer sur « Autoriser et continuer » ci-dessous pour charger le contenu. Malgré les difficultés de la Fiorentina, Dragusin a joué un rôle important pour l'équipe italienne, jouant chaque minute de sa campagne en championnat tout en faisant également deux apparitions en Coppa Italia. Il a raté la victoire des Spurs en Ligue Europa, leur premier trophée majeur en 17 ans, avec une victoire 1-0 contre Manchester United à Bilbao avant de retrouver la forme physique en décembre 2025.",
-  "mix": 1,
-  "sumsrc": [
-   "spurs-dd2488311c"
-  ],
-  "sv": 4,
-  "img": "https://static.standard.co.uk/2026/12/01/11/01M8P3BNHJJPJGGJ5QEWDCC3Q9.jpg?trim=97,988,1026,469&auto=webp&quality=75&width=1200",
-  "imgtry": 1
- },
- {
   "id": "palace-600b54cb0a",
   "team": "palace",
-  "title": "Man Utd subit un énorme coup dur alors que trois stars manquent le voyage à Crystal Palace",
+  "title": "Mateta inscrit un doublé et Crystal Palace bat Manchester United 2-1 à Selhurst Park",
   "source": "London Evening Standard",
   "site": "standard.co.uk",
   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNzJzek9NOFVadDlVUjMzeUFfMzJWVGpxNjM1R2Z0eTVHRWE1QmZES3I1RkNUU2xKNzQzMTJwN25Gak5PZmc0dHJGcGdtTE5HNDBrNXBseEZfNHIxN1N0ZUxsc2djYlVGSmMxYVVmS3NudlpaZy16NzhYN25UNXZmVlF3VFZsWEpGQ21wSUFOajluYkhTQ3dkRkVWQmdTZkxjaVpheW1aUjNaUVk4eThlN25ucw?oc=5",
@@ -3668,7 +3386,7 @@
   ],
   "link": "https://www.standard.co.uk/sport/football/man-utd-injury-blow-cunha-martinez-de-ligt-crystal-palace-b1308858.html",
   "dchk": 1,
-  "summary": "Manchester United sera privé de Matheus Cunha, Lisandro Martinez et Matthijs de Ligt pour le voyage de dimanche soir face à Crystal Palace. On s'était toujours attendu à ce que Martinez soit absent ici, l'Argentin étant connu pour souffrir d'une blessure mineure. Il y a de bonnes nouvelles sur la feuille d'équipe, puisque Marcus Rashford est nommé dans l'équipe pour la première fois depuis son début lors de la défaite 2-0 contre l'Atletico Madrid début octobre. Kobbie Mainoo est également sur le banc, ayant raté les deux dernières sorties de United pour cause de maladie.",
+  "summary": "Crystal Palace a battu Manchester United 2-1, dimanche à Selhurst Park, lors de la 15e journée de Premier League. Jean-Philippe Mateta a inscrit un doublé (35e et 59e) avant que Bryan Mbeumo ne réduise l'écart pour les Red Devils à la 81e minute. Privés de Matheus Cunha, Lisandro Martinez et Matthijs de Ligt, les Mancuniens ont concédé leur huitième défaite en quinze journées.",
   "mix": 2,
   "sumsrc": [
    "palace-600b54cb0a",
@@ -3683,12 +3401,13 @@
    "comp": "Premier League"
   },
   "img": "https://static.standard.co.uk/2026/12/13/17/01M9R6WVK5143908RZ8J1X19H9.jpg?trim=382,0,100,0&auto=webp&quality=75&width=1200",
-  "imgtry": 1
+  "imgtry": 1,
+  "ai": "82cc82840bc8"
  },
  {
   "id": "bayern-a64f2846af",
   "team": "bayern",
-  "title": "Le Bayern Munich envisage un transfert en janvier pour la pépite de Liverpool Rio Ngumoha",
+  "title": "Eberl élude une rumeur sur Rio Ngumoha, le Bayern attend Kane et Saibari",
   "source": "Tribuna.com",
   "site": "tribuna.com",
   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPclNpNTVBeWMtOGNnZXlId1VnLUR2ZTFSZk53bVZnTkhndHl0dnhQSm9iZDA2LWVMbndDZFV5eGdHX1dLZEw5MTBiWkNRX0puVFdhYW0wUDBjZG5OUjRFRnJjdG5SblYyc0lIX0EwTWNXZ21sdGltb1dueFNSZ1d2cTk3b0luQmZyZ1VjVVNtOG53cUVWUFJMTWgtd2hFRFBMdzFycWlYUVNTWThrM01EbWZfel94VkhWQUNnRVVKZDBYSW8wdVFjTdIBzgFBVV95cUxONXhRVWFjQzZYNFN1QURMZ0pPZlpHOUo4UjRfQW1mNTYxVFlrV3hRNjBFcm1NdUpzcEpiWXZEaHpBZEFHT0plY3FOMXZ3cVV5SWJMWVA4M2E5VXotaEVUS2xzV2prSG9KSVJSRjlRUzFYd3RkOU1iWEltZ21Hb0tSM0RCQkRJN3BwM2lmRUMxdTRVRTFkbVVKVUxZbFR6U2s1YzRhWC16Rld4eThHUTRKTmFzWFZVblh2bEIweW1PMU1Lb0NTaVlBcE9lQVlzdw?oc=5",
@@ -3777,7 +3496,7 @@
   ],
   "link": "https://tribuna.com/fr/news/2026-12-14-le-bayern-munich-envisage-un-transfert-en-janvier-pour-la-pepite-de-liverpool-rio-ngumoha/",
   "dchk": 1,
-  "summary": "Au point d’attirer les convoitises de plusieurs clubs locaux dont le grand Bayern Munich. Mikey Moore explose en Bundesliga Mikey Moore est la nouvelle pépite anglaise qui brille en Bundesliga. Ce n’est un secret pour personne que le FC Bayern continue de s’intéresser beaucoup au joyau de Liverpool, Rio Ngumoha. L'équipe munichoise avait déjà déployé des efforts intensifs pour recruter l'ailier anglais l'été dernier.",
+  "summary": "Interrogé sur un voyage présumé à Liverpool, le directeur sportif Max Eberl n'a pas démenti et a renvoyé à la situation de l'effectif. Il veut d'abord attendre les progrès de santé de Harry Kane et Ismael Saibari avant de décider d'éventuels renforts cet hiver. Le Bayern suit depuis longtemps Rio Ngumoha, 18 ans, sous contrat avec Liverpool jusqu'en 2028.",
   "mix": 2,
   "sumsrc": [
    "bayern-f3c60fbb03",
@@ -3785,12 +3504,56 @@
   ],
   "sv": 4,
   "img": "https://mercatofootanglais.com/wp-content/uploads/2025/07/tottenham-stadium-scaled-e1752313742350.jpg",
-  "imgtry": 1
+  "imgtry": 1,
+  "orig": "Le Bayern Munich envisage un transfert en janvier pour la pépite de Liverpool Rio Ngumoha",
+  "ai": "c30ebb007e7d"
+ },
+ {
+  "id": "bayern-88198ff58b",
+  "team": "bayern",
+  "title": "Harry Kane vise la Ligue des champions et la Ligue des nations pour aller encore plus loin",
+  "source": "The Guardian",
+  "site": "theguardian.com",
+  "url": "https://www.theguardian.com/football/2026/dec/14/harry-kane-2027-ballon-dor-sports-peronality-of-the-year",
+  "date": "2026-12-14T12:00:51Z",
+  "added": 1797423310178,
+  "cat": "transfert",
+  "lang": "en",
+  "rumeur": true,
+  "link": "https://www.theguardian.com/football/2026/dec/14/harry-kane-2027-ballon-dor-sports-peronality-of-the-year",
+  "desc": "Spoty and Ballon d’Or winner wants team trophies Champions League and Nations League on his wish list Harry Kane says winning the BBC Sports Personality of the Year award has tied a bow on the best year of his career – but he believes that 2027 could be even better. Kane led England to the World Cup semi-finals, beat Peter Shilton’s appearance record for the men’s national team and won the league and cup double with Bayern Munich, before being further rewarded with the Ballon d’Or and the BBC award. Continue reading...",
+  "feed_all": 1,
+  "tr": 1,
+  "orig": "Harry Kane reveals twin 2027 targets to improve on memorable personal year",
+  "from": "en",
+  "cv": 2,
+  "more": [
+   {
+    "id": "bayern-bb88c34fe8",
+    "title": "Harry Kane attend déjà la prochaine récompense",
+    "source": "tz",
+    "site": "tz.de",
+    "url": "https://www.tz.de/sport/fc-bayern/harry-kane-ueber-idol-beckham-und-historischen-bbc-award-94636568.html",
+    "link": "https://www.tz.de/sport/fc-bayern/harry-kane-ueber-idol-beckham-und-historischen-bbc-award-94636568.html",
+    "date": "2026-12-13T15:02:57Z",
+    "desc": "Harry Kane winkt in England eine historische Auszeichnung. Der Bayern-Stürmer spricht über seine besondere Verbindung zu Kindheitsidol David Beckham."
+   }
+  ],
+  "img": "https://i.guim.co.uk/img/media/e8df832f34b9d092afe40deff07b52828dc53e4e/333_0_2411_1931/master/2411.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5b9285ff7e0c992ed6412204a5adf59b",
+  "dchk": 1,
+  "summary": "Harry Kane, couronné par la BBC, estime que cette année a été la meilleure de sa carrière, mais affirme vouloir progresser encore. Il cite la Ligue des champions avec le Bayern et la Ligue des nations avec l'Angleterre comme objectifs. Selon lui, remporter ces deux trophées en été serait une amélioration par rapport à cette année.",
+  "mix": 2,
+  "sumsrc": [
+   "bayern-88198ff58b",
+   "bayern-bb88c34fe8"
+  ],
+  "sv": 4,
+  "ai": "4db9be3183ca"
  },
  {
   "id": "palace-0d2eaa82e6",
   "team": "palace",
-  "title": "Le nouveau plan de transfert de Mateta révélé au milieu de la relégation de Crystal Palace",
+  "title": "Mateta pourra partir en été, mais pas en janvier selon Thomas Frank",
   "source": "London Evening Standard",
   "site": "standard.co.uk",
   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc0dieWtQVkljYURSaXlYYTFzQjZEQ1pwUWU0NFlqek93d25ya3hvc1FTazZoZWRmejBDaExxb0dtazR1T0E0OUctTGk2U1hUQXV0R1ZwR2llcmp0MXZRTnhnN0tWNWFvZVk1ZUhHX0J6NUwxVm1zNmF0TFVtTElVdWFvSTl5MjZsaGRUenVxRmg2WUtjdlBuQm9Pc09DZ2JW?oc=5",
@@ -3879,7 +3642,7 @@
   ],
   "link": "https://www.standard.co.uk/sport/football/mateta-transfer-latest-frank-crystal-palace-b1308876.html",
   "dchk": 1,
-  "summary": "Le doublé de Jean-Philippe Mateta a permis à Thomas Frank de remporter sa première victoire en championnat en tant qu'entraîneur des Eagles - mais c'est surtout un résultat dû à United. Il a désormais trouvé le chemin des filets à six reprises lors de ses cinq dernières apparitions.",
+  "summary": "Thomas Frank a indiqué que Jean-Philippe Mateta pourra explorer des offres à l'été, mais qu'il ne sera pas vendu en janvier, alors que Crystal Palace lutte pour son maintien. L'attaquant français a inscrit un doublé lors de la victoire 2-1 contre Manchester United, portant son total à six buts en cinq matchs. Il avait failli rejoindre l'AC Milan en janvier dernier, mais avait échoué à la visite médicale.",
   "mix": 4,
   "sumsrc": [
    "palace-0d2eaa82e6",
@@ -3889,12 +3652,13 @@
   ],
   "sv": 4,
   "img": "https://static.standard.co.uk/2026/12/13/23/2309731347..?trim=206,0,25,0&auto=webp&quality=75&width=1200",
-  "imgtry": 1
+  "imgtry": 1,
+  "ai": "3029ef9799fd"
  },
  {
   "id": "ski-b7cdc34964",
   "team": "ski",
-  "title": "Ski alpin - Lindsey Vonn opérée d'un cancer de la peau à l'œil : « Le cache-oeil de pirate, c'est un accessoire très séduisant ! » - Sports Infos",
+  "title": "Lindsey Vonn opérée d'un cancer de la peau à l'œil, elle assure bien se remettre",
   "source": "ski-nordique.net",
   "site": "ski-nordique.net",
   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNalFFLTFDM0EzenBENTFfbWpQcS13ejJ4ZlFTUDJ3S09mTWc2eGRDb3BtSkk1Ym0xcFp0N0NvbFRqdkNtQlVnQWxnN3NURVVmeTg1REdsR2tjQm5kelNzLVRlc21Fd0hxNkZ2UFhFa2tPVjhCREt3Z1RSemx3SHRuY0VpUnRUZGhFNGZ1cUlWNGpaOHZNQmpDZ3ptYXNoeGdBOWhPN0toQWZNbENUTWNHaDFpUWJZOUdaSVpEUHp6eENYOURDTGU1VEJpdlFiSUVmekQwdjAtVDNtbFQ0UTNrUU1lclR4N2tfUlNKRC1TR0lyT3NGUHc?oc=5",
@@ -3926,7 +3690,7 @@
   ],
   "link": "https://www.ski-nordique.net/ski-alpin-lindsey-vonn-operee-dun-cancer-de-la-peau-a-lil-le-cache-oeil-de-pirate-cest-un-accessoire-tres-seduisant.6758512-72348.html",
   "dchk": 1,
-  "summary": "Sports Infos : toute l’actualité sportive du jour. La star de ski mondiale a subi une nouvelle intervention chirurgicale. LE SCAN SPORT - Loin des pistes depuis le drame vécu lors des Jeux olympiques de Milan-Cortina, Lindsey Vonn (42 ans) a révélé avoir été opérée d’un œil pour un cancer de la peau à la paupière. C'était sans compter ces cellules cancéreuses détectées au niveau de l'œil.",
+  "summary": "La skieuse américaine Lindsey Vonn, 42 ans, a subi une nouvelle opération pour retirer un carcinome basocellulaire, une forme courante de cancer de la peau, au niveau de l'œil. Elle l'a annoncé sur les réseaux sociaux, assurant que l'intervention s'était bien passée et qu'elle guérissait, tout en précisant qu'elle pourrait avoir un aspect un peu différent pendant un moment. Cette opération s'ajoute à son long calvaire médical depuis sa grave blessure au genou gauche aux Jeux de Milan-Cortina, et à sa neuvième intervention en novembre.",
   "mix": 3,
   "sumsrc": [
    "ski-4f734c2fe1",
@@ -3935,12 +3699,14 @@
   ],
   "sv": 4,
   "img": "https://www.ski-nordique.net/getfile.php/5517135.1046.qmsaqupwjmjzjs/1200x630/vonn_oeil.jpg",
-  "imgtry": 1
+  "imgtry": 1,
+  "orig": "Ski alpin - Lindsey Vonn opérée d'un cancer de la peau à l'œil : « Le cache-oeil de pirate, c'est un accessoire très séduisant ! » - Sports Infos",
+  "ai": "c9e6de5697bd"
  },
  {
   "id": "nl-97501581f3",
   "team": "nl",
-  "title": "Jan Cadieux a donné un nouveau visage à la Nati de hockey",
+  "title": "Malgin offre la victoire 4-3 à la Suisse face à la Finlande en prolongation",
   "source": "watson",
   "site": "watson.ch",
   "url": "https://www.watson.ch/fr/sport/hockey-sur-glace/264403998-la-suisse-a-enfin-montre-le-hockey-prone-par-jan-cadieux",
@@ -4010,7 +3776,7 @@
   ],
   "img": "https://www.watson.ch/fr/imgdb/5316/Z1200,675,2155,1163,607,608/1753438515550961",
   "dchk": 1,
-  "summary": "Lors des Swiss Ice Hockey Games, la Nati a laissé entrevoir le visage que Jan Cadieux souhaite donner à son équipe: un hockey rapide, offensif et agressif. Match de l'Euro Hockey Tour contre la République tchèque après un début faible avec 1:3. Sven Andrighetto double la mise en supériorité numérique, avant que Damien Riat ne porte le score à 3-0 au terme d’une longue séquence de domination. En avantage numérique, les Suisses ont porté le score à 2-0.",
+  "summary": "La Suisse a battu la Finlande 4-3 après prolongation lors de l'étape zurichoise de l'Euro Hockey Tour. Après avoir mené 3-0, l'équipe de Jan Cadieux a vu les Finlandais égaliser à 1 min 41 s de la sirène finale. Denis Malgin a finalement fait la différence en prolongation par un solo décisif.",
   "mix": 5,
   "sumsrc": [
    "nl-5a5f9517e7",
@@ -4019,12 +3785,14 @@
    "nl-cf5c05c716",
    "nl-dbf72d3b05"
   ],
-  "sv": 4
+  "sv": 4,
+  "orig": "Jan Cadieux a donné un nouveau visage à la Nati de hockey",
+  "ai": "6ca4b6114791"
  },
  {
   "id": "nl-3d1ca7e04b",
   "team": "nl",
-  "title": "L'Euro Hockey Tour, un excellent apprentissage pour les jeunes Suisses",
+  "title": "La Suisse reste dans l'Euro Hockey Tour jusqu'en 2031, un atout pour former la relève",
   "source": "Blick",
   "site": "blick.ch",
   "url": "https://www.blick.ch/fr/sport/hockey/hockey-leuro-hockey-tour-un-excellent-apprentissage/011nyj6",
@@ -4068,7 +3836,7 @@
   ],
   "img": "https://images.blick.ch/1/Yc7k9l4aHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMtdHJhbnNmb3Jtcy8xL2JaWWt0a3VUVVJCWHk4eFlURXpaVFZoWlMwMU5qZzNMVFJoTm1JdFltRmpaQzA0WkROallUQXdORGRtWldFdWFuQmxaNUdWQXdCa3pRZUF6UVE0kIGhMAc",
   "dchk": 1,
-  "summary": "L'équipe de Suisse a conclu son étape de l'Euro Hockey Tour à domicile. Pour le sélectionneur Jan Cadieux, ce point est essentiel, notamment en ce qui concerne la formation de la prochaine génération de joueurs internationaux. Minute in den nächsten Treffer ummünzen. Puis fin mai à Zurich, là encore en prolongation, pour priver la Suisse d'un premier titre mondial.",
+  "summary": "La Suisse a battu la Finlande 4-3 après prolongation à Zurich, lors de la dernière étape de l'Euro Hockey Tour, mais elle manque le trophée du tournoi. Denis Malgin a marqué le but décisif en prolongation. La Fédération suisse, avec la Finlande, la Suède et la Tchéquie, a convenu de poursuivre le tournoi jusqu'au printemps 2031, une étape jugée essentielle par Jan Cadieux pour la formation des jeunes joueurs.",
   "mix": 4,
   "sumsrc": [
    "nl-2e49ae23f9",
@@ -4076,12 +3844,14 @@
    "nl-9a93b4ba26",
    "nl-d28efd425a"
   ],
-  "sv": 4
+  "sv": 4,
+  "orig": "L'Euro Hockey Tour, un excellent apprentissage pour les jeunes Suisses",
+  "ai": "8a33db2e7585"
  },
  {
   "id": "ski-c72516b88f",
   "team": "ski",
-  "title": "Doublés de Braathen et Hütter, regrets de Meillard",
+  "title": "Braathen s'impose en géant et en slalom à Val d'Isère, Meillard chute à l'arrivée",
   "source": "rts.ch",
   "site": "rts.ch",
   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdjgybTdSQXNNR0pCaFJqWnFsanFHODFWaFVTRTBHXzZhNFlWcWxmaVY4Uk9SdWE2SDZWTWcwSzdQaGRZWjJ0UmZHN2lTWnRXcHdZOG5kclREWFdOQ0FxSXlHcnUtYWYxdDg4Rzlmd2IwM0F0ZnN3ck54dnpOZ2plSnFwQXhyeWQtWFpHU3otc1JEQ1hjQmdIY2d3M1drT2xtV283NnQyU1hsdnpYZV9jel95cjJfQQ?oc=5",
@@ -4094,7 +3864,7 @@
   "link": "https://www.rts.ch/sport/ski/2026/article/ski-alpin-doubles-de-braathen-et-hutter-regrets-de-meillard-29445994.html",
   "img": "https://img.rts.ch/articles/2026/image/21259160-29447212.image?w=1200&h=630",
   "dchk": 1,
-  "summary": "Marco Odermatt a-t-il trouvé son maître en géant? Thomas Sykora, ancien grand champion de la discipline, accuse les organisateurs d'avoir complètement manqué la préparation de la Face de Bellevarde. Au dernier temps intermédiaire du slalom de Val d'Isère, Loïc Meillard possédait encore deux dixièmes d'avance sur Lucas Pinheiro Braathen. Depuis le début de la saison, le Brésilien est tout simplement stratosphérique.",
+  "summary": "Lucas Pinheiro Braathen a remporté le slalom de Val d'Isère, au lendemain de sa victoire en géant, et creuse l'écart avec Marco Odermatt au classement général. Loïc Meillard, qui possédait encore deux dixièmes d'avance à six portes de l'arrivée, a chuté et perd sa chance de décrocher un 10e succès en Coupe du monde. Il avait pris la 2e place du géant la veille.",
   "mix": 3,
   "sumsrc": [
    "ski-54fcfbf696",
@@ -4164,7 +3934,9 @@
     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcDBaY192U1dxY2xBS05IV3NvbzJyVXNiYlJEUUE1ZThMUUJJZFNldUVKbWEwRVdBbnVnbmZQWl81aG03V2diR1lORmF1UklZenB3NHBlMjlsYlg4SmpiZW1NSjFtZVFUd1dCUnV5YTgwLXRzOHo3Q254Z0JtcUEtOTR3MFo0aXYzMHloNG5HT0tndzJaOVBES2tGNFoybU15LWRaU3NyNHdlbXNVUmx1SnEwN0NNNzcwQ0VVN0czMGpTQ1NRY2ZzRlprSzlEaFJ0?oc=5",
     "date": "2026-12-13T10:17:00Z"
    }
-  ]
+  ],
+  "orig": "Doublés de Braathen et Hütter, regrets de Meillard",
+  "ai": "5576a81f7256"
  },
  {
   "id": "spurs-f49982f6c2",
@@ -4259,6 +4031,32 @@
   ],
   "img": "https://i2-prod.football.london/article35051400.ece/ALTERNATES/s1200d/0_Screenshot-2026-12-14-at-093027.png",
   "imgtry": 1
+ },
+ {
+  "id": "nl-fcd34fc59d",
+  "team": "nl",
+  "title": "Adversaires forts, haut niveau – développer la prochaine génération : l’Euro Hockey Tour comme terrain d’entraînement",
+  "source": "SRF",
+  "site": "srf.ch",
+  "url": "https://www.srf.ch/sport/eishockey/nationalmannschaft/starke-gegner-hohes-niveau-naechste-generation-entwickeln-euro-hockey-tour-als-uebungsfeld",
+  "date": "2026-12-14T08:49:42Z",
+  "added": 1797423356160,
+  "cat": "club",
+  "lang": "de",
+  "link": "https://www.srf.ch/sport/eishockey/nationalmannschaft/starke-gegner-hohes-niveau-naechste-generation-entwickeln-euro-hockey-tour-als-uebungsfeld",
+  "desc": "Nationaltrainer Jan Cadieux muss in den kommenden Jahren einen Umbruch vorantreiben.",
+  "tr": 1,
+  "orig": "Starke Gegner, hohes Niveau – Nächste Generation entwickeln: Euro Hockey Tour als Übungsfeld",
+  "from": "de",
+  "cv": 2,
+  "img": "https://www.srf.ch/static/cms/images/960w/1f49db.jpg",
+  "dchk": 1,
+  "summary": "L'entraîneur national Jan Cadieux doit conduire le changement dans les années à venir. Avec son but en prolongation contre le champion du monde finlandais dimanche, Denis Malgin a mis un terme conciliant à une année mouvementée pour le hockey sur glace suisse. Ce sont les Finlandais, entre autres, qui ont brisé le rêve de la Suisse d'une médaille olympique à Milan en février et celui de son premier titre en Coupe du monde à Zurich en mai.",
+  "mix": 1,
+  "sumsrc": [
+   "nl-fcd34fc59d"
+  ],
+  "sv": 4
  },
  {
   "id": "palace-dc4d018823",
@@ -4506,6 +4304,32 @@
   ],
   "img": "https://cdn.record.pt/images/2026-12/img_1200x721uu2026-12-13-22-00-10-2481471.jpg",
   "imgtry": 1
+ },
+ {
+  "id": "nl-88df6f6e5f",
+  "team": "nl",
+  "title": "17e journée de Super League – Après une erreur du gardien de Thoune: Lugano de retour au classement",
+  "source": "SRF",
+  "site": "srf.ch",
+  "url": "https://www.srf.ch/sport/fussball/super-league/17-runde-in-der-super-league-nach-patzer-von-thuns-goalie-lugano-zurueck-auf-dem-leaderthron",
+  "date": "2026-12-13T18:34:45Z",
+  "added": 1797423356157,
+  "cat": "club",
+  "lang": "de",
+  "link": "https://www.srf.ch/sport/fussball/super-league/17-runde-in-der-super-league-nach-patzer-von-thuns-goalie-lugano-zurueck-auf-dem-leaderthron",
+  "desc": "Lugano siegt gegen Thun 2:1 und ist wieder Leader. Renato Steffen und Tim Spycher spielen die Hauptrollen.",
+  "tr": 1,
+  "orig": "17. Runde in der Super League – Nach Patzer von Thuns Goalie: Lugano zurück auf dem Leaderthron",
+  "from": "de",
+  "cv": 2,
+  "img": "https://www.srf.ch/static/cms/images/960w/aeec37.jpg",
+  "dchk": 1,
+  "summary": "Lugano gagne contre Thoune 2-1 et est à nouveau leader. Renato Steffen et Tim Spycher jouent les rôles principaux. Après deux récents nuls en Super League, Lugano a retrouvé le chemin de la victoire. Les jambes fatiguées des deux équipes sont également devenues visibles par la suite.",
+  "mix": 1,
+  "sumsrc": [
+   "nl-88df6f6e5f"
+  ],
+  "sv": 4
  },
  {
   "id": "zsc-4e6dda9f98",
@@ -5218,33 +5042,6 @@
   "imgtry": 1
  },
  {
-  "id": "spurs-bd35c6f121",
-  "team": "spurs",
-  "title": "Lloris, ancien gardien de la France et des Spurs, prend sa retraite à 39 ans",
-  "source": "BBC Sport",
-  "site": "bbc.co.uk",
-  "url": "https://www.bbc.co.uk/sport/football/articles/cq9vw4n2g01po?at_medium=RSS&at_campaign=rss",
-  "date": "2026-12-11T22:03:32Z",
-  "added": 1797421693859,
-  "cat": "coulisses",
-  "lang": "en",
-  "link": "https://www.bbc.co.uk/sport/football/articles/cq9vw4n2g01po?at_medium=RSS&at_campaign=rss",
-  "desc": "Former France and Tottenham goalkeeper Hugo Lloris announces his retirement from playing aged 39.",
-  "feed_all": 1,
-  "tr": 1,
-  "orig": "Former France and Spurs keeper Lloris retires at 39",
-  "from": "en",
-  "cv": 2,
-  "img": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/e499/live/eefdda70-f5ac-11f1-a91f-914b36730f79.jpg",
-  "dchk": 1,
-  "summary": "L'ancien gardien de la France et de Tottenham, Hugo Lloris, annonce sa retraite à l'âge de 39 ans. Au total, Lloris a fait 447 apparitions pour les Spurs, gardant 149 feuilles blanches, avant de rejoindre le Los Angeles FC de la Major League Soccer en décembre 2023. \"Mon passage au LAFC a beaucoup compté pour moi et ma famille, et je suis incroyablement reconnaissant de l'opportunité de faire partie de ce club et du soutien que j'ai reçu.\" Lloris a été capitaine de la France à 121 reprises et le président de la Fédération française de football, Philippe Diallo, a également rendu hommage au gardien.",
-  "mix": 1,
-  "sumsrc": [
-   "spurs-bd35c6f121"
-  ],
-  "sv": 4
- },
- {
   "id": "nl-9a30367746",
   "team": "nl",
   "title": "Yanick Sablatnig a prolongé avec Bienne jusqu'en 2029, a annoncé le club de National League vendredi",
@@ -5673,6 +5470,30 @@
   "imgtry": 1
  },
  {
+  "id": "nl-7302aadf8a",
+  "team": "nl",
+  "title": "Euro 2028: la Nati devra se méfier de cette règle",
+  "source": "watson",
+  "site": "watson.ch",
+  "url": "https://www.watson.ch/fr/sport/football/969464266-euro-2028-la-nati-devra-se-mefier-de-cette-regle",
+  "date": "2026-12-09T04:40:51Z",
+  "added": 1797423357215,
+  "cat": "club",
+  "lang": "fr",
+  "link": "https://www.watson.ch/fr/sport/football/969464266-euro-2028-la-nati-devra-se-mefier-de-cette-regle",
+  "desc": "Une particularité du règlement des qualifications pour l’Euro 2028 pourrait compliquer la tâche de l’équipe de Suisse. On le sait depuis dimanche: la Suisse a hérité d’un tirage au sort particulièrement favorable dans la course à l’Euro 2028. La Nati affrontera le Danemark, l’Écosse, la Lettonie et Malte. Elle a donc été placée dans un groupe de cinq équipes, contrairement à d’autres poules qui ne compteront que quatre nations. Une différence qui a son importance, puisqu’une subtilité du règlement de l’UEFA concerne précisément les groupes de cinq. Rappelons qu'au total, 24 nations participeront à l’Euro 2028, organisé en Grande-Bretagne et en Irlande. Les douze vainqueurs de groupe ainsi que les huit meilleurs deuxièmes décrocheront directement leur billet pour le tournoi. Les places restantes seront attribuées à l’issue des barrages, prévus en mars 2028. Pour se qualifier directement, ",
+  "tr": 1,
+  "cv": 2,
+  "img": "https://www.watson.ch/fr/imgdb/a32a/Z1200,675,2070,1207,671,671/1321980600479757",
+  "dchk": 1,
+  "summary": "Une particularité du règlement des qualifications pour l’Euro 2028 pourrait compliquer la tâche de l’équipe de Suisse. La Nati affrontera le Danemark, l’Écosse, la Lettonie et Malte. Elle a donc été placée dans un groupe de cinq équipes, contrairement à d’autres poules qui ne compteront que quatre nations. Même si Gregor Kobel et ses coéquipiers ont eu de la réussite au tirage, le Danemark constitue notamment un adversaire particulièrement redoutable.",
+  "mix": 1,
+  "sumsrc": [
+   "nl-7302aadf8a"
+  ],
+  "sv": 4
+ },
+ {
   "id": "lhc-86199c8384",
   "team": "lhc",
   "title": "Qui de Genève-Servette ou du Lausanne HC a le mieux travaillé cet été?",
@@ -5708,7 +5529,7 @@
   "more": [],
   "img": "https://www.watson.ch/fr/imgdb/4e0c/Z1200,675,2455,1594,552,552/6805785198711271",
   "dchk": 1,
-  "summary": "Une fois encore, on l’avait enterré trop vite. Après une 3e place pour lancer sa saison à Sölden, puis un 8e rang en géant à Copper Mountain, où deux grosses erreurs lui avaient coûté cher, les premiers doutes n’avaient pas tardé à surgir autour de Marco Odermatt. À cela s’ajoute un calendrier de la FIS particulièrement favorable à Pinheiro Braathen: cet hiver, les slaloms et les géants sont nettement plus nombreux que les descentes et les super-G. Mais ce week-end à Beaver Creek a rappelé une vérité que l’on aurait tort d’oublier: miser contre Marco Odermatt, c’est souvent prendre le risque de perdre.",
+  "summary": "Après une 3e place pour lancer sa saison à Sölden, puis un 8e rang en géant à Copper Mountain, où deux grosses erreurs lui avaient coûté cher, les premiers doutes n’avaient pas tardé à surgir autour de Marco Odermatt. À cela s’ajoute un calendrier de la FIS particulièrement favorable à Pinheiro Braathen: cet hiver, les slaloms et les géants sont nettement plus nombreux que les descentes et les super-G. Mais ce week-end à Beaver Creek a rappelé une vérité que l’on aurait tort d’oublier: miser contre Marco Odermatt, c’est souvent prendre le risque de perdre.",
   "mix": 1,
   "sumsrc": [
    "ski-9060345403"
