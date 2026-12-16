@@ -725,6 +725,12 @@ body.clubbed .top{border-bottom-color:color-mix(in srgb,var(--club) 45%,transpar
 .item.nc.seen::after{opacity:1;padding:1.2px;background:linear-gradient(135deg,var(--gold2),var(--gold) 35%,rgba(216,180,90,.25) 60%,var(--gold2))}
 .item.nc.seen h3{color:color-mix(in srgb,var(--ink) 72%,var(--bg))}
 .item.nc.seen .nc-img{opacity:.85}
+.lastr{margin:10px 0 14px}.lastr h3{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold,#d4af37);margin:0 2px 8px}
+.lr-s{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 8px;scrollbar-width:none}.lr-s::-webkit-scrollbar{display:none}
+.lr{scroll-snap-align:start;flex:0 0 172px;min-width:0;position:relative;border-radius:16px;padding:10px 12px;background:linear-gradient(160deg,color-mix(in srgb,var(--c) 22%,var(--card,#14171c)),var(--card,#14171c) 70%);box-shadow:var(--lift,0 6px 18px rgba(0,0,0,.25));border:1px solid color-mix(in srgb,var(--gold,#d4af37) 45%,transparent)}
+.lr-t{display:flex;justify-content:space-between;align-items:center;font-size:11px;opacity:.85;margin-bottom:6px}.lr-t .res{font-style:normal;font-weight:800;border-radius:6px;padding:1px 7px;font-size:11px}
+.lr-l{display:flex;justify-content:space-between;align-items:center;gap:6px;margin:4px 0;min-width:0}.lr-l .tt{min-width:0;overflow:hidden}.lr-l .tt span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.lr-l b{font-size:18px;font-variant-numeric:tabular-nums}
+.lr small{display:block;font-size:10.5px;opacity:.6;margin-top:4px}
 </style>
 </head>
 <body>
@@ -738,6 +744,7 @@ body.clubbed .top{border-bottom-color:color-mix(in srgb,var(--club) 45%,transpar
   <nav class="sports" id="sports" aria-label="Choisir un sport"></nav>
   <div class="agenda" id="agenda" aria-label="Prochains matchs et courses"></div>
   <div id="todayBox"></div>
+  <div id="lastBox"></div>
   <div class="clubs" id="clubs"></div>
   <p class="aiw" id="aiWarn" hidden>⚠️ Crédit Claude épuisé : résumés en mode gratuit. Recharge sur platform.claude.com → Facturation.</p>
   <div class="subs" id="subs"></div>
@@ -882,7 +889,13 @@ function teamTile(name,logo,col){return `<span class="tt">${logo?`<img src="${es
 // sur Tout : les matchs et courses du jour, en un coup d'oeil
 function countdown(d){const m=Math.round((d-Date.now())/6e4);if(m<=0)return'';if(m<60)return`dans ${m} min`;const h=Math.floor(m/60),r=m%60;return`dans ${h} h${r?' '+String(r).padStart(2,'0'):''}`}
 setInterval(()=>{try{renderToday()}catch(e){}},60000);
-function renderToday(){const el=$('todayBox');if(sport!=='all'){el.innerHTML='';return}const ev=[];const td=ymd(new Date());
+function renderLast(){const el=$('lastBox');if(!el)return;if(sport!=='all'){el.innerHTML='';return}const out=[];const now=Date.now();
+ for(const t of teams){if(t.sport==='ski')continue;const m=matches[t.id];const L=m&&m.last;if(!L||!L.opp||!L.score)continue;const d=toD(L.date);if(!d||now-d>4*864e5)continue;
+  const x=rankOf(t.id);const me={name:t.name,logo:(x&&x.r.logo)||clubLogo(t.id),col:col(t.col)};const sc=String(L.score).split('-');const ol=logoOf(L.opp);
+  const A=L.home===false?[L.opp,ol,'#555',sc[1]]:[me.name,me.logo,me.col,sc[0]],B=L.home===false?[me.name,me.logo,me.col,sc[0]]:[L.opp,ol,'#555',sc[1]];
+  out.push({d,h:`<div class="lr" style="--c:${col(t.col)}"><div class="lr-t"><span>${esc(compShort(L.comp||''))}</span><em class="res ${esc(L.result||'')}">${L.result==='V'?'V':L.result==='N'?'N':'D'}</em></div><div class="lr-l">${teamTile(A[0],A[1],A[2])}<b>${esc(A[3]||'')}</b></div><div class="lr-l">${teamTile(B[0],B[1],B[2])}<b>${esc(B[3]||'')}</b></div><small>${esc(dayLabel(d))}</small></div>`})}
+ out.sort((a,b)=>b.d-a.d);el.innerHTML=out.length?`<section class="lastr"><h3>Derniers résultats</h3><div class="lr-s">${out.map(o=>o.h).join('')}</div></section>`:''}
+function renderToday(){renderLast();const el=$('todayBox');if(sport!=='all'){el.innerHTML='';return}const ev=[];const td=ymd(new Date());
  for(const t of teams){const m=matches[t.id];if(!m)continue;
   if(t.sport==='ski'){(m.races||[]).forEach(r=>{const d=toD(r.date);if(d&&ymd(d)===td&&phase(r.date,'ski')!=='gone')ev.push({t,d,timed:hasTime(r.date),ph:phase(r.date,'ski'),txt:`${r.label} · ${r.who}`,tv:r.tv})})}
   else{const n=m.next;const d=n&&toD(n.date);if(d&&ymd(d)===td&&n.opp&&phase(n.date,t.sport)!=='gone')ev.push({t,d,timed:hasTime(n.date),ph:phase(n.date,t.sport),txt:n.home===false?`${shortName(n.opp)} – ${shortName(t.name)}`:`${shortName(t.name)} – ${shortName(n.opp)}`,tv:n.tv})}}
