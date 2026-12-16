@@ -75,7 +75,7 @@ NOISE = ["pronostic", "prognostico", "vorhersage", "prediction", "tipp ", "palpi
          "emprego", "offre d'emploi", "oferta de emprego", "telepizza", "apartamento", "moradia", "imobiliario"]
 BAD_SOURCES = ["facebook", "youtube", "instagram", "tiktok", "twitter", "reddit", "pinterest", "sportskeeda",
                "newsnow", "dailymotion", "bettingexpert", "oddschecker", "flashscore", "sofascore", "livescore"]
-TRUSTED = ["equipe", "rmc", "eurosport", "footmercato", "foot mercato", "le parisien", "20 minutes", "24 heures", "blick",
+TRUSTED = ["swisshabs", "hockeyfans", "planete hockey", "planetehockey", "rts", "lfm", "equipe", "rmc", "eurosport", "footmercato", "foot mercato", "le parisien", "20 minutes", "24 heures", "blick",
            "le matin", "rts.ch", "rts sport", "watson", "le temps", "la region", "planete hockey", "kicker", "sport bild", "bild",
            "abendzeitung", "tz.de", "merkur", "sky", "sport1", "suddeutsche", "sueddeutsche", "fcbinside", "spox",
            "bbc", "guardian", "football.london", "evening standard", "athletic", "independent", "telegraph",
