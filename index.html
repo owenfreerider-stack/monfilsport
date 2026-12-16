@@ -707,9 +707,22 @@ body.clubbed .top{border-bottom-color:color-mix(in srgb,var(--club) 45%,transpar
  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
 .top h1 span{background:linear-gradient(180deg,var(--acc),var(--acc));-webkit-background-clip:text}
 .top::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:linear-gradient(90deg,transparent,var(--gold) 20%,var(--gold2) 50%,var(--gold) 80%,transparent);opacity:.55}
+/* ecran d'ouverture */
+#splash{position:fixed;inset:0;z-index:9999;background:#0a0c0f;display:grid;place-items:center;transition:opacity .45s ease,transform .45s ease}
+#splash.out{opacity:0;transform:scale(1.04);pointer-events:none}
+.spl-in{display:grid;justify-items:center;gap:16px}
+.spl-logo{font:italic 800 44px/1 "Barlow Condensed",sans-serif;letter-spacing:.03em;color:#f2f4f3;animation:splIn .6s cubic-bezier(.2,.7,.2,1) both}
+.spl-logo span{color:#c8f04a}
+.spl-bar{display:block;width:0;height:2px;border-radius:2px;background:linear-gradient(90deg,#d8b45a,#f3dc8f,#d8b45a);animation:splBar .9s .15s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes splIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes splBar{to{width:120px}}
+/* article aux couleurs du club */
+.sh-card{background-image:linear-gradient(180deg,color-mix(in srgb,var(--c) 34%,transparent) 0,transparent 170px)!important;background-repeat:no-repeat}
+.sh-body .stripe{width:100%;height:3px;margin:4px 0 14px;background:linear-gradient(90deg,var(--c),color-mix(in srgb,var(--c) 30%,transparent) 70%,transparent)}
 </style>
 </head>
 <body>
+<div id="splash" aria-hidden="true"><div class="spl-in"><div class="spl-logo">NEWS <span>SPORT</span></div><i class="spl-bar"></i></div></div>
 <div class="band"><div class="wrap">
   <div class="top">
     <div><h1>News <span>sport</span></h1><div class="today" id="today"></div></div>
@@ -1146,6 +1159,11 @@ function renderGames(){if(view!=='games')return;
   <div class="row"><i>Prochain</i><div>${nd?`<b>${esc(dayLabel(nd))}${hasTime(N.date)?' · '+hm(nd):''}</b><br>${N.home===false?'à':'vs'} ${esc(N.opp)}${N.comp?` <small>· ${esc(N.comp)}</small>`:''}${N.tv?`<br><span class="tvb"><svg class="tvi" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><rect x="3" y="5.5" width="18" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 20.5h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg> ${esc(N.tv)}</span>`:''}`:'<span class="none">Pas encore annoncé</span>'}</div></div>
   <div class="row"><i>Dernier</i><div>${L&&L.opp?`${L.result?`<span class="rs ${esc(L.result)}">${esc(L.result)}</span>`:''}<b class="sc">${esc(L.score||'')}</b>${L.home===false?'à':'vs'} ${esc(L.opp)}${ld?`<br><small>${esc(dayLabel(ld))}</small>`:''}`:'<span class="none">—</span>'}</div></div>
   </div></div>`}).join('')||'<p class="empty">Aucun match à afficher.</p>'}
+// ecran d'ouverture : une fois par lancement de l'app, le temps que les news arrivent
+{const sp=$('splash');let seen=false;try{seen=sessionStorage.getItem('spl')==='1';sessionStorage.setItem('spl','1')}catch(e){}
+ if(seen||matchMedia('(prefers-reduced-motion: reduce)').matches)sp.remove();
+ else{const t0=Date.now();const done=()=>{const w=Math.max(0,900-(Date.now()-t0));setTimeout(()=>{sp.classList.add('out');setTimeout(()=>sp.remove(),500)},w)};
+  window.addEventListener('mfs-ready',done,{once:true});setTimeout(done,3500)}}
 // lu automatiquement : une news qu'on a vue a l'ecran (1,5 s) ou qu'on a depassee en faisant defiler compte comme lue
 let hideRead=false;try{hideRead=localStorage.getItem('hideRead')==='1'}catch(e){}
 let seenObs=null,seenT={},seenDirty=null;
@@ -1192,7 +1210,7 @@ const upd=$('upd');
 const getJ=async f=>{const r=await fetch('data/'+f+'?t='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error(f);return r.json()};
 async function load(){
  try{
-  const [tm,nw,mt,st,sk,tb,dg,sp0]=await Promise.all([getJ('teams.json'),getJ('news.json').catch(()=>[]),getJ('matches.json').catch(()=>({})),getJ('status.json').catch(()=>null),getJ('skiers.json').catch(()=>[]),getJ('tables.json').catch(()=>({})),getJ('digest.json').catch(()=>({})),getJ('ai_spend.json').catch(()=>null)]);renderCred(sp0,st);digest=dg&&typeof dg==='object'?dg:{};
+  const [tm,nw,mt,st,sk,tb,dg,sp0]=await Promise.all([getJ('teams.json'),getJ('news.json').catch(()=>[]),getJ('matches.json').catch(()=>({})),getJ('status.json').catch(()=>null),getJ('skiers.json').catch(()=>[]),getJ('tables.json').catch(()=>({})),getJ('digest.json').catch(()=>({})),getJ('ai_spend.json').catch(()=>null)]);renderCred(sp0,st);setTimeout(()=>window.dispatchEvent(new Event('mfs-ready')),0);digest=dg&&typeof dg==='object'?dg:{};
   tables=tb&&typeof tb==='object'?tb:{};teams=Array.isArray(tm)?tm:[];items=Array.isArray(nw)?nw:[];matches=mt||{};skiers=Array.isArray(sk)?sk:[];
   const d=st&&st.updatedAt&&new Date(st.updatedAt);
   {const an=$('aiNote');if(an){an.textContent=st&&st.claudeOff?"⚠️ Le crédit Claude est épuisé : les titres et résumés sont écrits par Gemini (gratuit, un peu moins bien) en attendant. Pour revenir à Claude : platform.claude.com → Facturation → Acheter des crédits. Ça repart tout seul à la mise à jour suivante.":(st&&st.ai==='Claude'?"✅ Écrits par Claude. Crédit OK.":st&&st.ai==='Gemini'?"Écrits par Gemini (gratuit).":"Écrits automatiquement à chaque mise à jour.")}

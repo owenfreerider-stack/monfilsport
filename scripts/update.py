@@ -1406,7 +1406,8 @@ def fix_summary_lang(news, limit=40):
                 print(f"  ! traduction resume melange: {e}", file=sys.stderr)
     print(f"resumes corriges (langue): {done}")
 
-POL_JUNK = ["commentaire", "respect mutuel", "civisme", "censur", "favoris", "newsletter", "cookie", "publicite", "abonne",
+POL_JUNK = ["calendrier s'ouvrira", "consulter les autres equipes", "recevez des notifications", "activer les notifications",
+            "par defaut sur cette equipe", "notifications sur les buts", "commentaire", "respect mutuel", "civisme", "censur", "favoris", "newsletter", "cookie", "publicite", "abonne",
             "cliquez", "inscri", "lire aussi", "a lire aussi", "getty", "keystone", "imago", "©", "copyright", "tous droits",
             "telechargez", "notre application", "suivez-nous", "partager", "whatsapp", "podcast", "en savoir plus",
             "voir aussi", "plus d'infos", "article reserve", "contenu sponsorise", "red.)", "(red", "ecrire un", "click here",
