@@ -1641,6 +1641,57 @@ def men_games(tid):
             out.append(f"{str(g.get('date',''))[:10]} {g['opp']}" + (f" {g['score']}" if g.get("score") else ""))
     return " ; ".join(out) or "(inconnus)"
 
+MATCH_WORDS = ["match nul", "nul ", "victoire", "defaite", "bat ", "battu", "s'impose", "qualifi", "elimine", "remporte",
+               "s'incline", "contre ", "face a ", "gegen ", " vs ", "against ", "frente ao", "empate", "vence", "venceu", "perde", "sieg", "niederlage", "remis", "draw", "beat", "win over", "lose"]
+def drop_other_team_matches(news, teams):
+    """Securite sans IA : une news qui raconte un match (score) du club alors que l'equipe premiere masculine n'a joue
+    aucun match avec ce score ces 5 derniers jours = equipe feminine, jeunes ou autre sport -> on retire."""
+    try:
+        with open(os.path.join(DATA, "matches.json"), encoding="utf-8") as fh:
+            M = json.load(fh)
+    except Exception:
+        return news
+    sport = {t["id"]: t.get("sport") for t in teams}
+    out = []
+    for d in news:
+        tid = d.get("team")
+        if sport.get(tid) not in ("foot", "hockey") or tid == "nl":
+            out.append(d)
+            continue
+        txt = norm(" ".join(str(d.get(k) or "") for k in ("title", "orig")))  # le titre seulement (le resume cite d'autres matchs)
+        scores = set(re.findall(r"(?<![\d/.])(\d{1,2})\s?[-:]\s?(\d{1,2})(?![\d/.])", re.sub(r"\b(19|20)\d\d[-/]\d\d\b", " ", txt)))
+        if not scores or not any(w in txt for w in MATCH_WORDS):
+            out.append(d)
+            continue
+        try:
+            dd = datetime.fromisoformat(str(d.get("date", "")).replace("Z", "+00:00"))
+        except Exception:
+            out.append(d)
+            continue
+        m = M.get(tid) or {}
+        games = list(m.get("results") or [])
+        if m.get("last"):
+            games.append(m["last"])
+        ok = False
+        for g in games:
+            try:
+                gd = datetime.fromisoformat(str(g.get("date", ""))[:10] + "T12:00:00+00:00")
+            except Exception:
+                continue
+            if abs((dd - gd).days) > 5:
+                continue
+            sc = str(g.get("score") or "").split(" ")[0].split("-")
+            if len(sc) == 2 and ((sc[0], sc[1]) in scores or (sc[1], sc[0]) in scores):
+                ok = True
+                break
+        # un score qui ne correspond a aucun match recent de l'equipe masculine : on ne garde que si aucun match du
+        # club n'est connu (donnees manquantes)
+        if ok or not games:
+            out.append(d)
+        else:
+            print(f"  - autre equipe (score inconnu) : {d.get('title','')[:80]}")
+    return out
+
 def ai_rewrite(news, cache, teams, limit=30):
     """Chaque news (nouvelle ou modifiee) : titre et resume rediges par Claude a partir des articles d'origine."""
     if not AI_KEY and not GEM_KEY:
@@ -2858,6 +2909,10 @@ def main():
         except Exception as e:
             print(f"  ! resume du jour: {e}", file=sys.stderr)
         save("news.json", ai_rewrite(load("news.json", []), load("articles.json", {}), teams))
+    try:
+        save("news.json", drop_other_team_matches(load("news.json", []), teams))
+    except Exception as e:
+        print(f"  ! controle des matchs: {e}", file=sys.stderr)
     save_caches()
     st = {"updatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
     # depense Claude estimee (prix Haiku 5.5 : 0,10 $ / million de mots-jetons lus, 0,50 $ ecrits)
