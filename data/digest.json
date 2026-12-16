@@ -1,88 +1,107 @@
 {
  "bayern": {
-  "text": "Défaite 3-1 à Hoffenheim, le Bayern traverse une crise. Konrad Laimer, blessé, vise un retour en mars. Rumeur : Amine Gouiri intéresse le Bayern pour janvier, mais l'OM exclut tout départ.",
-  "at": "2026-12-15T16:29:18Z",
-  "key": "8c00d850d4",
+  "text": "Défaite 1:3 à Hoffenheim, et le Bayern traverse une crise selon la presse. Konrad Laimer, blessé, vise un retour en mars. Le club semble prêt à vendre Lennart Karl, 18 ans.",
+  "at": "2026-12-16T10:15:50Z",
+  "key": "b59e876695",
   "n": 10,
   "ids": [
-   "bayern-d0c3f304ac",
-   "bayern-b367e8be64",
+   "bayern-1e37e10eee",
+   "bayern-82cabfe3d7",
+   "bayern-249bb28d83",
+   "bayern-e8aa131f4a",
+   "bayern-11ef807ebe",
+   "bayern-bb03c45f9d",
+   "bayern-53e175fb5f",
    "bayern-b71331b1d0",
    "bayern-9591c7cc3e",
-   "bayern-444d5c0e19",
-   "bayern-3b68439f87",
-   "bayern-d0274b0a2f",
-   "bayern-82cabfe3d7",
-   "bayern-1410d81dbe",
-   "bayern-613e5db73b"
+   "bayern-7848cd0091"
   ]
  },
  "spurs": {
-  "text": "Tottenham s'est incliné 2-0 à Hull City. Sur le marché, les Spurs ciblent l'arrière Adrien Truffert et le jeune Séga Fall Mbodji, tandis que Dragusin se rapproche de la Fiorentina pour 21 millions de livres.",
-  "at": "2026-12-15T09:52:35Z",
-  "key": "ddfc2d44d3",
-  "n": 7
- },
- "benfica": {
-  "text": "Schjelderup est tout proche de Benfica et Jhon Durán est suspendu ce soir face à Braga. Par ailleurs, le club craint des pertes financières massives avec la centralisation des droits TV.",
-  "at": "2026-12-15T10:53:13Z",
-  "key": "91ba131db9",
+  "text": "Tottenham a perdu 2-0 contre Hull City lundi, et Jan Paul van Hecke et Sandro Tonali ont été écartés du déplacement. Les Spurs doivent se reprendre avant Liverpool à Anfield ce week-end, alors que De Zerbi fait face à une double blessure. Côté mercato, Vangelis Pavlidis et Samu Aghehowa sont visés pour janvier.",
+  "at": "2026-12-16T10:15:50Z",
+  "key": "789957b524",
   "n": 10,
   "ids": [
-   "benfica-987727dac5",
-   "benfica-76d65dbbf0",
-   "benfica-6b7a129a5e",
-   "benfica-c35e28f15e",
-   "benfica-2829742c95",
-   "benfica-571b8271dd",
-   "benfica-b24ff74607",
-   "benfica-9ddebf8c70",
-   "benfica-ff3640c05c",
-   "benfica-6c6f7fdea9"
+   "spurs-5a2e3c358d",
+   "spurs-c3bce89853",
+   "spurs-e518a31def",
+   "spurs-62083c9c06",
+   "spurs-1c56342005",
+   "spurs-2677edffd7",
+   "spurs-21b513a948",
+   "spurs-4f0bcbfbf6",
+   "spurs-c69120b48f",
+   "spurs-f927359fe3"
+  ]
+ },
+ "benfica": {
+  "text": "Benfica a gagné en marquant trois buts, selon José Calado de CMTV. Sérgio Krithinas estime que Grimaldo est condamné à rester une saison de plus à Benfica. Gustavo Varela, passé sans succès par Benfica, a inscrit son 12e but en 13 matchs avec Monza.",
+  "at": "2026-12-16T10:15:50Z",
+  "key": "d31af4a1fe",
+  "n": 10,
+  "ids": [
+   "benfica-793a70fbcf",
+   "benfica-7778185ba1",
+   "benfica-c237634c84",
+   "benfica-f919480715",
+   "benfica-70551c304e",
+   "benfica-60c77a98ff",
+   "benfica-7e0a432658",
+   "benfica-0cee5b6da6",
+   "benfica-5ed2b7c325",
+   "benfica-2829742c95"
   ]
  },
  "nl": {
-  "text": "Le SCB hésite encore à prolonger Tristan Scherwey. Zoug perd Andreas Wingerli blessé pour plusieurs semaines. Davos doit remonter trois buts face à Mannheim.",
-  "at": "2026-12-15T10:53:13Z",
-  "key": "9a3d095776",
-  "n": 10,
+  "text": "Le HC Davos est éliminé des quarts de finale de la Ligue des champions après une défaite 2-3 contre Adler Mannheim au match retour. Sandro Rizzi sera directeur sportif junior de l'EHC Chur à partir de mai. Christian Dubé, licencié par Bienne, a rejoint Umeå en Suède.",
+  "at": "2026-12-16T10:15:50Z",
+  "key": "0b8e99dcc0",
+  "n": 6,
   "ids": [
-   "nl-7c352ceecd",
-   "nl-f9a3342b0e",
-   "nl-1aacf0ec32",
-   "nl-73601c1d9e",
-   "nl-17b6b81445",
-   "nl-ef7764a7c5",
-   "nl-73349e3650",
-   "nl-a39082d350",
-   "nl-e1042c7ba1",
-   "nl-1626d30bfe"
+   "nl-cd54148c46",
+   "nl-934fc48d73",
+   "nl-55b823622a",
+   "nl-b31ee42d5b",
+   "nl-909fe34373",
+   "nl-afcc469a03"
   ]
  },
  "stuttgart": {
-  "text": "Le VfB Stuttgart surveille Ole Werner, Ralf Kettemann et Vincent Wagner comme entraîneurs potentiels. En Ligue des champions, le club affronte le PSV Eindhoven. Par ailleurs, Deniz Undav est critiqué pour sa méforme, et le VfB affrontera Holstein Kiel en Coupe DFB.",
-  "at": "2026-12-15T10:53:13Z",
-  "key": "83183d214e",
-  "n": 6,
+  "text": "Victoire 2-1 contre l'Union Berlin, qui permet à Sebastian Hoeneß de souffler. Deniz Undav est sous pression, mais Mittelstädt affirme que « chaque personne est derrière lui ». Le Real Madrid surveille Angelo Stiller, dont la clause libératoire est de 39,7 millions USD.",
+  "at": "2026-12-16T10:15:50Z",
+  "key": "4ab90f68b3",
+  "n": 7,
   "ids": [
-   "stuttgart-4aafed03c4",
-   "stuttgart-02eb6a1a82",
-   "stuttgart-6995da231e",
-   "stuttgart-61319f2524",
-   "stuttgart-759774c6e9",
-   "stuttgart-0131adc2b2"
+   "stuttgart-c52f22470a",
+   "stuttgart-7c2cfcaf4b",
+   "stuttgart-d1b53dee2a",
+   "stuttgart-c5c929dc54",
+   "stuttgart-349ad33edd",
+   "stuttgart-f49dcaf580",
+   "stuttgart-bdaaf92396"
   ]
  },
  "palace": {
-  "text": "Mateta brille avec un doublé, offrant la victoire face à United. En vue du choc, Man Utd sera privé de Cunha, Martinez et de Ligt. Enfin, Palace envisage de rompre le prêt de Guessand dès janvier.",
-  "at": "2026-12-15T10:53:13Z",
-  "key": "858aca40ff",
-  "n": 4,
+  "text": "Thomas Frank déplore les « horribles » demi-finales aller-retour de la Coupe Carabao. Il ne serait pas trop déçu si Crystal Palace perdait contre Sunderland en huitièmes de finale.",
+  "at": "2026-12-16T10:15:50Z",
+  "key": "83b7487423",
+  "n": 3,
   "ids": [
-   "palace-4541ca1749",
-   "palace-43d78da35f",
-   "palace-600b54cb0a",
-   "palace-0d2eaa82e6"
+   "palace-318fc8a9d1",
+   "palace-ed8f059b40",
+   "palace-e01a912a86"
+  ]
+ },
+ "lhc": {
+  "text": "Philipp Kurashev revient en Suisse pour rejoindre le Lausanne HC. Le retour de Théo Rochette au LHC est momentanément bloqué par les Red Wings. La date du derby romand contre Fribourg-Gottéron à la Vaudoise aréna est fixée.",
+  "at": "2026-12-16T10:15:50Z",
+  "key": "050e66ce84",
+  "n": 3,
+  "ids": [
+   "lhc-3f296bb73d",
+   "lhc-3680abb683",
+   "lhc-533c4f8a21"
   ]
  }
 }
