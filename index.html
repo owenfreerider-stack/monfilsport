@@ -813,7 +813,7 @@ function fbIssue(kind,i,t,msg){const lk=safeUrl(i.link)||safeUrl(i.url)||'';
  const title=(kind==='x'?'[Retirer] ':'[Claude] ')+(t.name||'')+' – '+String(i.title||'').slice(0,90);
  const body=(msg?'Message : '+msg+'\n\n':'')+'id: '+i.id+'\nclub: '+(i.team||'')+'\nsource: '+(i.source||'')+'\ntitre: '+(i.title||'')+'\nlien: '+lk+'\n\n(Appuie sur « Create » pour envoyer.)';
  return 'https://github.com/'+REPO+'/issues/new?title='+encodeURIComponent(title)+'&body='+encodeURIComponent(body)}
-const inSel=i=>okSport(tOf(i.team))&&(!team||(team.startsWith('g:')?(tOf(i.team)||{}).group===team.slice(2):i.team===team));
+const inSel=i=>okSport(tOf(i.team))&&(!team||sport==='all'||(team.startsWith('g:')?(tOf(i.team)||{}).group===team.slice(2):i.team===team));
 const unread=id=>items.filter(i=>i.team===id&&isNew(i)).length;
 const wd=(d,o)=>d.toLocaleDateString('fr-CH',o);
 const hm=d=>d.toLocaleTimeString('fr-CH',{hour:'2-digit',minute:'2-digit'});
@@ -1153,6 +1153,7 @@ $('clubs').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(
  if(!id.startsWith('g:')){const t=tOf(id);if(t){sport=t.sport;try{localStorage.setItem('sport',sport)}catch(x){}team=t.sport==='ski'?null:id}}else team=team===id?null:id;
  view='news';cat='all';shown=PAGE;all();window.scrollTo({top:0,behavior:'smooth'})});
 $('sports').addEventListener('click',e=>{const b=e.target.closest('[data-sp]');if(!b)return;sport=b.dataset.sp;try{localStorage.setItem('sport',sport)}catch(x){}
+ if(sport==='all')team=null;
  if(team){const t=team.startsWith('g:')?teams.find(x=>x.group===team.slice(2)&&okSport(x)):tOf(team);if(!okSport(t))team=null}
  if(!team&&(sport==='foot'||sport==='hockey')){const l=swipeList();if(l.length)team=l[0].id}cat='all';shown=PAGE;all();window.scrollTo({top:0})});
 // glisser la fiche du club vers la gauche ou la droite : club suivant / precedent

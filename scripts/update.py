@@ -320,7 +320,7 @@ def low_value(text):
 WOMEN = ["frauen", "damen", "spielerin", "spielerinnen", "nationalspielerin", "frauen-bundesliga", "women's", "womens", "wsl",
          "liga bpi", "feminino", "feminina", "feminine", "feminines", "joueuse", "joueuses", "equipe feminine", "lionesses",
          "dfb-frauen", "women's super league", "championnat feminin", "d1 arkema"]
-FLUFF = ["feuille de match", "spielbericht", "match sheet", "ficha de jogo", "audioconference", "audio-conference", "medienkonferenz", "weihnachtsmarkt", "marche de noel", "newsblog", "news-blog", "liveblog", "live-blog", "blog d'actualite", "fan-shop", "instagram", "memes", "meme prefere", "tiktok", "programme du football", "programme du week-end", "quiz", "horoscope"]
+FLUFF = ["schema de jeu", "spielschema", "liveticker", "live-ticker", "feuille de match", "spielbericht", "match sheet", "ficha de jogo", "audioconference", "audio-conference", "medienkonferenz", "weihnachtsmarkt", "marche de noel", "newsblog", "news-blog", "liveblog", "live-blog", "blog d'actualite", "fan-shop", "instagram", "memes", "meme prefere", "tiktok", "programme du football", "programme du week-end", "quiz", "horoscope"]
 def excluded(nt, t):
     """Mots exclus du club (mots entiers, ex. 'volley', 'benfica b') + bruit general (pronostics...)."""
     global NOISE_N
