@@ -701,8 +701,8 @@ body.clubbed .top{border-bottom-color:color-mix(in srgb,var(--club) 45%,transpar
 .sh-share{all:unset;cursor:pointer;position:absolute;top:8px;right:60px;z-index:3;font-weight:700;font-size:14px;padding:9px 15px;border-radius:99px;background:var(--chip);color:var(--ink);white-space:nowrap}
 /* ===== liseré or ===== */
 :root{--gold:#d8b45a;--gold2:#f3dc8f}
-.hero,.u-card,.tday,.dg,.cred,.item.nc.big{position:relative}
-.hero::after,.u-card::after,.tday::after,.dg::after,.cred::after,.item.nc.big::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:4;padding:1.2px;
+.hero,.u-card,.tday,.dg,.cred,.item.nc{position:relative}
+.hero::after,.u-card::after,.tday::after,.dg::after,.cred::after,.item.nc::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:4;padding:1.2px;
  background:linear-gradient(135deg,var(--gold2),var(--gold) 35%,rgba(216,180,90,.25) 60%,var(--gold2));
  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
 .top h1 span{background:linear-gradient(180deg,var(--acc),var(--acc));-webkit-background-clip:text}
@@ -719,6 +719,12 @@ body.clubbed .top{border-bottom-color:color-mix(in srgb,var(--club) 45%,transpar
 /* article aux couleurs du club */
 .sh-card{background-image:linear-gradient(180deg,color-mix(in srgb,var(--c) 34%,transparent) 0,transparent 170px)!important;background-repeat:no-repeat}
 .sh-body .stripe{width:100%;height:3px;margin:4px 0 14px;background:linear-gradient(90deg,var(--c),color-mix(in srgb,var(--c) 30%,transparent) 70%,transparent)}
+/* news non lues : contour vert ; news lues : contour or */
+.item.nc::after{opacity:0;transition:opacity .3s}
+.item.nc.new::after{opacity:1;padding:1.6px;background:linear-gradient(135deg,var(--acc),color-mix(in srgb,var(--acc) 35%,transparent) 55%,var(--acc))}
+.item.nc.seen::after{opacity:1;padding:1.2px;background:linear-gradient(135deg,var(--gold2),var(--gold) 35%,rgba(216,180,90,.25) 60%,var(--gold2))}
+.item.nc.seen h3{color:color-mix(in srgb,var(--ink) 72%,var(--bg))}
+.item.nc.seen .nc-img{opacity:.85}
 </style>
 </head>
 <body>
