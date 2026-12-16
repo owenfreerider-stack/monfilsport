@@ -1,35 +1,90 @@
 [
  {
-  "id": "nl-a04f3d6f0c",
-  "team": "nl",
-  "title": "Spengler Cup : les Tigers complètent leur effectif avec Harri Pesonen, Chris Baltisberger et Lassi Thomson",
-  "source": "SRF",
-  "site": "srf.ch",
-  "url": "https://www.srf.ch/sport/eishockey/spengler-cup/fan-liebling-familienbande-so-haben-die-tigers-ihr-spengler-cup-kader-verfeinert",
-  "date": "2026-12-16T18:39:34Z",
-  "added": 1797446892020,
+  "id": "benfica-3963d04709",
+  "team": "benfica",
+  "title": "Benfica attaque la Ligue portugaise en justice contre la centralisation des droits TV",
+  "source": "Record",
+  "site": "record.pt",
+  "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/direitos-audiovisuais-a-cronologia-feita-pelo-benfica-para-explicar-porque-se-sente-lesado",
+  "date": "2026-12-16T19:31:25Z",
+  "added": 1797450127933,
   "cat": "club",
-  "lang": "de",
-  "link": "https://www.srf.ch/sport/eishockey/spengler-cup/fan-liebling-familienbande-so-haben-die-tigers-ihr-spengler-cup-kader-verfeinert",
-  "desc": "Das Spengler-Cup-Team Langnaus steht. Sportchef Pascal Müller erklärt, wie er die Ergänzungsspieler rekrutiert hat.",
+  "lang": "pt",
+  "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/direitos-audiovisuais-a-cronologia-feita-pelo-benfica-para-explicar-porque-se-sente-lesado",
+  "desc": "Clube encarnado fez uma longa publicação no seu site a recordar todo o processo de centralização e as garantias (não cumpridas) de várias entidades.",
   "tr": 1,
-  "orig": "Fan-Liebling, Familienbande – So haben die Tigers ihr Spengler-Cup-Kader verfeinert",
-  "from": "de",
+  "orig": "Direitos audiovisuais: a cronologia feita pelo Benfica para explicar porque se sente lesado",
+  "from": "pt-PT",
   "cv": 2,
-  "img": "https://www.srf.ch/static/cms/images/960w/dd0b70.jpg",
+  "img": "https://cdn.record.pt/images/2026-12/img_1200x721uu2026-12-16-19-30-35-2482225-im-639330462754250595.jpg",
   "dchk": 1,
-  "summary": "Pour leur première participation au Spengler Cup, les SCL Tigers ont recruté trois joueurs supplémentaires : Harri Pesonen, Chris Baltisberger et Lassi Thomson. Le directeur sportif Pascal Müller explique avoir lui-même contacté ces joueurs, sans passer par d'autres équipes. Le effectif compte 27 joueurs, un nombre qui doit permettre de répartir les efforts, la compétition étant suivie presque aussitôt par la reprise du championnat.",
+  "summary": "Benfica a engagé une action en justice contre la Ligue portugaise pour contester la centralisation des droits audiovisuels. Le club affirme qu'il perdrait plusieurs millions d'euros par an si ce système était mis en place. Il a publié une chronologie de huit ans du dossier, qui rappelle notamment une projection d'au moins 400 millions d'euros présentée par Pedro Proença.",
   "mix": 1,
   "sumsrc": [
-   "nl-a04f3d6f0c"
+   "benfica-3963d04709"
   ],
   "sv": 4,
-  "ai": "aad7a3bd6532"
+  "ai": "334dce238db4"
+ },
+ {
+  "id": "bayern-bbf4029eb8",
+  "team": "bayern",
+  "title": "Musiala visé pour un retour en février, le Bayern cherche déjà un renfort offensif",
+  "source": "FCBinside",
+  "site": "fcbinside.de",
+  "url": "https://fcbinside.de/2026/12/16/comeback-bleibt-offen-so-beeinflusst-musiala-die-bayern-transferplaene/",
+  "date": "2026-12-16T19:00:15Z",
+  "added": 1797450105383,
+  "cat": "coulisses",
+  "lang": "de",
+  "link": "https://fcbinside.de/2026/12/16/comeback-bleibt-offen-so-beeinflusst-musiala-die-bayern-transferplaene/",
+  "desc": "Der FC Bayern rechnet intern offenbar erst ab etwa Februar wieder mit Jamal Musiala. Wann er zur Bestform findet, spielt bei der Suche nach Offensivverstärkung mit. Jamal Musialas Rückkehr ist für den FC Bayern auch eine Frage der Kaderplanung. Nach Informationen der Sport BILD rechnen die Verantwortlichen intern damit, den Offensivspieler etwa ab Februar wieder […] Der Beitrag Comeback bleibt offen: So beeinflusst Musiala die Bayern-Transferpläne erschien zuerst auf FCBinside - Aktuelle FC Bayern News .",
+  "feed_all": 1,
+  "tr": 1,
+  "orig": "Comeback bleibt offen: So beeinflusst Musiala die Bayern-Transferpläne",
+  "from": "de",
+  "cv": 2,
+  "img": "https://fcbinside.de/wp-content/uploads/2026/11/imago1086131212h-scaled-e1795211524896.jpg",
+  "dchk": 1,
+  "summary": "Selon Sport BILD, le Bayern compte intérieurement sur un retour de Jamal Musiala à partir de février. Le club ignore encore à quel niveau il reviendra, ce qui pousse les Munichois à chercher des renforts pour l'attaque. Blessé à une cuisse depuis le 27 novembre, le joueur n'a pas de calendrier précis selon Max Eberl.",
+  "mix": 1,
+  "sumsrc": [
+   "bayern-bbf4029eb8"
+  ],
+  "sv": 4,
+  "ai": "44c415850ba8"
+ },
+ {
+  "id": "benfica-6ec07e8ec0",
+  "team": "benfica",
+  "title": "Miguel Nogueira dirigera le clasico FC Porto - Benfica, Godinho désigné pour les Aigles",
+  "source": "Maisfutebol",
+  "site": "maisfutebol.iol.pt",
+  "url": "https://maisfutebol.iol.pt/geral/16-12-2026/miguel-nogueira-apita-fc-porto-godinho-no-rio-ave-benfica-os-arbitros-da-jornada",
+  "date": "2026-12-16T18:57:00Z",
+  "added": 1797450129248,
+  "cat": "club",
+  "lang": "pt",
+  "link": "https://maisfutebol.iol.pt/geral/16-12-2026/miguel-nogueira-apita-fc-porto-godinho-no-rio-ave-benfica-os-arbitros-da-jornada",
+  "desc": "David Silva dirige a receção do Sporting ao Estoril. Dragões defendem vantagem na liderança em Famalicão e águias jogam em Vila do Conde",
+  "tr": 1,
+  "orig": "Miguel Nogueira apita FC Porto, Godinho o Benfica: os árbitros da 15.ª jornada",
+  "from": "pt-PT",
+  "cv": 2,
+  "dchk": 1,
+  "summary": "La 15e journée de Liga Portugal voit David Silva arbitrer la réception du Sporting face à l'Estoril. Porto, leader, joue à Famalicão, tandis que Benfica se déplace à Vila do Conde.",
+  "mix": 1,
+  "sumsrc": [
+   "benfica-6ec07e8ec0"
+  ],
+  "sv": 4,
+  "imgtry": 1,
+  "ai": "7cb8539d506e"
  },
  {
   "id": "spurs-ebac6202a0",
   "team": "spurs",
-  "title": "Van de Ven sous la menace d'une suspension avant Liverpool, Spurs surveille ses cartons",
+  "title": "Les stats avant Liverpool-Tottenham",
   "source": "L'Équipe",
   "site": "lequipe.fr",
   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUk5oNEdxT0tnYW1jRjRjMHpjMU91VUZvMjVsUk9zV211NjQ4ajZFNnY2QlFEZEVpUmhiRnBXZEI2NTVMb2QxRmFoUi1wY2VUaFV0cDMtOFdCckk3YmFOV2JrdEdwbHp6VGNDN0F3NUFHMEYybDh3VWowQzByb0NFUWZTQXRXbUxCeV9qbmZlQ3ExSjd3R25FeEtUOUZfQQ?oc=5",
@@ -47,15 +102,21 @@
     "site": "standard.co.uk",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYmxMb0RGT1g4UHdIbW5MWkRGSTZjbDhMSmFTakNRTGN4Ymx0aDM3cGh5SjVsd2dDbnRYWmNydXl4UEhpUVhyU1d6UTdZTjVlTlZrVFZnMmdQR2p1cXFJNWJJYVAtaWtEWU5fVWtqcEtmSEVvTG8yVWYtWThUZXd3LThPRThwdDlnMFpRckxKcy10SjJTUi1sUDVpZHNzT3MtM2dN?oc=5",
     "link": "https://www.standard.co.uk/sport/football/chelsea-fc-tottenham-liverpool-stars-risk-ban-b1309241.html",
-    "date": "2026-12-16T12:33:03Z",
-    "summary": "Plusieurs joueurs de Chelsea, Tottenham et Liverpool sont à un seul avertissement d'une suspension avant la période de fêtes. En Premier League, cinq cartons jaunes sur les 19 premières journées entraînent automatiquement un match de suspension. Le capitaine Micky van de Ven doit éviter un nouvel avertissement à Anfield samedi soir pour être disponible face à Bournemouth le 26 décembre."
+    "date": "2026-12-16T12:33:03Z"
    }
   ],
-  "summary": "Le capitaine Micky van de Ven est à un carton jaune d'une suspension automatique, ce qui le priverait du match contre Bournemouth le lendemain de Noël. Il devra donc éviter toute réservation lors du déplacement à Anfield samedi soir. Le sujet concerne aussi d'autres équipes, dont Chelsea et Liverpool, avec plusieurs joueurs dans la même situation.",
+  "summary": "Chelsea, Tottenham et Liverpool ont tous des joueurs qui ne sont qu’à un carton jaune d’une suspension avant la période des fêtes chargée. Le duo de Chelsea, Levi Colwill et Pedro Neto, devra tous deux faire preuve de prudence lors du dernier match de l'élite avant Noël à domicile contre Aston Villa lundi soir, avec un voyage à Coventry de Frank Lampard à venir. La paire de Liverpool, Ronald Araujo et Bradley Barcola, quant à elle, serait interdite pour le match des Reds à Hull le lendemain de Noël s'ils devaient être réservés contre Tottenham ce week-end.",
   "img": "https://static.standard.co.uk/2026/12/16/12/24/mickyvandevenlevicolwillbradleybarcola.jpeg?trim=0,0,120,1&auto=webp&quality=75&width=1200",
   "imgtry": 1,
-  "orig": "Les stats avant Liverpool-Tottenham",
-  "ai": "8a3db645a6ff"
+  "ai": "8a3db645a6ff",
+  "link": "https://www.lequipe.fr/Football/Video/Premier-league-les-stats-avant-liverpool-tottenham/20247817",
+  "dchk": 1,
+  "mix": 1,
+  "sumsrc": [
+   "spurs-585ca339c3"
+  ],
+  "sv": 4,
+  "orig": "Les stats avant Liverpool-Tottenham"
  },
  {
   "id": "benfica-bec5df4d7b",
@@ -113,27 +174,9 @@
   "ai": "cd2efcbcaaf5"
  },
  {
-  "id": "bayern-db845b482a",
-  "team": "bayern",
-  "title": "FC Bayern : Kompany dénonce sa défense de crise ! Il a particulièrement coaché ​​ces stars",
-  "source": "BILD",
-  "site": "bild.de",
-  "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPSTE0bHlSSENTWGVJUkNoMU9hczE0UHc4akdHeXJyLVNkMjd5dGpkRVlraWxHZmZ1VFhLWEUwZmVnM2tvMUd6WERhbl9kT2tKRVg4NFN5bUFhZWFraEFobWZuS1VYZTJ2Z1BrQnNXZFJhSzFIdEJTdm5JWUV4ZzI4YU9hd3lfRG5ySEd4MkJ6ZWhxMGd5UlNqLTlNTHF2YUpzcjFTd2d3YjBGUm91YW1oNkd1cTdOZl83RFJ3YTB3VWltbWwyczlxSjZfNVVYNDRYSEZkOGVZdDRoYXFWUjhj?oc=5",
-  "date": "2026-12-16T17:51:08Z",
-  "added": 1797446828506,
-  "cat": "club",
-  "lang": "de",
-  "tr": 1,
-  "orig": "FC Bayern: Kompany brüllt seine Krisen-Abwehr zurecht! Diese Stars coachte er besonders",
-  "from": "de",
-  "cv": 2,
-  "more": [],
-  "imgtry": 1
- },
- {
   "id": "bayern-732a707c5d",
   "team": "bayern",
-  "title": "Robert Lewandowski s'offre au FC Bayern ! Max Eberl a une opinion claire",
+  "title": "Lewandowski se propose au Bayern, Eberl ferme la porte",
   "source": "Sky.de",
   "site": "sport.sky.de",
   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOUkE2aVJES293SHVKbWJzTGlYeW1pdzhsZ2dGUG43dmhPYnJpNEZFNGU1czFYOEpCOTdjTXdUU0k0U08yOEpHS1hkYXhRTlZQYzV6czluZWpfQmNyOE5LNTdGbjdzRUNyX0NBQlE3eDdZZmt5MUk1cHdHMXE5QmhncTJBN05hNGhsc0RCN2ZlWDd2UjNvM3hnQTdjOU4zeG1idzJzLXJ6U2dGS1JKTWQzWlRDRzBRcFZDZUZRaGp2Qlg1Rk5Y?oc=5",
@@ -153,10 +196,21 @@
     "source": "Goal.com",
     "site": "goal.com",
     "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONmE4R3cxRkZqRmdhczB5eFFZaXQtR014LWx1WmxwU0JzMHg5MlpXcXJXWEQ4WjBWUjBhT1lwSERGVkxxRVVhNWtDbWliaVphYmtDYkV3N0xDYVRtMEx6MVZ5Vk9NZVJzUWo3b1Jfc24zRjJwb1haR3AxQ1pMSGZOaUQzNjZQNnptcVE0dlFYelQ3S08zVDluV2pRc29kZGx3c0hRWE9DeE5IS0kwMXZ4WHJEVDdXUU12UFgyeEpEWXh0QVBXcURiMWp3Tmt3VEFwSW1oVGxhYThyQVdwVDdfNHNqVEh0M3hO?oc=5",
-    "date": "2026-12-16T17:38:21Z"
+    "date": "2026-12-16T17:38:21Z",
+    "link": "https://www.goal.com/fr/news/pourquoi-ne-devrais-je-pas-aider-robert-lewandowski-confirme-son-interet-pour-un-retour-au-bayern-munich/blt4d8c49a69f916853"
    }
   ],
-  "imgtry": 1
+  "imgtry": 1,
+  "link": "https://sport.sky.de/transfer/news/34132/13624539/robert-lewandowski-bietet-sich-beim-fc-bayern-an-max-eberl-hat-klare-meinung",
+  "dchk": 1,
+  "img": "https://assets.goal.com/images/v3/getty-2298983283/crop/MM5DINJRGE5DENJTG45G433XMU5DAORSGM3A====/GettyImages-2298983283.jpg",
+  "summary": "Robert Lewandowski, attaquant du Chicago Fire, a confirmé avoir proposé ses services au Bayern Munich pour pallier l'absence de Harry Kane, blessé plusieurs mois. Sous contrat à Chicago jusqu'en 2028, il a transmis le même message aux dirigeants du club bavarois. Max Eberl, membre du directoire chargé du sport, a publiquement exclu cette option.",
+  "mix": 1,
+  "sumsrc": [
+   "bayern-281c2efe00"
+  ],
+  "sv": 4,
+  "ai": "bbb800c7cc22"
  },
  {
   "id": "nl-b1c2d104d5",
@@ -174,7 +228,10 @@
   "from": "de",
   "cv": 2,
   "more": [],
-  "imgtry": 1
+  "imgtry": 1,
+  "link": "https://sport.ch/nla/1682335/gleich-16-comebacks-nach-der-nationalmannschaftspause",
+  "dchk": 1,
+  "noread": 1
  },
  {
   "id": "nl-8f5c46cc66",
@@ -250,6 +307,43 @@
   "link": "https://sport.sky.de/fussball/artikel/oliver-baumann-ueber-bayern-interesse-bundesliga-rekord-und-seine-zukunft/13624516/34130",
   "dchk": 1,
   "noread": 1
+ },
+ {
+  "id": "bayern-7b76f6743a",
+  "team": "bayern",
+  "title": "Le Bayern envisagerait de recruter Kai Havertz librement en 2028",
+  "source": "Tribuna.com",
+  "site": "tribuna.com",
+  "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUVFab0dEd3dvM1lXa01fQk1qMVZ1a0tXX2d4OEVYNExSM3lnbjNUZGFQX1VMR3dzUWxfNkxJQmItU1lMOG5BMXVaQjFaT2ZVeV9tNHZraTVQNTdNUll3aXFLUURSZE9yVFA2Ym11S2FIVGh5T0xRcGtwRklQYlJDeFh6R0I0ODBiX2FQUFpPbnRPWGZwUkdxWWk1YnhKaDFoTkFNSTlnRzJVbENUbDF3dm01Y25CUERFRjRSR2RCVmMxUdIBxwFBVV95cUxQOS1ydWY1a3BrVzN0UmNlYm5nR1M4U3Z5b2tqbTh4b3lHU2dzR1dWZ19iLVNGUjZrd3g3MlN6VG5RM1YyOU5LUnV1ZW1hWTdYcDZYVEhvQlI5NjUwUkg0SWpRYXBWV0ZzVUlmdXVzS1lwX2VOR0llQkpzaTktVlFwSV9NTUZLUGtDeFQwd0ctb1FqUGcxdnhEanpzZHgzOFRjQU5LYldOQm05ak5EWG0ycEUwY3FpeFNYTVB6ZFlDS3VaZW9GSDhJ?oc=5",
+  "date": "2026-12-16T16:04:11Z",
+  "added": 1797450114354,
+  "cat": "transfert",
+  "lang": "fr",
+  "rumeur": true,
+  "tr": 1,
+  "cv": 2,
+  "more": [
+   {
+    "id": "bayern-e4edcf1c08",
+    "title": "Une situation contractuelle alléchante : le Bayern Munich aurait Kai Havertz dans le viseur",
+    "source": "Goal.com",
+    "site": "goal.com",
+    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNV19UcDlXazVIV2hnQ0p6aWg4a2duclBYUkhxMFFuNTJrU1hSTUFUODhIV05jTHcxRDJyWC1GdG1kSXZSbWktUGJXbHpLSUVEVzF3aGU1TW43RFFnUlFjbkNEZkRwcjZja1QybEFmTlJ6SEhMN3lUQmxaTWw1S1ZfVnZiQjh0eVJpQ05fTmpmSnZRLVZXWVFQLWpTenJQVmNhZGctdWN0YVhybjBmU3BpUkhaMlZxNXhRTWRtZVRhN2Q1Zk1XOHo3Vk1jYi1hc1FvMlZObw?oc=5",
+    "date": "2026-12-15T20:35:41Z",
+    "link": "https://www.goal.com/fr/news/une-situation-contractuelle-allechante-le-bayern-munich-aurait-kai-havertz-dans-le-viseur/blt04033add9b340329"
+   }
+  ],
+  "link": "https://tribuna.com/fr/news/2026-12-16-le-bayern-munich-envisage-un-transfert-gratuit-de-kai-havertz-en-2028-david-ornstein/",
+  "dchk": 1,
+  "img": "https://assets.goal.com/images/v3/getty-2308641862/crop/MM5DIMZVGQ5DENBUHE5G433XMU5DAORSGI3Q====/GettyImages-2308641862.jpg",
+  "summary": "Le Bayern Munich suivrait de près la situation contractuelle de Kai Havertz, sous contrat avec Arsenal jusqu'en 2028. Aucune discussion sur une prolongation n'aurait encore eu lieu côté londonien. Si rien ne change, le joueur entrerait dans sa dernière année de contrat l'été prochain, ce qui pourrait permettre un départ gratuit.",
+  "mix": 1,
+  "sumsrc": [
+   "bayern-e4edcf1c08"
+  ],
+  "sv": 4,
+  "orig": "Le Bayern Munich envisage un transfert gratuit de Kai Havertz en 2028 – David Ornstein",
+  "ai": "0930bf085931"
  },
  {
   "id": "ski-499f8e3deb",
@@ -455,7 +549,10 @@
   "rumeur": true,
   "cv": 2,
   "more": [],
-  "imgtry": 1
+  "imgtry": 1,
+  "link": "https://www.cmjornal.pt/cmtv/programas/futebol/detalhe/paulo-bento-ronaldo-nao-esta-em-condicoes-para-competir-cmtv/LoadMore?contentStartIndex=6990&friendlyUrl=cmtv%2Fprogramas%2Ffutebol%2Fdetalhe%2Fpaulo-bento-ronaldo-nao-esta-em-condicoes-para-competir-cmtv&urlRefParameters=&lastContentId=1089748",
+  "dchk": 1,
+  "noread": 1
  },
  {
   "id": "nl-94e8a01508",
@@ -545,9 +642,10 @@
   "link": "https://www.fussballdaten.de/news/stuttgart-neues-demirovic-interesse-aus-tuerkei/",
   "img": "https://storage.fussballdaten.de/img/news/24799/aecdf99d/bayer-04-leverkusen-v-vfb-stuttgart-bundesliga-2026-27-16x9-1266.jpg",
   "dchk": 1,
-  "summary": "Le club turc de Trabzonspor s'intéresse à l'attaquant bosnien Ermedin Demirović, selon le journaliste Yunus Emre Sel. Trabzonspor, deuxième du championnat turc, a fortement investi avant la saison et est entraîné par Thomas Reis.",
-  "mix": 1,
+  "summary": "Ermedin Demirović pourrait quitter le VfB Stuttgart pour la Turquie. Outre Galatasaray, un autre club de la Süper Lig s'est désormais positionné. L'attaquant a marqué neuf buts en 22 apparitions cette saison. Ces derniers mois, les journalistes turcs ont surtout mis en jeu Galatasaray et ont fait état de l'intérêt d'Istanbul.",
+  "mix": 2,
   "sumsrc": [
+   "stuttgart-22fe114ccb",
    "stuttgart-31a5ab6003"
   ],
   "sv": 4,
@@ -559,7 +657,8 @@
     "source": "KarloBag.eu",
     "site": "karlobag.eu",
     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUlRIMW45ekZEd3VrTWtCUzJYb3hZbTdUbHYzYkQxcUdleUl3NkphaWoxSmRtdXdrU1dFTTVzOTFhc3FsbDFQd1VDTFJfZkJCZ0h3eVVycy1maVVyN2NWV2I2bUlpbnZpd1NhckwyTXVTdVdHbklFM0ZpcW00UHk1NjVzUDE5a0RVTkhjcHVKYlE0cTJlZEhHNkV1cG1sa3dYUzRXR1VsMjNPNTdFR1UyeUwzVkZmLTg?oc=5",
-    "date": "2026-12-16T14:07:52Z"
+    "date": "2026-12-16T14:07:52Z",
+    "link": "https://karlobag.eu/fr/sport/ermedin-demirovic-suivi-par-leeds-stuttgart-ouvert-aux-offres-pour-ses-joueurs-c-8v0zg/"
    }
   ],
   "title0": "Ermedin Demirović attire l'intérêt de Trabzonspor, après Galatasaray",
@@ -608,10 +707,13 @@
   "link": "https://news.maxifoot.fr/bayern/un-oelig-il-sur-havertz-foot-469709.htm",
   "img": "https://news.maxifoot.fr/amp/469709.webp",
   "dchk": 1,
-  "summary": "Selon The Athletic, le Bayern Munich suit de près la situation contractuelle de Kai Havertz, attaquant d'Arsenal. Il est lié aux Gunners jusqu'en juin 2028. Le joueur de 27 ans compte 20 matchs et 6 buts toutes compétitions cette saison. Selon Bild, le Bayern Munich envisage de recruter Kai Havertz, dont le contrat avec Arsenal court jusqu'en juin 2028 sans prolongation à ce stade.",
-  "mix": 2,
+  "summary": "Le Bayern Munich étudie la piste Kai Havertz. Selon The Athletic, le club bavarois surveille attentivement la situation contractuelle de l'attaquant d'Arsenal, lié aux Gunners jusqu'en juin 2028. Crise de résultats, avec la première défaite de la saison en Bundesliga, et crise de confiance, avec des dirigeants qui enchaînent les bourdes (sur le cas Musiala par exemple) et des déclarations qui ne convainquent pas grand-monde. Arsenal pourrait réclamer 60 millions d'euros pour l'attaquant allemand, apprécié pour sa polyvalence.",
+  "mix": 4,
   "sumsrc": [
-   "bayern-4db33015df"
+   "bayern-2162bd7404",
+   "bayern-4db33015df",
+   "bayern-660c762bf9",
+   "bayern-c74a936495"
   ],
   "sv": 4,
   "ai": "21fd275274c0",
@@ -624,8 +726,7 @@
     "url": "https://www.footmercato.net/a8112584501436755328-le-bayern-munich-va-tenter-de-recruter-kai-havertz",
     "link": "https://www.footmercato.net/a8112584501436755328-le-bayern-munich-va-tenter-de-recruter-kai-havertz",
     "date": "2026-12-15T07:51:48Z",
-    "desc": "Confronté à une avalanche de blessures et à une pénurie de résultats, le Bayern Munich réfléchit à l’idée de se renforcer durant le mercato hivernal. Et la presse allemande annonce que le club (…)",
-    "summary": "Selon Bild, le Bayern Munich envisage de recruter Kai Havertz, dont le contrat avec Arsenal court jusqu'en juin 2028 sans prolongation à ce stade. Arsenal pourrait réclamer 60 millions d'euros, et jusqu'à 85 millions selon certaines informations pour une vente en cours de saison. Foot Mercato évoque une opération possible dès janvier, tandis que Goal situe l'offensive à l'été 2027, lorsque le joueur entrera dans sa dernière année de contrat."
+    "desc": "Confronté à une avalanche de blessures et à une pénurie de résultats, le Bayern Munich réfléchit à l’idée de se renforcer durant le mercato hivernal. Et la presse allemande annonce que le club (…)"
    },
    {
     "id": "bayern-660c762bf9",
@@ -655,7 +756,6 @@
     "link": "https://fr.laodong.vn/bong-da-quoc-te/bayern-munich-can-nhac-chieu-mo-kai-havertz-tu-arsenal-1817295.ldo"
    }
   ],
-  "summary1": "Selon The Athletic, le Bayern Munich suit de près la situation contractuelle de Kai Havertz, attaquant d'Arsenal. Il est lié aux Gunners jusqu'en juin 2028. Le joueur de 27 ans compte 20 matchs et 6 buts toutes compétitions cette saison.",
   "orig": "Bayern : un œil sur Havertz"
  },
  {
@@ -777,7 +877,10 @@
   "lang": "fr",
   "tr": 1,
   "cv": 2,
-  "imgtry": 1
+  "imgtry": 1,
+  "link": "https://www.canalplus.com/ml/sport/benfica-ofi/h/46723975_59999/fonctionnalites/mode-expert/europa-league/pid125621-resultats.html",
+  "dchk": 1,
+  "noread": 1
  },
  {
   "id": "spurs-9b6672d783",
@@ -798,10 +901,11 @@
   "link": "https://www.goal.com/en-us/news/perfect-place-ollie-watkins-tottenham-transfer-advice-jermain-defoe-england-premier-league-saudi-arabia/bltfd0101a54ca2439f",
   "img": "https://assets.goal.com/images/v3/blt2cc51bf40fa0b36a/GOAL%20-%20Blank%20WEB%20-%20Facebook%20-%202026-12-16T125721.298.png",
   "dchk": 1,
-  "summary": "L'ancien attaquant de Tottenham Jermain Defoe estime que les Spurs pourraient être le « endroit idéal » pour Ollie Watkins, qui pourrait quitter Al-Hilal pour revenir en Premier League. Des voix réclament donc que Roberto De Zerbi trouve une solution à ce problème.",
-  "mix": 1,
+  "summary": "Tottenham pourrait être « l’endroit parfait » pour Ollie Watkins si l’attaquant international anglais envisage un retour en Premier League depuis l’Arabie saoudite, a déclaré l’ancienne star des Spurs Jermain Defoe à GOAL. Omar Marmoush, prêté par Manchester City cet été, n'est pas un pur numéro 9. Savio, Mathys Tel et Mohammed Kudus sont quant à eux plus à l'aise sur les côtés ou dans un rôle de meneur de jeu en retrait que dans l'axe. Certains appellent Roberto De Zerbi à régler ces problèmes dès le début de l'année 2027 en recrutant un finisseur fiable.",
+  "mix": 2,
   "sumsrc": [
-   "spurs-9b6672d783"
+   "spurs-9b6672d783",
+   "spurs-e4ec41e0f0"
   ],
   "sv": 4,
   "ai": "3ef10646cb49",
@@ -812,7 +916,8 @@
     "source": "Yahoo Actualités",
     "site": "fr.news.yahoo.com",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYW51UUdNY2R5SUozZXRGenppX0JhRFpCdUpkd0NsT2JueHdza1pLSXlfRmVPUDdTOWZGaGpnVWxHVk05R3JZSm11NllPTEwzeGZGdExZdkpIMXJuYVpmN043VWRJTVhwcnBTeHZENFlYb0Y1WEF6VS14MlZlNzNmbjdhc2FJQ21I?oc=5",
-    "date": "2026-12-16T13:37:27Z"
+    "date": "2026-12-16T13:37:27Z",
+    "link": "https://fr.news.yahoo.com/sport/l-endroit-id%C3%A9al-jermain-defoe-133727149.html"
    }
   ]
  },
@@ -965,10 +1070,11 @@
   "link": "https://www.ski-nordique.net/ski-alpin-aujourdhui-coupe-du-monde-val-gardena-2026-vincent-kriechmayr-en-tete-du-2e-entranement-chute-sans-gravite-pour-cyprien-sarrazin.6758555-72348.html",
   "img": "https://www.ski-nordique.net/getfile.php/5517219.1046.7ubwquk7pnu7nn/1200x630/live-val-gardena.jpg",
   "dchk": 1,
-  "summary": "Vincent Kriechmayr réalise le meilleur temps du second entraînement de la Saslong à Val Gardena. Cyprien Sarrazin chute sans gravité lors de la séance. Les épreuves de la Coupe du monde se disputent du jeudi 17 au samedi 19 décembre, avec une descente classique, un super-G et une descente sprint.",
-  "mix": 1,
+  "summary": "La première descente de Val Gardena se déroulera ce jeudi (12h) sur la Saslong. Infos, résultats et réactions sélectionnées par la rédaction. Deux entraînements sont prévus mardi et mercredi à 12h00. Ensuite, parmi les cadors, le premier à s'élancer sera l'Autrichien Vincent Kriechmayr.",
+  "mix": 2,
   "sumsrc": [
-   "ski-606070b12c"
+   "ski-606070b12c",
+   "ski-f33fadcf15"
   ],
   "sv": 4,
   "ai": "4fccc9d1d280",
@@ -979,7 +1085,8 @@
     "source": "Le Dauphiné Libéré",
     "site": "ledauphine.com",
     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxONWJ1b1FFZW1hcUN2S1dBNHZ0Y3dzUm5VYzhEOG4zZFNpcVRIUklxemFBR3V0S01tdVJ4azU4akFVRUtIZFBNQnNZNE1Ta2tjZENKcWhtXzUyZFhHRnFiS29GcHJ5ZnNLSHBSbXJaWUIzUFlnZUVWa2JQUEI5R1AwQU10V0E1SFEtVEduWDNBY1gwbFZKakVERnh6cFBhSG5LekpaM050MjdHWnNaZWFyQjRlQjdMWS13X0RqS2tCTm5HNG84azQ2a2ZDYUNvRThfbDZISm1KdmJVWWNYSkZmMG5tbjROaFFwalBKWElFUFV0dTlzaXc?oc=5",
-    "date": "2026-12-16T16:57:49Z"
+    "date": "2026-12-16T16:57:49Z",
+    "link": "https://www.ledauphine.com/skichrono/2026/12/16/benjamin-jacques-alliod-en-ouverture-premier-depart-pour-haghighat-la-liste-de-depart-de-la-descente-de-val-gardena"
    }
   ],
   "orig": "Ski alpin aujourd'hui - Coupe du monde Val Gardena 2026 : Vincent Kriechmayr en tête du 2e entraînement, chute sans gravité pour Cyprien Sarrazin…"
@@ -1837,14 +1944,15 @@
   "orig": "Three Tottenham changes for Liverpool as Roberto De Zerbi receives double injury boost",
   "from": "en",
   "cv": 2,
-  "summary": "Tottenham doit se dépoussiérer rapidement alors qu'il se prépare à se rendre à Anfield pour affronter Liverpool en Premier League ce week-end, après le revers de lundi à Hull City. L'ironie du fait que les Spurs se voient offrir une sortie anticipée de la Coupe Carabao par les Reds en septembre est qu'ils auront deux jours de repos supplémentaires avant la rencontre avec l'équipe d'Andoni Iraola, qui dispute les quarts de finale contre Bournemouth mercredi. Pourtant, tout ce qui compte pour les hommes de Roberto De Zerbi, c'est qu'ils soient performants et qu'ils obtiennent un résultat.",
+  "summary": "L'entraîneur-chef de Tottenham Hotspur, Roberto De Zerbi, aurait subi un coup dur car l'une de ses cibles présumées préfère apparemment signer pour un autre club. Les North Londoniens ont subi un coup dur plus tôt cette semaine en s'inclinant 2-0 contre Hull City en Premier League. Alors que le joueur de 23 ans a gardé six cages inviolées en 15 départs en Premier League et n'a encaissé que 14 fois, l'international tchèque reste sujet aux erreurs. Les retours opportuns de Jan Paul van Hecke et de Sandro Tonali signifient que d'autres changements sont sûrement de mise.",
   "img": "https://i2-prod.football.london/article35060394.ece/ALTERNATES/s1200d/1_GettyImages-2309981332.jpg",
   "imgtry": 1,
   "ai": "01c65ccbef6c",
   "dchk": 1,
-  "mix": 1,
+  "mix": 2,
   "sumsrc": [
-   "spurs-62083c9c06"
+   "spurs-62083c9c06",
+   "spurs-f7ff7a936e"
   ],
   "sv": 4,
   "more": [
@@ -1854,7 +1962,8 @@
     "source": "Sports Mole",
     "site": "sportsmole.co.uk",
     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcmc4YTZTeEZhYVN0R01naVRYRk1KUVVqU21jTE9VWUxCb2xQUGVSMDdBdDhUalN0WnVMOF81a1dNTmlQMWRuWjZnWTdnaUlneFlndEc2WjY0Yy11ZVU4UEs4ZEUxdzJHNUNQRE5idzlFQXppdFQyb1ZqekM2UTZSX0xZMGwtb0FQZU5nVEFzRHRLYm1WdURzQUptUnl0OGYzQ1JwamtQUnV6emh6NlpzUV9UdjA4eExHWWZENzR3NXpCTmI3NUN4ZFo1MTBjbnZwNlVWYmxmaw?oc=5",
-    "date": "2026-12-16T15:00:06Z"
+    "date": "2026-12-16T15:00:06Z",
+    "link": "https://www.sportsmole.co.uk/football/spurs/transfer-talk/news/spurs-suffer-transfer-blow-as-target-veering-towards-another-club_611297.html"
    }
   ]
  },
@@ -2630,7 +2739,7 @@
  {
   "id": "spurs-4a1ca377ad",
   "team": "spurs",
-  "title": "Nouvelles du transfert de Tottenham: les Spurs ont le gardien du PL «fermement sur le radar» après le hurleur d'Antonin Kinsky",
+  "title": "Tottenham cible Bart Verbruggen après la boulette d'Antonin Kinsky face à Hull",
   "source": "Sports Mole",
   "site": "sportsmole.co.uk",
   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTl9ETzNybUtKUkhWTWpVNHRkaUNLQ25BaVdoVXU2NkFXam5xV2Z0eldUamhHZUN0WkFCcEtmZG0ydDc4aEZuODU4bXJzSkpEUkdjekI1RFBuUEhVOGYySkFQUUtWeHpIR3JNWXQtMGprbEgxZVlERkN0emNRd2ZYcHhfWXR1bTRBRlZZcVg4c0c2RDNPeUZRUVlMU05mR1hoVGdTMTlPcVdTV2ZGc0NSYUFfOUVsSDFHN1N6eXFKUS1FMEJ2eF91TE9aOU9VLWhNc05vaGNOMA?oc=5",
@@ -2643,7 +2752,17 @@
   "orig": "Tottenham transfer news: Spurs have PL goalkeeper 'firmly on radar' after Antonin Kinsky howler",
   "from": "en",
   "cv": 2,
-  "imgtry": 1
+  "imgtry": 1,
+  "link": "https://www.sportsmole.co.uk/football/spurs/transfer-talk/news/firmly-on-radar-spurs-eyeing-up-pl-goalkeeper-after-kinsky-howler_611255.html",
+  "img": "https://www.sportsmole.co.uk/thumbor/cQ6G9ieOsG46mxcNEveWAb2cccw=/1200x630/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F12%2Fns-2-photo-frame-email-sportmole-4-6b216e0ed05f8358666030.jpg",
+  "dchk": 1,
+  "summary": "Battu par Hull City lundi soir, Tottenham voit la confiance envers son gardien Antonin Kinsky s'effriter, selon TEAMtalk. Le club songerait à renforcer sa cage en janvier, avec Bart Verbruggen (Brighton) dans le viseur. Les Spurs, déjà active lors du mercato d'été, se déplaceront à Anfield samedi.",
+  "mix": 1,
+  "sumsrc": [
+   "spurs-4a1ca377ad"
+  ],
+  "sv": 4,
+  "ai": "8b75d217a5df"
  },
  {
   "id": "nl-909fe34373",
@@ -2712,7 +2831,8 @@
     "source": "SwissHabs",
     "site": "swisshabs.ch",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbi1Cak44NEZqY1NXT0x4NGRlTEg2MkZXbl9ranJLUHFiYlVhSGVpblFvMXdaMlhXbXZENlIzb2ZwSWczLXBzLVg4WldiR2tISlRObkZZM0hwLVdRSVJfQWlVOUNQNVhRcE01Yzh3R3JrVzdUTlFjMVR4RUQyeHBPLWhVXzV3SFF4OHJybXhqUGlqMjNVc2gtM09HbVF6MGZCRGQ2bWJxZGZqUXF6T1labGlqU0JqN3FadGsyQ0paeG9HdGVIZ3l0ZF9n?oc=5",
-    "date": "2026-12-16T16:49:12Z"
+    "date": "2026-12-16T16:49:12Z",
+    "link": "https://www.swisshabs.ch/fr/article/formation-des-equipes-et-joueurs-indisponibles-pour-le-match-geneve-servette-hc-vs-zsc-lions-1"
    }
   ],
   "orig": "L’avant-match : GSHC vs ZSC"
@@ -3105,34 +3225,6 @@
    }
   ],
   "ai": "a34d0f102db9"
- },
- {
-  "id": "bayern-444d5c0e19",
-  "team": "bayern",
-  "title": "Bayern : Nicolas Jackson, l'erreur de Max Eberl au mercato ?",
-  "source": "BILD",
-  "site": "bild.de",
-  "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQmZhanhNakpIVHVWNkF6V25iSXk1eDd6ajlVU0lia2RJRFNSSTB5SVZGdXJ4TFcwVzdFaGdUMGV5VzZVUTFobG9OUkhLYXM0N3VUdVF3cE1WZzR1RHNkMWpZcWFYT1RJUWR2VXlvbG5GQVA4RHlKZ2FIeWtHMVMxYTlnNzhYeUw1cXV3Y2VCMThyV2RCTGdQb0Z2VV84bXR3Z1pLY1dBVnJVaDEzNzl3X09DMHM3Z3M?oc=5",
-  "date": "2026-12-15T10:19:16Z",
-  "added": 1797446828510,
-  "cat": "transfert",
-  "lang": "de",
-  "rumeur": true,
-  "tr": 1,
-  "orig": "FC Bayern: War sein Wechsel der große Fehler des Vereins?",
-  "from": "de",
-  "cv": 2,
-  "more": [],
-  "link": "https://www.bild.de/sport/fussball/fc-bayern-war-sein-wechsel-der-grosse-fehler-des-vereins-6b20e6940a225cf940a8202c",
-  "img": "https://images.bild.de/6b20e6940a225cf940a8202c/17e2678b698b96747f1a49088fb3330e-landscape,faa9c7b0?w=1280",
-  "dchk": 1,
-  "summary": "Privé de Harry Kane depuis sa blessure à la syndesmose, le FC Bayern manque d'un véritable numéro 9 sous Vincent Kompany. Nicolas Jackson, prêté par Chelsea pour 16,5 millions d'euros puis non conservé faute de levée de l'option d'achat à 65 millions, marque désormais beaucoup en Premier League. Il a notamment inscrit un triplé contre Coventry City ce dimanche.",
-  "mix": 1,
-  "sumsrc": [
-   "bayern-444d5c0e19"
-  ],
-  "sv": 4,
-  "ai": "970aae1a2e9b"
  },
  {
   "id": "spurs-751257ce54",
@@ -4531,6 +4623,32 @@
   "imgtry": 1
  },
  {
+  "id": "nl-fcd34fc59d",
+  "team": "nl",
+  "title": "Adversaires forts, haut niveau – développer la prochaine génération : l’Euro Hockey Tour comme terrain d’entraînement",
+  "source": "SRF",
+  "site": "srf.ch",
+  "url": "https://www.srf.ch/sport/eishockey/nationalmannschaft/starke-gegner-hohes-niveau-naechste-generation-entwickeln-euro-hockey-tour-als-uebungsfeld",
+  "date": "2026-12-14T08:49:42Z",
+  "added": 1797450155430,
+  "cat": "club",
+  "lang": "de",
+  "link": "https://www.srf.ch/sport/eishockey/nationalmannschaft/starke-gegner-hohes-niveau-naechste-generation-entwickeln-euro-hockey-tour-als-uebungsfeld",
+  "desc": "Nationaltrainer Jan Cadieux muss in den kommenden Jahren einen Umbruch vorantreiben.",
+  "tr": 1,
+  "orig": "Starke Gegner, hohes Niveau – Nächste Generation entwickeln: Euro Hockey Tour als Übungsfeld",
+  "from": "de",
+  "cv": 2,
+  "img": "https://www.srf.ch/static/cms/images/960w/1f49db.jpg",
+  "dchk": 1,
+  "summary": "L'entraîneur national Jan Cadieux doit conduire le changement dans les années à venir. Avec son but en prolongation contre le champion du monde finlandais dimanche, Denis Malgin a mis un terme conciliant à une année mouvementée pour le hockey sur glace suisse. Ce sont les Finlandais, entre autres, qui ont brisé le rêve de la Suisse d'une médaille olympique à Milan en février et celui de son premier titre en Coupe du monde à Zurich en mai.",
+  "mix": 1,
+  "sumsrc": [
+   "nl-fcd34fc59d"
+  ],
+  "sv": 4
+ },
+ {
   "id": "palace-dc4d018823",
   "team": "palace",
   "title": "Crystal Palace s'apprête à déclencher une clause de transfert d'Osorio de 25 millions de livres sterling",
@@ -4605,6 +4723,33 @@
   "sv": 4,
   "img": "https://static.standard.co.uk/2026/12/08/14/2308588712..?trim=487,632,2695,797&auto=webp&quality=75&width=1200",
   "imgtry": 1
+ },
+ {
+  "id": "spurs-e54a4738bc",
+  "team": "spurs",
+  "title": "10 points de discussion de l’action du week-end",
+  "source": "The Guardian",
+  "site": "theguardian.com",
+  "url": "https://www.theguardian.com/football/2026/dec/14/premier-league-10-talking-points-from-the-weekends-action",
+  "date": "2026-12-14T08:00:28Z",
+  "added": 1797450124747,
+  "cat": "club",
+  "lang": "en",
+  "link": "https://www.theguardian.com/football/2026/dec/14/premier-league-10-talking-points-from-the-weekends-action",
+  "desc": "Bruno Guimarães snaps back, Alexander Isak is suffering and can Marcus Rashford be Manchester United’s saviour? Latest table | Top scorers | Barney Ronay’s verdict Bruno Guimarães was pumped up when he scored Arsenal’s third goal in their 4-1 win over Bournemouth. The Brazil midfielder appears to have noticed the criticism of his performances since his summer move from Newcastle. Guimarães cupped his ears and shouted “they speak, I won” down the television camera. Mikel Arteta said: “I could sense yesterday, I had a conversation with him, how much he wants it and what he’s trying to do and he got rewarded. He has a big personality, he plays every game, he gives his best and today he was outstanding. Who hasn’t been questioned? Which player, which manager? Every day it’s perfection, standards, win or a disaster. That’s part of our job and we’re going to get questioned again in the next we",
+  "feed_all": 1,
+  "tr": 1,
+  "orig": "10 talking points from the weekend’s action",
+  "from": "en",
+  "cv": 2,
+  "img": "https://i.guim.co.uk/img/media/c112291b2e2031334e402be7dd0898daba0ce38d/0_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=eb3774c39031dd5b5b554051b5ecbde8",
+  "dchk": 1,
+  "summary": "Bruno Guimarães réplique, Alexander Isak souffre et Marcus Rashford peut-il être le sauveur de Manchester United ? Bruno Guimarães était motivé lorsqu'il a marqué le troisième but d'Arsenal lors de leur victoire 4-1 contre Bournemouth. Le milieu de terrain brésilien semble avoir remarqué les critiques sur ses performances depuis son transfert estival en provenance de Newcastle. Mikel Arteta a déclaré : « J'ai pu sentir hier, j'ai eu une conversation avec lui, à quel point il le veut et ce qu'il essaie de faire et il a été récompensé.",
+  "mix": 1,
+  "sumsrc": [
+   "spurs-e54a4738bc"
+  ],
+  "sv": 4
  },
  {
   "id": "bayern-15b4c283c4",

@@ -2,7 +2,7 @@
  "bundesliga": {
   "name": "Bundesliga",
   "sport": "foot",
-  "updated": "2026-12-16T18:51:44Z",
+  "updated": "2026-12-16T19:45:38Z",
   "rows": [
    {
     "rank": 1,
@@ -243,7 +243,7 @@
  "premier": {
   "name": "Premier League",
   "sport": "foot",
-  "updated": "2026-12-16T18:51:44Z",
+  "updated": "2026-12-16T19:45:38Z",
   "rows": [
    {
     "rank": 1,
@@ -510,7 +510,7 @@
  "liga_pt": {
   "name": "Liga Portugal",
   "sport": "foot",
-  "updated": "2026-12-16T18:51:44Z",
+  "updated": "2026-12-16T19:45:38Z",
   "rows": [
    {
     "rank": 1,
@@ -751,7 +751,7 @@
  "nl": {
   "name": "National League",
   "sport": "hockey",
-  "updated": "2026-12-16T18:51:44Z",
+  "updated": "2026-12-16T19:45:38Z",
   "rows": [
    {
     "rank": 1,
@@ -777,7 +777,7 @@
     "gp": 25,
     "logo": "https://www.nationalleague.ch/api/teams/101144/logo",
     "pts": 56,
-    "gd": 39,
+    "gd": 40,
     "form": [
      "W",
      "W",
@@ -793,8 +793,8 @@
     "short": "SCB",
     "gp": 28,
     "logo": "https://www.nationalleague.ch/api/teams/102126/logo",
-    "pts": 56,
-    "gd": 16,
+    "pts": 54,
+    "gd": 15,
     "form": [
      "W",
      "OW",
@@ -827,8 +827,8 @@
     "short": "SCL",
     "gp": 30,
     "logo": "https://www.nationalleague.ch/api/teams/102127/logo",
-    "pts": 45,
-    "gd": 14,
+    "pts": 46,
+    "gd": 15,
     "form": [
      "L",
      "W",
@@ -857,6 +857,23 @@
    },
    {
     "rank": 7,
+    "team": "HC Lugano",
+    "short": "HCL",
+    "gp": 29,
+    "logo": "https://www.nationalleague.ch/api/teams/101150/logo",
+    "pts": 42,
+    "gd": 1,
+    "form": [
+     "L",
+     "W",
+     "W",
+     "OL",
+     "L"
+    ],
+    "club": ""
+   },
+   {
+    "rank": 8,
     "team": "Lausanne HC",
     "short": "LHC",
     "gp": 29,
@@ -871,23 +888,6 @@
      "OW"
     ],
     "club": "lhc"
-   },
-   {
-    "rank": 8,
-    "team": "HC Lugano",
-    "short": "HCL",
-    "gp": 29,
-    "logo": "https://www.nationalleague.ch/api/teams/101150/logo",
-    "pts": 41,
-    "gd": 0,
-    "form": [
-     "L",
-     "W",
-     "W",
-     "OL",
-     "L"
-    ],
-    "club": ""
    },
    {
     "rank": 9,
@@ -925,23 +925,6 @@
    },
    {
     "rank": 11,
-    "team": "HC Davos",
-    "short": "HCD",
-    "gp": 28,
-    "logo": "https://www.nationalleague.ch/api/teams/101151/logo",
-    "pts": 33,
-    "gd": -15,
-    "form": [
-     "OW",
-     "OL",
-     "W",
-     "L",
-     "L"
-    ],
-    "club": ""
-   },
-   {
-    "rank": 12,
     "team": "SCRJ Lakers",
     "short": "SCRJ",
     "gp": 29,
@@ -954,6 +937,23 @@
      "L",
      "L",
      "W"
+    ],
+    "club": ""
+   },
+   {
+    "rank": 12,
+    "team": "HC Davos",
+    "short": "HCD",
+    "gp": 28,
+    "logo": "https://www.nationalleague.ch/api/teams/101151/logo",
+    "pts": 31,
+    "gd": -16,
+    "form": [
+     "OW",
+     "OL",
+     "W",
+     "L",
+     "L"
     ],
     "club": ""
    },
@@ -981,7 +981,7 @@
     "gp": 27,
     "logo": "https://www.nationalleague.ch/api/teams/102128/logo",
     "pts": 28,
-    "gd": -23,
+    "gd": -24,
     "form": [
      "W",
      "L",
@@ -996,7 +996,7 @@
  "challenge": {
   "name": "Challenge League",
   "sport": "foot",
-  "updated": "2026-12-16T18:51:44Z",
+  "updated": "2026-12-16T19:45:38Z",
   "rows": [
    {
     "team": "Lausanne Ouchy",
@@ -1596,7 +1596,7 @@
   "info": "Après 9 courses sur 42 (dernière le 13.12.)",
   "name": "Coupe du monde · Hommes",
   "sport": "ski",
-  "updated": "2026-12-16T18:51:44Z"
+  "updated": "2026-12-16T19:45:38Z"
  },
  "ski_W": {
   "disc": {
@@ -2064,12 +2064,12 @@
   "info": "Après 8 courses sur 38 (dernière le 13.12.)",
   "name": "Coupe du monde · Femmes",
   "sport": "ski",
-  "updated": "2026-12-16T18:51:44Z"
+  "updated": "2026-12-16T19:45:38Z"
  },
  "ucl": {
   "name": "Ligue des champions",
   "sport": "foot",
-  "updated": "2026-12-16T18:51:44Z",
+  "updated": "2026-12-16T19:45:38Z",
   "rows": [
    {
     "rank": 1,
@@ -2544,7 +2544,7 @@
  "uel": {
   "name": "Ligue Europa",
   "sport": "foot",
-  "updated": "2026-12-16T18:51:44Z",
+  "updated": "2026-12-16T19:45:38Z",
   "rows": [
    {
     "rank": 1,
