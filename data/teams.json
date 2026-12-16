@@ -17,7 +17,8 @@
    "de:\"FC Bayern\" site:sport1.de OR site:tz.de OR site:abendzeitung-muenchen.de OR site:sueddeutsche.de",
    "\"Bayern Munich\" site:lequipe.fr OR site:eurosport.fr OR site:footmercato.net OR site:rmcsport.bfmtv.com",
    "en:\"Bayern Munich\" Fabrizio Romano OR Plettenberg OR \"here we go\"",
-   "de:\"FC Bayern\" site:sky.de OR site:spox.com OR site:t-online.de OR site:merkur.de"
+   "de:\"FC Bayern\" site:sky.de OR site:spox.com OR site:t-online.de OR site:merkur.de",
+   "de:\"FC Bayern\" Choreo OR Südkurve OR Fankurve"
   ],
   "tsdb": "Bayern Munich",
   "sources": [
@@ -701,7 +702,8 @@
    "\"Lausanne HC\" site:24heures.ch OR site:rts.ch OR site:blick.ch OR site:lematin.ch",
    "\"Lausanne HC\" transfert OR prolongation OR contrat OR blessé",
    "\"Lausanne HC\" site:hockeyfans.ch OR site:sport.ch OR site:planetehockey.com OR site:lfm.ch OR site:watson.ch",
-   "de:\"Lausanne HC\" Eishockey"
+   "de:\"Lausanne HC\" Eishockey",
+   "\"Lausanne HC\" tifo OR supporters OR chorégraphie"
   ],
   "tsdb": "Lausanne HC",
   "sources": [

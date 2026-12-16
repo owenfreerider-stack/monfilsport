@@ -551,6 +551,7 @@ body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area
 .item.nc.big h3{font:800 23px/1.12 "Barlow Condensed",sans-serif;letter-spacing:-.005em}
 .item.nc.big .ex{-webkit-line-clamp:2;margin-top:6px;font-size:15px}
 .nc-tag{position:absolute;top:10px;left:10px;font:800 12px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.06em;padding:5px 8px;border-radius:6px;background:rgba(0,0,0,.6);color:#fff;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.nc-tag.c-tifo{background:#7c3aed}.nc-cat.c-tifo{color:#a78bfa}
 .nc-tag.c-transfert{background:var(--acc);color:var(--accInk)}.nc-tag.c-blessure{background:#c2410c}.nc-tag.c-match{background:#1d4ed8}
 .item.nc.row .lk{display:grid;grid-template-columns:minmax(0,1fr) 104px;gap:12px;padding:12px}
 .item.nc.row .nc-img{order:2;width:104px;height:78px;border-radius:10px;align-self:start}
@@ -600,6 +601,8 @@ body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area
 .pll{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
 .plc{display:inline-flex;align-items:center;gap:6px;padding:5px 6px 5px 10px;border-radius:99px;background:var(--card);border:1px solid var(--line);font-size:14px;font-weight:600}
 .plc button{all:unset;cursor:pointer;width:20px;height:20px;border-radius:50%;display:grid;place-items:center;font-size:11px;color:var(--soft);background:color-mix(in srgb,var(--ink) 8%,transparent)}
+.tgl{display:flex;align-items:center;gap:10px;font-weight:600;cursor:pointer}
+.tgl input{width:22px;height:22px;accent-color:var(--acc)}
 .dg{margin:12px 0 4px;padding:13px 15px 12px;border-radius:16px;background:var(--card);border:1px solid var(--line);border-left:5px solid var(--c)}
 .dg h3{margin:0 0 6px;font:800 13px/1 "Barlow Condensed",sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--soft)}
 .dg p{margin:0;font-size:16px;line-height:1.5;font-weight:500}
@@ -670,6 +673,9 @@ body::before{content:"";position:fixed;top:0;left:0;right:0;height:env(safe-area
 <div class="set" id="set" hidden role="dialog" aria-modal="true" aria-label="Réglages"><div class="set-back" data-sclose></div><div class="set-card">
   <div class="set-head"><h2>Réglages</h2><button class="sh-x" data-sclose aria-label="Fermer">✕</button></div>
   <div class="cred" id="cred" hidden></div>
+  <h3 class="set-t">News lues</h3>
+  <label class="tgl"><input type="checkbox" id="hideReadT"><span>Cacher les news déjà vues</span></label>
+  <p class="set-note" style="text-align:left;margin:4px 0 14px">Une news compte comme vue quand elle passe à l'écran, pas besoin de cliquer.</p>
   <h3 class="set-t">Mes joueurs</h3>
   <p class="set-note" style="text-align:left;margin:0 0 8px">Leurs news sont mises en avant avec une ⭐ et un filtre « Mes joueurs ».</p>
   <form class="plf" id="plf"><input id="plIn" maxlength="40" placeholder="Ex. Harry Kane, Connor Carrick, Marco Odermatt" autocomplete="off" aria-label="Nom du joueur"><button>Ajouter</button></form>
@@ -702,7 +708,7 @@ const pKey=n=>norm(n).split(/\s+/).filter(Boolean).pop()||'';
 function playersOf(i){if(!players.length)return [];const txt=' '+norm((i.title||'')+' '+(i.orig||'')+' '+(i.summary||'')).replace(/[^a-z0-9]+/g,' ')+' ';return players.filter(p=>{const k=pKey(p);return k.length>2&&txt.includes(' '+k+' ')})}
 const catOk=(i,c)=>c==='all'||(c==='joueurs'?playersOf(i).length>0:c==='autre'?!['transfert','match','blessure'].includes(i.cat):i.cat===c);
 const CATS=[['all','Tout'],['transfert','Transferts'],['match','Matchs'],['blessure','Blessures'],['autre','Autres']];
-const CATNAME={transfert:'Transfert',match:'Match',blessure:'Blessure',coulisses:'Coulisses',club:'Club'};
+const CATNAME={transfert:'Transfert',match:'Match',blessure:'Blessure',coulisses:'Coulisses',club:'Club',tifo:'🎨 Tifo'};
 const ICON={
  foot:'<svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="46" fill="none" stroke="#fff" stroke-width="6"/><path d="M50 22l20 14-8 24H38l-8-24z" fill="#fff"/></svg>',
  hockey:'<svg viewBox="0 0 100 100" aria-hidden="true"><ellipse cx="50" cy="40" rx="44" ry="16" fill="#fff"/><path d="M6 40v18c0 9 20 16 44 16s44-7 44-16V40" fill="none" stroke="#fff" stroke-width="6"/></svg>',
@@ -859,7 +865,7 @@ function renderCats(){
 }
 function renderFeed(){
  const nq=norm(q);
- const list=items.filter(i=>known(i)&&inSel(i)&&catOk(i,cat)&&(!nq||norm(i.title+' '+(i.orig||'')+' '+(i.summary||'')+' '+i.source+' '+moreOf(i).map(m=>m.title+' '+m.source).join(' ')).includes(nq))).sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+ const list=items.filter(i=>known(i)&&inSel(i)&&catOk(i,cat)&&(!hideRead||!read[i.id]||nq||(Date.now()-read[i.id])<6e5)&&(!nq||norm(i.title+' '+(i.orig||'')+' '+(i.summary||'')+' '+i.source+' '+moreOf(i).map(m=>m.title+' '+m.source).join(' ')).includes(nq))).sort((a,b)=>String(b.date).localeCompare(String(a.date)));
  $('morebtn').hidden=list.length<=shown;
  if(!list.length){lastList=[];$('feed').innerHTML=`<p class="empty">${q?'Aucune news ne correspond à cette recherche.':items.length?'Aucune news pour ce filtre.':'Les premières news arrivent à la prochaine mise à jour.'}</p>`;return}
  lastList=list;
@@ -870,7 +876,7 @@ function renderFeed(){
   if(lab!==cur){if(cur)html+='</ul>';html+=`<h3 class="day">${esc(lab)}</h3><ul class="feed">`;cur=lab}
   const big=lab!==curBig;curBig=lab;
   html+=ncHTML(i,t,d,big)}
- $('feed').innerHTML=banner+html+'</ul>';
+ $('feed').innerHTML=banner+html+'</ul>';watchSeen();
 }
 const SPORTI={foot:'⚽',hockey:'🏒',ski:'⛷️'};
 // carte d'article, style appli sport : grande photo pour la 1re news du jour, puis photo a gauche
@@ -1053,6 +1059,16 @@ function renderGames(){if(view!=='games')return;
   <div class="row"><i>Prochain</i><div>${nd?`<b>${esc(dayLabel(nd))}${hasTime(N.date)?' · '+hm(nd):''}</b><br>${N.home===false?'à':'vs'} ${esc(N.opp)}${N.comp?` <small>· ${esc(N.comp)}</small>`:''}${N.tv?`<br><span class="tvb">📺 ${esc(N.tv)}</span>`:''}`:'<span class="none">Pas encore annoncé</span>'}</div></div>
   <div class="row"><i>Dernier</i><div>${L&&L.opp?`${L.result?`<span class="rs ${esc(L.result)}">${esc(L.result)}</span>`:''}<b class="sc">${esc(L.score||'')}</b>${L.home===false?'à':'vs'} ${esc(L.opp)}${ld?`<br><small>${esc(dayLabel(ld))}</small>`:''}`:'<span class="none">—</span>'}</div></div>
   </div></div>`}).join('')||'<p class="empty">Aucun match à afficher.</p>'}
+// lu automatiquement : une news qu'on a vue a l'ecran (1,5 s) ou qu'on a depassee en faisant defiler compte comme lue
+let hideRead=false;try{hideRead=localStorage.getItem('hideRead')==='1'}catch(e){}
+let seenObs=null,seenT={},seenDirty=null;
+function markSeen(id){if(!id||read[id])return;read[id]=Date.now();const li=document.querySelector(`.item[data-id="${CSS.escape(id)}"]`);if(li){li.classList.remove('new');li.classList.add('seen')}
+ clearTimeout(seenDirty);seenDirty=setTimeout(()=>{saveRead();renderCats();renderSports();try{renderSubs()}catch(e){}},700)}
+function watchSeen(){if(!('IntersectionObserver' in window))return;if(seenObs)seenObs.disconnect();
+ seenObs=new IntersectionObserver(es=>{for(const e of es){const id=e.target.dataset.id;
+  if(e.isIntersecting&&e.intersectionRatio>=.6){seenT[id]=setTimeout(()=>markSeen(id),1500)}
+  else{clearTimeout(seenT[id]);if(!e.isIntersecting&&e.boundingClientRect.bottom<80&&window.scrollY>0)markSeen(id)}}},{threshold:[0,.6]});
+ document.querySelectorAll('#feed .item[data-id]').forEach(li=>seenObs.observe(li))}
 function saveRead(){const keep={};for(const i of items)if(read[i.id])keep[i.id]=read[i.id];read=keep;try{localStorage.setItem('fs-read',JSON.stringify(read))}catch(e){}}
 try{const r=JSON.parse(localStorage.getItem('fs-read')||'{}');if(r&&typeof r==='object')read=r}catch(e){}
 $('today').textContent=wd(new Date(),{weekday:'long',day:'numeric',month:'long'});
@@ -1112,6 +1128,7 @@ upd.addEventListener('click',()=>{upd.textContent='Actualisation…';load()});
 $('plf').addEventListener('submit',e=>{e.preventDefault();const v=$('plIn').value.trim().replace(/\s+/g,' ');if(v.length<3||players.some(p=>norm(p)===norm(v)))return;players.push(v);savePlayers();$('plIn').value='';renderPlayers();all()});
 $('pll').addEventListener('click',e=>{const b=e.target.closest('[data-pdel]');if(!b)return;players.splice(+b.dataset.pdel,1);savePlayers();renderPlayers();all()});
 renderPlayers();
+$('hideReadT').checked=hideRead;$('hideReadT').addEventListener('change',e=>{hideRead=e.target.checked;try{localStorage.setItem('hideRead',hideRead?'1':'0')}catch(er){}all()});
 if('serviceWorker' in navigator){try{navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)load()});
 setInterval(()=>{if(!document.hidden)renderAgenda()},6e4);

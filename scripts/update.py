@@ -85,8 +85,12 @@ TRUSTED = ["equipe", "rmc", "eurosport", "footmercato", "foot mercato", "le pari
 FOREIGN = re.compile(r"[Ѐ-ӿ֐-ۿ฀-๿぀-ヿ一-鿿가-힯]")
 STOP = set("le la les de des du un une et a au aux en pour sur dans avec par the of to in and for on at is der die das und von mit o a os as do da em".split())
 
+KW_TIFO = ["tifo", "choreo", "choreografie", "choreographie", "choregraphie", "chorégraphie", "fan-choreo", "fankurve",
+           "sudkurve", "suedkurve", "banderole", "spruchband", "fanmarsch", "cortege des supporters"]
 def classify(title):
     t = norm(title)
+    if any(k in t for k in KW_TIFO):
+        return "tifo", None
     if any(k in t for k in KW_GOSSIP):
         return "coulisses", None
     hits = [k for k in KW_TRANSFER if k in t]
@@ -578,7 +582,7 @@ ALIAS = {"ajoulots": "ajoie", "jurassiens": "ajoie", "zug": "zoug", "zougois": "
 # meme histoire racontee avec d'autres mots (ex. « police attrape des ultras » = « debordements, interpellations »)
 for _w in ("ultras", "hooligans", "interpellations", "interpelles", "interpellation", "arrestations", "arretes", "police",
            "policiere", "detention", "debordements", "debordement", "violences", "violence", "emeute", "emeutes",
-           "perquisitions", "perquisition", "casseurs", "krawalle", "randale", "fans", "chaoten"):
+           "perquisitions", "perquisition", "casseurs", "krawalle", "randale", "chaoten"):
     ALIAS[_w] = "violence"
 
 VIDEO_PATHS = ["/play/", "/video/", "/videos/", "/video-", "/multimedia/", "/tv/"]  # pages video : rien a lire
@@ -1514,7 +1518,7 @@ EXTRAITS :
 Ecris en francais naturel, comme un journaliste francophone (jamais du mot a mot) :
 - "titre" : 60 a 95 caracteres, reformule librement (pas la traduction mot a mot du titre d'origine), avec le fait precis (jamais un titre vague comme « actualite », « coulisses », « point sur », « les dernieres nouvelles »), informatif, qui dit qui et quoi (nomme le joueur ou l'entraineur concerne s'il est connu), sans putaclic, sans point final, sans nom de journal.
 - "resume" : 2 a 4 phrases courtes et factuelles, uniquement avec ce que disent les extraits (n'invente rien), la plus importante en premier.
-- "garder" : false si l'info ne concerne pas l'equipe premiere actuelle de {team} (ancien joueur, joueur prete ailleurs, equipe feminine ou jeunes, autre sport) ou n'a aucun interet ; sinon true.
+- "garder" : false si l'info ne concerne pas l'equipe premiere actuelle de {team} (ancien joueur, joueur prete ailleurs, equipe feminine ou jeunes, autre sport) ou n'a aucun interet ; sinon true. Les tifos et choregraphies des supporters de {team} sont interessants (garder true).
 Garde les noms propres exactement comme dans les textes (ne traduis jamais un nom de joueur ou de club). Ecris les montants et dates en francais.
 Reponds uniquement avec un objet JSON : {{"titre": "...", "resume": "...", "garder": true}}"""
 
