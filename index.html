@@ -675,6 +675,10 @@ body{-webkit-font-smoothing:antialiased;font-feature-settings:"tnum" 1,"ss01" 1;
  .sp .cn{font-size:10.5px;line-height:16px;height:16px;min-width:16px;padding:0 4px;border-radius:8px;background:var(--acc);color:var(--accInk);top:4px;right:18%}
  .sp{font-size:13px;letter-spacing:.04em;text-transform:uppercase}
 }
+.allr{all:unset;cursor:pointer;font-weight:700;font-size:13px;padding:8px 12px;border-radius:99px;background:var(--acc);color:var(--accInk);white-space:nowrap;-webkit-tap-highlight-color:transparent}
+.allr[hidden]{display:none}
+.allr:active{transform:scale(.96)}
+@media(max-width:420px){.tright .upd{display:none}}
 /* ===== effet waouh ===== */
 body.clubbed{background-image:radial-gradient(130% 520px at 50% -140px,color-mix(in srgb,var(--club) 42%,transparent),transparent 72%);background-repeat:no-repeat}
 body.clubbed .top{border-bottom-color:color-mix(in srgb,var(--club) 45%,transparent)}
@@ -697,7 +701,7 @@ body.clubbed .top{border-bottom-color:color-mix(in srgb,var(--club) 45%,transpar
 <div class="band"><div class="wrap">
   <div class="top">
     <div><h1>News <span>sport</span></h1><div class="today" id="today"></div></div>
-    <div class="tright"><div class="upd" id="upd">Chargement…</div><button class="gear" id="gear" aria-label="Réglages" title="Réglages"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M19.4 13a7.5 7.5 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.2h-4l-.4 2.7a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.5 7.5 0 0 0 0 2l-2.2 1.6 2 3.5 2.5-1c.5.4 1.1.7 1.7 1l.4 2.7h4l.4-2.7c.6-.3 1.2-.6 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></button></div>
+    <div class="tright"><button class="allr" id="allread" hidden aria-label="Tout marquer comme lu">✓ Tout lu</button><div class="upd" id="upd">Chargement…</div><button class="gear" id="gear" aria-label="Réglages" title="Réglages"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M19.4 13a7.5 7.5 0 0 0 0-2l2.1-1.6-2-3.5-2.5 1a7.6 7.6 0 0 0-1.7-1L15 3.2h-4l-.4 2.7a7.6 7.6 0 0 0-1.7 1l-2.5-1-2 3.5L6.6 11a7.5 7.5 0 0 0 0 2l-2.2 1.6 2 3.5 2.5-1c.5.4 1.1.7 1.7 1l.4 2.7h4l.4-2.7c.6-.3 1.2-.6 1.7-1l2.5 1 2-3.5zM13 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" transform="translate(-1 0)"/></svg></button></div>
   </div>
   <div class="ptr" id="ptr" aria-hidden="true"><span>↓</span><b>Tire pour actualiser</b></div>
   <nav class="sports" id="sports" aria-label="Choisir un sport"></nav>
@@ -715,7 +719,7 @@ body.clubbed .top{border-bottom-color:color-mix(in srgb,var(--club) 45%,transpar
   <div class="ess" id="ess" hidden></div>
   <div class="tools" id="tools">
     <div class="chips" id="cats"></div>
-    <div class="srch closed" id="srch"><button class="loupe" id="loupe" aria-label="Chercher">🔍</button><input id="q" type="search" placeholder="Chercher un joueur, un skieur…" aria-label="Chercher dans les news"><button class="btn" id="allread" hidden>Tout lu</button></div>
+    <div class="srch closed" id="srch"><button class="loupe" id="loupe" aria-label="Chercher">🔍</button><input id="q" type="search" placeholder="Chercher un joueur, un skieur…" aria-label="Chercher dans les news"></div>
   </div>
   <div id="feed" aria-live="polite"><div class="skel"><i></i><i></i><i></i></div></div>
   <div class="more"><button class="btn" id="morebtn" hidden>Voir plus</button></div>
@@ -1019,10 +1023,13 @@ function renderMk(){const w=wallGet();if(!mk)mk=w&&w.type==='logo'?{...w}:{type:
  $('mkcols').innerHTML=mkCols().map(c=>`<button data-bg="${esc(c)}" style="--sw:${esc(c)}" aria-label="Couleur ${esc(c)}" aria-pressed="${c===String(mk.bg).toLowerCase()}"></button>`).join('');
  $('mklay').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lay===mk.lay))}
 function mkSave(){if(!mk.logo){renderMk();return}if(!wallSet(mk)){$('wnote').textContent="Le logo est trop lourd pour ce téléphone, essaie une autre image.";return}applyWall();renderWalls();renderMk()}
-function applyWall(){const w=wallGet();const el=$('wall');const de=document.documentElement;de.classList.toggle('has-wall',!!w);de.classList.toggle('wall-color',!!w&&w.type!=='photo');if(!w){el.innerHTML='';return}
+function applyWall(){const w=wallGet();const el=$('wall');const de=document.documentElement;de.classList.toggle('has-wall',!!w);de.classList.toggle('wall-color',!!w&&w.type!=='photo');if(!w){el.innerHTML='';el.dataset.t='';return}
+ if(w.type!=='team'&&w.team===undefined)el.dataset.t='';
  if(w.type==='logo'&&w.logo&&IMGOK.test(w.logo)){el.innerHTML=logoHTML(w,false)+'<div class="veil tm"></div>';return}
  if(w.type==='photo'&&w.data&&/^data:image\/(jpeg|png|webp);base64,[A-Za-z0-9+/=]+$/.test(w.data)){el.innerHTML=`<div class="wg" style="--wbg:url('${w.data}') center/cover no-repeat"></div><div class="veil"></div>`;return}
- const t=tOf(w.team);if(!t){de.classList.remove('has-wall','wall-color');el.innerHTML='';return}
+ // fond aux couleurs d'un club : il suit le club affiche (vert pour Yverdon, rouge pour le LHC...)
+ const cur=team&&!team.startsWith('g:')&&sport!=='all'&&tOf(team);const t=cur&&cur.id!=='nl'?cur:tOf(w.team);if(!t){de.classList.remove('has-wall','wall-color');el.innerHTML='';return}
+ if(el.dataset.t===t.id&&el.innerHTML)return;el.dataset.t=t.id;
  el.innerHTML=`<div class="wg" style="--wbg:${wallBg(t)}"></div><div class="tmicon">${ICON[t.animal]||ICON[t.sport]||ICON.star}</div><div class="veil tm"></div>`}
 function renderWalls(){const w=wallGet();const cur=w?(w.type==='photo'||w.type==='logo'?w.type:w.team):'none';
  $('walls').innerHTML=`<button class="wopt" data-w="none" aria-pressed="${cur==='none'}"><span class="sw" style="--sw:var(--card);color:var(--soft)">Aucun</span>Sans fond</button>`+
@@ -1058,7 +1065,7 @@ $('wlogo').addEventListener('change',async e=>{const f=e.target.files&&e.target.
  e.target.value=''});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('set').hidden)$('set').hidden=true});
 const vt=f=>{if(document.startViewTransition&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.startViewTransition(f);else f()};
-function ambience(){const t=team&&!team.startsWith('g:')&&tOf(team);document.body.style.setProperty('--club',t?col(t.col):'transparent');document.body.classList.toggle('clubbed',!!t&&sport!=='all')}
+function ambience(){try{applyWall()}catch(e){}const t=team&&!team.startsWith('g:')&&tOf(team);document.body.style.setProperty('--club',t?col(t.col):'transparent');document.body.classList.toggle('clubbed',!!t&&sport!=='all')}
 function all(){document.body.classList.toggle('compact',true);if(!window._boot&&teams.length){window._boot=1;if(!team&&(sport==='foot'||sport==='hockey')){const l=swipeList();if(l.length)team=l[0].id}}document.body.classList.toggle('allv',sport==='all');if(sport==='all')view='news';document.body.classList.toggle('one',!!team&&!team.startsWith('g:'));applyWall();renderSports();renderAgenda();renderToday();renderClubs();ambience();renderHero();renderDigest();renderViews();renderSubs();renderCats();renderEss();renderFeed();renderTables();renderGames();renderSkiers();renderSrcs()}
 // ---------- onglets : sport puis rubrique ----------
 function renderSports(){$('sports').innerHTML=SPORTS.map(([id,l,ic])=>{const n=items.filter(i=>known(i)&&isNew(i)&&(id==='all'||(tOf(i.team)||{}).sport===id)).length;

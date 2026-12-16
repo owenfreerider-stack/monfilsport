@@ -1564,7 +1564,9 @@ def ai_call(prompt):
             raise AIBusy("credit Claude epuise et pas de cle Gemini")
         AI_STATE["engine"] = "Gemini"
         return gemini_call(prompt)
-    body = json.dumps({"model": AI_MODEL, "max_tokens": 500, "messages": [{"role": "user", "content": prompt}]}).encode()
+    body = json.dumps({"model": AI_MODEL, "max_tokens": 1200,
+                       "system": "Tu reponds uniquement avec l'objet JSON demande, sans aucun texte avant ou apres.",
+                       "messages": [{"role": "user", "content": prompt}]}).encode()
     try:
         raw = get("https://api.anthropic.com/v1/messages", timeout=40, data=body,
                   headers={"x-api-key": AI_KEY, "anthropic-version": "2023-06-01", "content-type": "application/json"})
@@ -1585,8 +1587,22 @@ def ai_call(prompt):
     AI_STATE["in"] = AI_STATE.get("in", 0) + int(u.get("input_tokens") or 0)
     AI_STATE["out"] = AI_STATE.get("out", 0) + int(u.get("output_tokens") or 0)
     txt = "".join(b.get("text", "") for b in out.get("content", []) if b.get("type") == "text")
+    txt = re.sub(r"```(?:json)?", "", txt)
     m = re.search(r"\{.*\}", txt, re.S)
-    return json.loads(m.group(0)) if m else None
+    try:
+        return json.loads(m.group(0)) if m else None
+    except Exception:
+        pass
+    # reponse coupee ou texte autour : on reessaie avec le dernier bloc JSON complet
+    for mm in reversed(list(re.finditer(r"\{[^{}]*\}", txt))):
+        try:
+            return json.loads(mm.group(0))
+        except Exception:
+            continue
+    AI_STATE["bad"] = AI_STATE.get("bad", 0) + 1
+    if AI_STATE["bad"] <= 2:
+        print(f"  ! IA: reponse illisible (fin: {out.get('stop_reason')}): {txt[:160]!r}", file=sys.stderr)
+    return None
 
 GENERIC_T = re.compile(r"(actualit[ée]s?|coulisses|nouvelles|news|infos?|derni[eè]res? (nouvelles|infos)|point sur|tour d'horizon|"
                        r"ce qu'il faut savoir|le point|revue de presse|r[ée]sum[ée] de l'actualit[ée]|quotidien(ne)?)\b", re.I)
@@ -1595,7 +1611,7 @@ def vague_title(t):
     t = t or ""
     return bool(GENERIC_T.search(t)) and not re.search(r"\d|[A-ZÀ-Ý][a-zà-ÿ]+\s+[A-ZÀ-Ý][a-zà-ÿ]+", re.sub(r"^\S+\s*", "", t).replace("VfB Stuttgart", "").replace("FC Bayern", "").replace("Lausanne HC", "").replace("Crystal Palace", "").replace("ZSC Lions", ""))
 
-def ai_rewrite(news, cache, teams, limit=60):
+def ai_rewrite(news, cache, teams, limit=30):
     """Chaque news (nouvelle ou modifiee) : titre et resume rediges par Claude a partir des articles d'origine."""
     if not AI_KEY and not GEM_KEY:
         return news
@@ -1633,9 +1649,10 @@ def ai_rewrite(news, cache, teams, limit=60):
             errs += 1
             print(f"  ! IA: {e}", file=sys.stderr)
             continue
-        done += 1
         if not r or not isinstance(r, dict):
+            errs += 1
             continue  # reponse vide : on reessaiera au prochain passage
+        done += 1
         d["ai"] = key
         if r.get("garder") is False:
             d["drop"] = 1
