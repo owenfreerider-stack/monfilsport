@@ -679,6 +679,7 @@ body{-webkit-font-smoothing:antialiased;font-feature-settings:"tnum" 1,"ss01" 1;
 .tvi{vertical-align:-2px;margin-right:2px;opacity:.85}
 .allr{all:unset;cursor:pointer;font-weight:700;font-size:13px;padding:8px 12px;border-radius:99px;background:var(--acc);color:var(--accInk);white-space:nowrap;-webkit-tap-highlight-color:transparent}
 .allr[hidden]{display:none}
+.allr:disabled{background:var(--chip);color:var(--soft);cursor:default}
 .allr:active{transform:scale(.96)}
 @media(max-width:420px){.tright .upd{display:none}}
 /* ===== effet waouh ===== */
@@ -929,7 +930,7 @@ function renderCats(){
  const pool=items.filter(i=>known(i)&&inSel(i)&&isNew(i));
  const cs=players.length?[CATS[0],['joueurs','⭐ Mes joueurs'],...CATS.slice(1)]:CATS;if(cat==='joueurs'&&!players.length)cat='all';
  $('cats').innerHTML=cs.map(([id,l])=>{const n=pool.filter(i=>catOk(i,id)).length;return `<button class="chip" data-c="${id}" aria-pressed="${cat===id}">${l}${n?`<span class="cn">${n}</span>`:''}</button>`}).join('');
- $('allread').hidden=!pool.length;
+ {const b=$('allread');b.hidden=false;b.disabled=!pool.length;b.textContent=pool.length?(sport==='all'?'✓ Tout lu':'✓ Tout lu ici'):'✓ À jour'}
 }
 function renderFeed(){
  const nq=norm(q);
