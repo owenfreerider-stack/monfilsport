@@ -38,6 +38,18 @@ def get(url, timeout=20):
 
 
 # ---------- 1. notifications ----------
+WOMEN_W = ["frauen", "damen", "spielerin", "women", "womens", "wsl", "feminin", "feminine", "feminino", "feminina", "joueuse",
+           "jogadoras", "uwcl", "lionesses", "liga bpi", "d1 arkema"]
+
+
+def womenish(n):
+    """Securite en plus : jamais de foot / hockey feminin dans les notifications."""
+    import unicodedata
+    txt = " ".join(str(n.get(k) or "") for k in ("title", "orig", "summary", "url"))
+    txt = unicodedata.normalize("NFKD", txt).encode("ascii", "ignore").decode().lower()
+    return any(w in txt for w in WOMEN_W)
+
+
 def notify():
     st = load("notif.json", {})
     topic = st.get("topic")
@@ -54,7 +66,8 @@ def notify():
     since = st.get("last") or int((now - timedelta(hours=4)).timestamp() * 1000)
     if slot == 8:  # le matin : tout ce qui est arrive depuis la veille au soir
         since = min(since, int((now - timedelta(hours=12)).timestamp() * 1000))
-    fresh = [n for n in news if isinstance(n, dict) and (n.get("added") or 0) > since and n.get("title")]
+    fresh = [n for n in news if isinstance(n, dict) and (n.get("added") or 0) > since and n.get("title")
+             and not womenish(n)]
     fresh.sort(key=lambda n: (CAT_W.get(n.get("cat"), 5), -(n.get("added") or 0)))
     pick, per = [], {}
     for n in fresh:

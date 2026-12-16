@@ -335,7 +335,7 @@ def excluded(nt, t):
 
 OTHER_PATHS = ["/modalidades", "/basquetebol", "/basket", "/hoquei", "/futsal", "/voleibol", "/volei", "/andebol",
                "/handball", "/eishockey", "/volleyball", "/futebol-feminino", "/frauen"]
-OTHER_SPORTS = ["hoquei", "hoquei em patins", "basquetebol", "basket", "basketball", "voleibol", "volei", "volleyball",
+OTHER_SPORTS = ["hoquei", "hoquei em patins", "basquetebol", "basket", "baskets", "basketball", "euroleague", "easycredit bbl", "voleibol", "volei", "volleyball",
                 "andebol", "handball", "futsal", "polo aquatico", "water polo", "rink hockey", "eishockey", "futebol feminino",
                 "feminino", "feminina", "women's", "frauen", "basquete", "pallavolo", "pallacanestro", "rugby", "raguebi",
                 "rugbi", "vrac"]
