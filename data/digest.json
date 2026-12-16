@@ -1,20 +1,20 @@
 {
  "bayern": {
-  "text": "Défaite 1:3 à Hoffenheim, et le Bayern traverse une crise selon la presse. Konrad Laimer, blessé, vise un retour en mars. Le club semble prêt à vendre Lennart Karl, 18 ans.",
-  "at": "2026-12-16T10:15:50Z",
-  "key": "b59e876695",
+  "text": "Le Bayern s'est incliné 3-1 à Hoffenheim et glisse à la 4e place de Bundesliga, après trois défaites en sept matchs officiels. Selon Sport Bild, le club serait prêt à discuter d'un transfert de Lennart Karl pour environ 60 millions d'euros dès l'été prochain. Konrad Laimer vise un retour au plus tard en mars.",
+  "at": "2026-12-16T10:27:07Z",
+  "key": "71763d6b90",
   "n": 10,
   "ids": [
+   "bayern-31ca2c12ec",
    "bayern-1e37e10eee",
+   "bayern-e5c761bd6b",
    "bayern-82cabfe3d7",
    "bayern-249bb28d83",
+   "bayern-5f80320598",
    "bayern-e8aa131f4a",
-   "bayern-11ef807ebe",
    "bayern-bb03c45f9d",
    "bayern-53e175fb5f",
-   "bayern-b71331b1d0",
-   "bayern-9591c7cc3e",
-   "bayern-7848cd0091"
+   "bayern-b71331b1d0"
   ]
  },
  "spurs": {
@@ -36,21 +36,21 @@
   ]
  },
  "benfica": {
-  "text": "Benfica a gagné en marquant trois buts, selon José Calado de CMTV. Sérgio Krithinas estime que Grimaldo est condamné à rester une saison de plus à Benfica. Gustavo Varela, passé sans succès par Benfica, a inscrit son 12e but en 13 matchs avec Monza.",
-  "at": "2026-12-16T10:15:50Z",
-  "key": "d31af4a1fe",
+  "text": "Benfica a marqué trois buts lors du derby face au Sporting, une soirée saluée par le commentateur José Calado. Sérgio Krithinas estime que Grimaldo est condamné à rester une saison de plus à Benfica. Leonardo Jardim affirme que Luís Filipe Vieira a tenté de l'emmener à Benfica.",
+  "at": "2026-12-16T10:27:07Z",
+  "key": "1f4ba3c825",
   "n": 10,
   "ids": [
-   "benfica-793a70fbcf",
    "benfica-7778185ba1",
    "benfica-c237634c84",
-   "benfica-f919480715",
    "benfica-70551c304e",
    "benfica-60c77a98ff",
-   "benfica-7e0a432658",
    "benfica-0cee5b6da6",
    "benfica-5ed2b7c325",
-   "benfica-2829742c95"
+   "benfica-2829742c95",
+   "benfica-10532e6b82",
+   "benfica-e6158f539c",
+   "benfica-50bfe95eed"
   ]
  },
  "nl": {
@@ -68,18 +68,16 @@
   ]
  },
  "stuttgart": {
-  "text": "Victoire 2-1 contre l'Union Berlin, qui permet à Sebastian Hoeneß de souffler. Deniz Undav est sous pression, mais Mittelstädt affirme que « chaque personne est derrière lui ». Le Real Madrid surveille Angelo Stiller, dont la clause libératoire est de 39,7 millions USD.",
-  "at": "2026-12-16T10:15:50Z",
-  "key": "4ab90f68b3",
-  "n": 7,
+  "text": "Le Real Madrid surveille Angelo Stiller, dont la clause libératoire s'élève à 39,7 millions USD. Deniz Undav, en baisse de forme (3 buts en 21 matchs), reçoit le soutien de Maximilian Mittelstädt. Alexander Wehrle juge sa prolongation rentable.",
+  "at": "2026-12-16T10:27:07Z",
+  "key": "e1322dbb68",
+  "n": 5,
   "ids": [
-   "stuttgart-c52f22470a",
+   "stuttgart-abdc0d7cab",
    "stuttgart-7c2cfcaf4b",
    "stuttgart-d1b53dee2a",
    "stuttgart-c5c929dc54",
-   "stuttgart-349ad33edd",
-   "stuttgart-f49dcaf580",
-   "stuttgart-bdaaf92396"
+   "stuttgart-349ad33edd"
   ]
  },
  "palace": {
