@@ -897,13 +897,15 @@ function teamTile(name,logo,col){return `<span class="tt">${logo?`<img src="${es
 // sur Tout : les matchs et courses du jour, en un coup d'oeil
 function countdown(d){const m=Math.round((d-Date.now())/6e4);if(m<=0)return'';if(m<60)return`dans ${m} min`;const h=Math.floor(m/60),r=m%60;return`dans ${h} h${r?' '+String(r).padStart(2,'0'):''}`}
 document.addEventListener('click',e=>{if(e.target&&e.target.id==='ntfC'){const t=document.getElementById('ntfT').textContent;try{navigator.clipboard.writeText(t).then(()=>{e.target.textContent='Copié ✓'}).catch(()=>{})}catch(_){}}});
-const VAPID='BF9OXpJA5ibT_H327iOfgD6taRrfl_Mkk83kgGP7Eg4PDrl06Qw-r4KSPiBqkXVZyxB4XllXgXcDGFDuWvCtzAE',PUSH_T='newssport-1fc91f05-sub';
+let VAPID='',PUSH_T='newssport-1fc91f05-sub';
 function pushUI(){const b=$('pushOn'),m=$('pushMsg');if(!b)return;const st=window.matchMedia&&matchMedia('(display-mode: standalone)').matches||navigator.standalone;
  if(!('serviceWorker' in navigator)||!('PushManager' in window)||!('Notification' in window)){b.hidden=true;m.textContent=st?"Ton téléphone ne permet pas les notifications ici. Mets à jour iOS (16.4 ou plus).":"Ouvre News Sport depuis son icône sur l'écran d'accueil, puis reviens ici.";return}
  let on=false;try{on=localStorage.getItem('pushOn')==='1'}catch(e){}
  if(on&&Notification.permission==='granted'){b.textContent='✓ Notifications activées';b.classList.add('done');m.textContent="Tu recevras le point des news à 8h, 12h, 16h et 20h. Touche le bouton pour réactiver si besoin."}
  else if(Notification.permission==='denied'){m.textContent="Les notifications sont bloquées. Réglages de l'iPhone → Notifications → News Sport → Autoriser."}}
 async function pushSub(){const b=$('pushOn'),m=$('pushMsg');try{b.disabled=true;m.textContent='Activation…';
+ if(!VAPID){const j=await fetch('data/vapid_pub.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).catch(()=>null);VAPID=j&&j.key||''}
+ if(!VAPID){m.textContent="Les notifications ne sont pas encore prêtes (clé manquante). Réessaie dans 10 minutes.";b.disabled=false;return}
  const p=await Notification.requestPermission();if(p!=='granted'){m.textContent="Il faut autoriser les notifications. Réglages de l'iPhone → Notifications → News Sport.";b.disabled=false;return}
  const reg=await navigator.serviceWorker.ready;const k=Uint8Array.from(atob(VAPID.replace(/-/g,'+').replace(/_/g,'/')+'='.repeat((4-VAPID.length%4)%4)),c=>c.charCodeAt(0));
  let sub=await reg.pushManager.getSubscription();if(!sub)sub=await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:k});

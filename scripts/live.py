@@ -194,6 +194,25 @@ def collect_subs():
     return new
 
 
+def publish_pubkey():
+    """Calcule la cle publique a partir de la cle secrete et la met dans data/vapid_pub.json pour l'appli."""
+    key = os.environ.get("VAPID_PRIVATE", "").strip()
+    if not key:
+        return
+    try:
+        import base64
+        from py_vapid import Vapid
+        from cryptography.hazmat.primitives import serialization
+        v = Vapid.from_string(key)
+        raw = v.public_key.public_bytes(serialization.Encoding.X962, serialization.PublicFormat.UncompressedPoint)
+        pub = base64.urlsafe_b64encode(raw).rstrip(b"=").decode()
+        if load("vapid_pub.json", {}).get("key") != pub:
+            save("vapid_pub.json", {"key": pub})
+            print("cle publique enregistree")
+    except Exception as e:
+        print(f"! cle publique: {e}", file=sys.stderr)
+
+
 def send_push(title, body, subs=None):
     key = os.environ.get("VAPID_PRIVATE", "").strip()
     db = load("push.json", {"subs": []})
@@ -238,6 +257,7 @@ def test_notif():
 
 
 if __name__ == "__main__":
+    publish_pubkey()
     try:
         fresh_subs = collect_subs()
         if fresh_subs:  # bienvenue : une notif d'essai pour le nouveau telephone

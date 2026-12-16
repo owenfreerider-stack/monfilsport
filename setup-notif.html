@@ -1,0 +1,25 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clé des notifications</title>
+<style>
+:root{color-scheme:dark}body{margin:0;background:#0a0c0f;color:#f2f2f2;font:16px/1.5 system-ui,sans-serif;padding:32px max(5vw,16px)}
+main{max-width:620px;margin:auto}h1{font-size:30px;margin:0 0 6px}h1 span{color:#b6f23a}p{color:#c9cdd3}
+button,a.b{display:inline-block;font:700 16px system-ui;border:0;border-radius:12px;padding:12px 18px;background:#b6f23a;color:#111;cursor:pointer;text-decoration:none;margin:6px 0}
+.k{display:block;word-break:break-all;font:600 15px ui-monospace,monospace;background:#1a1e24;border:1px solid #d4af37;border-radius:10px;padding:12px;margin:10px 0}
+ol li{margin:8px 0}.ok{color:#b6f23a}
+</style></head><body><main>
+<h1>News <span>Sport</span> · clé des notifications</h1>
+<p>Cette page crée la clé secrète sur ton ordinateur. Elle n'est envoyée nulle part : c'est toi qui la colles dans GitHub.</p>
+<button id="gen">1. Créer la clé</button>
+<div id="out" hidden>
+<p>Nom du secret :</p><code class="k">VAPID_PRIVATE</code>
+<p>Clé secrète :</p><code class="k" id="key"></code>
+<button id="copy">2. Copier la clé</button> <span id="cmsg" class="ok"></span>
+<ol><li>3. Ouvre GitHub : <a class="b" href="https://github.com/owenfreerider-stack/monfilsport/settings/secrets/actions/new" target="_blank" rel="noopener">Nouveau secret</a></li>
+<li>Dans <b>Name</b> écris <b>VAPID_PRIVATE</b>, dans <b>Secret</b> colle la clé, puis <b>Add secret</b>.</li>
+<li>Ne recrée pas de clé ensuite : garde celle-ci.</li></ol>
+</div>
+<script>
+document.getElementById('gen').onclick=async()=>{const k=await crypto.subtle.generateKey({name:'ECDSA',namedCurve:'P-256'},true,['sign']);const j=await crypto.subtle.exportKey('jwk',k.privateKey);
+document.getElementById('key').textContent=j.d;document.getElementById('out').hidden=false;document.getElementById('gen').disabled=true};
+document.getElementById('copy').onclick=async()=>{try{await navigator.clipboard.writeText(document.getElementById('key').textContent);document.getElementById('cmsg').textContent='Copiée ✓'}catch(e){document.getElementById('cmsg').textContent='Sélectionne la clé et copie-la à la main.'}};
+</script></main></body></html>
