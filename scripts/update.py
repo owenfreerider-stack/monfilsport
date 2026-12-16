@@ -1619,7 +1619,10 @@ def ai_rewrite(news, cache, teams, limit=30):
         limit = min(limit, 25)  # Gemini gratuit : ~25 news par passage, une toutes les 4 s
     names = {t["id"]: t["name"] for t in teams}
     done = errs = 0
+    cutoff = (datetime.now(timezone.utc) - timedelta(hours=48)).strftime("%Y-%m-%dT%H:%M")
     for d in sorted(news, key=lambda x: x.get("date", ""), reverse=True):  # les plus recentes d'abord
+        if d.get("date", "") < cutoff:
+            break  # les news de plus de 2 jours ne sont plus reecrites (economie)
         if done >= limit or errs >= 6 or AI_STATE["blocked"] or time_left() < -5 * 60:  # l'IA a 5 min en plus du budget
             break
         parts = []
@@ -1637,12 +1640,12 @@ def ai_rewrite(news, cache, teams, limit=30):
         if not d.get("orig"):
             d["orig"] = d["title"]  # le titre du journal, avant reecriture (sert aussi de cle stable)
         # cle stable : le titre d'origine + les articles regroupes (pas le resume, que l'IA vient elle-meme de reecrire)
-        key = hashlib.sha1(((d.get("orig") or "") + "|" + "|".join(sorted(m.get("id") or m.get("url") or "" for m in [d] + d.get("more", [])))).encode()).hexdigest()[:12]
-        if d.get("ai") == key and not vague_title(d["title"]):
-            continue
+        key = hashlib.sha1((d.get("orig") or "").encode()).hexdigest()[:12]  # une seule fois par article
+        if d.get("ai") and not vague_title(d["title"]):
+            continue  # deja ecrit par l'IA : on ne repaie pas
         try:
             r = ai_call(AI_PROMPT.format(team=names.get(d["team"], d["team"]), title=d.get("orig") or d["title"],
-                                         texts="\n\n".join(parts)[:4500]))
+                                         texts="\n\n".join(parts)[:3000]))
         except AIBusy as e:
             AI_STATE["blocked"] = True
             print(f"  ! IA: {e}", file=sys.stderr)
@@ -1682,7 +1685,8 @@ def ai_rewrite(news, cache, teams, limit=30):
             d["summary"] = sm
             d.pop("noread", None)
         time.sleep(0.3 if AI_KEY else 4)
-    print(f"IA ({'Claude' if AI_KEY else 'Gemini ' + (GEM_MODELS[0] if GEM_MODELS else '?')}): {done} news reecrites")
+    print(f"IA ({'Claude' if AI_KEY else 'Gemini ' + (GEM_MODELS[0] if GEM_MODELS else '?')}): {done} news reecrites"
+          f" (jetons lus {AI_STATE.get('in', 0)}, ecrits {AI_STATE.get('out', 0)})")
     return [d for d in news if not d.get("drop")]
 
 DEDUPE_PROMPT = """Voici des news recentes sur {team}, numerotees :
@@ -1716,7 +1720,7 @@ def ai_dedupe(news, teams):
         key = hashlib.sha1("|".join(sorted(d["id"] for d in mine)).encode()).hexdigest()[:10]
         last = seen.get(t["id"] + ":at", "2000-01-01T00:00:00+00:00")
         try:
-            recent = now - datetime.fromisoformat(last) < timedelta(hours=2)
+            recent = now - datetime.fromisoformat(last) < timedelta(hours=3)
         except Exception:
             recent = False
         if seen.get(t["id"]) == key or recent:  # au plus une verification toutes les 2 h par club (economie)
@@ -1794,7 +1798,7 @@ def daily_digest(news, teams):
             age = timedelta(days=1)
         alive = {d["id"] for d in news}
         removed = any(x not in alive for x in old.get("ids", []))  # une news du resume a ete retiree : on le refait
-        if old.get("key") == key or (old.get("text") and age < timedelta(hours=4) and not removed and old.get("ids")):
+        if old.get("key") == key or (old.get("text") and age < timedelta(hours=6) and not removed and old.get("ids")):
             continue
         items = "\n".join(f"- {d['title']}" + (f" : {(d.get('summary') or '')[:260]}" if d.get("summary") else "") for d in mine)
         try:
