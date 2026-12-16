@@ -1,1 +1,11 @@
-{"subs": []}
+{
+ "subs": [
+  {
+   "endpoint": "https://web.push.apple.com/QI2UTMlLsg4tluUQVrYosuTB7p1fSAq-rzFCxno4aHoFGCHXaTK6wew_9ArkMNuAz7_E3RjbGESBb7NkjT88V7hUWX2VWJKI-SlWE3916nsBxHMbVoAa3HGYI0oFSr7FpslCPbbr-5ryuFXm-FAPYxy1vqXEsao_JsEET71hGUE",
+   "keys": {
+    "p256dh": "BPxL1B0PwiltKWUhd_hv7fIHK-mOlMx6Doe7sAQ3Tzf7WK8-lRRQ4s7qWX4qJ2BFndJILtIF7Oqf1Hs0RbEgyoY",
+    "auth": "45yzjitEPqzgD1LTDiUuEw"
+   }
+  }
+ ]
+}
