@@ -1,20 +1,20 @@
 {
  "bayern": {
-  "text": "Le Bayern traverse une crise : seulement quatre victoires en dix matchs et une 4e place en Bundesliga. Kompany critique sa défense de crise, Max Eberl rejette le retour de Lewandowski en hiver, et le club suit la situation contractuelle de Kai Havertz, sous contrat avec Arsenal jusqu'en 2028.",
-  "at": "2026-12-16T20:48:37Z",
-  "key": "6a831dc86f",
+  "text": "Le Bayern a infligé une débâcle historique au Barça. Lewandowski propose son aide, mais Max Eberl rejette un retour hivernal. Kai Havertz est étudié pour un transfert gratuit en 2028.",
+  "at": "2026-12-16T21:47:36Z",
+  "key": "a24a03b8ee",
   "n": 10,
   "ids": [
+   "bayern-f5b0fb34a2",
+   "bayern-f095156954",
    "bayern-e03f6b0246",
-   "bayern-db845b482a",
+   "bayern-896ece6c5d",
    "bayern-263268a93a",
+   "bayern-a21cf6a0ca",
+   "bayern-67ecb18310",
    "bayern-cc60611b81",
    "bayern-7b76f6743a",
-   "bayern-4778c0e096",
-   "bayern-c943624e66",
-   "bayern-8c89549964",
-   "bayern-f032ae2b6c",
-   "bayern-e8aa131f4a"
+   "bayern-fbfcde15f3"
   ]
  },
  "spurs": {
@@ -36,30 +36,32 @@
   ]
  },
  "benfica": {
-  "text": "Benfica attaque la Ligue portugaise en justice contre la centralisation des droits TV, estimant perdre plusieurs millions d'euros par an. Le club rappelle les promesses de la Liga sur l'absence de perte pour les clubs. Ajax, Benfica, le PSG et Bruges préparent une approche en janvier pour Ibrahim Rabbaj.",
-  "at": "2026-12-16T20:48:37Z",
-  "key": "bc2e7c2587",
+  "text": "Benfica engage une action en justice contre la Ligue portugaise pour contester la centralisation des droits TV, estimant perdre plusieurs millions d'euros par an. Le club rappelle aussi les promesses de la Liga sur ce processus. Les Aigles se battent par ailleurs pour recruter le « Messi marocain » et suivent Ibrahim Rabbaj de Chelsea.",
+  "at": "2026-12-16T21:47:36Z",
+  "key": "fd63658ef3",
   "n": 10,
   "ids": [
+   "benfica-ac90d72564",
    "benfica-3bc8d7094d",
    "benfica-3963d04709",
    "benfica-6ec07e8ec0",
    "benfica-bec5df4d7b",
    "benfica-48ad611682",
-   "benfica-a20d9fb6e6",
    "benfica-7563481099",
    "benfica-ed383c1921",
    "benfica-e1d3c8c625",
-   "benfica-b42d8b5578"
+   "benfica-ecb34d1434"
   ]
  },
  "nl": {
-  "text": "Davos s'incline 3-2 face à Mannheim au retour et est éliminé en quarts de finale de la Champions Hockey League, battu 4-1 à l'aller. La Suisse disputera la Coupe du monde en février 2028, relancée par la NHL. Zoug accueille Bienne, dirigé par Olli Jokinen, et la Ligue nationale reprend après la trêve de la Nati.",
-  "at": "2026-12-16T20:48:37Z",
-  "key": "071fb313c4",
-  "n": 7,
+  "text": "Ajoie arrache deux points à Ambrì (4-3 aux tirs au but), une victoire qui pourrait compter dans la course aux play-in. Davos s'incline 3-2 face à Mannheim et est éliminé en quarts de la Champions Hockey League. Bienne, avec un triplé de Kubalik, reste en bas du classement.",
+  "at": "2026-12-16T21:47:36Z",
+  "key": "dfdd0c6445",
+  "n": 9,
   "ids": [
-   "nl-a04f3d6f0c",
+   "nl-9f1110ba9f",
+   "nl-0e3d432f94",
+   "nl-0c0dd02f14",
    "nl-b1c2d104d5",
    "nl-94e8a01508",
    "nl-5df036b0d7",
