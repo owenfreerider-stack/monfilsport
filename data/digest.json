@@ -1,19 +1,20 @@
 {
  "bayern": {
-  "text": "Harry Kane, grièvement blessé, pourrait être absent trois à quatre mois selon BILD. Le Bayern traverse une crise (4e de Bundesliga) : Michael Olise est frustré et menacé par le PSG, qui pourrait en faire le joueur le plus cher de l'histoire. Lennart Karl pourrait quitter le club l'été prochain.",
-  "at": "2026-12-16T12:59:59Z",
-  "key": "c2749e25f1",
-  "n": 9,
+  "text": "Harry Kane est absent trois à quatre mois après une blessure à la cheville gauche. Michael Olise est frustré, et le PSG pourrait le recruter pour un montant record. Le quart de finale de Coupe DFB contre Augsburg est programmé dans les deux premières semaines de février.",
+  "at": "2026-12-16T14:03:24Z",
+  "key": "2eb40b1163",
+  "n": 10,
   "ids": [
+   "bayern-c9ca732dcb",
+   "bayern-c943624e66",
+   "bayern-18b35feba3",
    "bayern-92438ede62",
    "bayern-31868c2ee6",
    "bayern-8c89549964",
-   "bayern-f2f7e7b71e",
+   "bayern-874f55b435",
+   "bayern-ce113377b9",
    "bayern-451d054917",
-   "bayern-e5c761bd6b",
-   "bayern-249bb28d83",
-   "bayern-e8aa131f4a",
-   "bayern-11ef807ebe"
+   "bayern-e5c761bd6b"
   ]
  },
  "spurs": {
@@ -34,21 +35,21 @@
   ]
  },
  "benfica": {
-  "text": "João Palhinha offre la victoire à Benfica face à Braga (3-2) à la 90e+5, lors de ses débuts. Schmidt défend Gonçalo Ramos, mais Nuno Encarnação dit qu'il serait heureux de le voir quitter Benfica. Benfica reçoit Tondela en huitièmes de finale de la Coupe du Portugal.",
-  "at": "2026-12-16T12:59:59Z",
-  "key": "e4543f8f72",
+  "text": "João Palhinha a marqué le but de la victoire 3-2 de Benfica face à Braga à la 90e+5, pour ses débuts. Schmidt a salué Gonçalo Ramos, « un joueur fantastique », alors que son départ est évoqué. Benfica reçoit Tondela en huitièmes de la Coupe du Portugal.",
+  "at": "2026-12-16T14:03:24Z",
+  "key": "6a9672f92b",
   "n": 10,
   "ids": [
-   "benfica-8e2f6575b3",
+   "benfica-c8b879f157",
    "benfica-3010bb4e79",
    "benfica-2446ed2f89",
-   "benfica-c57abc989a",
    "benfica-ecb34d1434",
    "benfica-2b3e6d03b3",
    "benfica-264c68f6c8",
    "benfica-4fe0c6eb04",
    "benfica-7778185ba1",
-   "benfica-70551c304e"
+   "benfica-70551c304e",
+   "benfica-60c77a98ff"
   ]
  },
  "nl": {
@@ -78,13 +79,13 @@
   ]
  },
  "palace": {
-  "text": "Thomas Frank juge « épouvantable » le format aller-retour des demi-finales de Carabao Cup et dit ne pas comprendre ce choix. L'entraîneur de Crystal Palace ne serait pas trop déçu d'être éliminé mercredi par Sunderland en quart de finale.",
-  "at": "2026-12-16T10:58:06Z",
-  "key": "0b331eccbb",
+  "text": "Tyrick Mitchell est visé par la Juventus pour le mercato d'hiver, mais Crystal Palace refuse de le céder en janvier. Ismaïla Sarr pousse pour retrouver les terrains.",
+  "at": "2026-12-16T14:03:24Z",
+  "key": "32c74e0ab0",
   "n": 2,
   "ids": [
-   "palace-318fc8a9d1",
-   "palace-ed8f059b40"
+   "palace-e716640495",
+   "palace-44a5d111ca"
   ]
  },
  "lhc": {
@@ -106,6 +107,17 @@
   "ids": [
    "zsc-a5342ac2ea",
    "zsc-bd7323b3e4"
+  ]
+ },
+ "ski": {
+  "text": "Lindsey Vonn a été opérée de la paupière pour retirer des cellules cancéreuses, en pleine reconstruction après sa chute aux Jeux olympiques de Milan-Cortina. À Val Gardena, Vincent Kriechmayr est en tête du 2e entraînement de Coupe du monde, et Cyprien Sarrazin a chuté sans gravité.",
+  "at": "2026-12-16T14:03:24Z",
+  "key": "cd02b4e6b4",
+  "n": 3,
+  "ids": [
+   "ski-606070b12c",
+   "ski-998babb42a",
+   "ski-566467edd8"
   ]
  }
 }
