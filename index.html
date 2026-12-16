@@ -7,8 +7,16 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="News Sport">
+<meta name="description" content="Toutes les news de tes équipes en français : FC Bayern, Tottenham, Benfica, Lausanne HC, hockey suisse et ski alpin.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="News Sport">
+<meta property="og:description" content="Toutes les news de tes équipes, en français. Mis à jour chaque heure.">
+<meta property="og:url" content="https://owenfreerider-stack.github.io/monfilsport/">
+<meta property="og:image" content="https://owenfreerider-stack.github.io/monfilsport/og.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#f4f5f1" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#0e1512" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#0a0c0f" media="(prefers-color-scheme: dark)">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="icon" href="icon-192.png">
@@ -667,6 +675,22 @@ body{-webkit-font-smoothing:antialiased;font-feature-settings:"tnum" 1,"ss01" 1;
  .sp .cn{font-size:10.5px;line-height:16px;height:16px;min-width:16px;padding:0 4px;border-radius:8px;background:var(--acc);color:var(--accInk);top:4px;right:18%}
  .sp{font-size:13px;letter-spacing:.04em;text-transform:uppercase}
 }
+/* ===== effet waouh ===== */
+body.clubbed{background-image:radial-gradient(130% 520px at 50% -140px,color-mix(in srgb,var(--club) 42%,transparent),transparent 72%);background-repeat:no-repeat}
+body.clubbed .top{border-bottom-color:color-mix(in srgb,var(--club) 45%,transparent)}
+@media(max-width:700px){body.clubbed .sp[aria-pressed=true]::before{background:var(--club)}}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:no-preference){
+ #feed .item.nc{animation:rise .5s cubic-bezier(.2,.7,.2,1) both}
+ #feed .item.nc:nth-child(2){animation-delay:.05s}#feed .item.nc:nth-child(3){animation-delay:.1s}#feed .item.nc:nth-child(4){animation-delay:.15s}#feed .item.nc:nth-child(5){animation-delay:.2s}#feed .item.nc:nth-child(6){animation-delay:.25s}
+ .u-card{animation:rise .55s cubic-bezier(.2,.7,.2,1) both}.u-card:nth-child(2){animation-delay:.07s}.u-card:nth-child(3){animation-delay:.14s}
+ .hero{animation:rise .5s cubic-bezier(.2,.7,.2,1) both}
+ .u-card img{transition:transform 6s ease}.u-card:hover img,.u-card:focus-visible img{transform:scale(1.06)}
+ ::view-transition-old(root),::view-transition-new(root){animation-duration:.28s}
+}
+.td-r{grid-template-columns:56px minmax(0,1fr) auto!important}
+.cd{font-style:normal;font-size:12px;font-weight:700;color:var(--acc);white-space:nowrap;padding:3px 8px;border-radius:99px;background:color-mix(in srgb,var(--acc) 14%,transparent)}
+.sh-share{all:unset;cursor:pointer;position:absolute;top:8px;right:60px;z-index:3;font-weight:700;font-size:14px;padding:9px 15px;border-radius:99px;background:var(--chip);color:var(--ink);white-space:nowrap}
 </style>
 </head>
 <body>
@@ -734,7 +758,7 @@ body{-webkit-font-smoothing:antialiased;font-feature-settings:"tnum" 1,"ss01" 1;
   <div class="srcs" id="srcs"></div>
   <p class="set-note">Mis à jour automatiquement toutes les heures, de 6h à minuit.</p>
 </div></div>
-<div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-label="Détail de la news"><div class="sh-back" data-close></div><article class="sh-card" id="shCard"><div class="sh-bar" id="shBar"><button class="sh-x" data-close aria-label="Fermer">✕</button></div><div class="sh-body" id="shBody"></div><div class="sh-foot"><a class="sh-go" id="shGo" target="_blank" rel="noopener"></a><div class="sh-nav"><button id="shPrev">‹ Précédente</button><button id="shNext">Suivante ›</button></div></div></article></div>
+<div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-label="Détail de la news"><div class="sh-back" data-close></div><article class="sh-card" id="shCard"><div class="sh-bar" id="shBar"><button class="sh-share" id="shShare" aria-label="Partager">Partager</button><button class="sh-x" data-close aria-label="Fermer">✕</button></div><div class="sh-body" id="shBody"></div><div class="sh-foot"><a class="sh-go" id="shGo" target="_blank" rel="noopener"></a><div class="sh-nav"><button id="shPrev">‹ Précédente</button><button id="shNext">Suivante ›</button></div></div></article></div>
 <script>
 {
 // « Mes joueurs » : les joueurs suivis (gardes sur ce telephone)
@@ -820,12 +844,14 @@ const COMPS={'Ligue des champions':'C1','Ligue Europa':'C3','Ligue Conférence':
 const compShort=c=>COMPS[c]||c||'';
 function teamTile(name,logo,col){return `<span class="tt">${logo?`<img src="${esc(logo)}" alt="" onerror="this.remove()">`:`<i style="background:${col||'#888'}">${esc(shortName(name).slice(0,1))}</i>`}<span>${esc(shortName(name))}</span></span>`}
 // sur Tout : les matchs et courses du jour, en un coup d'oeil
+function countdown(d){const m=Math.round((d-Date.now())/6e4);if(m<=0)return'';if(m<60)return`dans ${m} min`;const h=Math.floor(m/60),r=m%60;return`dans ${h} h${r?' '+String(r).padStart(2,'0'):''}`}
+setInterval(()=>{try{renderToday()}catch(e){}},60000);
 function renderToday(){const el=$('todayBox');if(sport!=='all'){el.innerHTML='';return}const ev=[];const td=ymd(new Date());
  for(const t of teams){const m=matches[t.id];if(!m)continue;
   if(t.sport==='ski'){(m.races||[]).forEach(r=>{const d=toD(r.date);if(d&&ymd(d)===td&&phase(r.date,'ski')!=='gone')ev.push({t,d,timed:hasTime(r.date),ph:phase(r.date,'ski'),txt:`${r.label} · ${r.who}`,tv:r.tv})})}
   else{const n=m.next;const d=n&&toD(n.date);if(d&&ymd(d)===td&&n.opp&&phase(n.date,t.sport)!=='gone')ev.push({t,d,timed:hasTime(n.date),ph:phase(n.date,t.sport),txt:n.home===false?`${shortName(n.opp)} – ${shortName(t.name)}`:`${shortName(t.name)} – ${shortName(n.opp)}`,tv:n.tv})}}
  ev.sort((a,b)=>a.d-b.d);
- el.innerHTML=ev.length?`<section class="tday"><h3>Jour de match</h3>${ev.map(e=>`<div class="td-r" style="--c:${col(e.t.col)}"><b>${e.ph==='live'?'<em class="liv">EN DIRECT</em>':e.timed?hm(e.d):''}</b><div class="td-m"><span>${esc(e.txt)}</span>${e.tv?`<small>📺 ${esc(e.tv)}</small>`:''}</div></div>`).join('')}</section>`:''}
+ el.innerHTML=ev.length?`<section class="tday"><h3>Jour de match</h3>${ev.map(e=>`<div class="td-r" style="--c:${col(e.t.col)}"><b>${e.ph==='live'?'<em class="liv">EN DIRECT</em>':e.timed?hm(e.d):''}</b><div class="td-m"><span>${esc(e.txt)}</span>${e.tv?`<small>📺 ${esc(e.tv)}</small>`:''}</div>${e.ph!=='live'&&e.timed?`<i class="cd">${esc(countdown(e.d))}</i>`:''}</div>`).join('')}</section>`:''}
 function renderHero(){const el=$('hero');const done=()=>{$('agenda').classList.toggle('gone',!!el.innerHTML)};setTimeout(done,0);
  if(sport==='ski'&&view!=='skiers'){const m=matches.ski||{};const rs=(Array.isArray(m.races)?m.races:[]).filter(x=>upcoming(x.date,'ski')).sort((a,b)=>String(a.date).localeCompare(String(b.date)));const r=rs[0];const d=r&&toD(r.date);const t=tOf('ski')||{col:'#14508c'};
   const lead=g=>{const T=tables['ski_'+g];const l=T&&T.disc&&T.disc.ALL||[];return l.slice(0,3).map(x=>`<li><b>${esc(x.rank)}</b><span>${esc(String(x.name).replace(/^(\S)\S*\s+/,'$1. '))}</span><em>${esc(x.pts)}</em></li>`).join('')};
@@ -957,6 +983,9 @@ function hideSheet(){$('sheet').hidden=true;document.documentElement.style.overf
 function closeSheet(){if(history.state&&history.state.sheet){history.back()}else hideSheet()}
 window.addEventListener('popstate',()=>{if(!$('sheet').hidden)hideSheet()});
 $('sheet').addEventListener('click',e=>{if(e.target.closest('[data-close]'))closeSheet()});
+$('shShare').addEventListener('click',async()=>{const i=items.find(x=>x.id===curId);if(!i)return;const url=safeUrl(i.link)||safeUrl(i.url)||location.href;const data={title:i.title,text:i.title+' — via News Sport',url};
+ try{if(navigator.share){await navigator.share(data);return}}catch(e){if(e&&e.name==='AbortError')return}
+ try{await navigator.clipboard.writeText(i.title+'\n'+url);$('shShare').textContent='Lien copié ✓';setTimeout(()=>{$('shShare').textContent='Partager'},1800)}catch(e){}});
 document.addEventListener('keydown',e=>{if($('sheet').hidden)return;if(e.key==='Escape')closeSheet();if(e.key==='ArrowRight')$('shNext').click();if(e.key==='ArrowLeft')$('shPrev').click()});
 $('shPrev').addEventListener('click',()=>{const k=lastList.findIndex(x=>x.id===curId);if(k>0)openNews(lastList[k-1].id,false)});
 $('shNext').addEventListener('click',()=>{const k=lastList.findIndex(x=>x.id===curId);if(k>=0&&k<lastList.length-1)openNews(lastList[k+1].id,false)});
@@ -1028,7 +1057,9 @@ $('wlogo').addEventListener('change',async e=>{const f=e.target.files&&e.target.
   mk.logo=data;mkSave();$('wnote').textContent="Logo enregistré sur ce téléphone."}catch(err){$('wnote').textContent="Impossible de lire cette image."}
  e.target.value=''});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('set').hidden)$('set').hidden=true});
-function all(){document.body.classList.toggle('compact',true);if(!window._boot&&teams.length){window._boot=1;if(!team&&(sport==='foot'||sport==='hockey')){const l=swipeList();if(l.length)team=l[0].id}}document.body.classList.toggle('allv',sport==='all');if(sport==='all')view='news';document.body.classList.toggle('one',!!team&&!team.startsWith('g:'));applyWall();renderSports();renderAgenda();renderToday();renderClubs();renderHero();renderDigest();renderViews();renderSubs();renderCats();renderEss();renderFeed();renderTables();renderGames();renderSkiers();renderSrcs()}
+const vt=f=>{if(document.startViewTransition&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.startViewTransition(f);else f()};
+function ambience(){const t=team&&!team.startsWith('g:')&&tOf(team);document.body.style.setProperty('--club',t?col(t.col):'transparent');document.body.classList.toggle('clubbed',!!t&&sport!=='all')}
+function all(){document.body.classList.toggle('compact',true);if(!window._boot&&teams.length){window._boot=1;if(!team&&(sport==='foot'||sport==='hockey')){const l=swipeList();if(l.length)team=l[0].id}}document.body.classList.toggle('allv',sport==='all');if(sport==='all')view='news';document.body.classList.toggle('one',!!team&&!team.startsWith('g:'));applyWall();renderSports();renderAgenda();renderToday();renderClubs();ambience();renderHero();renderDigest();renderViews();renderSubs();renderCats();renderEss();renderFeed();renderTables();renderGames();renderSkiers();renderSrcs()}
 // ---------- onglets : sport puis rubrique ----------
 function renderSports(){$('sports').innerHTML=SPORTS.map(([id,l,ic])=>{const n=items.filter(i=>known(i)&&isNew(i)&&(id==='all'||(tOf(i.team)||{}).sport===id)).length;
  return `<button class="sp" data-sp="${id}" aria-pressed="${sport===id}"><b>${ic}</b>${l}${n&&id!=='all'?`<span class="cn">${n>99?'99+':n}</span>`:''}</button>`}).join('')}
@@ -1124,7 +1155,7 @@ function stepClub(d){const l=swipeList();if(!l.length)return;let i=l.findIndex(t
  h.addEventListener('touchend',e=>{if(x0===null)return;const t=e.changedTouches[0];const dx=t.clientX-x0,dy=t.clientY-y0;x0=null;
   if(Math.abs(dx)>50&&Math.abs(dx)>1.5*Math.abs(dy)&&sport!=='ski')stepClub(dx<0?1:-1)},{passive:true});
  h.addEventListener('click',e=>{const b=e.target.closest('[data-step]');if(b)stepClub(+b.dataset.step)})})();
-$('subs').addEventListener('click',e=>{const b=e.target.closest('[data-sub]');if(!b)return;team=b.dataset.sub||null;cat='all';shown=PAGE;all()});
+$('subs').addEventListener('click',e=>{const b=e.target.closest('[data-sub]');if(!b)return;vt(()=>{team=b.dataset.sub||null;cat='all';shown=PAGE;all()})});
 $('tbls').addEventListener('click',e=>{const g=e.target.closest('[data-skg]'),d=e.target.closest('[data-skd]');if(g)skG=g.dataset.skg;if(d)skD=d.dataset.skd;if(g||d)renderTables()});
 $('views').addEventListener('click',e=>{const b=e.target.closest('[data-vw]');if(!b)return;view=b.dataset.vw;all()});
 $('ess').addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(b)openNews(b.dataset.open)});
