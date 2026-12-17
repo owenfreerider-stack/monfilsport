@@ -1,66 +1,65 @@
 {
  "bayern": {
-  "text": "Un homme est monté sur un mât du centre d'entraînement du Bayern pour réclamer Joshua Kimmich, provoquant une intervention de la police. Le club s'active pour prolonger Michael Olise, sous contrat jusqu'en juin 2029, tandis que Ismael Saibari poursuit sa rééducation après une rupture du ligament syndesmotique.",
-  "at": "2026-12-17T20:47:04Z",
-  "key": "f652fa1039",
-  "n": 9,
+  "text": "Blessé, Harry Kane laisse un vide au Bayern, et Lewandowski est évoqué pour un retour temporaire. Musiala inquiète toujours après sa grave blessure de l'été 2025, Lahm commentant son avenir. Un homme cagoulé grimpé sur un mât à la Säbener Strasse réclamait Joshua Kimmich, avant une intervention de la police.",
+  "at": "2026-12-17T21:46:29Z",
+  "key": "f48cf8e293",
+  "n": 10,
   "ids": [
+   "bayern-0324a5f778",
+   "bayern-9cf369e37f",
+   "bayern-1b5aff913f",
    "bayern-82e9fe2266",
+   "bayern-bf8ea4c624",
    "bayern-78625f5ec8",
    "bayern-cd35e27adb",
+   "bayern-fdd804caf2",
    "bayern-9fa812229f",
-   "bayern-9ea169a954",
-   "bayern-7a027c3c1d",
-   "bayern-8333741c6e",
-   "bayern-c796cb47db",
-   "bayern-7376768f9d"
+   "bayern-7a027c3c1d"
   ]
  },
  "spurs": {
-  "text": "Udogie visé par une menace armée : deux hommes inculpés, dont un agent de joueurs, après une enquête ouverte le 6 septembre 2025. Tottenham envisage Samu Aghehowa (FC Porto) en janvier. Marmoush pourrait devenir définitif si les Spurs évitent la relégation.",
-  "at": "2026-12-17T20:47:04Z",
-  "key": "92b2a8d151",
-  "n": 9,
+  "text": "Destiny Udogie a été menacé avec une arme par un agent de football : deux hommes ont été inculpés. Manchester United et Tottenham s'intéressent à Piero Ausilio, un départ en janvier semblant peu probable. Tottenham envisage de recruter Samu Aghehowa du FC Porto en janvier.",
+  "at": "2026-12-17T21:46:29Z",
+  "key": "53a7509881",
+  "n": 10,
   "ids": [
-   "spurs-4da42660e9",
+   "spurs-f3e0e6fd5b",
+   "spurs-d01866d3a8",
+   "spurs-f648043d7d",
    "spurs-10a34e7633",
    "spurs-b00348f5a5",
    "spurs-c50253f482",
    "spurs-e597409f3f",
    "spurs-beabc65505",
    "spurs-3c9d610101",
-   "spurs-a4a1b6b715",
-   "spurs-7fe5e3435f"
+   "spurs-a4a1b6b715"
   ]
  },
  "benfica": {
-  "text": "Benfica a gagné 3-2 contre Braga lundi et prolongé sa série de victoires en championnat. Jakub Kaminski reste à Benfica : Marco Silva ferme la porte à un départ en janvier malgré les rumeurs d'un retour à Cologne. Le club a été condamné à deux amendes, de 2 250 et 2 550 euros.",
-  "at": "2026-12-17T20:47:04Z",
-  "key": "a31fd4654f",
-  "n": 9,
+  "text": "Sokhna Nogaye Pene Tall s'engage pour quatre ans avec le SL Benfica, en provenance de l'AS Bambey. Benfica pointe du doigt la Ligue et Pedro Proença sur la centralisation des droits TV. Jakub Kaminski reste à Benfica, Marco Silva fermant la porte à un départ en janvier.",
+  "at": "2026-12-17T21:46:29Z",
+  "key": "14eadd42ae",
+  "n": 8,
   "ids": [
+   "benfica-2addb05122",
    "benfica-097e4917d8",
    "benfica-8d7cb7418c",
    "benfica-dc6e48017f",
-   "benfica-4f679cda00",
    "benfica-a47619ea96",
    "benfica-99a4b68132",
-   "benfica-20d9db7e62",
    "benfica-37c3758e91",
    "benfica-29c947fd5b"
   ]
  },
  "nl": {
-  "text": "Le HC Davos est au plus bas : Zadina marque au retour de blessure, mais Davos s'incline 7-1 face aux Tigers du SCL. Julien Vauclair quittera le HC Ajoie à la fin de la saison 2026-2027. Ajoie bat Ambri 4-3 aux tirs au but.",
-  "at": "2026-12-17T20:47:04Z",
-  "key": "420c2e243b",
-  "n": 5,
+  "text": "Davos en pleine crise après sa déroute 1:7 contre Langnau, son 4:3 face à Zurich n'ayant été qu'un feu de paille. Bienne privé de son gardien Harri Säteri pour environ quatre semaines, blessé à l'adducteur droit contre Zoug. Julien Vauclair quittera le HC Ajoie à la fin de la saison 2026/27.",
+  "at": "2026-12-17T21:46:29Z",
+  "key": "ed7426500f",
+  "n": 3,
   "ids": [
    "nl-f175af4709",
-   "nl-f41c6f36b3",
-   "nl-32e54686cd",
-   "nl-8b502111f7",
-   "nl-90254ae215"
+   "nl-f2bdc8cebc",
+   "nl-f41c6f36b3"
   ]
  },
  "stuttgart": {
@@ -85,6 +84,16 @@
   "ids": [
    "palace-7b9471b3f1",
    "palace-17d41e3671"
+  ]
+ },
+ "zsc": {
+  "text": "Denis Malgin, meilleur buteur du ZSC, est suspendu un match et condamné à 2'500 francs d'amende après son contrôle brutal sur Simas Ignatavicius. Mercredi, le ZSC a perdu à Genève et Davos s'est imposé 7-1 contre le SCL Tigers.",
+  "at": "2026-12-17T21:46:29Z",
+  "key": "f05c40678b",
+  "n": 2,
+  "ids": [
+   "zsc-526fbd8f05",
+   "zsc-d32f11627a"
   ]
  }
 }
