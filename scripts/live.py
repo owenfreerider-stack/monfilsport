@@ -66,8 +66,15 @@ def notify():
     since = st.get("last") or int((now - timedelta(hours=4)).timestamp() * 1000)
     if slot == 8:  # le matin : tout ce qui est arrive depuis la veille au soir
         since = min(since, int((now - timedelta(hours=12)).timestamp() * 1000))
-    fresh = [n for n in news if isinstance(n, dict) and (n.get("added") or 0) > since and n.get("title")
-             and not womenish(n)]
+    def pub_ms(n):  # date de publication de l'article (pas la date ou on l'a trouve)
+        try:
+            return int(datetime.fromisoformat(str(n.get("date", "")).replace("Z", "+00:00")).timestamp() * 1000)
+        except Exception:
+            return 0
+    # seulement les news du jour : publiees depuis le dernier point (et jamais plus vieilles que 14h)
+    floor = int((now - timedelta(hours=14)).timestamp() * 1000)
+    fresh = [n for n in news if isinstance(n, dict) and n.get("title") and (n.get("added") or 0) > since
+             and pub_ms(n) > max(floor, since - 3 * 3600 * 1000) and not womenish(n)]
     fresh.sort(key=lambda n: (CAT_W.get(n.get("cat"), 5), -(n.get("added") or 0)))
     pick, per = [], {}
     for n in fresh:
@@ -86,9 +93,6 @@ def notify():
         return True
     names = {"8": "Le point du matin", "12": "Le point de midi", "16": "Le point de l'après-midi", "20": "Le point du soir"}
     lines = [f"• {SHORT.get(n.get('team'), '')} : {n['title']}" for n in pick]
-    extra = len(fresh) - len(pick)
-    if extra > 0:
-        lines.append(f"+ {extra} autre{'s' if extra > 1 else ''} news dans l'appli")
     body = {"topic": topic, "title": f"News Sport · {names[str(slot)]}", "message": "\n".join(lines),
             "tags": ["newspaper"], "priority": 3}
     try:
