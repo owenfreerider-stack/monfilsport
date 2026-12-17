@@ -2,7 +2,7 @@
  "bundesliga": {
   "name": "Bundesliga",
   "sport": "foot",
-  "updated": "2026-12-17T11:46:12Z",
+  "updated": "2026-12-17T12:58:02Z",
   "rows": [
    {
     "rank": 1,
@@ -243,7 +243,7 @@
  "premier": {
   "name": "Premier League",
   "sport": "foot",
-  "updated": "2026-12-17T11:46:12Z",
+  "updated": "2026-12-17T12:58:02Z",
   "rows": [
    {
     "rank": 1,
@@ -510,7 +510,7 @@
  "liga_pt": {
   "name": "Liga Portugal",
   "sport": "foot",
-  "updated": "2026-12-17T11:46:12Z",
+  "updated": "2026-12-17T12:58:02Z",
   "rows": [
    {
     "rank": 1,
@@ -751,7 +751,7 @@
  "nl": {
   "name": "National League",
   "sport": "hockey",
-  "updated": "2026-12-17T11:46:12Z",
+  "updated": "2026-12-17T12:58:02Z",
   "rows": [
    {
     "rank": 1,
@@ -996,7 +996,7 @@
  "challenge": {
   "name": "Challenge League",
   "sport": "foot",
-  "updated": "2026-12-17T11:46:12Z",
+  "updated": "2026-12-17T12:58:02Z",
   "rows": [
    {
     "team": "Lausanne Ouchy",
@@ -1143,7 +1143,7 @@
      "rank": 2,
      "name": "Marco Odermatt",
      "nat": "SUI",
-     "pts": 412
+     "pts": 492
     },
     {
      "rank": 3,
@@ -1161,7 +1161,7 @@
      "rank": 5,
      "name": "Marco Schwarz",
      "nat": "AUT",
-     "pts": 231
+     "pts": 233
     },
     {
      "rank": 6,
@@ -1177,51 +1177,51 @@
     },
     {
      "rank": 8,
+     "name": "Vincent Kriechmayr",
+     "nat": "AUT",
+     "pts": 142
+    },
+    {
+     "rank": 9,
      "name": "River Radamus",
      "nat": "USA",
      "pts": 141
     },
     {
-     "rank": 9,
+     "rank": 10,
      "name": "Anton Grammel",
      "nat": "GER",
      "pts": 138
     },
     {
-     "rank": 10,
+     "rank": 11,
      "name": "Atle Lie Mcgrath",
      "nat": "NOR",
      "pts": 134
     },
     {
-     "rank": 11,
+     "rank": 12,
      "name": "Joshua Sturm",
      "nat": "AUT",
      "pts": 128
     },
     {
-     "rank": 12,
+     "rank": 13,
      "name": "Eirik Hystad Solberg",
      "nat": "NOR",
      "pts": 124
     },
     {
-     "rank": 13,
+     "rank": 14,
      "name": "Timon Haugan",
      "nat": "NOR",
      "pts": 123
     },
     {
-     "rank": 14,
-     "name": "Fabian Ax Swartz",
-     "nat": "SWE",
-     "pts": 119
-    },
-    {
      "rank": 15,
-     "name": "Henrik Kristoffersen",
-     "nat": "NOR",
-     "pts": 106
+     "name": "Dominik Paris",
+     "nat": "ITA",
+     "pts": 121
     }
    ],
    "SL": [
@@ -1413,91 +1413,91 @@
      "rank": 1,
      "name": "Marco Odermatt",
      "nat": "SUI",
-     "pts": 100
+     "pts": 180
     },
     {
      "rank": 2,
-     "name": "Marco Schwarz",
-     "nat": "AUT",
-     "pts": 80
+     "name": "Dominik Paris",
+     "nat": "ITA",
+     "pts": 113
     },
     {
      "rank": 3,
-     "name": "Stefan Rogentin",
-     "nat": "SUI",
-     "pts": 60
+     "name": "Marco Schwarz",
+     "nat": "AUT",
+     "pts": 82
     },
     {
-     "rank": 4,
-     "name": "Giovanni Franzoni",
-     "nat": "ITA",
-     "pts": 50
+     "rank": 3,
+     "name": "Vincent Kriechmayr",
+     "nat": "AUT",
+     "pts": 82
     },
     {
      "rank": 5,
-     "name": "Nils Allegre",
-     "nat": "FRA",
-     "pts": 45
+     "name": "Stefan Rogentin",
+     "nat": "SUI",
+     "pts": 68
     },
     {
      "rank": 6,
-     "name": "Raphael Haaser",
-     "nat": "AUT",
-     "pts": 40
+     "name": "Mattia Casse",
+     "nat": "ITA",
+     "pts": 66
     },
     {
      "rank": 7,
-     "name": "Cameron Alexander",
-     "nat": "CAN",
-     "pts": 36
+     "name": "Franjo Von Allmen",
+     "nat": "SUI",
+     "pts": 65
     },
     {
      "rank": 8,
-     "name": "Vincent Kriechmayr",
-     "nat": "AUT",
-     "pts": 32
+     "name": "Nils Allegre",
+     "nat": "FRA",
+     "pts": 61
     },
     {
      "rank": 9,
-     "name": "Blaise Giezendanner",
-     "nat": "FRA",
-     "pts": 29
+     "name": "Cameron Alexander",
+     "nat": "CAN",
+     "pts": 56
     },
     {
      "rank": 10,
      "name": "Ryan Cochran-Siegle",
      "nat": "USA",
-     "pts": 26
+     "pts": 55
     },
     {
      "rank": 11,
-     "name": "Miha Hrobat",
-     "nat": "SLO",
-     "pts": 24
+     "name": "Alexis Monney",
+     "nat": "SUI",
+     "pts": 54
     },
     {
      "rank": 12,
-     "name": "Alexis Monney",
-     "nat": "SUI",
-     "pts": 22
+     "name": "Giovanni Franzoni",
+     "nat": "ITA",
+     "pts": 50
     },
     {
      "rank": 13,
-     "name": "Franjo Von Allmen",
-     "nat": "SUI",
-     "pts": 20
+     "name": "Florian Schieder",
+     "nat": "ITA",
+     "pts": 46
     },
     {
      "rank": 14,
-     "name": "Jan Zabystran",
-     "nat": "CZE",
-     "pts": 18
+     "name": "Raphael Haaser",
+     "nat": "AUT",
+     "pts": 40
     },
     {
-     "rank": 15,
-     "name": "Fredrik Moeller",
-     "nat": "NOR",
-     "pts": 16
+     "rank": 14,
+     "name": "Daniel Hemetsberger",
+     "nat": "AUT",
+     "pts": 40
     }
    ],
    "SG": [
@@ -1593,10 +1593,10 @@
     }
    ]
   },
-  "info": "Après 9 courses sur 42 (dernière le 13.12.)",
+  "info": "Après 10 courses sur 42 (dernière le 17.12.)",
   "name": "Coupe du monde · Hommes",
   "sport": "ski",
-  "updated": "2026-12-17T11:46:12Z"
+  "updated": "2026-12-17T12:58:02Z"
  },
  "ski_W": {
   "disc": {
@@ -2064,12 +2064,12 @@
   "info": "Après 8 courses sur 38 (dernière le 13.12.)",
   "name": "Coupe du monde · Femmes",
   "sport": "ski",
-  "updated": "2026-12-17T11:46:12Z"
+  "updated": "2026-12-17T12:58:02Z"
  },
  "ucl": {
   "name": "Ligue des champions",
   "sport": "foot",
-  "updated": "2026-12-17T11:46:12Z",
+  "updated": "2026-12-17T12:58:02Z",
   "rows": [
    {
     "rank": 1,
@@ -2544,7 +2544,7 @@
  "uel": {
   "name": "Ligue Europa",
   "sport": "foot",
-  "updated": "2026-12-17T11:46:12Z",
+  "updated": "2026-12-17T12:58:02Z",
   "rows": [
    {
     "rank": 1,
