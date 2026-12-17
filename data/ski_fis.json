@@ -216,7 +216,7 @@
   ]
  },
  "62879": {
-  "at": 1797486591.3545387,
+  "at": 1797516201.5684981,
   "races": [
    {
     "date": "2027-01-09T10:30:00Z",
@@ -235,7 +235,7 @@
   ]
  },
  "62945": {
-  "at": 1797486595.0735931,
+  "at": 1797516205.7079372,
   "races": [
    {
     "date": "2027-01-09T09:30:00Z",
@@ -255,27 +255,27 @@
  },
  "_podium": {
   "Hommes": {
-   "rid": "131707",
-   "date": "2026-12-13T09:00:00Z",
-   "label": "Slalom · Val d'Isère",
+   "rid": "135921",
+   "date": "2026-12-17T11:00:00Z",
+   "label": "Descente · Val Gardena",
    "podium": [
     {
      "rank": 1,
-     "name": "Lucas Pinheiro Braathen",
-     "nat": "BRA",
-     "time": "1:35.95"
+     "name": "Dominik Paris",
+     "nat": "ITA",
+     "time": "1:26.14"
     },
     {
      "rank": 2,
-     "name": "Antoine Azzolin",
-     "nat": "FRA",
-     "time": "+0.80"
+     "name": "Marco Odermatt",
+     "nat": "SUI",
+     "time": "+0.16"
     },
     {
      "rank": 3,
-     "name": "Victor Muffat-jeandet",
-     "nat": "FRA",
-     "time": "+0.97"
+     "name": "Mattia Casse",
+     "nat": "ITA",
+     "time": "+0.19"
     }
    ]
   },
