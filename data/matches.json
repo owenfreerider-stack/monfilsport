@@ -753,26 +753,26 @@
    "date": "2026-12-17",
    "opp": "Tondela",
    "home": true,
-   "score": "0-1",
-   "result": "D",
-   "comp": "Taca de Portugal"
-  },
-  "next": {
-   "date": "2026-12-17T20:45:00Z",
-   "opp": "Tondela",
-   "home": true,
-   "comp": "Coupe du Portugal",
-   "tv": "Sport TV",
-   "id": "2631014"
+   "score": "3-1",
+   "result": "V",
+   "comp": "Coupe du Portugal"
   },
   "form": [
-   "D",
+   "V",
    "V",
    "V",
    "V",
    "V"
   ],
   "results": [
+   {
+    "date": "2026-12-17T20:45:00Z",
+    "opp": "Tondela",
+    "home": true,
+    "comp": "Coupe du Portugal",
+    "score": "3-1",
+    "result": "V"
+   },
    {
     "date": "2026-12-14T20:15:00Z",
     "opp": "Braga",
@@ -860,24 +860,9 @@
     "comp": "Ligue Europa",
     "score": "4-1",
     "result": "V"
-   },
-   {
-    "date": "2026-10-15T19:00:00Z",
-    "opp": "Celtic",
-    "home": true,
-    "comp": "Ligue Europa",
-    "score": "4-1",
-    "result": "V"
    }
   ],
   "fixtures": [
-   {
-    "date": "2026-12-17T20:45:00Z",
-    "opp": "Tondela",
-    "home": true,
-    "comp": "Coupe du Portugal",
-    "tv": "Sport TV"
-   },
    {
     "date": "2026-12-21T18:45:00Z",
     "opp": "Rio Ave",
@@ -926,8 +911,22 @@
     "home": true,
     "comp": "Ligue Europa",
     "tv": "Canal+"
+   },
+   {
+    "date": "2027-01-31T20:00:00Z",
+    "opp": "Moreirense",
+    "home": true,
+    "comp": "Liga Portugal",
+    "tv": "Sport TV / BTV"
    }
-  ]
+  ],
+  "next": {
+   "date": "2026-12-21T18:45:00Z",
+   "opp": "Rio Ave",
+   "home": false,
+   "comp": "Liga Portugal",
+   "tv": "Sport TV / BTV"
+  }
  },
  "bayern": {
   "last": {
@@ -1295,6 +1294,15 @@
    "id": "2493547",
    "tv": "blue Sport"
   },
+  "fixtures": [
+   {
+    "date": "2026-12-18T18:30:00Z",
+    "opp": "Stade Nyonnais",
+    "home": false,
+    "comp": "Challenge League",
+    "tv": "blue Sport"
+   }
+  ],
   "results": [
    {
     "date": "2026-12-13",
