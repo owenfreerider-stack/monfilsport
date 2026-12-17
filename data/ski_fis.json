@@ -215,6 +215,44 @@
    }
   ]
  },
+ "62879": {
+  "at": 1797486591.3545387,
+  "races": [
+   {
+    "date": "2027-01-09T10:30:00Z",
+    "label": "Descente · Val di Fassa",
+    "who": "Femmes",
+    "tv": "RTS 2",
+    "rid": "131658"
+   },
+   {
+    "date": "2027-01-10T10:30:00Z",
+    "label": "Super-G · Val di Fassa",
+    "who": "Femmes",
+    "tv": "RTS 2",
+    "rid": "131659"
+   }
+  ]
+ },
+ "62945": {
+  "at": 1797486595.0735931,
+  "races": [
+   {
+    "date": "2027-01-09T09:30:00Z",
+    "label": "Géant · Adelboden",
+    "who": "Hommes",
+    "tv": "RTS 2",
+    "rid": "131718"
+   },
+   {
+    "date": "2027-01-10T09:30:00Z",
+    "label": "Slalom · Adelboden",
+    "who": "Hommes",
+    "tv": "RTS 2",
+    "rid": "131719"
+   }
+  ]
+ },
  "_podium": {
   "Hommes": {
    "rid": "131707",
