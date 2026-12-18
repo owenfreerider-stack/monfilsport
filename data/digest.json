@@ -1,20 +1,20 @@
 {
  "bayern": {
-  "text": "Lewandowski se dit prêt à revenir au Bayern pendant la pause MLS, ce qui embarrasse le club, tandis que Harry Kane voit son investissement dans Reflo menacé par une procédure d'insolvabilité. Paul Breitner juge la phase aller décevante mais reste confiant pour le titre.",
-  "at": "2026-12-18T09:02:50Z",
-  "key": "8dc92610b2",
+  "text": "Un homme menaçant de s'immoler a semé la panique pendant 6h au centre d'entraînement du Bayern, réclamant Joshua Kimmich et Vincent Kompany. Le Bayern a perdu face à Viagogo devant le tribunal régional supérieur de Munich, qui a annulé une décision favorable au club. Robert Lewandowski s'est dit prêt à revenir aider le Bayern, son ancien club.",
+  "at": "2026-12-18T09:54:27Z",
+  "key": "5312fa7a95",
   "n": 10,
   "ids": [
+   "bayern-f89ea5ce07",
+   "bayern-678bc50cca",
    "bayern-54dec075f6",
    "bayern-7a8c879afa",
-   "bayern-c580af7c01",
+   "bayern-45264c78a4",
    "bayern-2d03e4789c",
    "bayern-b7770b7d51",
    "bayern-35325e2d2b",
    "bayern-82e9fe2266",
-   "bayern-bc32615dd3",
-   "bayern-5699519e3a",
-   "bayern-cd35e27adb"
+   "bayern-bc32615dd3"
   ]
  },
  "spurs": {
@@ -62,17 +62,18 @@
   ]
  },
  "stuttgart": {
-  "text": "Matanović, blessé au pied, pourrait être disponible dimanche à Fribourg, tandis que Scherhant est absent. Demirović, Leweling et El Khannouss pourraient quitter le VfB cet hiver selon Fanatik, rumeur non confirmée.",
-  "at": "2026-12-18T07:03:17Z",
-  "key": "48654358cc",
-  "n": 6,
+  "text": "Match à domicile contre Hoffenheim samedi à 15h30. Igor Matanović incertain pour le match à Fribourg, Derry Scherhant absent. Demirovic, Leweling et El Khannouss pourraient quitter le club cet hiver selon Fanatik.",
+  "at": "2026-12-18T09:54:27Z",
+  "key": "37978d4564",
+  "n": 7,
   "ids": [
+   "stuttgart-e47307de5e",
+   "stuttgart-c4d43d7c96",
+   "stuttgart-a3eeecb7ce",
    "stuttgart-b80b91b75b",
    "stuttgart-0d22f8f4cc",
-   "stuttgart-747a57da20",
    "stuttgart-4e6cb923de",
-   "stuttgart-00843062e9",
-   "stuttgart-bfe256b4df"
+   "stuttgart-00843062e9"
   ]
  },
  "lhc": {
@@ -93,6 +94,16 @@
   "ids": [
    "zsc-672265ab24",
    "zsc-526fbd8f05"
+  ]
+ },
+ "palace": {
+  "text": "Crystal Palace bat Sunderland 1-0 grâce à Quinten Timber et se qualifie pour les demi-finales de la Coupe Carabao, une première depuis quinze ans. Le club reste en difficulté en championnat, avec trois feuilles blanches en Premier League.",
+  "at": "2026-12-18T09:54:27Z",
+  "key": "5b5ba19278",
+  "n": 2,
+  "ids": [
+   "palace-8f98fe72cb",
+   "palace-929269e798"
   ]
  }
 }
