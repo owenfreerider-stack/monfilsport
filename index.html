@@ -734,6 +734,7 @@ body.clubbed .top{border-bottom-color:color-mix(in srgb,var(--club) 45%,transpar
 .lsc{font:800 22px/1 "Barlow Condensed",sans-serif;font-style:normal;letter-spacing:.02em;padding:4px 9px;border-radius:9px;background:color-mix(in srgb,var(--c) 22%,transparent);white-space:nowrap}.lsc small{opacity:.6;margin:0 3px}.lsc.on{box-shadow:0 0 0 1px #e11d48 inset}
 .lclk{display:block;font:700 12px/1.2 system-ui,sans-serif;color:#ff6b81;margin-top:4px}.lfin{font:700 12px system-ui,sans-serif;color:var(--soft)}
 .ntf{border-radius:14px;padding:10px 14px;margin:0 0 14px;background:color-mix(in srgb,var(--gold,#d4af37) 10%,transparent);border:1px solid color-mix(in srgb,var(--gold,#d4af37) 45%,transparent);font-size:14px}.ntf p{margin:2px 0 6px}.ntf ol{margin:0;padding-left:20px}.ntf li{margin:4px 0}.ntf code{font-weight:700;user-select:all;padding:1px 6px;border-radius:6px;background:rgba(127,127,127,.18)}.allr.done{background:color-mix(in srgb,var(--acc,#b6f23a) 25%,transparent)}.ntf-c{margin-left:6px;font:600 12px system-ui;border:0;border-radius:8px;padding:3px 9px;background:var(--acc,#b6f23a);color:#111;cursor:pointer}
+#totop{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(92px + env(safe-area-inset-bottom,0px));z-index:40;width:44px;height:44px;border-radius:50%;border:1px solid color-mix(in srgb,var(--gold,#d4af37) 60%,transparent);background:color-mix(in srgb,var(--card,#14171c) 88%,transparent);color:var(--ink,#fff);display:grid;place-items:center;box-shadow:var(--lift,0 6px 18px rgba(0,0,0,.3));backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);cursor:pointer}
 </style>
 </head>
 <body>
@@ -781,7 +782,7 @@ body.clubbed .top{border-bottom-color:color-mix(in srgb,var(--club) 45%,transpar
   <h3 class="set-t">Notifications</h3>
   <div class="ntf"><p>Le point des news à <b>8h · 12h · 16h · 20h</b>, directement dans News Sport. Gratuit.</p>
   <button type="button" class="allr big" id="pushOn">🔔 Activer les notifications</button>
-  <p class="set-note" id="pushMsg" style="text-align:left;margin:6px 0 0"></p><p class="set-note" style="text-align:left;margin:4px 0 0;opacity:.5;font-size:11px">Version 29</p>
+  <p class="set-note" id="pushMsg" style="text-align:left;margin:6px 0 0"></p><p class="set-note" style="text-align:left;margin:4px 0 0;opacity:.5;font-size:11px">Version 30</p>
   <details style="margin-top:8px"><summary style="font-size:13px;opacity:.75">Ou avec l'appli ntfy</summary><p style="font-size:13px;margin:6px 0 0">Dans ntfy, touche <b>+</b> et entre : <code id="ntfT">newssport-1fc91f05</code> <button type="button" class="ntf-c" id="ntfC">Copier</button></p></details></div>
   <h3 class="set-t">News lues</h3>
   <button class="allr big" id="allread">✓ Tout marquer comme lu</button>
@@ -832,6 +833,7 @@ const ICON={
 const PAGE=20;
 const LNG={de:"l'allemand",en:"l'anglais",pt:'du portugais',es:"l'espagnol",it:"l'italien",no:'du norvégien',nb:'du norvégien',nl:'du néerlandais',sv:'du suédois',da:'du danois',fi:'du finnois',sl:'du slovène',hr:'du croate',pl:'du polonais',cs:'du tchèque',tr:'du turc',sq:"l'albanais"};
 let teams=[],items=[],matches={},skiers=[],tables={},team=null,cat='all',q='',shown=PAGE,read={};
+let notifIds=(()=>{const m=String(location.hash).match(/notif=([\w,.-]+)/);return m?m[1].split(',').filter(Boolean):null})();
 let sport='all',view='news';
 try{const v=localStorage.getItem('sport');if(['all','foot','hockey','ski'].includes(v))sport=v}catch(e){}
 const SPORTS=[['all','Tout',`<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 3.2l2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.5l-5.2 2.7 1-5.8L3.6 9.3l5.8-.8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>`],['foot','Foot',`<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="8.6" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 7.6l3.3 2.4-1.3 3.9H10l-1.3-3.9z" fill="currentColor"/></svg>`],['hockey','Hockey',`<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15.5 3.5L9.6 16.2c-.4.8-1.2 1.3-2.1 1.3H4.2" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/><ellipse cx="17.2" cy="18.6" rx="3.3" ry="1.5" fill="currentColor"/></svg>`],['ski','Ski',`<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="15.8" cy="4.6" r="1.9" fill="currentColor"/><path d="M6.5 9.2l5.2 1.6 1.7-2.8M11.7 10.8l-1.3 4.4 4.2 2.1M3.5 15.5l15.8 6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg>`]];
@@ -1014,12 +1016,13 @@ function renderCats(){
 }
 function renderFeed(){
  const nq=norm(q);
- const list=items.filter(i=>known(i)&&inSel(i)&&catOk(i,cat)&&(!hideRead||!read[i.id]||nq||(Date.now()-read[i.id])<6e5)&&(!nq||norm(i.title+' '+(i.orig||'')+' '+(i.summary||'')+' '+i.source+' '+moreOf(i).map(m=>m.title+' '+m.source).join(' ')).includes(nq))).sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+ let list=items.filter(i=>notifIds?notifIds.includes(i.id):known(i)&&inSel(i)&&catOk(i,cat)&&(!hideRead||!read[i.id]||nq||(Date.now()-read[i.id])<6e5)&&(!nq||norm(i.title+' '+(i.orig||'')+' '+(i.summary||'')+' '+i.source+' '+moreOf(i).map(m=>m.title+' '+m.source).join(' ')).includes(nq))).sort((a,b)=>String(b.date).localeCompare(String(a.date)));
+ if(notifIds&&!list.length){notifIds=null;return renderFeed()}
  $('morebtn').hidden=list.length<=shown;
  if(!list.length){lastList=[];$('feed').innerHTML=`<p class="empty">${q?'Aucune news ne correspond à cette recherche.':items.length?'Aucune news pour ce filtre.':'Les premières news arrivent à la prochaine mise à jour.'}</p>`;return}
  lastList=list;
  const tm=team&&(team.startsWith('g:')?{name:team.slice(2),col:'#2b3640'}:tOf(team));
- const banner=tm?`<div class="fband" style="--c:${col(tm.col)}"><span>Les news de ${esc(tm.name)}</span><button id="clrTeam">Tout voir</button></div>`:'';
+ const banner=notifIds?`<div class="fband" style="--c:var(--acc,#b6f23a)"><span>Les news de ta notification</span><button id="clrNotif">Tout voir</button></div>`:tm?`<div class="fband" style="--c:${col(tm.col)}"><span>Les news de ${esc(tm.name)}</span><button id="clrTeam">Tout voir</button></div>`:'';
  let html='',cur='',curBig='';
  for(const i of list.slice(0,shown)){const t=tOf(i.team);const d=toD(i.date)||new Date();const lab=dayLabel(d);
   if(lab!==cur){if(cur)html+='</ul>';html+=`<h3 class="day">${esc(lab)}</h3><ul class="feed">`;cur=lab}
@@ -1225,13 +1228,13 @@ function renderGames(){if(view!=='games')return;
 let hideRead=false;try{hideRead=localStorage.getItem('hideRead')==='1'}catch(e){}
 let seenObs=null,seenT={},seenDirty=null;
 function markSeen(id){if(!id||read[id])return;read[id]=Date.now();const li=document.querySelector(`.item[data-id="${CSS.escape(id)}"]`);if(li){li.classList.remove('new');li.classList.add('seen')}
- clearTimeout(seenDirty);seenDirty=setTimeout(()=>{saveRead();renderCats();renderSports();try{renderSubs()}catch(e){}},700)}
+ clearTimeout(seenDirty);seenDirty=setTimeout(()=>{saveRead();updBadge();renderCats();renderSports();try{renderSubs()}catch(e){}},700)}
 function watchSeen(){if(!('IntersectionObserver' in window))return;if(seenObs)seenObs.disconnect();
  seenObs=new IntersectionObserver(es=>{for(const e of es){const id=e.target.dataset.id;
   if(e.isIntersecting&&e.intersectionRatio>=.6){seenT[id]=setTimeout(()=>markSeen(id),1500)}
   else{clearTimeout(seenT[id]);if(!e.isIntersecting&&e.boundingClientRect.bottom<80&&window.scrollY>0)markSeen(id)}}},{threshold:[0,.6]});
  document.querySelectorAll('#feed .item[data-id]').forEach(li=>seenObs.observe(li))}
-function saveRead(){const keep={};for(const i of items)if(read[i.id])keep[i.id]=read[i.id];read=keep;try{localStorage.setItem('fs-read',JSON.stringify(read))}catch(e){}}
+function saveRead(){setTimeout(()=>{try{updBadge()}catch(e){}},0);const keep={};for(const i of items)if(read[i.id])keep[i.id]=read[i.id];read=keep;try{localStorage.setItem('fs-read',JSON.stringify(read))}catch(e){}}
 try{const r=JSON.parse(localStorage.getItem('fs-read')||'{}');if(r&&typeof r==='object')read=r}catch(e){}
 $('today').textContent=wd(new Date(),{weekday:'long',day:'numeric',month:'long'});
 const toFeed=()=>{const el=$('tools');const y=el.getBoundingClientRect().top+window.scrollY-8;window.scrollTo({top:y,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})};
@@ -1256,7 +1259,7 @@ $('tbls').addEventListener('click',e=>{const g=e.target.closest('[data-skg]'),d=
 $('views').addEventListener('click',e=>{const b=e.target.closest('[data-vw]');if(!b)return;view=b.dataset.vw;all()});
 $('ess').addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(b)openNews(b.dataset.open)});
 $('cats').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;cat=b.dataset.c;shown=PAGE;all()});
-$('feed').addEventListener('click',e=>{if(e.target.closest('#clrTeam')){team=null;shown=PAGE;all();return}const b=e.target.closest('[data-open]');if(b)openNews(b.dataset.open)});
+$('feed').addEventListener('click',e=>{if(e.target.closest('#clrNotif')){notifIds=null;try{history.replaceState(null,'',location.pathname)}catch(er){}shown=PAGE;all();return}if(e.target.closest('#clrTeam')){team=null;shown=PAGE;all();return}const b=e.target.closest('[data-open]');if(b)openNews(b.dataset.open)});
 $('loupe').addEventListener('click',()=>{const el=$('srch');const c=el.classList.toggle('closed');if(!c)$('q').focus();else if(q){q='';$('q').value='';shown=PAGE;renderFeed()}});
 $('q').addEventListener('input',e=>{q=e.target.value;shown=PAGE;renderFeed()});
 $('morebtn').addEventListener('click',()=>{shown+=PAGE;renderFeed()});
@@ -1274,9 +1277,20 @@ async function load(){
    const sp=st&&st.spend;if(an&&sp&&!st.claudeOff){const f=x=>(+x||0).toFixed(2).replace('.',',')+' $';an.textContent+=` Dépensé ce mois : ${f(sp.month)} · depuis le début : ${f(sp.total)}`+(sp.credit?` · il reste environ ${f(Math.max(0,sp.credit-sp.total))} sur ${f(sp.credit)}.`:'.')}
    const w=$('aiWarn');if(w)w.hidden=!(st&&st.claudeOff)}
   if(d&&!isNaN(d)){upd.innerHTML='À jour<br><b></b>';upd.querySelector('b').textContent=ymd(d)===ymd(new Date())?hm(d):`${dayLabel(d).toLowerCase()} ${hm(d)}`}else upd.textContent='Première mise à jour en cours';
-  all();
+  if(notifIds){sport='all';team=null}
+  all();updBadge();
  }catch(e){upd.textContent='Impossible de charger les news pour le moment.'}
 }
+
+function updBadge(){try{const n=items.filter(i=>known(i)&&isNew(i)).length;if(navigator.setAppBadge){n?navigator.setAppBadge(n).catch(()=>{}):navigator.clearAppBadge().catch(()=>{})}}catch(e){}}
+(()=>{let x0=null,y0=null,ok=false;const v=$('vNews');
+ const scroller=el=>{for(let n=el;n&&n!==v;n=n.parentElement){if(n.scrollWidth>n.clientWidth+4&&/(auto|scroll)/.test(getComputedStyle(n).overflowX))return true}return false};
+ v.addEventListener('touchstart',e=>{const t=e.touches[0];ok=(sport==='foot'||sport==='hockey')&&!notifIds&&!scroller(e.target);x0=t.clientX;y0=t.clientY},{passive:true});
+ v.addEventListener('touchend',e=>{if(x0===null||!ok){x0=null;return}const t=e.changedTouches[0];const dx=t.clientX-x0,dy=t.clientY-y0;x0=null;
+  if(Math.abs(dx)>70&&Math.abs(dx)>2*Math.abs(dy)){stepClub(dx<0?1:-1);window.scrollTo({top:0,behavior:'smooth'})}},{passive:true})})();
+(()=>{const b=document.createElement('button');b.id='totop';b.type='button';b.setAttribute('aria-label','Haut de page');b.innerHTML='<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 14l6-6 6 6"/></svg>';b.hidden=true;document.body.appendChild(b);
+ b.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));let tk=0;window.addEventListener('scroll',()=>{if(tk)return;tk=requestAnimationFrame(()=>{tk=0;b.hidden=window.scrollY<1400||!$('sheet').hidden})},{passive:true})})();
+addEventListener('hashchange',()=>{const m=String(location.hash).match(/notif=([\w,.-]+)/);if(!m)return;notifIds=m[1].split(',').filter(Boolean);sport='all';team=null;shown=PAGE;load();window.scrollTo({top:0})});
 load();
 upd.addEventListener('click',()=>{upd.textContent='Actualisation…';load()});
 // comme une app : tirer vers le bas en haut de page pour actualiser

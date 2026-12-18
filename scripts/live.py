@@ -96,7 +96,8 @@ def notify():
     body = {"topic": topic, "title": f"News Sport · {names[str(slot)]}", "message": "\n".join(lines),
             "tags": ["newspaper"], "priority": 3}
     try:
-        if send_push(body["title"], body["message"]) == 0:  # pas (encore) de notif dans l'appli : ntfy
+        if send_push(body["title"], body["message"], url="./#notif=" + ",".join(n["id"] for n in pick),
+                     badge=len(pick)) == 0:  # pas (encore) de notif dans l'appli : ntfy
             req = urllib.request.Request("https://ntfy.sh/", data=json.dumps(body).encode("utf-8"),
                                          headers={"Content-Type": "application/json", "User-Agent": UA})
             urllib.request.urlopen(req, timeout=20).read()
@@ -232,7 +233,7 @@ def publish_pubkey():
         print(f"! cle publique: {e}", file=sys.stderr)
 
 
-def send_push(title, body, subs=None):
+def send_push(title, body, subs=None, url="./", badge=0):
     key = os.environ.get("VAPID_PRIVATE", "").strip()
     db = load("push.json", {"subs": []})
     subs = db["subs"] if subs is None else subs
@@ -244,7 +245,7 @@ def send_push(title, body, subs=None):
         print(f"! pywebpush: {e}", file=sys.stderr)
         return 0
     ok, dead = 0, set()
-    data = json.dumps({"title": title, "body": body, "url": "./"}, ensure_ascii=False)
+    data = json.dumps({"title": title, "body": body, "url": url, "badge": badge}, ensure_ascii=False)
     for sub in subs:
         try:
             webpush(sub, data, vapid_private_key=key, ttl=6 * 3600,
