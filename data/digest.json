@@ -1,29 +1,28 @@
 {
  "bayern": {
-  "text": "Le Bayern accueille Werder Brême vendredi soir pour le dernier match à domicile de l'année en Bundesliga. Robert Lewandowski pourrait revenir au Bayern en prêt pour remplacer Harry Kane, blessé. Michael Olise est toujours attendu sur une prolongation jusqu'en 2029.",
-  "at": "2026-12-18T07:03:17Z",
-  "key": "40d59fc71a",
+  "text": "Lewandowski se dit prêt à aider le Bayern en prêt, mais reconnaît un scénario difficile à mettre en œuvre. Harry Kane est blessé et son investissement dans Reflo tourne au fiasco. Un homme perché sur un mât au centre d'entraînement réclamait Joshua Kimmich et Vincent Kompany.",
+  "at": "2026-12-18T08:06:48Z",
+  "key": "633d0eb6dc",
   "n": 10,
   "ids": [
-   "bayern-3cde3db067",
+   "bayern-54dec075f6",
+   "bayern-7a8c879afa",
+   "bayern-c580af7c01",
    "bayern-9f0cae2495",
-   "bayern-0ad80be98c",
-   "bayern-9d7267b89b",
+   "bayern-163d02bde6",
+   "bayern-51298ed19e",
    "bayern-b7770b7d51",
-   "bayern-0324a5f778",
    "bayern-9cf369e37f",
    "bayern-35325e2d2b",
-   "bayern-82e9fe2266",
-   "bayern-cd35e27adb"
+   "bayern-82e9fe2266"
   ]
  },
  "spurs": {
-  "text": "Tottenham affronte Anfield pour son 3e déplacement cette année après une reprise à Hotspur Way. Dominic Solanke en difficulté contre Hull pousse le club à recruter un attaquant en janvier, Samu Aghehowa (FC Porto) étant ciblé. Omar Marmoush pourrait rester à 60 M£ sous condition.",
-  "at": "2026-12-18T07:03:17Z",
-  "key": "86f7dce0da",
+  "text": "Tottenham reprend l'entraînement à Hotspur Way avant son déplacement à Anfield face à Liverpool ce week-end, Tonali pourrait revenir. Le club cherche un attaquant en janvier après la défaite 2-0 face à Hull, et Omar Marmoush pourrait rester pour 60 millions de livres sous une condition.",
+  "at": "2026-12-18T08:06:48Z",
+  "key": "568c5a8e83",
   "n": 10,
   "ids": [
-   "spurs-218288f2d4",
    "spurs-88b84779fb",
    "spurs-37d1d86181",
    "spurs-03f4c31d16",
@@ -32,23 +31,21 @@
    "spurs-f648043d7d",
    "spurs-10a34e7633",
    "spurs-1e2c92bea1",
-   "spurs-e597409f3f"
+   "spurs-e597409f3f",
+   "spurs-beabc65505"
   ]
  },
  "benfica": {
-  "text": "Benfica s'est imposé 3-1 face à Tondela en Coupe du Portugal. Sokhna Nogaye Pene Tall a signé pour quatre ans au SL Benfica en provenance de l'AS Bambey. Jakub Kaminski reste à Benfica, Marco Silva fermant la porte à un départ en janvier.",
-  "at": "2026-12-18T07:03:17Z",
-  "key": "11d502bdb4",
-  "n": 8,
+  "text": "Benfica s'impose 3-1 face à Tondela en Coupe du Portugal après une remontée en seconde mi-temps, Prestianni et Pavlidis étant cités parmi les artisans. Le club porte plainte contre la Ligue sur la centralisation des droits TV, estimant perdre plusieurs millions d'euros par an. Jakub Kaminski reste à Benfica, Marco Silva fermant la porte à un départ en janvier.",
+  "at": "2026-12-18T08:06:48Z",
+  "key": "767f6b33fe",
+  "n": 5,
   "ids": [
-   "benfica-066167798e",
    "benfica-2eefccdd66",
    "benfica-811a72607a",
-   "benfica-2addb05122",
    "benfica-097e4917d8",
    "benfica-8d7cb7418c",
-   "benfica-dc6e48017f",
-   "benfica-4f679cda00"
+   "benfica-dc6e48017f"
   ]
  },
  "nl": {
@@ -74,6 +71,16 @@
    "stuttgart-4e6cb923de",
    "stuttgart-00843062e9",
    "stuttgart-bfe256b4df"
+  ]
+ },
+ "lhc": {
+  "text": "Le LHC a plus que divisé par deux sa moyenne de buts encaissés ces dernières semaines et se déplace à Langnau vendredi avant de recevoir Lugano samedi. Austin Czarnik a prolongé jusqu'au terme de la saison 2027-2028.",
+  "at": "2026-12-18T08:06:48Z",
+  "key": "356267bcff",
+  "n": 2,
+  "ids": [
+   "lhc-8ffd33d7fc",
+   "lhc-391dc3297c"
   ]
  }
 }
