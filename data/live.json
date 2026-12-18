@@ -4,23 +4,23 @@
   "away": "Lausanne HC",
   "h": 3,
   "a": 1,
-  "state": "in",
-  "status": "end",
+  "state": "post",
+  "status": "finished",
   "ot": false,
   "so": false,
   "date": "2026-12-18T18:45:00Z",
-  "at": "2026-12-18T20:55:29Z"
+  "at": "2026-12-18T21:21:53Z"
  },
  "zsc": {
   "home": "ZSC Lions",
   "away": "SC Bern",
   "h": 2,
-  "a": 1,
+  "a": 3,
   "state": "in",
-  "status": "thirdThirdRunning",
-  "ot": false,
+  "status": "end",
+  "ot": true,
   "so": false,
   "date": "2026-12-18T18:45:00Z",
-  "at": "2026-12-18T20:55:29Z"
+  "at": "2026-12-18T21:21:53Z"
  }
 }
