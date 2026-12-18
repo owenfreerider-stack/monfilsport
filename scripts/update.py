@@ -1763,8 +1763,6 @@ def ai_rewrite(news, cache, teams, limit=30):
                     break
         if c and int(c.get("b", 1)) < bucket and not c.get("drop"):
             c = None  # de nouveaux journaux se sont ajoutes : un resume plus complet vaut la peine
-        if not c and not AI_PAID:
-            continue  # pas de nouvelle depense ce passage-ci : elle sera resumee au prochain passage paye
         if c:  # deja paye lors d'un passage precedent (la news a ete reconstruite) : on reprend la reponse gratuitement
             d["ai"], d["aiv"], d["aib"] = key, 2, max(bucket, int(c.get("b", 1)))
             if c.get("drop"):
@@ -1780,7 +1778,7 @@ def ai_rewrite(news, cache, teams, limit=30):
             continue
         try:
             r = ai_call(AI_PROMPT.format(team=names.get(d["team"], d["team"]), games=men_games(d["team"]), title=d.get("orig") or d["title"],
-                                         texts="\n\n".join(parts)[:2600]))
+                                         texts="\n\n".join(parts)[:(2600 if len(parts) == 1 else 4000)]))
         except AIBusy as e:
             AI_STATE["blocked"] = True
             print(f"  ! IA: {e}", file=sys.stderr)
@@ -1809,7 +1807,7 @@ def ai_rewrite(news, cache, teams, limit=30):
         if vague_title(t):  # titre trop vague : on redemande une fois, avec un fait precis
             try:
                 r2 = ai_call(AI_PROMPT.format(team=names.get(d["team"], d["team"]), games=men_games(d["team"]), title=d.get("orig") or d["title"],
-                                              texts="\n\n".join(parts)[:2600]) +
+                                              texts="\n\n".join(parts)[:(2600 if len(parts) == 1 else 4000)]) +
                              f"\nATTENTION : le titre « {t} » est trop vague. Donne un titre avec le fait precis le plus important "
                              "(qui, quoi : un nom de joueur, un score, un transfert, une blessure...).")
                 if isinstance(r2, dict) and r2.get("titre") and not vague_title(r2["titre"]):
@@ -2993,7 +2991,7 @@ def main():
         load_ai_cache()
         global AI_PAID
         AI_PAID = ai_paid_turn()
-        print("IA payante ce passage" if AI_PAID else "IA : passage gratuit (reponses deja payees seulement)")
+        print("IA : resume du jour ce passage" if AI_PAID else "IA : resume du jour au prochain passage")
         try:
             save("news.json", apply_saved_merges(load("news.json", [])))
         except Exception as e:
@@ -3001,8 +2999,6 @@ def main():
         save("news.json", ai_rewrite(load("news.json", []), load("articles.json", {}), teams))
         save("ai_cache.json", AI_CACHE)
         try:
-            if not AI_PAID:
-                raise StopIteration
             save("news.json", ai_dedupe(load("news.json", []), teams))
             # les news qui viennent d'etre regroupees : un seul resume complet avec les infos de tous les journaux
             save("news.json", ai_rewrite(load("news.json", []), load("articles.json", {}), teams))
