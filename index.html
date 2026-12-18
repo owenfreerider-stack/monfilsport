@@ -784,6 +784,7 @@ body.dense .item.nc.big .ex{display:none}
 body.dense .item.nc .nc-tag{display:none}
 body.dense .feed{gap:6px}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+.hidnote{display:block;width:100%;margin:0 0 8px;padding:10px 12px;border-radius:12px;border:1px dashed color-mix(in srgb,var(--gold,#d4af37) 60%,transparent);background:transparent;color:var(--soft);font:600 13px system-ui,sans-serif;text-align:left;cursor:pointer}
 </style>
 </head>
 <body>
@@ -831,7 +832,7 @@ body.dense .feed{gap:6px}
   <h3 class="set-t">Notifications</h3>
   <div class="ntf"><p>Le point des news à <b>8h · 12h · 16h · 20h</b>, directement dans News Sport. Gratuit.</p>
   <button type="button" class="allr big" id="pushOn">🔔 Activer les notifications</button>
-  <p class="set-note" id="pushMsg" style="text-align:left;margin:6px 0 0"></p><p class="set-note" style="text-align:left;margin:4px 0 0;opacity:.5;font-size:11px">Version 33</p>
+  <p class="set-note" id="pushMsg" style="text-align:left;margin:6px 0 0"></p><p class="set-note" style="text-align:left;margin:4px 0 0;opacity:.5;font-size:11px">Version 34</p>
   <details style="margin-top:8px"><summary style="font-size:13px;opacity:.75">Ou avec l'appli ntfy</summary><p style="font-size:13px;margin:6px 0 0">Dans ntfy, touche <b>+</b> et entre : <code id="ntfT">newssport-1fc91f05</code> <button type="button" class="ntf-c" id="ntfC">Copier</button></p></details></div>
   <h3 class="set-t">Affichage</h3>
   <div class="seg" id="themeSeg" role="group" aria-label="Thème"><button type="button" data-th="auto">Auto</button><button type="button" data-th="dark">Sombre</button><button type="button" data-th="light">Clair</button></div>
@@ -1072,10 +1073,13 @@ function renderFeed(){
  let list=items.filter(i=>notifIds?notifIds.includes(i.id):known(i)&&inSel(i)&&catOk(i,cat)&&(!hideRead||!read[i.id]||nq||(Date.now()-read[i.id])<6e5)&&(!nq||norm(i.title+' '+(i.orig||'')+' '+(i.summary||'')+' '+i.source+' '+moreOf(i).map(m=>m.title+' '+m.source).join(' ')).includes(nq))).sort((a,b)=>String(b.date).localeCompare(String(a.date)));
  if(notifIds&&!list.length){notifIds=null;return renderFeed()}
  $('morebtn').hidden=list.length<=shown;
+ if(!list.length&&hideRead&&!nq&&!notifIds){const nh=items.filter(i=>known(i)&&inSel(i)&&catOk(i,cat)&&read[i.id]).length;if(nh){lastList=[];$('feed').innerHTML=`<p class="empty">Tout est lu ✓</p><button class="hidnote" id="showRead">${nh} news déjà vue${nh>1?'s':''} cachée${nh>1?'s':''} · Afficher</button>`;return}}
  if(!list.length){lastList=[];$('feed').innerHTML=`<p class="empty">${q?'Aucune news ne correspond à cette recherche.':items.length?'Aucune news pour ce filtre.':'Les premières news arrivent à la prochaine mise à jour.'}</p>`;return}
  lastList=list;
  const tm=team&&(team.startsWith('g:')?{name:team.slice(2),col:'#2b3640'}:tOf(team));
- const banner=notifIds?`<div class="fband" style="--c:var(--acc,#b6f23a)"><span>Les news de ta notification</span><button id="clrNotif">Tout voir</button></div>`:tm?`<div class="fband" style="--c:${col(tm.col)}"><span>Les news de ${esc(tm.name)}</span><button id="clrTeam">Tout voir</button></div>`:'';
+ const nHid=(!notifIds&&hideRead&&!nq)?items.filter(i=>known(i)&&inSel(i)&&catOk(i,cat)&&read[i.id]&&(Date.now()-read[i.id])>=6e5).length:0;
+ const hidNote=nHid?`<button class="hidnote" id="showRead">${nHid} news déjà vue${nHid>1?'s':''} cachée${nHid>1?'s':''} · Afficher</button>`:'';
+ const banner=hidNote+(notifIds?`<div class="fband" style="--c:var(--acc,#b6f23a)"><span>Les news de ta notification</span><button id="clrNotif">Tout voir</button></div>`:tm?`<div class="fband" style="--c:${col(tm.col)}"><span>Les news de ${esc(tm.name)}</span><button id="clrTeam">Tout voir</button></div>`:'');
  let html='',cur='',curBig='';
  for(const i of list.slice(0,shown)){const t=tOf(i.team);const d=toD(i.date)||new Date();const lab=dayLabel(d);
   if(lab!==cur){if(cur)html+='</ul>';html+=`<h3 class="day">${esc(lab)}</h3><ul class="feed">`;cur=lab}
@@ -1313,7 +1317,7 @@ $('tbls').addEventListener('click',e=>{const g=e.target.closest('[data-skg]'),d=
 $('views').addEventListener('click',e=>{const b=e.target.closest('[data-vw]');if(!b)return;view=b.dataset.vw;all()});
 $('ess').addEventListener('click',e=>{const b=e.target.closest('[data-open]');if(b)openNews(b.dataset.open)});
 $('cats').addEventListener('click',e=>{const b=e.target.closest('[data-c]');if(!b)return;cat=b.dataset.c;shown=PAGE;all()});
-$('feed').addEventListener('click',e=>{if(e.target.closest('#clrNotif')){notifIds=null;try{history.replaceState(null,'',location.pathname)}catch(er){}shown=PAGE;all();return}if(e.target.closest('#clrTeam')){team=null;shown=PAGE;all();return}const b=e.target.closest('[data-open]');if(b)openNews(b.dataset.open)});
+$('feed').addEventListener('click',e=>{if(e.target.closest('#showRead')){hideRead=false;try{localStorage.setItem('hideRead','0')}catch(er){}$('hideReadT').checked=false;all();return}if(e.target.closest('#clrNotif')){notifIds=null;try{history.replaceState(null,'',location.pathname)}catch(er){}shown=PAGE;all();return}if(e.target.closest('#clrTeam')){team=null;shown=PAGE;all();return}const b=e.target.closest('[data-open]');if(b)openNews(b.dataset.open)});
 $('loupe').addEventListener('click',()=>{const el=$('srch');const c=el.classList.toggle('closed');if(!c)$('q').focus();else if(q){q='';$('q').value='';shown=PAGE;renderFeed()}});
 $('q').addEventListener('input',e=>{q=e.target.value;shown=PAGE;renderFeed()});
 $('morebtn').addEventListener('click',()=>{shown+=PAGE;renderFeed()});
