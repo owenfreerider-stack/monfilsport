@@ -753,6 +753,19 @@ body.clubbed .top{border-bottom-color:color-mix(in srgb,var(--club) 45%,transpar
 .nc-img.noimg .phl img{position:static;width:54%;height:54%;object-fit:contain;filter:drop-shadow(0 4px 10px rgba(0,0,0,.35))}
 .item.nc.big .nc-img.noimg .phl img{width:30%;height:30%}
 .nc-img.noimg .phl+.ph{display:none}
+/* v32 : en-tete fin qui se cache en descendant, pastille "non lu" retiree (le contour suffit) */
+.top{padding-top:8px;padding-bottom:8px;margin-bottom:6px;transition:transform .25s ease}
+.top h1{font-size:23px;white-space:nowrap}
+.top .today{font-size:12px;margin-top:1px}
+.top .upd{font-size:11.5px;white-space:nowrap;text-align:right;line-height:1.2}
+.top .upd b{font-weight:700}
+body.hidetop .top{transform:translateY(calc(-100% - env(safe-area-inset-top,0px) - 8px))}
+.item.nc.new h3::before,.item.new h3::before{display:none}
+.top .today{white-space:nowrap}
+.top .tright{display:flex;align-items:center;gap:10px;min-width:0}
+.top .upd{max-width:42vw;overflow:hidden;text-overflow:ellipsis}
+.liv{white-space:nowrap;font-size:12px!important;padding:3px 6px!important}
+.cd:empty{display:none}
 </style>
 </head>
 <body>
@@ -800,7 +813,7 @@ body.clubbed .top{border-bottom-color:color-mix(in srgb,var(--club) 45%,transpar
   <h3 class="set-t">Notifications</h3>
   <div class="ntf"><p>Le point des news à <b>8h · 12h · 16h · 20h</b>, directement dans News Sport. Gratuit.</p>
   <button type="button" class="allr big" id="pushOn">🔔 Activer les notifications</button>
-  <p class="set-note" id="pushMsg" style="text-align:left;margin:6px 0 0"></p><p class="set-note" style="text-align:left;margin:4px 0 0;opacity:.5;font-size:11px">Version 31</p>
+  <p class="set-note" id="pushMsg" style="text-align:left;margin:6px 0 0"></p><p class="set-note" style="text-align:left;margin:4px 0 0;opacity:.5;font-size:11px">Version 32</p>
   <details style="margin-top:8px"><summary style="font-size:13px;opacity:.75">Ou avec l'appli ntfy</summary><p style="font-size:13px;margin:6px 0 0">Dans ntfy, touche <b>+</b> et entre : <code id="ntfT">newssport-1fc91f05</code> <button type="button" class="ntf-c" id="ntfC">Copier</button></p></details></div>
   <h3 class="set-t">News lues</h3>
   <button class="allr big" id="allread">✓ Tout marquer comme lu</button>
@@ -958,7 +971,7 @@ function renderToday(){renderLast();const el=$('todayBox');if(sport!=='all'){el.
   if(t.sport==='ski'){(m.races||[]).forEach(r=>{const d=toD(r.date);if(d&&ymd(d)===td&&phase(r.date,'ski')!=='gone')ev.push({t,d,timed:hasTime(r.date),ph:phase(r.date,'ski'),txt:`${r.label} · ${r.who}`,tv:r.tv})})}
   else{const n=m.next;const d=n&&toD(n.date);if(d&&ymd(d)===td&&n.opp&&(phase(n.date,t.sport)!=='gone'||(LIVE[t.id]&&LIVE[t.id].state!=='pre')))ev.push({t,d,timed:hasTime(n.date),ph:phase(n.date,t.sport),txt:n.home===false?`${shortName(n.opp)} – ${shortName(t.name)}`:`${shortName(t.name)} – ${shortName(n.opp)}`,tv:n.tv})}}
  ev.sort((a,b)=>a.d-b.d);
- el.innerHTML=ev.length?`<section class="tday"><h3>Jour de match</h3>${ev.map(e=>`<div class="td-r" style="--c:${col(e.t.col)}"><b>${(()=>{const L=LIVE[e.t.id];if(L&&L.state==='in')return `<em class="liv">DIRECT</em>${L.clock?`<small class="lclk">${esc(L.clock)}</small>`:''}`;if(L&&L.state==='post')return '<small class="lfin">Terminé</small>';return e.ph==='live'?'<em class="liv">EN DIRECT</em>':e.timed?hm(e.d):''})()}</b><div class="td-m"><span>${esc(e.txt)}</span>${e.tv?`<small><svg class="tvi" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><rect x="3" y="5.5" width="18" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 20.5h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg> ${esc(e.tv)}</small>`:''}</div>${(()=>{const L=LIVE[e.t.id];if(L&&L.state!=='pre'&&L.h!=null&&L.a!=null)return `<i class="lsc${L.state==='in'?' on':''}">${esc(L.h)}<small>–</small>${esc(L.a)}</i>`;return e.ph!=='live'&&e.timed?`<i class="cd">${esc(countdown(e.d))}</i>`:''})()}</div>`).join('')}</section>`:''}
+ el.innerHTML=ev.length?`<section class="tday"><h3>Jour de match</h3>${ev.map(e=>`<div class="td-r" style="--c:${col(e.t.col)}"><b>${(()=>{const L=LIVE[e.t.id];if(L&&L.state==='in')return `<em class="liv">DIRECT</em>${L.clock?`<small class="lclk">${esc(L.clock)}</small>`:''}`;if(L&&L.state==='post')return '<small class="lfin">Terminé</small>';return e.ph==='live'?'<em class="liv">DIRECT</em>':e.timed?hm(e.d):''})()}</b><div class="td-m"><span>${esc(e.txt)}</span>${e.tv?`<small><svg class="tvi" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><rect x="3" y="5.5" width="18" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 20.5h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg> ${esc(e.tv)}</small>`:''}</div>${(()=>{const L=LIVE[e.t.id];if(L&&L.state!=='pre'&&L.h!=null&&L.a!=null)return `<i class="lsc${L.state==='in'?' on':''}">${esc(L.h)}<small>–</small>${esc(L.a)}</i>`;return e.ph!=='live'&&e.timed?`<i class="cd">${esc(countdown(e.d))}</i>`:''})()}</div>`).join('')}</section>`:''}
 function renderHero(){const el=$('hero');const done=()=>{$('agenda').classList.toggle('gone',!!el.innerHTML)};setTimeout(done,0);
  if(sport==='ski'&&view!=='skiers'){const m=matches.ski||{};const rs=(Array.isArray(m.races)?m.races:[]).filter(x=>upcoming(x.date,'ski')).sort((a,b)=>String(a.date).localeCompare(String(b.date)));const r=rs[0];const d=r&&toD(r.date);const t=tOf('ski')||{col:'#14508c'};
   const lead=g=>{const T=tables['ski_'+g];const l=T&&T.disc&&T.disc.ALL||[];return l.slice(0,3).map(x=>`<li><b>${esc(x.rank)}</b><span>${esc(String(x.name).replace(/^(\S)\S*\s+/,'$1. '))}</span><em>${esc(x.pts)}</em></li>`).join('')};
@@ -977,7 +990,7 @@ function renderHero(){const el=$('hero');const done=()=>{$('agenda').classList.t
  let lastH='<span class="none">—</span>';if(L){const sc=String(L.score||'').split('-');const [a,b]=L.home===false?[sc[1],sc[0]]:[sc[0],sc[1]];const p=pair(L.home,L.opp,logoOf(L.opp));
   lastH=`<div class="vs3">${p[0]}<b class="sc">${esc(a||'')}<small>-</small>${esc(b||'')}</b>${p[1]}</div><span class="h-meta">${L.result?`<em class="res ${esc(L.result)}">${L.result==='V'?'Victoire':L.result==='N'?'Nul':'Défaite'}</em>`:''}${ld?esc(dayLabel(ld)):''}</span>`}
  let nextH='<span class="none">Pas encore annoncé</span>';if(N&&nd){const p=pair(N.home,N.opp,logoOf(N.opp));
-  nextH=`<div class="vs3">${p[0]}<b class="sc t">${live?'<em class="liv">EN DIRECT</em>':hasTime(N.date)?hm(nd):'—'}</b>${p[1]}</div><span class="h-meta"><strong>${esc(until(nd,false))}</strong></span>${N.tv?`<span class="tvb"><svg class="tvi" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><rect x="3" y="5.5" width="18" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 20.5h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg> ${esc(N.tv)}</span>`:''}`}
+  nextH=`<div class="vs3">${p[0]}<b class="sc t">${live?'<em class="liv">DIRECT</em>':hasTime(N.date)?hm(nd):'—'}</b>${p[1]}</div><span class="h-meta"><strong>${esc(until(nd,false))}</strong></span>${N.tv?`<span class="tvb"><svg class="tvi" viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><rect x="3" y="5.5" width="18" height="12" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M9 20.5h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg> ${esc(N.tv)}</span>`:''}`}
  const sl=swipeList();const si=sl.findIndex(z=>z.id===t.id);
  const nav=false?`<div class="h-nav"><button data-step="-1" aria-label="Club précédent">‹</button><span>${sl.map((z,k)=>`<i class="${k===si?'on':''}" style="--d:${col(z.col)}"></i>`).join('')}</span><button data-step="1" aria-label="Club suivant">›</button></div>`:'';
  el.innerHTML=`<section class="hero" style="--c:${col(t.col)};--c2:${col(t.col2||t.col)}"><div class="h-top">${crestHTML(t)}<div><h2>${esc(t.name)}</h2><p>${esc(t.league||'')}${x?` · <b>${ord(x.r.rank)}</b> · ${esc(x.r.pts)} pts`:''}</p>${f.length?`<p class="h-frm">Forme ${formHTML(f)}</p>`:''}</div></div>
@@ -1295,7 +1308,7 @@ async function load(){
   {const an=$('aiNote');if(an){an.textContent=st&&st.claudeOff?"⚠️ Le crédit Claude est épuisé : les titres et résumés sont écrits par Gemini (gratuit, un peu moins bien) en attendant. Pour revenir à Claude : platform.claude.com → Facturation → Acheter des crédits. Ça repart tout seul à la mise à jour suivante.":(st&&st.ai==='Claude'?"✅ Écrits par Claude. Crédit OK.":st&&st.ai==='Gemini'?"Écrits par Gemini (gratuit).":"Écrits automatiquement à chaque mise à jour.")}
    const sp=st&&st.spend;if(an&&sp&&!st.claudeOff){const f=x=>(+x||0).toFixed(2).replace('.',',')+' $';an.textContent+=` Dépensé ce mois : ${f(sp.month)} · depuis le début : ${f(sp.total)}`+(sp.credit?` · il reste environ ${f(Math.max(0,sp.credit-sp.total))} sur ${f(sp.credit)}.`:'.')}
    const w=$('aiWarn');if(w)w.hidden=!(st&&st.claudeOff)}
-  if(d&&!isNaN(d)){upd.innerHTML='À jour<br><b></b>';upd.querySelector('b').textContent=ymd(d)===ymd(new Date())?hm(d):`${dayLabel(d).toLowerCase()} ${hm(d)}`}else upd.textContent='Première mise à jour en cours';
+  if(d&&!isNaN(d)){upd.innerHTML='À jour · <b></b>';upd.querySelector('b').textContent=ymd(d)===ymd(new Date())?hm(d):`${dayLabel(d).toLowerCase()} ${hm(d)}`}else upd.textContent='Première mise à jour en cours';
   if(notifIds){sport='all';team=null}
   all();updBadge();
  }catch(e){upd.textContent='Impossible de charger les news pour le moment.'}
@@ -1309,6 +1322,8 @@ function updBadge(){try{const n=items.filter(i=>known(i)&&isNew(i)).length;if(na
   if(Math.abs(dx)>70&&Math.abs(dx)>2*Math.abs(dy)){stepClub(dx<0?1:-1);window.scrollTo({top:0,behavior:'smooth'})}},{passive:true})})();
 (()=>{const b=document.createElement('button');b.id='totop';b.type='button';b.setAttribute('aria-label','Haut de page');b.innerHTML='<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 14l6-6 6 6"/></svg>';b.hidden=true;document.body.appendChild(b);
  b.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));let tk=0;window.addEventListener('scroll',()=>{if(tk)return;tk=requestAnimationFrame(()=>{tk=0;b.hidden=window.scrollY<1400||!$('sheet').hidden})},{passive:true})})();
+(()=>{let last=0,tk=0;window.addEventListener('scroll',()=>{if(tk)return;tk=requestAnimationFrame(()=>{tk=0;const y=window.scrollY;
+ if(y<120||y<last-6)document.body.classList.remove('hidetop');else if(y>last+6)document.body.classList.add('hidetop');last=y})},{passive:true})})();
 addEventListener('hashchange',()=>{const m=String(location.hash).match(/notif=([\w,.-]+)/);if(!m)return;notifIds=m[1].split(',').filter(Boolean);sport='all';team=null;shown=PAGE;load();window.scrollTo({top:0})});
 load();
 upd.addEventListener('click',()=>{upd.textContent='Actualisation…';load()});
