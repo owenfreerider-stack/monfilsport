@@ -1624,6 +1624,14 @@ def vague_title(t):
     t = t or ""
     return bool(GENERIC_T.search(t)) and not re.search(r"\d|[A-ZÀ-Ý][a-zà-ÿ]+\s+[A-ZÀ-Ý][a-zà-ÿ]+", re.sub(r"^\S+\s*", "", t).replace("VfB Stuttgart", "").replace("FC Bayern", "").replace("Lausanne HC", "").replace("Crystal Palace", "").replace("ZSC Lions", ""))
 
+AI_CACHE = {}  # reponses de l'IA deja payees (data/ai_cache.json), gardees 10 jours
+
+def load_ai_cache():
+    global AI_CACHE
+    AI_CACHE = load("ai_cache.json", {})
+    lim = (datetime.now(timezone.utc) - timedelta(days=10)).strftime("%Y-%m-%d")
+    AI_CACHE = {k: v for k, v in AI_CACHE.items() if isinstance(v, dict) and v.get("at", "") >= lim}
+
 MEN_GAMES = None
 def men_games(tid):
     """Liste courte des adversaires de l'equipe premiere masculine (pour reperer le foot / hockey feminin)."""
@@ -1724,6 +1732,18 @@ def ai_rewrite(news, cache, teams, limit=30):
         key = hashlib.sha1((d.get("orig") or "").encode()).hexdigest()[:12]  # une seule fois par article
         if d.get("ai") and d.get("aiv") == 2 and not vague_title(d["title"]):
             continue  # deja ecrit par l'IA (version actuelle) : on ne repaie pas
+        c = AI_CACHE.get(key)
+        if c:  # deja paye lors d'un passage precedent (la news a ete reconstruite) : on reprend la reponse gratuitement
+            d["ai"], d["aiv"] = key, 2
+            if c.get("drop"):
+                d["drop"] = 1
+                continue
+            if c.get("t"):
+                d["title"] = c["t"]
+            if c.get("s"):
+                d["summary"] = c["s"]
+                d.pop("noread", None)
+            continue
         try:
             r = ai_call(AI_PROMPT.format(team=names.get(d["team"], d["team"]), games=men_games(d["team"]), title=d.get("orig") or d["title"],
                                          texts="\n\n".join(parts)[:3000]))
@@ -1741,8 +1761,10 @@ def ai_rewrite(news, cache, teams, limit=30):
         done += 1
         d["ai"] = key
         d["aiv"] = 2
+        AI_CACHE[key] = {"at": datetime.now(timezone.utc).strftime("%Y-%m-%d")}
         if r.get("garder") is False:
             d["drop"] = 1
+            AI_CACHE[key]["drop"] = 1
             continue
         t, sm = str(r.get("titre") or "").strip(), str(r.get("resume") or "").strip()
         if vague_title(t):  # titre trop vague : on redemande une fois, avec un fait precis
@@ -1756,6 +1778,7 @@ def ai_rewrite(news, cache, teams, limit=30):
                     sm = str(r2.get("resume") or sm).strip()
                 else:
                     d["drop"] = 1  # rien de precis a dire (blog, page d'actualites) : on retire la news
+                    AI_CACHE[key]["drop"] = 1
                     continue
             except Exception:
                 t = ""
@@ -1763,9 +1786,11 @@ def ai_rewrite(news, cache, teams, limit=30):
         if 25 <= len(t) <= 140:
             d.setdefault("orig", d["title"])
             d["title"] = t.rstrip(".")
+            AI_CACHE[key]["t"] = d["title"]
         if len(sm) >= 60:
             d["summary"] = sm
             d.pop("noread", None)
+            AI_CACHE[key]["s"] = sm
         time.sleep(0.3 if AI_KEY else 4)
     print(f"IA ({'Claude' if AI_KEY else 'Gemini ' + (GEM_MODELS[0] if GEM_MODELS else '?')}): {done} news reecrites"
           f" (jetons lus {AI_STATE.get('in', 0)}, ecrits {AI_STATE.get('out', 0)})")
@@ -1779,6 +1804,37 @@ Trouve les news qui racontent LA MEME information (meme fait, meme match, meme t
 sont ecrites differemment ou dans d'autres langues. Deux news sur le meme joueur mais avec des faits differents ne sont
 PAS la meme information. Reponds uniquement avec un objet JSON : {{"groupes": [[numeros des news identiques], ...]}}
 (seulement les groupes d'au moins 2 news ; {{"groupes": []}} s'il n'y a aucun doublon)."""
+
+def merge_into(head, b):
+    c = {k: b[k] for k in ("id", "title", "source", "site", "url", "link", "date", "desc") if b.get(k)}
+    head.setdefault("more", []).append(c)
+    head["more"].extend(b.get("more", []))
+    if not head.get("img") and b.get("img"):
+        head["img"] = b["img"]
+    b["drop"] = 1
+
+def apply_saved_merges(news):
+    """Les doublons deja trouves par l'IA restent regroupes a chaque passage (sans repayer)."""
+    seen = load("dedupe.json", {})
+    pairs = seen.get("pairs", {})
+    lim = (datetime.now(timezone.utc) - timedelta(days=10)).strftime("%Y-%m-%d")
+    pairs = {k: v for k, v in pairs.items() if isinstance(v, list) and v[1] >= lim}
+    by_id = {d["id"]: d for d in news}
+    n = 0
+    for child, (head_id, _) in pairs.items():
+        while head_id in pairs and pairs[head_id][0] != head_id:  # chaine a -> b -> c
+            head_id = pairs[head_id][0]
+            if head_id == child:
+                break
+        b, h = by_id.get(child), by_id.get(head_id)
+        if b and h and b is not h and not b.get("drop") and not h.get("drop"):
+            merge_into(h, b)
+            n += 1
+    seen["pairs"] = pairs
+    save("dedupe.json", seen)
+    if n:
+        print(f"doublons deja connus regroupes: {n}")
+    return [d for d in news if not d.get("drop")]
 
 def ai_dedupe(news, teams):
     """Dernier filet contre les doublons : l'IA lit les titres de chaque club et regroupe ceux qui disent la meme chose."""
@@ -1800,12 +1856,7 @@ def ai_dedupe(news, teams):
         if len(mine) < 2:
             continue
         key = hashlib.sha1("|".join(sorted(d["id"] for d in mine)).encode()).hexdigest()[:10]
-        last = seen.get(t["id"] + ":at", "2000-01-01T00:00:00+00:00")
-        try:
-            recent = now - datetime.fromisoformat(last) < timedelta(hours=3)
-        except Exception:
-            recent = False
-        if seen.get(t["id"]) == key or recent:  # au plus une verification toutes les 2 h par club (economie)
+        if seen.get(t["id"]) == key:  # rien de nouveau pour ce club depuis la derniere verification
             continue
         seen[t["id"] + ":at"] = now.isoformat()
         items = "\n".join(f"{k + 1}. {d['title']}" + (f" — {(d.get('summary') or '')[:160]}" if d.get("summary") else "")
@@ -1831,12 +1882,8 @@ def ai_dedupe(news, teams):
             for b in grp:
                 if b is head:
                     continue
-                c = {k: b[k] for k in ("id", "title", "source", "site", "url", "link", "date", "desc") if b.get(k)}
-                head.setdefault("more", []).append(c)
-                head["more"].extend(b.get("more", []))
-                if not head.get("img") and b.get("img"):
-                    head["img"] = b["img"]
-                b["drop"] = 1
+                merge_into(head, b)
+                seen.setdefault("pairs", {})[b["id"]] = [head["id"], now.strftime("%Y-%m-%d")]
                 merged += 1
         time.sleep(0.3 if AI_KEY else 4)
     save("dedupe.json", seen)
@@ -2900,6 +2947,13 @@ def main():
         save("tsdb_ids.json", ids)
     if os.environ.get("ONLY") != "matches" and (AI_KEY or GEM_KEY):
         # a la fin (apres les matchs) : l'IA ecrit le resume du jour de chaque club, puis reecrit titres et resumes
+        load_ai_cache()
+        try:
+            save("news.json", apply_saved_merges(load("news.json", [])))
+        except Exception as e:
+            print(f"  ! doublons connus: {e}", file=sys.stderr)
+        save("news.json", ai_rewrite(load("news.json", []), load("articles.json", {}), teams))
+        save("ai_cache.json", AI_CACHE)
         try:
             save("news.json", ai_dedupe(load("news.json", []), teams))
         except Exception as e:
@@ -2908,7 +2962,6 @@ def main():
             daily_digest(load("news.json", []), teams)
         except Exception as e:
             print(f"  ! resume du jour: {e}", file=sys.stderr)
-        save("news.json", ai_rewrite(load("news.json", []), load("articles.json", {}), teams))
     try:
         save("news.json", drop_other_team_matches(load("news.json", []), teams))
     except Exception as e:
