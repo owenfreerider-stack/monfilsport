@@ -25,7 +25,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:light dark;--bg:#f4f5f1;--card:#fff;--ink:#111714;--soft:#5b665f;--line:#e1e5df;--acc:#3f7d10;--accInk:#fff;--lime:#c6f432;--chip:#eef1ea}
-@media(prefers-color-scheme:dark){:root{--bg:#0e1512;--card:#161f1b;--ink:#eef2ee;--soft:#a1aea6;--line:#25302b;--acc:#c6f432;--accInk:#0e1512;--chip:#1b2621}}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0e1512;--card:#161f1b;--ink:#eef2ee;--soft:#a1aea6;--line:#25302b;--acc:#c6f432;--accInk:#0e1512;--chip:#1b2621}}
 *{box-sizing:border-box;min-width:0}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -331,7 +331,7 @@ body{overscroll-behavior-y:none}
 .ess ol button{font-size:14.5px;padding:7px 0}
 .tag.rel{color:#1f7a3a;border-color:#1f7a3a}
 .tag.unrel{color:#b45309;border-color:#b45309;border-style:dashed}
-@media(prefers-color-scheme:dark){.tag.rel{color:#6fdc8c;border-color:#6fdc8c}.tag.unrel{color:#fbbf24;border-color:#fbbf24}}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .tag.rel{color:#6fdc8c;border-color:#6fdc8c}.tag.unrel{color:#fbbf24;border-color:#fbbf24}}
 /* classements */
 .tbls{display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:14px;margin-top:16px;align-items:start}
 .tbl{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
@@ -766,6 +766,24 @@ body.hidetop .top{transform:translateY(calc(-100% - env(safe-area-inset-top,0px)
 .top .upd{max-width:42vw;overflow:hidden;text-overflow:ellipsis}
 .liv{white-space:nowrap;font-size:12px!important;padding:3px 6px!important}
 .cd:empty{display:none}
+/* v33 : theme, compact, sections repliables */
+.seg{display:flex;gap:4px;padding:4px;border-radius:12px;background:var(--chip);margin:0 0 10px}
+.seg button{flex:1;border:0;border-radius:9px;padding:9px 0;font:600 14px system-ui,sans-serif;background:transparent;color:var(--soft);cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--card);color:var(--ink);box-shadow:var(--lift)}
+.foldable .tday>h3,.foldable .lastr>h3,#ess.foldable>h3{cursor:pointer;display:flex;align-items:center;gap:8px;-webkit-user-select:none;user-select:none}
+.foldable .tday>h3::after,.foldable .lastr>h3::after,#ess.foldable>h3::after{content:"";width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:rotate(45deg) translate(-2px,-2px);opacity:.6;transition:transform .2s}
+.fold .tday>h3::after,.fold .lastr>h3::after,#ess.fold>h3::after{transform:rotate(-45deg)}
+#todayBox.fold .tday>:not(h3),#lastBox.fold .lastr>:not(h3),#ess.fold>:not(h3){display:none}
+#todayBox.fold .tday{padding-bottom:12px}
+body.dense .item.nc.row .nc-img,body.dense .item.nc.big .nc-img{display:none}
+body.dense .item.nc.row .lk{grid-template-columns:minmax(0,1fr);padding:9px 12px}
+body.dense .item.nc.row h3{-webkit-line-clamp:2;font-size:15px}
+body.dense .item.nc.big .nc-b{padding:10px 12px}
+body.dense .item.nc.big h3{font:700 17px/1.25 Barlow,sans-serif}
+body.dense .item.nc.big .ex{display:none}
+body.dense .item.nc .nc-tag{display:none}
+body.dense .feed{gap:6px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 </style>
 </head>
 <body>
@@ -813,8 +831,12 @@ body.hidetop .top{transform:translateY(calc(-100% - env(safe-area-inset-top,0px)
   <h3 class="set-t">Notifications</h3>
   <div class="ntf"><p>Le point des news à <b>8h · 12h · 16h · 20h</b>, directement dans News Sport. Gratuit.</p>
   <button type="button" class="allr big" id="pushOn">🔔 Activer les notifications</button>
-  <p class="set-note" id="pushMsg" style="text-align:left;margin:6px 0 0"></p><p class="set-note" style="text-align:left;margin:4px 0 0;opacity:.5;font-size:11px">Version 32</p>
+  <p class="set-note" id="pushMsg" style="text-align:left;margin:6px 0 0"></p><p class="set-note" style="text-align:left;margin:4px 0 0;opacity:.5;font-size:11px">Version 33</p>
   <details style="margin-top:8px"><summary style="font-size:13px;opacity:.75">Ou avec l'appli ntfy</summary><p style="font-size:13px;margin:6px 0 0">Dans ntfy, touche <b>+</b> et entre : <code id="ntfT">newssport-1fc91f05</code> <button type="button" class="ntf-c" id="ntfC">Copier</button></p></details></div>
+  <h3 class="set-t">Affichage</h3>
+  <div class="seg" id="themeSeg" role="group" aria-label="Thème"><button type="button" data-th="auto">Auto</button><button type="button" data-th="dark">Sombre</button><button type="button" data-th="light">Clair</button></div>
+  <label class="tgl"><input type="checkbox" id="denseT"><span>Mode compact : les news sans photo, pour en voir plus</span></label>
+  <p class="set-note" style="text-align:left;margin:4px 0 14px">Touche le titre de « Jour de match », « À la une » ou « Derniers résultats » pour replier ou ouvrir la section.</p>
   <h3 class="set-t">News lues</h3>
   <button class="allr big" id="allread">✓ Tout marquer comme lu</button>
   <label class="tgl"><input type="checkbox" id="hideReadT"><span>Cacher les news déjà vues</span></label>
@@ -1324,6 +1346,18 @@ function updBadge(){try{const n=items.filter(i=>known(i)&&isNew(i)).length;if(na
  b.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));let tk=0;window.addEventListener('scroll',()=>{if(tk)return;tk=requestAnimationFrame(()=>{tk=0;b.hidden=window.scrollY<1400||!$('sheet').hidden})},{passive:true})})();
 (()=>{let last=0,tk=0;window.addEventListener('scroll',()=>{if(tk)return;tk=requestAnimationFrame(()=>{tk=0;const y=window.scrollY;
  if(y<120||y<last-6)document.body.classList.remove('hidetop');else if(y>last+6)document.body.classList.add('hidetop');last=y})},{passive:true})})();
+// affichage : theme, mode compact, sections repliables
+const LS={get(k,d){try{const v=localStorage.getItem(k);return v===null?d:v}catch(e){return d}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+function applyTheme(){const th=LS.get('theme','auto');const r=document.documentElement;if(th==='auto')r.removeAttribute('data-theme');else r.dataset.theme=th;
+ r.style.colorScheme=th==='auto'?'light dark':th;document.querySelectorAll('meta[name=theme-color]').forEach(m=>{if(th!=='auto')m.content=th==='dark'?'#0a0c0f':'#f5f5f2';else m.content=m.media.includes('dark')?'#0a0c0f':'#f4f5f1'});
+ document.querySelectorAll('#themeSeg [data-th]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.th===th))}
+applyTheme();$('themeSeg').addEventListener('click',e=>{const b=e.target.closest('[data-th]');if(!b)return;LS.set('theme',b.dataset.th);applyTheme()});
+document.body.classList.toggle('dense',LS.get('dense','0')==='1');$('denseT').checked=LS.get('dense','0')==='1';
+$('denseT').addEventListener('change',e=>{LS.set('dense',e.target.checked?'1':'0');document.body.classList.toggle('dense',e.target.checked)});
+{const F=['todayBox','ess','lastBox'];let folds={};try{folds=JSON.parse(LS.get('folds','{}'))||{}}catch(e){}
+ for(const id of F){$(id).classList.add('foldable');$(id).classList.toggle('fold',!!folds[id])}
+ for(const id of F)$(id).addEventListener('click',e=>{const h=e.target.closest('h3');if(!h||!$(id).contains(h))return;if(h.closest('.u-card,.lr,.td-r'))return;
+  const on=!$(id).classList.contains('fold');$(id).classList.toggle('fold',on);folds[id]=on;LS.set('folds',JSON.stringify(folds))})}
 addEventListener('hashchange',()=>{const m=String(location.hash).match(/notif=([\w,.-]+)/);if(!m)return;notifIds=m[1].split(',').filter(Boolean);sport='all';team=null;shown=PAGE;load();window.scrollTo({top:0})});
 load();
 upd.addEventListener('click',()=>{upd.textContent='Actualisation…';load()});
