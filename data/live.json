@@ -2,25 +2,25 @@
  "lhc": {
   "home": "SCL Tigers",
   "away": "Lausanne HC",
-  "h": 1,
+  "h": 3,
+  "a": 1,
+  "state": "in",
+  "status": "end",
+  "ot": false,
+  "so": false,
+  "date": "2026-12-18T18:45:00Z",
+  "at": "2026-12-18T20:55:29Z"
+ },
+ "zsc": {
+  "home": "ZSC Lions",
+  "away": "SC Bern",
+  "h": 2,
   "a": 1,
   "state": "in",
   "status": "thirdThirdRunning",
   "ot": false,
   "so": false,
   "date": "2026-12-18T18:45:00Z",
-  "at": "2026-12-18T20:20:48Z"
- },
- "zsc": {
-  "home": "ZSC Lions",
-  "away": "SC Bern",
-  "h": 1,
-  "a": 1,
-  "state": "in",
-  "status": "secondBreak",
-  "ot": false,
-  "so": false,
-  "date": "2026-12-18T18:45:00Z",
-  "at": "2026-12-18T20:20:48Z"
+  "at": "2026-12-18T20:55:29Z"
  }
 }
