@@ -1,60 +1,62 @@
 {
  "bayern": {
-  "text": "Lewandowski se dit prêt à aider le Bayern en prêt, mais reconnaît un scénario difficile à mettre en œuvre. Harry Kane est blessé et son investissement dans Reflo tourne au fiasco. Un homme perché sur un mât au centre d'entraînement réclamait Joshua Kimmich et Vincent Kompany.",
-  "at": "2026-12-18T08:06:48Z",
-  "key": "633d0eb6dc",
+  "text": "Lewandowski se dit prêt à revenir au Bayern pendant la pause MLS, ce qui embarrasse le club, tandis que Harry Kane voit son investissement dans Reflo menacé par une procédure d'insolvabilité. Paul Breitner juge la phase aller décevante mais reste confiant pour le titre.",
+  "at": "2026-12-18T09:02:50Z",
+  "key": "8dc92610b2",
   "n": 10,
   "ids": [
    "bayern-54dec075f6",
    "bayern-7a8c879afa",
    "bayern-c580af7c01",
-   "bayern-9f0cae2495",
-   "bayern-163d02bde6",
-   "bayern-51298ed19e",
+   "bayern-2d03e4789c",
    "bayern-b7770b7d51",
-   "bayern-9cf369e37f",
    "bayern-35325e2d2b",
-   "bayern-82e9fe2266"
+   "bayern-82e9fe2266",
+   "bayern-bc32615dd3",
+   "bayern-5699519e3a",
+   "bayern-cd35e27adb"
   ]
  },
  "spurs": {
-  "text": "Tottenham reprend l'entraînement à Hotspur Way avant son déplacement à Anfield face à Liverpool ce week-end, Tonali pourrait revenir. Le club cherche un attaquant en janvier après la défaite 2-0 face à Hull, et Omar Marmoush pourrait rester pour 60 millions de livres sous une condition.",
-  "at": "2026-12-18T08:06:48Z",
-  "key": "568c5a8e83",
+  "text": "Tottenham affronte Leeds en Premier League. Omar Marmoush pourrait rester pour 60 millions de livres sous une condition, et Spurs se battent avec Manchester United pour un arrière gauche à 60 millions. Deux hommes inculpés dont l'agent Tobi Alabi après des menaces armées contre Destiny Udogie.",
+  "at": "2026-12-18T09:02:50Z",
+  "key": "bbdf38a644",
   "n": 10,
   "ids": [
-   "spurs-88b84779fb",
+   "spurs-c85861cc09",
+   "spurs-dee1cee030",
    "spurs-37d1d86181",
-   "spurs-03f4c31d16",
-   "spurs-ce89a57416",
    "spurs-118fd5adc1",
+   "spurs-2c69b2c7c3",
    "spurs-f648043d7d",
    "spurs-10a34e7633",
-   "spurs-1e2c92bea1",
    "spurs-e597409f3f",
-   "spurs-beabc65505"
+   "spurs-beabc65505",
+   "spurs-ee03ab486a"
   ]
  },
  "benfica": {
-  "text": "Benfica s'impose 3-1 face à Tondela en Coupe du Portugal après une remontée en seconde mi-temps, Prestianni et Pavlidis étant cités parmi les artisans. Le club porte plainte contre la Ligue sur la centralisation des droits TV, estimant perdre plusieurs millions d'euros par an. Jakub Kaminski reste à Benfica, Marco Silva fermant la porte à un départ en janvier.",
-  "at": "2026-12-18T08:06:48Z",
-  "key": "767f6b33fe",
-  "n": 5,
+  "text": "Benfica a battu Tondela 3-1 après une remontada, Prestianni refusant de s'attribuer le mérite. Jakub Kaminski reste à Benfica en janvier, Marco Silva fermant la porte à un départ, sa clause libératoire étant de 60 millions d'euros. Benfica accuse la Ligue et Pedro Proença de changer de discours sur la centralisation des droits TV.",
+  "at": "2026-12-18T09:02:50Z",
+  "key": "93b0513440",
+  "n": 8,
   "ids": [
+   "benfica-520cc1afc6",
+   "benfica-e1df82993c",
    "benfica-2eefccdd66",
-   "benfica-811a72607a",
+   "benfica-2addb05122",
    "benfica-097e4917d8",
+   "benfica-73d74827f7",
    "benfica-8d7cb7418c",
    "benfica-dc6e48017f"
   ]
  },
  "nl": {
-  "text": "Lugano s'impose 2-0 contre Saint-Trond et se qualifie pour les huitièmes de finale de la Conference League. Davos s'effondre 1-7 face à Langnau. Julien Vauclair quittera le HC Ajoie à la fin de la saison 2026-2027.",
-  "at": "2026-12-18T07:03:17Z",
-  "key": "eaf3b1ac2d",
-  "n": 3,
+  "text": "Davos sombre dans la crise après sa déroute 1:7 face à Langnau, le 4:3 contre Zurich n'ayant été qu'un feu de paille. Julien Vauclair quittera le HC Ajoie à la fin de la saison 2026-2027, après cinq ans à la tête du secteur sportif.",
+  "at": "2026-12-18T09:02:50Z",
+  "key": "6324117360",
+  "n": 2,
   "ids": [
-   "nl-4fd58faba5",
    "nl-f175af4709",
    "nl-f41c6f36b3"
   ]
@@ -81,6 +83,16 @@
   "ids": [
    "lhc-8ffd33d7fc",
    "lhc-391dc3297c"
+  ]
+ },
+ "zsc": {
+  "text": "Denis Malgin, meilleur buteur des ZSC Lions, est suspendu un match et condamné à une amende de 2'500 francs après son contrôle brutal sur Simas Ignatavicius lors du match à Genève. La Ligue nationale joue vendredi avec 7 matchs, dont ZSC Lions – Berne et Lugano – Zoug, suivis en audioconférence sur SRF.",
+  "at": "2026-12-18T09:02:50Z",
+  "key": "01fe4c87b0",
+  "n": 2,
+  "ids": [
+   "zsc-672265ab24",
+   "zsc-526fbd8f05"
   ]
  }
 }
