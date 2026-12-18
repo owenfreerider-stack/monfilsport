@@ -1732,8 +1732,9 @@ def ai_rewrite(news, cache, teams, limit=30):
             d["orig"] = d["title"]  # le titre du journal, avant reecriture (sert aussi de cle stable)
         # cle stable : le titre d'origine + les articles regroupes (pas le resume, que l'IA vient elle-meme de reecrire)
         # une seule fois par article ; si d'autres journaux sont regroupes avec, la cle change -> resume complete
-        more_ids = sorted(str(m.get("id") or m.get("url") or "") for m in d.get("more", [])[:4])
-        key = hashlib.sha1(((d.get("orig") or "") + "|" + "|".join(more_ids)).encode()).hexdigest()[:12]
+        nm = len(d.get("more", []))
+        bucket = "1" if nm == 0 else ("2" if nm <= 2 else "4")  # resume refait au plus 3 fois (1, 2-3, 4+ journaux)
+        key = hashlib.sha1(((d.get("orig") or d.get("title") or "") + "|" + bucket).encode()).hexdigest()[:12]
         if d.get("ai") == key and d.get("aiv") == 2 and not vague_title(d["title"]):
             continue  # deja ecrit par l'IA (version actuelle) : on ne repaie pas
         c = AI_CACHE.get(key)
@@ -1809,8 +1810,10 @@ DEDUPE_PROMPT = """Voici des news recentes sur {team}, numerotees :
 {items}
 
 Trouve les news qui racontent LA MEME information (meme fait, meme match, meme transfert, meme blessure), meme si elles
-sont ecrites differemment ou dans d'autres langues. Deux news sur le meme joueur mais avec des faits differents ne sont
-PAS la meme information. Reponds uniquement avec un objet JSON : {{"groupes": [[numeros des news identiques], ...]}}
+sont ecrites differemment ou dans d'autres langues. Un meme evenement raconte sous des angles differents (un article
+ajoute une reaction, un detail ou une consequence du MEME fait) = meme groupe : on veut une seule news par evenement.
+Deux news sur le meme joueur mais sur des faits vraiment differents (ex. une blessure puis un transfert) ne sont PAS
+la meme information. Reponds uniquement avec un objet JSON : {{"groupes": [[numeros des news identiques], ...]}}
 (seulement les groupes d'au moins 2 news ; {{"groupes": []}} s'il n'y a aucun doublon)."""
 
 def merge_into(head, b):
