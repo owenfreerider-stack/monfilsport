@@ -757,6 +757,14 @@
    "result": "V",
    "comp": "Coupe du Portugal"
   },
+  "next": {
+   "date": "2026-12-21T18:45:00Z",
+   "opp": "Rio Ave",
+   "home": false,
+   "comp": "Liga Portugal",
+   "tv": "Sport TV / BTV",
+   "id": "2514062"
+  },
   "form": [
    "V",
    "V",
@@ -919,14 +927,7 @@
     "comp": "Liga Portugal",
     "tv": "Sport TV / BTV"
    }
-  ],
-  "next": {
-   "date": "2026-12-21T18:45:00Z",
-   "opp": "Rio Ave",
-   "home": false,
-   "comp": "Liga Portugal",
-   "tv": "Sport TV / BTV"
-  }
+  ]
  },
  "bayern": {
   "last": {
@@ -1112,13 +1113,6 @@
  "ski": {
   "races": [
    {
-    "date": "2026-12-17T11:00:00Z",
-    "label": "Descente · Val Gardena",
-    "who": "Hommes",
-    "tv": "RTS 2",
-    "rid": "135921"
-   },
-   {
     "date": "2026-12-18T11:00:00Z",
     "label": "Super-G · Val Gardena",
     "who": "Hommes",
@@ -1166,6 +1160,13 @@
     "who": "Hommes",
     "tv": "RTS 2",
     "rid": "131839"
+   },
+   {
+    "date": "2027-01-02T09:00:00Z",
+    "label": "Géant · Kranjska Gora",
+    "who": "Hommes",
+    "tv": "RTS 2",
+    "rid": "131716"
    },
    {
     "date": "2026-12-18T09:30:00Z",
