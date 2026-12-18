@@ -321,7 +321,7 @@ WOMEN = ["frauen", "damen", "spielerin", "spielerinnen", "nationalspielerin", "f
          "liga bpi", "feminino", "feminina", "feminine", "feminines", "joueuse", "joueuses", "equipe feminine", "lionesses",
          "dfb-frauen", "women's super league", "championnat feminin", "d1 arkema", "jogadoras", "uwcl", "women's champions league", "champions league feminina",
          "liga dos campeoes feminina", "ligue des champions feminine", "frauen-champions-league", "futebol feminino", "frauenfussball"]
-FLUFF = ["schema de jeu", "spielschema", "liveticker", "live-ticker", "feuille de match", "spielbericht", "match sheet", "ficha de jogo", "audioconference", "audio-conference", "medienkonferenz", "weihnachtsmarkt", "marche de noel", "newsblog", "news-blog", "liveblog", "live-blog", "blog d'actualite", "fan-shop", "instagram", "memes", "meme prefere", "tiktok", "programme du football", "programme du week-end", "quiz", "horoscope"]
+FLUFF = ["schema de jeu", "spielschema", "liveticker", "live-ticker", "feuille de match", "spielbericht", "match sheet", "ficha de jogo", "audioconference", "audio-conference", "medienkonferenz", "weihnachtsmarkt", "marche de noel", "newsblog", "news-blog", "liveblog", "live-blog", "blog d'actualite", "fan-shop", "instagram", "memes", "meme prefere", "tiktok", "programme du football", "programme du week-end", "quiz", "horoscope", "- effectif 20", "effectif 2027", "- national league (", "audio-conference de"]
 def excluded(nt, t):
     """Mots exclus du club (mots entiers, ex. 'volley', 'benfica b') + bruit general (pronostics...)."""
     global NOISE_N
