@@ -729,7 +729,7 @@ def merge_by_summary(news, teams):
                 continue
             gone.add(b["id"])
             merged += 1
-            c = {k: b[k] for k in ("id", "title", "source", "site", "url", "link", "date", "desc") if b.get(k)}
+            c = {k: b[k] for k in ("id", "title", "orig", "source", "site", "url", "link", "date", "desc") if b.get(k)}
             if b.get("summary1") or b.get("summary"):
                 c["summary"] = b.get("summary1") or b["summary"]
             a.setdefault("more", []).append(c)
@@ -1740,6 +1740,15 @@ def ai_rewrite(news, cache, teams, limit=30):
         if d.get("ai") == key and d.get("aiv") == 2 and int(d.get("aib", 1)) >= bucket and not vague_title(d["title"]):
             continue  # deja ecrit par l'IA (version actuelle) : on ne repaie pas
         c = AI_CACHE.get(key)
+        if not c:  # la meme histoire a peut-etre ete reecrite avec un autre article en tete : on la retrouve
+            for m in d.get("more", []):
+                for tt in (m.get("orig"), m.get("title")):
+                    if tt:
+                        c = AI_CACHE.get(hashlib.sha1(tt.encode()).hexdigest()[:12])
+                        if c:
+                            break
+                if c:
+                    break
         if c and int(c.get("b", 1)) < bucket and not c.get("drop"):
             c = None  # de nouveaux journaux se sont ajoutes : un resume plus complet vaut la peine
         if c:  # deja paye lors d'un passage precedent (la news a ete reconstruite) : on reprend la reponse gratuitement
@@ -1773,6 +1782,10 @@ def ai_rewrite(news, cache, teams, limit=30):
         d["ai"] = key
         d["aiv"] = 2
         AI_CACHE[key] = {"at": datetime.now(timezone.utc).strftime("%Y-%m-%d"), "b": bucket}
+        for m in d.get("more", []):  # meme reponse pour tous les articles de l'histoire (si l'un d'eux passe en tete)
+            for tt in (m.get("orig"), m.get("title")):
+                if tt:
+                    AI_CACHE[hashlib.sha1(tt.encode()).hexdigest()[:12]] = AI_CACHE[key]
         d["aib"] = bucket
         if r.get("garder") is False:
             d["drop"] = 1
