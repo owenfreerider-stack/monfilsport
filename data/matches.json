@@ -1279,9 +1279,9 @@
  },
  "yverdon": {
   "last": {
-   "date": "2026-12-13",
-   "opp": "Rapperswil-Jona",
-   "home": true,
+   "date": "2026-12-18",
+   "opp": "Stade Nyonnais",
+   "home": false,
    "score": "1-1",
    "result": "N",
    "comp": "Challenge League"
@@ -1294,16 +1294,15 @@
    "id": "2493547",
    "tv": "blue Sport"
   },
-  "fixtures": [
+  "results": [
    {
-    "date": "2026-12-18T18:30:00Z",
+    "date": "2026-12-18",
     "opp": "Stade Nyonnais",
     "home": false,
-    "comp": "Challenge League",
-    "tv": "blue Sport"
-   }
-  ],
-  "results": [
+    "score": "1-1",
+    "result": "N",
+    "comp": "Challenge League"
+   },
    {
     "date": "2026-12-13",
     "opp": "Rapperswil-Jona",
@@ -1314,6 +1313,7 @@
    }
   ],
   "form": [
+   "N",
    "N"
   ]
  }
