@@ -2,7 +2,7 @@
  "bundesliga": {
   "name": "Bundesliga",
   "sport": "foot",
-  "updated": "2026-12-18T21:44:54Z",
+  "updated": "2026-12-18T22:43:24Z",
   "rows": [
    {
     "rank": 1,
@@ -243,7 +243,7 @@
  "premier": {
   "name": "Premier League",
   "sport": "foot",
-  "updated": "2026-12-18T21:44:54Z",
+  "updated": "2026-12-18T22:43:24Z",
   "rows": [
    {
     "rank": 1,
@@ -510,7 +510,7 @@
  "liga_pt": {
   "name": "Liga Portugal",
   "sport": "foot",
-  "updated": "2026-12-18T21:44:54Z",
+  "updated": "2026-12-18T22:43:24Z",
   "rows": [
    {
     "rank": 1,
@@ -751,7 +751,7 @@
  "nl": {
   "name": "National League",
   "sport": "hockey",
-  "updated": "2026-12-18T21:44:54Z",
+  "updated": "2026-12-18T22:43:24Z",
   "rows": [
    {
     "rank": 1,
@@ -996,17 +996,17 @@
  "challenge": {
   "name": "Challenge League",
   "sport": "foot",
-  "updated": "2026-12-18T21:44:54Z",
+  "updated": "2026-12-18T22:43:24Z",
   "rows": [
    {
     "team": "Lausanne Ouchy",
     "short": "SLO",
-    "gp": 17,
+    "gp": 18,
     "w": 12,
-    "d": 4,
+    "d": 5,
     "l": 1,
     "gd": 27,
-    "pts": 40,
+    "pts": 41,
     "logo": "",
     "club": "",
     "rank": 1
@@ -1014,12 +1014,12 @@
    {
     "team": "Winterthur",
     "short": "WIN",
-    "gp": 17,
-    "w": 10,
+    "gp": 18,
+    "w": 11,
     "d": 4,
     "l": 3,
-    "gd": 24,
-    "pts": 34,
+    "gd": 26,
+    "pts": 37,
     "logo": "",
     "club": "",
     "rank": 2
@@ -1027,15 +1027,28 @@
    {
     "team": "Yverdon-Sport",
     "short": "YVE",
-    "gp": 17,
-    "w": 8,
+    "gp": 18,
+    "w": 9,
     "d": 6,
     "l": 3,
-    "gd": 10,
-    "pts": 30,
+    "gd": 14,
+    "pts": 33,
     "logo": "",
     "club": "yverdon",
     "rank": 3
+   },
+   {
+    "team": "Wil",
+    "short": "WIL",
+    "gp": 18,
+    "w": 6,
+    "d": 7,
+    "l": 5,
+    "gd": -1,
+    "pts": 25,
+    "logo": "",
+    "club": "",
+    "rank": 4
    },
    {
     "team": "Xamax",
@@ -1046,19 +1059,6 @@
     "l": 6,
     "gd": -2,
     "pts": 25,
-    "logo": "",
-    "club": "",
-    "rank": 4
-   },
-   {
-    "team": "Wil",
-    "short": "WIL",
-    "gp": 17,
-    "w": 6,
-    "d": 6,
-    "l": 5,
-    "gd": -1,
-    "pts": 24,
     "logo": "",
     "club": "",
     "rank": 5
@@ -1077,40 +1077,40 @@
     "rank": 6
    },
    {
-    "team": "Aarau",
-    "short": "AAR",
-    "gp": 17,
+    "team": "Rapperswil-Jona",
+    "short": "RAP",
+    "gp": 18,
     "w": 5,
-    "d": 3,
+    "d": 4,
     "l": 9,
-    "gd": -8,
-    "pts": 18,
+    "gd": -11,
+    "pts": 19,
     "logo": "",
     "club": "",
     "rank": 7
    },
    {
-    "team": "Étoile Carouge",
-    "short": "ETC",
-    "gp": 17,
-    "w": 4,
-    "d": 5,
-    "l": 8,
-    "gd": -7,
-    "pts": 17,
+    "team": "Aarau",
+    "short": "AAR",
+    "gp": 18,
+    "w": 5,
+    "d": 3,
+    "l": 10,
+    "gd": -10,
+    "pts": 18,
     "logo": "",
     "club": "",
     "rank": 8
    },
    {
-    "team": "Rapperswil-Jona",
-    "short": "RAP",
-    "gp": 17,
+    "team": "Étoile Carouge",
+    "short": "ETC",
+    "gp": 18,
     "w": 4,
-    "d": 4,
+    "d": 5,
     "l": 9,
-    "gd": -12,
-    "pts": 16,
+    "gd": -8,
+    "pts": 17,
     "logo": "",
     "club": "",
     "rank": 9
@@ -1118,11 +1118,11 @@
    {
     "team": "Nyon",
     "short": "NYO",
-    "gp": 17,
+    "gp": 18,
     "w": 2,
     "d": 3,
-    "l": 12,
-    "gd": -26,
+    "l": 13,
+    "gd": -30,
     "pts": 9,
     "logo": "",
     "club": "",
@@ -1596,7 +1596,7 @@
   "info": "Après 10 courses sur 41 (dernière le 17.12.)",
   "name": "Coupe du monde · Hommes",
   "sport": "ski",
-  "updated": "2026-12-18T21:44:54Z"
+  "updated": "2026-12-18T22:43:24Z"
  },
  "ski_W": {
   "disc": {
@@ -2064,12 +2064,12 @@
   "info": "Après 9 courses sur 39 (dernière le 18.12.)",
   "name": "Coupe du monde · Femmes",
   "sport": "ski",
-  "updated": "2026-12-18T21:44:54Z"
+  "updated": "2026-12-18T22:43:24Z"
  },
  "ucl": {
   "name": "Ligue des champions",
   "sport": "foot",
-  "updated": "2026-12-18T21:44:54Z",
+  "updated": "2026-12-18T22:43:24Z",
   "rows": [
    {
     "rank": 1,
@@ -2544,7 +2544,7 @@
  "uel": {
   "name": "Ligue Europa",
   "sport": "foot",
-  "updated": "2026-12-18T21:44:54Z",
+  "updated": "2026-12-18T22:43:24Z",
   "rows": [
    {
     "rank": 1,
