@@ -1733,13 +1733,15 @@ def ai_rewrite(news, cache, teams, limit=30):
         # cle stable : le titre d'origine + les articles regroupes (pas le resume, que l'IA vient elle-meme de reecrire)
         # une seule fois par article ; si d'autres journaux sont regroupes avec, la cle change -> resume complete
         nm = len(d.get("more", []))
-        bucket = "1" if nm == 0 else ("2" if nm <= 2 else "4")  # resume refait au plus 3 fois (1, 2-3, 4+ journaux)
-        key = hashlib.sha1(((d.get("orig") or d.get("title") or "") + "|" + bucket).encode()).hexdigest()[:12]
-        if d.get("ai") == key and d.get("aiv") == 2 and not vague_title(d["title"]):
+        bucket = 1 if nm == 0 else (2 if nm <= 2 else 4)  # resume refait au plus 3 fois (1, 2-3, 4+ journaux)
+        key = hashlib.sha1((d.get("orig") or d.get("title") or "").encode()).hexdigest()[:12]
+        if d.get("ai") == key and d.get("aiv") == 2 and int(d.get("aib", 1)) >= bucket and not vague_title(d["title"]):
             continue  # deja ecrit par l'IA (version actuelle) : on ne repaie pas
         c = AI_CACHE.get(key)
+        if c and int(c.get("b", 1)) < bucket and not c.get("drop"):
+            c = None  # de nouveaux journaux se sont ajoutes : un resume plus complet vaut la peine
         if c:  # deja paye lors d'un passage precedent (la news a ete reconstruite) : on reprend la reponse gratuitement
-            d["ai"], d["aiv"] = key, 2
+            d["ai"], d["aiv"], d["aib"] = key, 2, max(bucket, int(c.get("b", 1)))
             if c.get("drop"):
                 d["drop"] = 1
                 continue
@@ -1768,7 +1770,8 @@ def ai_rewrite(news, cache, teams, limit=30):
         done += 1
         d["ai"] = key
         d["aiv"] = 2
-        AI_CACHE[key] = {"at": datetime.now(timezone.utc).strftime("%Y-%m-%d")}
+        AI_CACHE[key] = {"at": datetime.now(timezone.utc).strftime("%Y-%m-%d"), "b": bucket}
+        d["aib"] = bucket
         if r.get("garder") is False:
             d["drop"] = 1
             AI_CACHE[key]["drop"] = 1
