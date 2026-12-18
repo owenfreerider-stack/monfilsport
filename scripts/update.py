@@ -1630,6 +1630,18 @@ def vague_title(t):
 
 AI_CACHE = {}  # reponses de l'IA deja payees (data/ai_cache.json), gardees 10 jours
 
+def ai_paid_turn():
+    """L'IA payante ne tourne qu'un passage sur deux (heures paires, heure suisse) pour diviser le cout."""
+    if os.environ.get("GITHUB_EVENT_NAME") == "workflow_dispatch":
+        return True
+    try:
+        from zoneinfo import ZoneInfo
+        return datetime.now(ZoneInfo("Europe/Zurich")).hour % 2 == 0
+    except Exception:
+        return True
+
+AI_PAID = True
+
 def load_ai_cache():
     global AI_CACHE
     AI_CACHE = load("ai_cache.json", {})
@@ -1751,6 +1763,8 @@ def ai_rewrite(news, cache, teams, limit=30):
                     break
         if c and int(c.get("b", 1)) < bucket and not c.get("drop"):
             c = None  # de nouveaux journaux se sont ajoutes : un resume plus complet vaut la peine
+        if not c and not AI_PAID:
+            continue  # pas de nouvelle depense ce passage-ci : elle sera resumee au prochain passage paye
         if c:  # deja paye lors d'un passage precedent (la news a ete reconstruite) : on reprend la reponse gratuitement
             d["ai"], d["aiv"], d["aib"] = key, 2, max(bucket, int(c.get("b", 1)))
             if c.get("drop"):
@@ -1766,7 +1780,7 @@ def ai_rewrite(news, cache, teams, limit=30):
             continue
         try:
             r = ai_call(AI_PROMPT.format(team=names.get(d["team"], d["team"]), games=men_games(d["team"]), title=d.get("orig") or d["title"],
-                                         texts="\n\n".join(parts)[:4500]))
+                                         texts="\n\n".join(parts)[:2600]))
         except AIBusy as e:
             AI_STATE["blocked"] = True
             print(f"  ! IA: {e}", file=sys.stderr)
@@ -1795,7 +1809,7 @@ def ai_rewrite(news, cache, teams, limit=30):
         if vague_title(t):  # titre trop vague : on redemande une fois, avec un fait precis
             try:
                 r2 = ai_call(AI_PROMPT.format(team=names.get(d["team"], d["team"]), games=men_games(d["team"]), title=d.get("orig") or d["title"],
-                                              texts="\n\n".join(parts)[:4500]) +
+                                              texts="\n\n".join(parts)[:2600]) +
                              f"\nATTENTION : le titre « {t} » est trop vague. Donne un titre avec le fait precis le plus important "
                              "(qui, quoi : un nom de joueur, un score, un transfert, une blessure...).")
                 if isinstance(r2, dict) and r2.get("titre") and not vague_title(r2["titre"]):
@@ -1881,14 +1895,14 @@ def ai_dedupe(news, teams):
                 continue
             if d["team"] == t["id"] and not d.get("drop") and now - dt < timedelta(hours=72):
                 mine.append(d)
-        mine = mine[:35]
+        mine = mine[:25]
         if len(mine) < 2:
             continue
         key = hashlib.sha1("|".join(sorted(d["id"] for d in mine)).encode()).hexdigest()[:10]
         if seen.get(t["id"]) == key:  # rien de nouveau pour ce club depuis la derniere verification
             continue
         seen[t["id"] + ":at"] = now.isoformat()
-        items = "\n".join(f"{k + 1}. {d['title']}" + (f" — {(d.get('summary') or '')[:160]}" if d.get("summary") else "")
+        items = "\n".join(f"{k + 1}. {d['title']}" + (f" — {(d.get('summary') or '')[:70]}" if d.get("summary") else "")
                           for k, d in enumerate(mine))
         try:
             r = ai_call(DEDUPE_PROMPT.format(team=t["name"], items=items))
@@ -2977,6 +2991,9 @@ def main():
     if os.environ.get("ONLY") != "matches" and (AI_KEY or GEM_KEY):
         # a la fin (apres les matchs) : l'IA ecrit le resume du jour de chaque club, puis reecrit titres et resumes
         load_ai_cache()
+        global AI_PAID
+        AI_PAID = ai_paid_turn()
+        print("IA payante ce passage" if AI_PAID else "IA : passage gratuit (reponses deja payees seulement)")
         try:
             save("news.json", apply_saved_merges(load("news.json", [])))
         except Exception as e:
@@ -2984,14 +3001,19 @@ def main():
         save("news.json", ai_rewrite(load("news.json", []), load("articles.json", {}), teams))
         save("ai_cache.json", AI_CACHE)
         try:
+            if not AI_PAID:
+                raise StopIteration
             save("news.json", ai_dedupe(load("news.json", []), teams))
             # les news qui viennent d'etre regroupees : un seul resume complet avec les infos de tous les journaux
             save("news.json", ai_rewrite(load("news.json", []), load("articles.json", {}), teams))
             save("ai_cache.json", AI_CACHE)
+        except StopIteration:
+            pass
         except Exception as e:
             print(f"  ! doublons IA: {e}", file=sys.stderr)
         try:
-            daily_digest(load("news.json", []), teams)
+            if AI_PAID:
+                daily_digest(load("news.json", []), teams)
         except Exception as e:
             print(f"  ! resume du jour: {e}", file=sys.stderr)
     try:
