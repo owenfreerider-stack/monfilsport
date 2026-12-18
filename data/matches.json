@@ -1,28 +1,36 @@
 {
  "zsc": {
   "last": {
-   "date": "2026-12-16",
-   "opp": "Genève-Servette HC",
-   "home": false,
-   "score": "1-3",
+   "date": "2026-12-18",
+   "opp": "SC Bern",
+   "home": true,
+   "score": "2-3",
    "result": "D",
    "comp": "National League"
   },
   "next": {
-   "date": "2026-12-18T18:45:00Z",
-   "opp": "SC Bern",
-   "home": true,
+   "date": "2026-12-19T18:45:00Z",
+   "opp": "HC Ambri-Piotta",
+   "home": false,
    "comp": "National League",
    "tv": "MySports"
   },
   "form": [
    "V",
-   "V",
+   "D",
    "D",
    "D",
    "D"
   ],
   "results": [
+   {
+    "date": "2026-12-18T18:45:00Z",
+    "opp": "SC Bern",
+    "home": true,
+    "comp": "National League",
+    "score": "2-3 (a.p.)",
+    "result": "D"
+   },
    {
     "date": "2026-12-16T18:45:00Z",
     "opp": "Genève-Servette HC",
@@ -54,24 +62,9 @@
     "comp": "National League",
     "score": "4-3",
     "result": "V"
-   },
-   {
-    "date": "2026-11-27T18:45:00Z",
-    "opp": "SC Rapperswil-Jona Lakers",
-    "home": false,
-    "comp": "National League",
-    "score": "5-4 (t.a.b.)",
-    "result": "V"
    }
   ],
   "fixtures": [
-   {
-    "date": "2026-12-18T18:45:00Z",
-    "opp": "SC Bern",
-    "home": true,
-    "comp": "National League",
-    "tv": "MySports"
-   },
    {
     "date": "2026-12-19T18:45:00Z",
     "opp": "HC Ambri-Piotta",
@@ -99,22 +92,29 @@
     "home": true,
     "comp": "National League",
     "tv": "MySports"
+   },
+   {
+    "date": "2027-01-04T18:45:00Z",
+    "opp": "Lausanne HC",
+    "home": false,
+    "comp": "National League",
+    "tv": "MySports"
    }
   ]
  },
  "lhc": {
   "last": {
-   "date": "2026-12-05",
-   "opp": "EV Zug",
-   "home": true,
-   "score": "3-4",
+   "date": "2026-12-18",
+   "opp": "SCL Tigers",
+   "home": false,
+   "score": "1-3",
    "result": "D",
    "comp": "National League"
   },
   "next": {
-   "date": "2026-12-18T18:45:00Z",
-   "opp": "SCL Tigers",
-   "home": false,
+   "date": "2026-12-19T18:45:00Z",
+   "opp": "HC Lugano",
+   "home": true,
    "comp": "National League",
    "tv": "MySports"
   },
@@ -122,10 +122,18 @@
    "V",
    "V",
    "V",
-   "V",
+   "D",
    "D"
   ],
   "results": [
+   {
+    "date": "2026-12-18T18:45:00Z",
+    "opp": "SCL Tigers",
+    "home": false,
+    "comp": "National League",
+    "score": "1-3",
+    "result": "D"
+   },
    {
     "date": "2026-12-05T18:45:00Z",
     "opp": "EV Zug",
@@ -157,24 +165,9 @@
     "comp": "National League",
     "score": "5-1",
     "result": "V"
-   },
-   {
-    "date": "2026-11-27T18:45:00Z",
-    "opp": "SC Bern",
-    "home": true,
-    "comp": "National League",
-    "score": "4-2",
-    "result": "V"
    }
   ],
   "fixtures": [
-   {
-    "date": "2026-12-18T18:45:00Z",
-    "opp": "SCL Tigers",
-    "home": false,
-    "comp": "National League",
-    "tv": "MySports"
-   },
    {
     "date": "2026-12-19T18:45:00Z",
     "opp": "HC Lugano",
@@ -199,6 +192,13 @@
    {
     "date": "2027-01-04T18:45:00Z",
     "opp": "ZSC Lions",
+    "home": true,
+    "comp": "National League",
+    "tv": "MySports"
+   },
+   {
+    "date": "2027-01-06T18:45:00Z",
+    "opp": "EHC Kloten",
     "home": true,
     "comp": "National League",
     "tv": "MySports"
@@ -934,26 +934,26 @@
    "date": "2026-12-18",
    "opp": "Werder Bremen",
    "home": true,
-   "score": "1-0",
+   "score": "2-0",
    "result": "V",
    "comp": "Bundesliga"
   },
-  "next": {
-   "date": "2026-12-18T19:30:00Z",
-   "opp": "Werder Bremen",
-   "home": true,
-   "comp": "Bundesliga",
-   "tv": "beIN SPORTS MAX 9",
-   "id": "2508846"
-  },
   "form": [
-   "N",
    "V",
    "V",
    "D",
-   "D"
+   "D",
+   "V"
   ],
   "results": [
+   {
+    "date": "2026-12-18T19:30:00Z",
+    "opp": "Werder Bremen",
+    "home": true,
+    "comp": "Bundesliga",
+    "score": "2-0",
+    "result": "V"
+   },
    {
     "date": "2026-12-13T16:30:00Z",
     "opp": "TSG Hoffenheim",
@@ -1041,24 +1041,9 @@
     "comp": "Coupe d'Allemagne",
     "score": "6-1",
     "result": "V"
-   },
-   {
-    "date": "2026-10-25T16:30:00Z",
-    "opp": "SC Freiburg",
-    "home": false,
-    "comp": "Bundesliga",
-    "score": "3-1",
-    "result": "V"
    }
   ],
   "fixtures": [
-   {
-    "date": "2026-12-18T19:30:00Z",
-    "opp": "Werder Bremen",
-    "home": true,
-    "comp": "Bundesliga",
-    "tv": "beIN SPORTS"
-   },
    {
     "date": "2027-01-09T17:30:00Z",
     "opp": "Borussia Mönchengladbach",
@@ -1107,8 +1092,22 @@
     "home": true,
     "comp": "Bundesliga",
     "tv": "beIN SPORTS"
+   },
+   {
+    "date": "2027-02-03T19:45:00Z",
+    "opp": "FC Augsburg",
+    "home": false,
+    "comp": "Coupe d'Allemagne",
+    "tv": "beIN SPORTS"
    }
-  ]
+  ],
+  "next": {
+   "date": "2027-01-09T17:30:00Z",
+   "opp": "Borussia Mönchengladbach",
+   "home": false,
+   "comp": "Bundesliga",
+   "tv": "beIN SPORTS"
+  }
  },
  "ski": {
   "races": [
