@@ -1522,6 +1522,8 @@ EXTRAITS :
 Ecris en francais naturel, comme un journaliste francophone (jamais du mot a mot) :
 - "titre" : 60 a 95 caracteres, reformule librement (pas la traduction mot a mot du titre d'origine), avec le fait precis (jamais un titre vague comme « actualite », « coulisses », « point sur », « les dernieres nouvelles »), informatif, qui dit qui et quoi (nomme le joueur ou l'entraineur concerne s'il est connu), sans putaclic, sans point final, sans nom de journal.
 - "resume" : 2 a 4 phrases courtes et factuelles, uniquement avec ce que disent les extraits (n'invente rien), la plus importante en premier.
+  S'il y a plusieurs journaux, ils parlent du meme sujet : rassemble toutes leurs infos utiles en un seul resume complet
+  (chiffres, montants, durees de contrat, avis des journaux, ce qui est confirme et ce qui reste une rumeur), sans repetition.
 - "garder" : false si l'info ne concerne pas l'equipe premiere MASCULINE actuelle de {team} (ancien joueur, joueur prete ailleurs, equipe feminine, joueuses, jeunes / equipe B / formation, autre sport) ou n'a aucun interet ; sinon true. Attention au foot et hockey feminin : beaucoup de clubs ont une equipe feminine qui joue aussi en Ligue des champions ou en championnat. Si l'article raconte un match de {team} contre un adversaire qui n'est PAS dans la liste des matchs de l'equipe masculine ci-dessous, c'est tres souvent l'equipe feminine ou les jeunes : garder false. Les tifos et choregraphies des supporters de {team} sont interessants (garder true).
 Garde les noms propres exactement comme dans les textes (ne traduis jamais un nom de joueur ou de club). Ecris les montants et dates en francais.
 Reponds uniquement avec un objet JSON : {{"titre": "...", "resume": "...", "garder": true}}"""
@@ -1715,7 +1717,7 @@ def ai_rewrite(news, cache, teams, limit=30):
         if done >= limit or errs >= 6 or AI_STATE["blocked"] or time_left() < -5 * 60:  # l'IA a 5 min en plus du budget
             break
         parts = []
-        for m in [d] + d.get("more", [])[:3]:
+        for m in [d] + d.get("more", [])[:4]:
             src = cache.get(m.get("id") or m.get("url")) or []
             src = [x for x in src if x != OLD_MARK]
             if src:
@@ -1729,8 +1731,10 @@ def ai_rewrite(news, cache, teams, limit=30):
         if not d.get("orig"):
             d["orig"] = d["title"]  # le titre du journal, avant reecriture (sert aussi de cle stable)
         # cle stable : le titre d'origine + les articles regroupes (pas le resume, que l'IA vient elle-meme de reecrire)
-        key = hashlib.sha1((d.get("orig") or "").encode()).hexdigest()[:12]  # une seule fois par article
-        if d.get("ai") and d.get("aiv") == 2 and not vague_title(d["title"]):
+        # une seule fois par article ; si d'autres journaux sont regroupes avec, la cle change -> resume complete
+        more_ids = sorted(str(m.get("id") or m.get("url") or "") for m in d.get("more", [])[:4])
+        key = hashlib.sha1(((d.get("orig") or "") + "|" + "|".join(more_ids)).encode()).hexdigest()[:12]
+        if d.get("ai") == key and d.get("aiv") == 2 and not vague_title(d["title"]):
             continue  # deja ecrit par l'IA (version actuelle) : on ne repaie pas
         c = AI_CACHE.get(key)
         if c:  # deja paye lors d'un passage precedent (la news a ete reconstruite) : on reprend la reponse gratuitement
@@ -1743,10 +1747,12 @@ def ai_rewrite(news, cache, teams, limit=30):
             if c.get("s"):
                 d["summary"] = c["s"]
                 d.pop("noread", None)
+                if c.get("m"):
+                    d["mix"] = c["m"]
             continue
         try:
             r = ai_call(AI_PROMPT.format(team=names.get(d["team"], d["team"]), games=men_games(d["team"]), title=d.get("orig") or d["title"],
-                                         texts="\n\n".join(parts)[:3000]))
+                                         texts="\n\n".join(parts)[:4500]))
         except AIBusy as e:
             AI_STATE["blocked"] = True
             print(f"  ! IA: {e}", file=sys.stderr)
@@ -1791,6 +1797,8 @@ def ai_rewrite(news, cache, teams, limit=30):
             d["summary"] = sm
             d.pop("noread", None)
             AI_CACHE[key]["s"] = sm
+            if len(parts) > 1:
+                d["mix"] = AI_CACHE[key]["m"] = len(parts)
         time.sleep(0.3 if AI_KEY else 4)
     print(f"IA ({'Claude' if AI_KEY else 'Gemini ' + (GEM_MODELS[0] if GEM_MODELS else '?')}): {done} news reecrites"
           f" (jetons lus {AI_STATE.get('in', 0)}, ecrits {AI_STATE.get('out', 0)})")
@@ -2956,6 +2964,9 @@ def main():
         save("ai_cache.json", AI_CACHE)
         try:
             save("news.json", ai_dedupe(load("news.json", []), teams))
+            # les news qui viennent d'etre regroupees : un seul resume complet avec les infos de tous les journaux
+            save("news.json", ai_rewrite(load("news.json", []), load("articles.json", {}), teams))
+            save("ai_cache.json", AI_CACHE)
         except Exception as e:
             print(f"  ! doublons IA: {e}", file=sys.stderr)
         try:
