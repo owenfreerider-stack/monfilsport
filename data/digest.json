@@ -1,15 +1,14 @@
 {
  "bayern": {
-  "text": "Le Bayern a battu Brême 2-0 pour clore l'année, Upamecano ayant marqué le deuxième but. Harry Kane est blessé et le club espère un retour rapide. Tomas Hasler, 15 ans, s'est engagé avec le BVB, échappant au Bayern.",
-  "at": "2026-12-19T09:46:18Z",
-  "key": "677566755b",
-  "n": 9,
+  "text": "Le Bayern a battu Werder Brême 2-0 avant la trêve, Gnabry étant de retour dans le onze. Dreesen exclut tout transfert cet hiver et compte sur le retour de Pavlovic, Kimmich, Musiala et Saibari en janvier. Lewandowski pourrait faire une pige au Bayern, mais le club hésite.",
+  "at": "2026-12-19T11:40:09Z",
+  "key": "1c9fd9974e",
+  "n": 8,
   "ids": [
+   "bayern-669bfa88f0",
+   "bayern-4846540947",
    "bayern-3faf481a5c",
    "bayern-9bb0033bf9",
-   "bayern-d2ccf86476",
-   "bayern-5121f0ca97",
-   "bayern-aece04e06c",
    "bayern-5b2faa336b",
    "bayern-aee65b2db6",
    "bayern-9cbf55d16b",
@@ -29,32 +28,28 @@
   ]
  },
  "benfica": {
-  "text": "Benfica a battu Tondela 3-1 et se qualifie pour les quarts de finale de la Coupe du Portugal grâce à Prestianni et Pavlidis, ce dernier atteignant 87 buts en 136 matchs. Le club reste accroché à la 3e place de la Ligue Europa, derrière la Juventus, seule en tête.",
-  "at": "2026-12-19T09:46:18Z",
-  "key": "f7bbe989a8",
-  "n": 8,
+  "text": "Benfica a battu Tondela 3-1 et s'est qualifié en Coupe du Portugal grâce à Prestianni et Pavlidis, ce dernier atteignant 87 buts en 136 matchs. Rui Costa a fixé comme objectif la conquête de titres en 2027, tandis que Pedro Sousa juge qu'un défenseur central au profil différent est nécessaire.",
+  "at": "2026-12-19T11:40:09Z",
+  "key": "ff784d0540",
+  "n": 5,
   "ids": [
    "benfica-c2cd4e784a",
    "benfica-78adbcd900",
-   "benfica-c87041abe4",
-   "benfica-72452c05f8",
    "benfica-45890f3b08",
    "benfica-d7524086b7",
-   "benfica-98de48162a",
-   "benfica-c6fc1c3b6e"
+   "benfica-98de48162a"
   ]
  },
  "nl": {
-  "text": "Ajoie s'impose 4-3 aux tirs au but à Ambri-Piotta, Noah Patenaude étincelant dans la cage jurassienne. Davos suspend Brendan Lemieux et Valentin Nussbaumer en pleine crise, après sa défaite 1:7 contre la SCL Tigres. Bienne d'Olli Jokinen toujours sans point, battu par Ambri.",
-  "at": "2026-12-19T09:46:18Z",
-  "key": "504c62a3f9",
-  "n": 5,
+  "text": "Ajoie s'impose 4-3 aux tirs au but à Ambri-Piotta, Noah Patenaude étincelant dans la cage jurassienne. Davos suspend Brendan Lemieux et Valentin Nussbaumer avant le duel contre Fribourg, en pleine crise après une défaite 1:7 face à la SCL Tigres. Bienne, toujours sans victoire avec Olli Jokinen, a été battu par Ambri.",
+  "at": "2026-12-19T11:40:09Z",
+  "key": "22ad99b4f3",
+  "n": 4,
   "ids": [
    "nl-64d8c06f7a",
    "nl-3d7b514d32",
    "nl-8ef99684ad",
-   "nl-968b69f586",
-   "nl-3cebccf959"
+   "nl-968b69f586"
   ]
  },
  "stuttgart": {
@@ -65,16 +60,6 @@
   "ids": [
    "stuttgart-45a1a5abdc",
    "stuttgart-1969acdb70"
-  ]
- },
- "palace": {
-  "text": "Hindolo Mustapha (prêté à Notts County) a marqué son premier but en League One et pourrait revenir à Crystal Palace en janvier. Thomas Frank dénonce un calendrier « absurde » : 14 matchs en 45 jours, alors que Jean-Philippe Mateta est une cible de Manchester United.",
-  "at": "2026-12-19T09:46:18Z",
-  "key": "3f01167a83",
-  "n": 2,
-  "ids": [
-   "palace-6e009c84ac",
-   "palace-cfb9dbf08a"
   ]
  },
  "lhc": {
@@ -96,16 +81,6 @@
   "ids": [
    "ski-550bc35333",
    "ski-bfcc9dfe74"
-  ]
- },
- "zsc": {
-  "text": "Quatrième défaite d'affilée pour les ZSC Lions, battus par le SCL Tigers devant une arena pleine, dans une course au classement toujours serrée. Le capitaine Patrick Geering veut disputer le Spengler Cup avec Ilves Tampere, mais le directeur sportif Sven Leuenberger hésite à lui accorder l'autorisation.",
-  "at": "2026-12-18T23:36:23Z",
-  "key": "b6a65ff43d",
-  "n": 2,
-  "ids": [
-   "zsc-de6dce7eb0",
-   "zsc-f8919af017"
   ]
  }
 }
