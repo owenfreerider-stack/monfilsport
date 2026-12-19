@@ -2,14 +2,14 @@
  "lhc": {
   "home": "Lausanne HC",
   "away": "HC Lugano",
-  "h": 1,
+  "h": 2,
   "a": 1,
   "state": "in",
-  "status": "firstThirdRunning",
+  "status": "firstBreak",
   "ot": false,
   "so": false,
   "date": "2026-12-19T18:55:00Z",
-  "at": "2026-12-19T19:11:37Z"
+  "at": "2026-12-19T19:40:42Z"
  },
  "zsc": {
   "home": "HC Ambri-Piotta",
@@ -17,10 +17,10 @@
   "h": 1,
   "a": 0,
   "state": "in",
-  "status": "firstThirdRunning",
+  "status": "secondThirdRunning",
   "ot": false,
   "so": false,
   "date": "2026-12-19T18:45:00Z",
-  "at": "2026-12-19T19:11:37Z"
+  "at": "2026-12-19T19:40:42Z"
  }
 }
