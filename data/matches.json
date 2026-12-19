@@ -1113,11 +1113,10 @@
  "ski": {
   "races": [
    {
-    "date": "2026-12-19T11:00:00Z",
-    "label": "Descente · Val Gardena",
+    "date": "2026-12-19",
+    "label": "Super-G · Val Gardena",
     "who": "Hommes",
-    "tv": "RTS 2",
-    "rid": "131712"
+    "tv": "RTS 2"
    },
    {
     "date": "2026-12-20T09:30:00Z",
@@ -1169,11 +1168,10 @@
     "rid": "131717"
    },
    {
-    "date": "2026-12-19T09:30:00Z",
+    "date": "2026-12-19",
     "label": "Super-G · Saint-Moritz",
     "who": "Femmes",
-    "tv": "RTS 2",
-    "rid": "131605"
+    "tv": "RTS 2"
    },
    {
     "date": "2026-12-20T08:30:00Z",

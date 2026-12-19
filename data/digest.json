@@ -1,18 +1,19 @@
 {
  "bayern": {
-  "text": "Victoire 2-0 contre Brême avant la trêve, avec le retour de Gnabry dans le onze de départ. Le CEO Jan-Christian Dreesen exclut tout transfert hivernal malgré les blessés et compte sur le retour de Pavlovic, Kimmich, Musiala et Saibari en janvier. Le Bayern fonce aussi sur Bruno Fernandes, selon les rumeurs de mercato.",
-  "at": "2026-12-19T13:47:00Z",
-  "key": "1a46cf7f4e",
-  "n": 8,
+  "text": "Victoire 2-0 du Bayern face à Brême avant la trêve, avec Gnabry de retour dans le onze et Olise salué par Kompany. Araújo intéresserait le Bayern selon Sport.de, et une rumeur autour de Lennart Karl et du SK Beveren prend de l'ampleur.",
+  "at": "2026-12-19T15:41:53Z",
+  "key": "3b374a2eb3",
+  "n": 9,
   "ids": [
-   "bayern-b313e80289",
-   "bayern-eac705d7e3",
+   "bayern-a75c332d68",
+   "bayern-d4b894d63e",
+   "bayern-2cdb2004b7",
    "bayern-207bedebdf",
+   "bayern-02beaedab5",
    "bayern-0b67484d2d",
    "bayern-669bfa88f0",
-   "bayern-4846540947",
-   "bayern-9c9c84b30a",
-   "bayern-9cbf55d16b"
+   "bayern-1e423d36cd",
+   "bayern-9c9c84b30a"
   ]
  },
  "spurs": {
@@ -28,18 +29,15 @@
   ]
  },
  "benfica": {
-  "text": "Benfica a battu Tondela 3-1 et se qualifie en Coupe du Portugal, grâce à Prestianni et Pavlidis. Pavlidis atteint 87 buts en 136 matchs pour Benfica. Pedro Sousa juge qu'un défenseur central au profil différent est nécessaire.",
-  "at": "2026-12-19T13:47:00Z",
-  "key": "2130113474",
-  "n": 7,
+  "text": "Benfica s'est qualifié en Coupe du Portugal après une victoire 3-1 contre Tondela, grâce à Prestianni et Pavlidis, qui a atteint 87 buts pour le club. Le PSG aurait approché Pedro Almeida, selon une rumeur non confirmée.",
+  "at": "2026-12-19T15:41:53Z",
+  "key": "e72efd0675",
+  "n": 4,
   "ids": [
-   "benfica-a6107fc309",
    "benfica-f5c2906a9a",
-   "benfica-238fbfb9b5",
+   "benfica-fb3287b2d7",
    "benfica-f0eadd9dcd",
-   "benfica-c2cd4e784a",
-   "benfica-78adbcd900",
-   "benfica-45890f3b08"
+   "benfica-c2cd4e784a"
   ]
  },
  "nl": {
@@ -55,13 +53,12 @@
   ]
  },
  "stuttgart": {
-  "text": "Un homme a parcouru un kilomètre dans le tunnel du métro de Stuttgart. Le VfB affronte le SC Freiburg : la question est de savoir qui arrêtera Igor Matanovic. La Königsträßle est fermée à la circulation jusqu'en avril.",
-  "at": "2026-12-19T13:47:00Z",
-  "key": "c9412866cc",
-  "n": 3,
+  "text": "Un homme a parcouru un kilomètre dans le tunnel du métro de Stuttgart. La Königsträßle est fermée à la circulation jusqu'en avril.",
+  "at": "2026-12-19T15:41:53Z",
+  "key": "1d3a4af215",
+  "n": 2,
   "ids": [
    "stuttgart-4addea7cca",
-   "stuttgart-47e4e70e9a",
    "stuttgart-5c51dd5ac8"
   ]
  },
@@ -77,14 +74,13 @@
   ]
  },
  "ski": {
-  "text": "Dominik Paris remporte la course de Coupe du monde, devant Marco Odermatt. Marcel Hirscher, qui court désormais pour les Pays-Bas, disputera le géant d'Alta Badia dimanche après sa 38e place à Val-d'Isère. Une nouvelle course est annulée à Val Gardena pour Odermatt et les Suisses.",
-  "at": "2026-12-19T13:47:00Z",
-  "key": "dca90e62b0",
-  "n": 3,
+  "text": "La descente masculine de Val Gardena a été annulée samedi à cause d'un épais brouillard, après le super-G annulé la veille, privant Marco Odermatt et les Suisses d'une deuxième course d'affilée. Cyprien Sarrazin fait l'impasse sur l'étape de Coupe du monde de Bormio, où il s'était gravement blessé il y a deux ans.",
+  "at": "2026-12-19T15:41:53Z",
+  "key": "72cbee76dc",
+  "n": 2,
   "ids": [
-   "ski-195f1eff10",
-   "ski-550bc35333",
-   "ski-bfcc9dfe74"
+   "ski-0cdcc4d727",
+   "ski-195f1eff10"
   ]
  },
  "zsc": {
@@ -98,14 +94,15 @@
   ]
  },
  "palace": {
-  "text": "Thomas Frank critique le calendrier de Crystal Palace : 14 matchs en 45 jours. Jean-Philippe Mateta pourrait être vendu en janvier, Manchester United s'y intéresse. Hindolo Mustapha, prêté à Notts County, pourrait revenir définitivement lors du mercato.",
-  "at": "2026-12-19T13:47:00Z",
-  "key": "8798f35a99",
-  "n": 3,
+  "text": "Crystal Palace a évité le piège d'Aston Villa après l'accord d'une nouvelle signature. Hindolo Mustapha, prêté à Notts County, pourrait intéresser le club en janvier après son premier but en League One. Selon les rumeurs, Man Utd pourrait recruter un attaquant si Palace vend Jean-Philippe Mateta en janvier.",
+  "at": "2026-12-19T15:41:53Z",
+  "key": "53ff573bc8",
+  "n": 4,
   "ids": [
-   "palace-250a8954f4",
+   "palace-3e52ebe056",
    "palace-6e009c84ac",
-   "palace-4166c8910a"
+   "palace-4166c8910a",
+   "palace-2de7fe4d71"
   ]
  }
 }
