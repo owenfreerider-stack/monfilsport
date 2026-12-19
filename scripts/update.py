@@ -321,7 +321,7 @@ WOMEN = ["frauen", "damen", "spielerin", "spielerinnen", "nationalspielerin", "f
          "liga bpi", "feminino", "feminina", "feminine", "feminines", "joueuse", "joueuses", "equipe feminine", "lionesses",
          "dfb-frauen", "women's super league", "championnat feminin", "d1 arkema", "jogadoras", "uwcl", "women's champions league", "champions league feminina",
          "liga dos campeoes feminina", "ligue des champions feminine", "frauen-champions-league", "futebol feminino", "frauenfussball"]
-FLUFF = ["schema de jeu", "spielschema", "liveticker", "live-ticker", "feuille de match", "spielbericht", "match sheet", "ficha de jogo", "audioconference", "audio-conference", "medienkonferenz", "weihnachtsmarkt", "marche de noel", "newsblog", "news-blog", "liveblog", "live-blog", "blog d'actualite", "fan-shop", "instagram", "memes", "meme prefere", "tiktok", "programme du football", "programme du week-end", "quiz", "horoscope", "- effectif 20", "effectif 2027", "- national league (", "audio-conference de", "informations sur le jeu", "spielinfos", "spielinformationen"]
+FLUFF = ["schema de jeu", "spielschema", "liveticker", "live-ticker", "feuille de match", "spielbericht", "match sheet", "ficha de jogo", "audioconference", "audio-conference", "medienkonferenz", "weihnachtsmarkt", "marche de noel", "newsblog", "news-blog", "liveblog", "live-blog", "blog d'actualite", "fan-shop", "instagram", "memes", "meme prefere", "tiktok", "programme du football", "programme du week-end", "quiz", "horoscope", "- effectif 20", "effectif 2027", "- national league (", "audio-conference de", "informations sur le jeu", "dernieres actualites, potins", "statistiques et donnees du match", "latest news, transfer gossip", "spielinfos", "spielinformationen"]
 def excluded(nt, t):
     """Mots exclus du club (mots entiers, ex. 'volley', 'benfica b') + bruit general (pronostics...)."""
     global NOISE_N
@@ -1744,8 +1744,8 @@ def ai_rewrite(news, cache, teams, limit=30):
                 parts.append(f"[{m.get('source', 'journal')}] " + m["desc"][:600])
         if not parts and d.get("summary"):
             parts.append(d["summary"])
-        if not parts:
-            continue
+        if not parts:  # pas de texte lisible (journal payant) : l'IA juge au moins le titre (garder ou non, meilleur titre)
+            parts.append(f"[{d.get('source', 'journal')}] (seulement le titre) {d.get('orig') or d['title']}")
         if not d.get("orig"):
             d["orig"] = d["title"]  # le titre du journal, avant reecriture (sert aussi de cle stable)
         # cle stable : le titre d'origine + les articles regroupes (pas le resume, que l'IA vient elle-meme de reecrire)
@@ -2941,9 +2941,14 @@ def main():
             if tm.get("sport") in ("foot", "hockey"):
                 body = norm(" ".join([d.get("summary") or "", d.get("desc") or "", d.get("orig") or "", d["title"],
                                       d.get("link") or "", d.get("url") or ""]))
-                if has_kw(body, WOMEN) or any(w in body for w in ("/frauen", "/women", "/feminino", "/damen", "frauen-")):
+                if (has_kw(body, WOMEN) or any(w in body for w in ("/frauen", "/women", "/feminino", "/damen", "frauen-"))
+                        or re.search(r"(?<![a-z0-9])(benfica|bayern|munchen|munich|tottenham|spurs|palace|stuttgart|vfb|yverdon|lausanne|zsc)\s+w(?:\s*[-:|]|\s*$|\s+vs)", body)
+                        or "(w)" in body):
                     d["drop"] = 1  # equipe feminine (« Le Bayern prolonge avec Dallmann ») : pas l'equipe premiere
                     continue
+            if has_kw(norm(d.get("title") or ""), [norm(x) for x in FLUFF]):
+                d["drop"] = 1  # page sans info (« Informations sur le jeu », « Dernieres actualites ») apres traduction
+                continue
             if d.get("title") and d["title"][:1].islower():
                 d["title"] = d["title"][:1].upper() + d["title"][1:]
                 if not d["summary"]:
