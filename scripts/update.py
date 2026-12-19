@@ -1512,6 +1512,7 @@ AI_PROMPT = """Tu es redacteur d'un fil d'actualite sportive en francais (Suisse
 Club ou sujet suivi : {team}.
 Voici un titre et des extraits d'un ou plusieurs articles (souvent en allemand, anglais ou portugais) :
 
+DATE DU JOUR : {today}
 MATCHS DE L'EQUIPE PREMIERE MASCULINE DE {team} (recents et a venir) : {games}
 
 TITRE D'ORIGINE : {title}
@@ -1524,7 +1525,8 @@ Ecris en francais naturel, comme un journaliste francophone (jamais du mot a mot
 - "resume" : 2 a 4 phrases courtes et factuelles, uniquement avec ce que disent les extraits (n'invente rien), la plus importante en premier.
   S'il y a plusieurs journaux, ils parlent du meme sujet : rassemble toutes leurs infos utiles en un seul resume complet
   (chiffres, montants, durees de contrat, avis des journaux, ce qui est confirme et ce qui reste une rumeur), sans repetition.
-- "garder" : false si l'info ne concerne pas l'equipe premiere MASCULINE actuelle de {team} (ancien joueur, joueur prete ailleurs, equipe feminine, joueuses, jeunes / equipe B / formation, autre sport) ou n'a aucun interet ; sinon true. Attention au foot et hockey feminin : beaucoup de clubs ont une equipe feminine qui joue aussi en Ligue des champions ou en championnat. Si l'article raconte un match de {team} contre un adversaire qui n'est PAS dans la liste des matchs de l'equipe masculine ci-dessous, c'est tres souvent l'equipe feminine ou les jeunes : garder false. Pour le ski alpin : seulement les skieurs pros
+- "garder" : false si l'info ne concerne pas l'equipe premiere MASCULINE actuelle de {team} (ancien joueur, joueur prete ailleurs, equipe feminine, joueuses, jeunes / equipe B / formation, autre sport) ou n'a aucun interet ; sinon true. Attention au foot et hockey feminin : beaucoup de clubs ont une equipe feminine qui joue aussi en Ligue des champions ou en championnat. Si l'article raconte un match de {team} contre un adversaire qui n'est PAS dans la liste des matchs de l'equipe masculine ci-dessous, c'est tres souvent l'equipe feminine ou les jeunes : garder false. Si l'article raconte un fait vieux de plus d'une
+  semaine par rapport a la date du jour (vieille info republiee, ex. un entraineur limoge il y a un mois), garder false. Pour le ski alpin : seulement les skieurs pros
   (Coupe du monde, championnats du monde, JO, hommes et femmes) ; garder false pour le para-ski / handisport, la coupe
   d'Europe, les juniors et les courses amateurs. Les tifos et choregraphies des supporters de {team} sont interessants (garder true).
 Garde les noms propres exactement comme dans les textes (ne traduis jamais un nom de joueur ou de club). Ecris les montants et dates en francais.
@@ -1777,7 +1779,7 @@ def ai_rewrite(news, cache, teams, limit=30):
                     d["mix"] = c["m"]
             continue
         try:
-            r = ai_call(AI_PROMPT.format(team=names.get(d["team"], d["team"]), games=men_games(d["team"]), title=d.get("orig") or d["title"],
+            r = ai_call(AI_PROMPT.format(team=names.get(d["team"], d["team"]), games=men_games(d["team"]), today=datetime.now(timezone.utc).strftime("%d.%m.%Y"), title=d.get("orig") or d["title"],
                                          texts="\n\n".join(parts)[:(2600 if len(parts) == 1 else 4000)]))
         except AIBusy as e:
             AI_STATE["blocked"] = True
@@ -1806,7 +1808,7 @@ def ai_rewrite(news, cache, teams, limit=30):
         t, sm = str(r.get("titre") or "").strip(), str(r.get("resume") or "").strip()
         if vague_title(t):  # titre trop vague : on redemande une fois, avec un fait precis
             try:
-                r2 = ai_call(AI_PROMPT.format(team=names.get(d["team"], d["team"]), games=men_games(d["team"]), title=d.get("orig") or d["title"],
+                r2 = ai_call(AI_PROMPT.format(team=names.get(d["team"], d["team"]), games=men_games(d["team"]), today=datetime.now(timezone.utc).strftime("%d.%m.%Y"), title=d.get("orig") or d["title"],
                                               texts="\n\n".join(parts)[:(2600 if len(parts) == 1 else 4000)]) +
                              f"\nATTENTION : le titre « {t} » est trop vague. Donne un titre avec le fait precis le plus important "
                              "(qui, quoi : un nom de joueur, un score, un transfert, une blessure...).")
