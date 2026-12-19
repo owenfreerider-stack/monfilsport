@@ -938,6 +938,14 @@
    "result": "V",
    "comp": "Bundesliga"
   },
+  "next": {
+   "date": "2027-01-09T17:30:00Z",
+   "opp": "Borussia Mönchengladbach",
+   "home": false,
+   "comp": "Bundesliga",
+   "tv": "beIN SPORTS",
+   "id": "2508856"
+  },
   "form": [
    "V",
    "V",
@@ -1100,23 +1108,10 @@
     "comp": "Coupe d'Allemagne",
     "tv": "beIN SPORTS"
    }
-  ],
-  "next": {
-   "date": "2027-01-09T17:30:00Z",
-   "opp": "Borussia Mönchengladbach",
-   "home": false,
-   "comp": "Bundesliga",
-   "tv": "beIN SPORTS"
-  }
+  ]
  },
  "ski": {
   "races": [
-   {
-    "date": "2026-12-18",
-    "label": "Descente · Val Gardena",
-    "who": "Hommes",
-    "tv": "RTS 2"
-   },
    {
     "date": "2026-12-19T11:00:00Z",
     "label": "Descente · Val Gardena",
@@ -1167,11 +1162,11 @@
     "rid": "131716"
    },
    {
-    "date": "2026-12-18T09:30:00Z",
-    "label": "Super-G · Saint-Moritz",
-    "who": "Femmes",
+    "date": "2027-01-03T09:00:00Z",
+    "label": "Slalom · Kranjska Gora",
+    "who": "Hommes",
     "tv": "RTS 2",
-    "rid": "131604"
+    "rid": "131717"
    },
    {
     "date": "2026-12-19T09:30:00Z",
@@ -1221,6 +1216,13 @@
     "who": "Femmes",
     "tv": "RTS 2",
     "rid": "131655"
+   },
+   {
+    "date": "2027-01-09T10:30:00Z",
+    "label": "Descente · Val di Fassa",
+    "who": "Femmes",
+    "tv": "RTS 2",
+    "rid": "131658"
    }
   ],
   "podium": {

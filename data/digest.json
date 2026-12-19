@@ -1,34 +1,40 @@
 {
  "bayern": {
-  "text": "Un homme de 26 ans a passé environ six heures sur un mât d'éclairage au centre d'entraînement du Bayern à la Säbener Straße, réclamant de parler à Joshua Kimmich, avant d'être interpellé. Harry Kane est troisième actionnaire de Reflo, marque en route vers une procédure d'insolvabilité selon Bild. Bara Ndiaye est peu utilisé malgré les blessures, et Kai Havertz intéresserait le Bayern pour l'été, sans transfert hivern",
-  "at": "2026-12-18T18:54:29Z",
-  "key": "1d2fcc97c3",
-  "n": 6,
+  "text": "Protestation des supporters du Bayern contre les horaires des matchs, banderole visant la DFL avant Werder Brême. Un homme de 26 ans est resté six heures sur un mât du centre d'entraînement de la Säbener Straße en réclamant de parler à Joshua Kimmich. Rumeurs de mercato : Kai Havertz intéresserait le Bayern pour l'été, transfert hivernal exclu.",
+  "at": "2026-12-19T05:44:55Z",
+  "key": "fca96e1746",
+  "n": 9,
   "ids": [
+   "bayern-5b2faa336b",
    "bayern-aee65b2db6",
    "bayern-9cbf55d16b",
+   "bayern-084ee12618",
    "bayern-606bac5281",
    "bayern-f30105948e",
+   "bayern-f5bb0fa916",
    "bayern-54dec075f6",
    "bayern-c580af7c01"
   ]
  },
  "spurs": {
-  "text": "Tottenham s'est incliné 2-0 contre Hull City lundi et doit rebondir à Liverpool samedi soir. De Zerbi a confirmé la disponibilité de Tonali et Van Hecke, mais Williams-Barnett manquera le déplacement. Selon Sky Sports, Tottenham aurait un droit d'égalisation sur les futures offres pour Lankshear, détails non disponibles.",
-  "at": "2026-12-18T23:36:23Z",
-  "key": "6ffbc0aa0c",
-  "n": 2,
+  "text": "Tottenham s'est incliné 2-0 contre Hull City lundi, et se rendra à Liverpool samedi soir, où Van Dijk reste incertain et Gravenberch absent. Lucas Chevalier pourrait quitter le PSG cet hiver, l'Inter Milan ayant pris l'avantage sur Tottenham.",
+  "at": "2026-12-19T05:44:55Z",
+  "key": "b573dfbf06",
+  "n": 4,
   "ids": [
+   "spurs-0198dd9071",
    "spurs-8c0aac0f33",
-   "spurs-62c000bb41"
+   "spurs-62c000bb41",
+   "spurs-b863695841"
   ]
  },
  "benfica": {
-  "text": "Lyon verse 4,5 M€ à Benfica pour l'arrière gauche Marçal. Pavlidis égale les 87 buts de Mats Magnusson en moins de matchs avec Benfica. Porto leader, Benfica poursuit à distance avant la trêve de Noël.",
-  "at": "2026-12-18T23:36:23Z",
-  "key": "7d860fc383",
-  "n": 10,
+  "text": "Pavlidis égale les 87 buts de Mats Magnusson en moins de matchs avec Benfica, son 136e match. Prestianni affirme devoir « tout » au club et promet de ne pas ralentir. Benfica serait sur les rangs pour le joueur de Chelsea Ibrahim Rabbaj, mais celui-ci exclut le Sporting.",
+  "at": "2026-12-19T05:44:55Z",
+  "key": "a6d4d95600",
+  "n": 9,
   "ids": [
+   "benfica-6c3bb3fd3d",
    "benfica-72452c05f8",
    "benfica-45890f3b08",
    "benfica-14f1cdae63",
@@ -36,25 +42,21 @@
    "benfica-98de48162a",
    "benfica-6554a85057",
    "benfica-1e384ff1e8",
-   "benfica-1d08d47488",
-   "benfica-bae6bf7dd8",
    "benfica-35ef8c5919"
   ]
  },
  "nl": {
-  "text": "Davos suspend Brendan Lemieux et Valentin Nussbaumer en pleine crise, après une défaite 1:7 contre les Tigres de la SCL. Bienne reste sans victoire sous Olli Jokinen, battu 6-4 à Ambri, Jesse Virtanen signant un doublé. Bern s'impose à Zurich après prolongation, Lugano bat Zug 4-2.",
-  "at": "2026-12-18T23:36:23Z",
-  "key": "7eac2d038b",
-  "n": 8,
+  "text": "Berne arrache un point à Zurich après prolongation, Lugano bat Zug 4-2 avec deux buts de Lassi Thomson en supériorité numérique. Langnau enchaîne une 3e victoire contre Lausanne (3-1), Luca Boltshauser décisif dans les buts. Davos suspend Brendan Lemieux et Valentin Nussbaumer en pleine crise.",
+  "at": "2026-12-19T05:44:55Z",
+  "key": "17cafa9328",
+  "n": 6,
   "ids": [
    "nl-fa53f95a34",
-   "nl-64d8c06f7a",
-   "nl-01268b2b69",
+   "nl-7e2f7ea107",
    "nl-3d7b514d32",
    "nl-8ef99684ad",
    "nl-968b69f586",
-   "nl-b942760388",
-   "nl-8ffd33d7fc"
+   "nl-b942760388"
   ]
  },
  "stuttgart": {
@@ -69,11 +71,12 @@
   ]
  },
  "palace": {
-  "text": "Crystal Palace s'est qualifié pour les demi-finales de la Carabao Cup en battant Sunderland 1-0 à Selhurst Park, grâce à un but de Quinten Timber. Thomas Frank se dit irrité par le calendrier : 14 matchs en 45 jours, entre le 27 décembre et le 9 février.",
-  "at": "2026-12-18T17:44:50Z",
-  "key": "d967f9d9e6",
-  "n": 2,
+  "text": "Crystal Palace a limogé Pierre Sage après 14 matchs, le club occupant la dernière place de Premier League. Thomas Frank dénonce un calendrier « absurde » (14 matchs en 45 jours) et des rumeurs de vente de Jean-Philippe Mateta en janvier. Victoire 1-0 face à Sunderland en Carabao Cup, avec un but de Quinten Timber, qualifiant le club pour les demi-finales.",
+  "at": "2026-12-19T05:44:55Z",
+  "key": "0e40cc29fa",
+  "n": 3,
   "ids": [
+   "palace-2de7fe4d71",
    "palace-cfb9dbf08a",
    "palace-8f98fe72cb"
   ]
@@ -89,14 +92,13 @@
   ]
  },
  "ski": {
-  "text": "Marcel Hirscher, non qualifié pour la 2e manche du géant de Val-d'Isère (38e à 36 centièmes de la 30e place), a choisi de disputer le géant d'Alta Badia dimanche. Le skieur de 37 ans court désormais sous les couleurs des Pays-Bas. Marco Odermatt et Alexis Monney doivent patienter.",
-  "at": "2026-12-18T21:45:22Z",
-  "key": "9880f919ff",
-  "n": 3,
+  "text": "Une deuxième descente masculine est prévue samedi à 12h à Val Gardena, après l'annulation du super-G de vendredi, avec Marco Odermatt en vue face à Lucas Pinheiro Braathen au classement de la Coupe du monde. Marcel Hirscher, non qualifié pour la deuxième manche du géant de Val-d'Isère, disputera le géant d'Alta Badia dimanche.",
+  "at": "2026-12-19T05:44:55Z",
+  "key": "1539c60e5e",
+  "n": 2,
   "ids": [
    "ski-550bc35333",
-   "ski-bfcc9dfe74",
-   "ski-a3c6949ca6"
+   "ski-bfcc9dfe74"
   ]
  },
  "zsc": {
