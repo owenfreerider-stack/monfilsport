@@ -1,41 +1,38 @@
 {
  "bayern": {
-  "text": "Victoire 2-0 du Bayern face à Brême avant la trêve, avec Gnabry de retour dans le onze et Olise salué par Kompany. Araújo intéresserait le Bayern selon Sport.de, et une rumeur autour de Lennart Karl et du SK Beveren prend de l'ampleur.",
-  "at": "2026-12-19T15:41:53Z",
-  "key": "3b374a2eb3",
-  "n": 9,
+  "text": "Kompany loue Gnabry et Olise après le 2-0 contre Brême, avant la trêve hivernale. Une rumeur évoque un intérêt du Bayern pour Ronald Araújo, sans confirmation. SPOX soulève un doute sur Lennart Karl, sans précision.",
+  "at": "2026-12-19T15:58:39Z",
+  "key": "b13996fd9a",
+  "n": 6,
   "ids": [
    "bayern-a75c332d68",
    "bayern-d4b894d63e",
-   "bayern-2cdb2004b7",
    "bayern-207bedebdf",
-   "bayern-02beaedab5",
    "bayern-0b67484d2d",
    "bayern-669bfa88f0",
-   "bayern-1e423d36cd",
    "bayern-9c9c84b30a"
   ]
  },
  "spurs": {
-  "text": "Tottenham s'incline 2-0 contre Hull cette semaine, avant le choc à Anfield samedi soir. Omar Marmoush devrait rejoindre les Spurs définitivement l'été prochain pour environ 60 millions. Arsenal, Newcastle et Tottenham suivent un jeune crack de 23 ans.",
-  "at": "2026-12-19T13:47:00Z",
-  "key": "de8cf26bc8",
-  "n": 4,
+  "text": "Marmoush rejoindra Tottenham définitivement l'été prochain pour 60 millions, selon les informations. Le club a subi 56 blessures cette saison, pour un coût estimé à 32,5 millions de livres. De Zerbi s'est excusé auprès de Richarlison, et Mikey Moore pourrait être disputé l'été prochain. Arsenal, Newcastle et Tottenham suivent un attaquant de 23 ans.",
+  "at": "2026-12-19T15:58:39Z",
+  "key": "27f6ed60a8",
+  "n": 3,
   "ids": [
    "spurs-6e5ee77b6b",
    "spurs-05b9a5160b",
-   "spurs-6154fb3d05",
-   "spurs-8c0aac0f33"
+   "spurs-6154fb3d05"
   ]
  },
  "benfica": {
-  "text": "Benfica s'est qualifié en Coupe du Portugal après une victoire 3-1 contre Tondela, grâce à Prestianni et Pavlidis, qui a atteint 87 buts pour le club. Le PSG aurait approché Pedro Almeida, selon une rumeur non confirmée.",
-  "at": "2026-12-19T15:41:53Z",
-  "key": "e72efd0675",
-  "n": 4,
+  "text": "Benfica a battu Tondela 3-1 et se qualifie pour la Coupe du Portugal, avec des buts de Prestianni et Pavlidis. Benfica n'a pris qu'un point face à l'Estoril (0-0), relégué au 9e rang. Rumeurs : Benfica voudrait recruter Gustavo Santana (São Paulo), et Schjelderup ne souhaiterait plus rester.",
+  "at": "2026-12-19T15:58:39Z",
+  "key": "bdd87e9d53",
+  "n": 5,
   "ids": [
+   "benfica-3fbda656e7",
    "benfica-f5c2906a9a",
-   "benfica-fb3287b2d7",
+   "benfica-ecb660ef67",
    "benfica-f0eadd9dcd",
    "benfica-c2cd4e784a"
   ]
@@ -50,16 +47,6 @@
    "nl-3d7b514d32",
    "nl-8ef99684ad",
    "nl-968b69f586"
-  ]
- },
- "stuttgart": {
-  "text": "Un homme a parcouru un kilomètre dans le tunnel du métro de Stuttgart. La Königsträßle est fermée à la circulation jusqu'en avril.",
-  "at": "2026-12-19T15:41:53Z",
-  "key": "1d3a4af215",
-  "n": 2,
-  "ids": [
-   "stuttgart-4addea7cca",
-   "stuttgart-5c51dd5ac8"
   ]
  },
  "lhc": {
@@ -94,15 +81,13 @@
   ]
  },
  "palace": {
-  "text": "Crystal Palace a évité le piège d'Aston Villa après l'accord d'une nouvelle signature. Hindolo Mustapha, prêté à Notts County, pourrait intéresser le club en janvier après son premier but en League One. Selon les rumeurs, Man Utd pourrait recruter un attaquant si Palace vend Jean-Philippe Mateta en janvier.",
-  "at": "2026-12-19T15:41:53Z",
-  "key": "53ff573bc8",
-  "n": 4,
+  "text": "Mateta pourrait quitter Crystal Palace en janvier : Manchester United serait prêt à tenter de le recruter, malgré des affirmations selon lesquelles le club agirait dans le dos de Thomas Frank. Hindolo Mustapha, prêté à Notts County, pourrait être transféré définitivement lors du mercato de janvier.",
+  "at": "2026-12-19T15:58:39Z",
+  "key": "3e50f48f0b",
+  "n": 2,
   "ids": [
-   "palace-3e52ebe056",
    "palace-6e009c84ac",
-   "palace-4166c8910a",
-   "palace-2de7fe4d71"
+   "palace-4166c8910a"
   ]
  }
 }
