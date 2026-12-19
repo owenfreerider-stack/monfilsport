@@ -1628,6 +1628,8 @@ GENERIC_T = re.compile(r"(actualit[ée]s?|coulisses|nouvelles|news|infos?|derni[
 def vague_title(t):
     """« Actualite quotidienne et coulisses du VfB Stuttgart » : un titre qui ne dit rien de precis."""
     t = t or ""
+    if re.fullmatch(r"\s*(ski alpin|hockey( sur glace)?|football|foot)\s*[-–:|]\s*[\w' -]{0,40}", t, re.I) and len(t.split()) <= 6:
+        return True  # « Ski alpin - Coupe du monde » : rubrique, pas un titre
     return bool(GENERIC_T.search(t)) and not re.search(r"\d|[A-ZÀ-Ý][a-zà-ÿ]+\s+[A-ZÀ-Ý][a-zà-ÿ]+", re.sub(r"^\S+\s*", "", t).replace("VfB Stuttgart", "").replace("FC Bayern", "").replace("Lausanne HC", "").replace("Crystal Palace", "").replace("ZSC Lions", ""))
 
 AI_CACHE = {}  # reponses de l'IA deja payees (data/ai_cache.json), gardees 10 jours
