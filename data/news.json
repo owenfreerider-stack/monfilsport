@@ -1,46 +1,5 @@
 [
  {
-  "id": "spurs-12471a8e67",
-  "team": "spurs",
-  "title": "Ollie Watkins pourrait quitter Al-Hilal pour Tottenham ou Manchester United en janvier",
-  "source": "Football Whispers",
-  "site": "footballwhispers.com",
-  "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZEhKLUw1ZVh6WDh1RmxIYzNKd3RGeWN6Vnpralk1NUpHV195Y1NTaVhlTlo0aWVSOFZBeDNaR0JQY1pVR3gzeXpnTWlxQ2lpbFRMMWo4OURwMjB1TG81WHNjZlBLOGFMNl9RRVFsaVVhS1dvVlFhVjg1M21mc0pzcDB4YklpeUkyWHh1YzlqTmhSZms?oc=5",
-  "date": "2026-12-20T20:14:59Z",
-  "added": 1797800224518,
-  "cat": "transfert",
-  "lang": "en",
-  "rumeur": true,
-  "tr": 1,
-  "orig": "Why Man Utd signing Ollie Watkins is 'unlikely' amid Arsenal, Spurs transfer battle - Football Whispers Index score",
-  "from": "en",
-  "cv": 2,
-  "more": [
-   {
-    "id": "spurs-0c5925f867",
-    "title": "Ollie Watkins a déclaré que le transfert de Tottenham était « parfait » alors que l’avertissement de « niveau » des Spurs était envoyé",
-    "source": "Football365",
-    "site": "football365.com",
-    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HRUdVaXNSSjNkUXBRY2Z6YmpxV1NldWFqNFhaWUxfbmd5Q3NsNklCV3NFNGgzWWpKc2tlSVRua0oyWkxIdUhzWG51MUZxSklHYXBOT2hkdFdGTHQ5ajYyQl82OHhsRW10U1hJbGlsVGhrR1EzQlNlMzNMMklEZw?oc=5",
-    "date": "2026-12-19T14:59:50Z",
-    "link": "https://www.football365.com/news/ollie-watkins-tottenham-transfer-perfect"
-   }
-  ],
-  "link": "https://footballwhispers.com/blog/ollie-watkins-to-man-utd-football-whispers-index-score/",
-  "img": "https://footballwhispers.com/thumbor/6CVhIkWPdMm0EgRe-hfzHrL8N0o=/1200x630/smart/filters:format(webp)/https%3A%2F%2Fmedia.footballwhispers.com%2Fmain%2F2026%2F12%2FNeon-Manchester-United-Matchday-Hero-e1797797029241.png",
-  "dchk": 1,
-  "summary": "Manchester United a évoqué en interne une arrivée d'Ollie Watkins en janvier, selon le Daily Mail, alors que Benjamin Sesko est blessé jusqu'à début janvier. Al-Hilal, qui l'a acheté 51 millions de livres à Aston Villa en août, ne compte pas le vendre, selon Fabrizio Romano. Le joueur, dont l'épouse est rentrée en Angleterre, souhaiterait revenir en Premier League, et Tottenham figure parmi les clubs approchés, Jermain Defoe jugeant Spurs idéal pour lui. Il s'agit pour l'instant d'une rumeur, et le Football Whispers Index juge ce transfert peu probable.",
-  "mix": 2,
-  "sumsrc": [
-   "spurs-0c5925f867",
-   "spurs-12471a8e67"
-  ],
-  "sv": 4,
-  "ai": "dd8de0af6fcf",
-  "aiv": 2,
-  "aib": 2
- },
- {
   "id": "stuttgart-1cd2dfc5e7",
   "team": "stuttgart",
   "title": "Stuttgart perd le contact avec la Ligue des champions avant la trêve hivernale",
@@ -49,7 +8,7 @@
   "url": "https://www.kicker.de/demoralisierend-stuttgart-verliert-den-anschluss-an-die-champions-league-1282929/artikel#omrss",
   "date": "2026-12-20T19:52:56Z",
   "added": 1797800301253,
-  "cat": "club",
+  "cat": "match",
   "lang": "de",
   "link": "https://www.kicker.de/demoralisierend-stuttgart-verliert-den-anschluss-an-die-champions-league-1282929/artikel#omrss",
   "desc": "Mit einer bitteren Niederlage verabschiedet sich der VfB Stuttgart in die Winterpause. Der Traditionsklub läuft seinen Ansprüchen hinterher.",
@@ -68,7 +27,14 @@
   "imgtry": 1,
   "ai": "df43cd43bb90",
   "aiv": 2,
-  "aib": 1
+  "aib": 1,
+  "game": {
+   "opp": "SC Freiburg",
+   "score": "1-2",
+   "result": "D",
+   "home": false,
+   "comp": "Bundesliga"
+  }
  },
  {
   "id": "bayern-e426edfbfc",
@@ -627,7 +593,7 @@
   "link": "https://talksport.com/football/4778393/tottenham-striker-transfer-solanke/",
   "img": "https://talksport.com/wp-content/uploads/2026/12/2026-27-match-liverpool-fc-1130532828.jpg?strip=all&quality=100&w=1920&h=1080&crop=1",
   "dchk": 1,
-  "summary": "Dominic Solanke a manque deux occasions nettes lors de la défaite de Tottenham à Anfield (2-1), dont une dès la première minute et une autre en fin de match. Tony Cascarino estime que le club pourrait rester en difficulté devant le but même avec une recrue confirmée en janvier. Solanke, recruté 55 millions de livres en 2024, n'a inscrit que deux buts en Premier League cette saison.",
+  "summary": "Dominic Solanke a manque deux occasions nettes lors de la défaite de Tottenham à Anfield (2-1), dont une dès la première minute et une autre en fin de match. Tony Cascarino estime que le club pourrait rester en difficulté devant le but même avec une recrue confirmée en janvier.",
   "mix": 1,
   "sumsrc": [
    "spurs-3d53d685f1"
@@ -669,214 +635,6 @@
   "named": 1
  },
  {
-  "id": "spurs-c362d8ff17",
-  "team": "spurs",
-  "title": "Richarlison pourrait quitter Tottenham cet hiver, Trabzonspor relance son intérêt",
-  "source": "Sports Mole",
-  "site": "sportsmole.co.uk",
-  "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQemd5bktMNnVJczNFS0FPR2ZkWWR0UkpneXE0aW43bEpwdmFhUlJXMmx2UnFoeUpsQldTVS1lS0VpZU1IWUQ0Yjl2WjhsQnlPQ2otMlFBd3prUzBQRWtuaWw5MmFneU5xTzMxb3RVbF9EdXZMRUtKQnRxVDdvVFlhbklkSGFTQmxBTjlxOW1zZ1VqdzZodVFJQlFPd2FkaGpCSlRyZFJMeHdVUFJpTHgzN3lZUUxhNWpNd0p0WlhZcHI2VGVhZ2ZLNHU5dllWOUE0eEs4ZVFfZXFsN2JObDZ1NTd6Zjk?oc=5",
-  "date": "2026-12-20T12:01:03Z",
-  "added": 1797771053175,
-  "cat": "transfert",
-  "lang": "en",
-  "rumeur": true,
-  "tr": 1,
-  "orig": "Tottenham transfer news: Richarlison exit boost as Turkish giants 'reignite' interest",
-  "from": "en",
-  "cv": 2,
-  "link": "https://www.sportsmole.co.uk/football/spurs/transfer-talk/news/richarlison-handed-tottenham-exit-boost-as-turkish-giants-reignite-interest_611561.html",
-  "img": "https://www.sportsmole.co.uk/thumbor/bYKeQf4AUuKhEdfNnjUDhEPXxVo=/1200x630/smart/filters:format(webp)/https%3A%2F%2Fsportsmole-media-prod.s3.gra.io.cloud.ovh.net%2Fuploads%2F2026%2F12%2Fricharlison-tottneham-6b22bd69e71ea042665698.jpg",
-  "dchk": 1,
-  "summary": "Tottenham pourrait avoir une bataille à faire pour conserver Mikey Moore l’été prochain, le jeune prenant désormais tout son sens à Cologne. Richarlison a été gelé sous De Zerbi et n’a pas été sélectionné dans l’équipe de Premier League des Spurs cette saison après avoir demandé un transfert au cours de l’été. Le rapport allègue que Trabzonspor évalue l'opportunité de prendre une nouvelle décision pour Richarlison alors qu'il tente de remporter le titre de Super Lig.",
-  "mix": 5,
-  "sumsrc": [
-   "spurs-05b9a5160b",
-   "spurs-3cbf347e83",
-   "spurs-58878b942d",
-   "spurs-c362d8ff17",
-   "spurs-d838af210a"
-  ],
-  "sv": 4,
-  "ai": "f665bf5a7276",
-  "aiv": 2,
-  "aib": 4,
-  "title0": "Richarlison pourrait revenir sur le marche turc, Trabzonspor relance son interet",
-  "more": [
-   {
-    "id": "spurs-05b9a5160b",
-    "title": "De Zerbi s'excuse auprès de Richarlison et désigne le responsable de son échec à quitter Tottenham",
-    "orig": "Tottenham transfer news: Roberto De Zerbi \"sorry\" for Richarlison and reveals who he blames for failed Spurs exit",
-    "source": "Sports Mole",
-    "site": "sportsmole.co.uk",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRmhOdHc1NGNoVm5ETms4THVQcHY2X2h0ZlRXV3JUX2pwdldhRUEzVU1DUlU3ckF1dkZza0x3MEpZeHhXVnBCa2tEMTNoTU03REFjNVRCU0ZfMTBjN0xwaklnU1BBWUMxR2tMem9zNEZSZ05iZW1PWXNKSUxTdU96ZlZjYVJBcU5vbV9zYUk3c25obTItWVpTLW5EbDl2ekNmQXVCd3VQTTV4S05PWU9HZVc2bHJNWHJmMXRNOVBRbnY3al9heHloVWM3YW95RWJpbktEUmg4ZVZjbzZaTlNrNTVsLWc?oc=5",
-    "link": "https://www.sportsmole.co.uk/football/spurs/transfer-talk/news/de-zerbi-sorry-spurs-boss-addresses-richarlison-situation-and-assigns-blame_611506.html",
-    "date": "2026-12-19T02:51:21Z"
-   },
-   {
-    "id": "spurs-d838af210a",
-    "title": "Pourquoi Tottenham voudra vendre Richarlison rapidement en janvier",
-    "orig": "Why Tottenham will want to sell Richarlison quickly in January",
-    "source": "London Evening Standard",
-    "site": "standard.co.uk",
-    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdkd6QjlQNGpVQXdheVY4QXhOVVpxaWVvV0RsejllMl9sVkFoSEF2akpmeFBSaXFvTU1JZ29kWGlUSVhpNFZkMnp5NEx0N09XZnMxSFB0ZndYR1pxd0RZaDdVOFJzU0REOF9QTzlRQklrNXNMb1VBSWhWb0lXQ2k0THI0TmVZZWhNdU5NUG14TkhxeWZsbmc?oc=5",
-    "link": "https://www.standard.co.uk/sport/football/tottenham-transfer-news-richarlison-b1309385.html",
-    "date": "2026-12-17T11:41:39Z"
-   },
-   {
-    "id": "spurs-58878b942d",
-    "title": "De Zerbi publie le dernier Richarlison avec la star des Spurs dans les limbes du transfert",
-    "source": "London Evening Standard",
-    "site": "standard.co.uk",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNblV1cUduMG91dmJmZWdZaUtaMEVMYWZEbXlydFBGN0tvS1FjY1I3dmxCSXUya0tFRTVTXzVhOW1kbGpRS2FGeU1hOHJFc2owSm5oZ3BCckk2c18yZGlhTUFJUzJ6UzIxVkpkSnRmVnFrdnpYeUdUZlV1T0ZpY1FsWU16NHdGbzhjdWdaOElySEljMWloUmUyeUVtTzhjNFE?oc=5",
-    "date": "2026-12-18T19:47:16Z",
-    "link": "https://www.standard.co.uk/sport/football/tottenham-transfer-news-richarlison-latest-b1309570.html"
-   },
-   {
-    "id": "spurs-3cbf347e83",
-    "title": "Tottenham pourrait faire face au « désastre » de Mikey Moore alors que le Bayern Munich manifeste son intérêt pour le transfert",
-    "source": "Spurs Web",
-    "site": "spurs-web.com",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZy1QRlkxWFFCOUhEV0ZiS1pTeU1FS3F4R0psZDJrbmpoQXQtU3BHSHYwblFXb2l3OUpUWnFMQnlnSHpYbDdRUmJUc21WdEdYNE5HSVZ6VzE2VUYxYXp3ckIxcUM5eTdOaUYwN0x4QW1wRzhHX0ZiWkZQMC1OaXpnWFM1ZldabmhqTjhhWlFjeEFJNXNLNkdrNnRoTzh6a0ZIZkZwcExkR1V1OEFSdWRFNnA0RmpOUHVzc01J?oc=5",
-    "date": "2026-12-18T13:04:36Z",
-    "link": "https://www.spurs-web.com/spurs-news/tottenham-could-face-mikey-moore-disaster-as-bayern-munich-show-transfer-interest/"
-   },
-   {
-    "id": "spurs-87dd5f9e63",
-    "title": "Nouvelles du transfert de Tottenham : Richarlison « choisit le prochain club » alors que les Spurs font face à une pression croissante pour vendre…",
-    "source": "Sports Mole",
-    "site": "sportsmole.co.uk",
-    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNmdFbzBoVG5TNGpiQ0pkVU1HMlZCZVgwcmRSOTNKaHlZaUxaSU1ZeEk0T003cllYVVB1YWQ4Z2phVnB1emNYaDVLWWNETmRNNWh5Y3htZkNpcGhCYmt3c1NPZGNiWTJ4YlZLSFllMF9Uc0pNZHU1OExISDZ5cHRJb3pTOTdPd3BZUTRxT1ZpQTFTaUtjS2NPMTF3NUVra2NuT2o3ZDdPR2ZBeHhoWHJBNzgwWVJwR25qeTZwcldrTnZ6SkVEdEFYdklfcWxfQXJ4RFJTcnJrSQ?oc=5",
-    "link": "https://www.sportsmole.co.uk/football/spurs/news/tottenham-transfer-news-richarlison-chooses-vasco-da-gama-as-january-exit-looms_611309.html",
-    "date": "2026-12-16T16:34:39Z"
-   },
-   {
-    "id": "spurs-0adfbe06ef",
-    "title": "Richarlison est prêt à quitter Tottenham. Le Brésilien n’a disputé que 2 matchs cette saison",
-    "source": "Tribuna.com",
-    "site": "tribuna.com",
-    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdV9mbVdnNWJVQmc0QXdlNDdFZHhIZjR0QTRacFl2b0lmamJRVktqWEdWVExTUWpQSmJsdTg0NElwV0pzdHZWTm90RkVkZFRhQVdqcVdQa3pCUS15R1RRWTdsenpRa3JpeXJkTlB2S2tOanJzem1TdGhiRVpQeGI2RnNabE0wQkVzVXdWYy1rSy0wdkxaNGNlV0RLcWFKS2NtbktEeC03QUpSRndqSHVKLTNtaHFpUXJ0UnFfSDgxc2hvR2ZDLXNNT9IBzgFBVV95cUxNYUY4OWppZlNaRVVZc2F3SjBKWmxFb0xXNHZRajg3S0hhcjMxQnFibGFDTmh4SnR6Q2J4cXZRRjBXUFA1U2FOTDc4Xy00TFBna0VJWVZrbXYwNi1nM08wV0Y1VmRRaEFQMVNHNHFEakVZN0JRRnd0VlRDZGZUa1VScGJYUUhWWFV6TTYyXzlQVFFEbzBYRDZUZEZjTEJkSEZsMHJYVW84U2pwUDhkX2cyZXRROEhpMTVTSE1KU1Q5cEtYYkppeTVaRklnR2k1UQ?oc=5",
-    "link": "https://tribuna.com/fr/news/2026-12-16-richarlison-est-pret-a-quitter-tottenham-le-bresilien-na-dispute-que-2-matchs-cette-saiso/",
-    "date": "2026-12-16T14:25:45Z"
-   },
-   {
-    "id": "spurs-e9029b62e9",
-    "title": "De Zerbi laisse entendre que Tottenham pourrait mettre fin au prêt de Mudryk",
-    "source": "The Telegraph",
-    "site": "telegraph.co.uk",
-    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM3Q4VUxVanNPM1Rjbi03T3hqVGRDdjVZQkkycFBVeFBOZkVESkR5aXRlajVvLTJfdHBzSGJid0NqdEJjVEhxa0NRSlRBWWhzRW1JWmdJcTZpdzBQQzNKcHhYOUxjRGlDSWx1T3ZXRG1QQVhMRXpzSzNpWWxfcUVTdThNc2FqMFNzbzJFREk2Qy1Sck9oRW1HSDl0STZGbnpOdmN6aDh3?oc=5",
-    "link": "https://www.telegraph.co.uk/football/2026/12/18/de-zerbi-i-do-not-know-if-mudryk-will-stay-this-season/",
-    "date": "2026-12-18T17:29:00Z"
-   },
-   {
-    "id": "spurs-45b8132aec",
-    "title": "Tottenham : Roberto De Zerbi jette un énorme coup de froid sur l’avenir de Mykhaïlo Mudryk",
-    "source": "Foot Mercato",
-    "site": "footmercato.net",
-    "url": "https://www.footmercato.net/a9019634334351912409-tottenham-roberto-de-zerbi-jette-un-enorme-coup-de-froid-sur-lavenir-de-mykhailo-mudryk",
-    "link": "https://www.footmercato.net/a9019634334351912409-tottenham-roberto-de-zerbi-jette-un-enorme-coup-de-froid-sur-lavenir-de-mykhailo-mudryk",
-    "date": "2026-12-19T11:16:31Z",
-    "desc": "Blessé depuis le début du mois de septembre, Mykhaïlo Mudryk n’est toujours pas de retour. Son prêt à Tottenham pourrait prendre fin prématurément. Le bilan de Mykhaïlo Mudryk depuis son prêt à (…)"
-   },
-   {
-    "id": "spurs-5cfc5644f5",
-    "title": "Nouvelles du transfert de Tottenham: décision de Rodrigo Bentancur en janvier prise au milieu de «l'intention» de Roberto De Zerbi",
-    "source": "Sports Mole",
-    "site": "sportsmole.co.uk",
-    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQX0NrMWlzN05VYWFIemxBdEJkZzgySjNKNFByZjZkUU5NUGhZLVVjU2Vhc0JCdVhhVnlMUU5CV2YxMnBKZWVBMVluUnQ5bmpsUVN2X05RdzQzSEtOVVhseFRLSDhfZXNLS2NjQnRlb29XOFJSUnNhTG5SMkFtY0VKOXVxUjFmcnpWSHZQQlRiWllKZllocHB3VWpmcy1lX0tSX0l4OEVSX3VTSXhIUE4yeTZDckRHV3d2ejBSMzlZUXVxMC1xZzFRckhxOWNlZ0JM?oc=5",
-    "link": "https://www.sportsmole.co.uk/football/spurs/transfer-talk/news/rodrigo-rodri-stay-spurs-stance-on-january-transfer-revealed_611554.html",
-    "date": "2026-12-20T08:21:40Z"
-   },
-   {
-    "id": "spurs-49821ee138",
-    "title": "Un club européen ravive l’intérêt pour la star de Tottenham Hotspur",
-    "source": "Yahoo Sports",
-    "site": "sports.yahoo.com",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPblBwZTZDczJYZW5ZZFBUb0piMzFtQUVkVVpSUWNtRm9xVTQ2WEFYYW9LaEZGREhlcHhWQ2NsNExiaVkxZkpmSUROcDdRdVhWYXN2MGRHa0Z0U183THZiTVczUlNqdmhydlQtVkRYLTV3RlYtX3Frak5ZTzFzSUpNM3hHQ0txUlJmQ2dzNnk5WnBYY2dHaGlxSTBmSWZKYTQ?oc=5",
-    "link": "https://sports.yahoo.com/soccer/articles/european-club-reignites-interest-tottenham-155000732.html",
-    "date": "2026-12-20T15:50:00Z"
-   },
-   {
-    "id": "spurs-dec1ae3112",
-    "title": "Destiny Udogie : deux hommes inculpés dans une affaire de menace avec arme contre un joueur de Tottenham",
-    "source": "SO FOOT.com",
-    "site": "sofoot.com",
-    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOekdxTm9yNVZyT1czdk5lQWhUNjN0OVNkc2lnRGdWZWFnX0ZrNlpyUDhrdkdVQUNlcGlmR0N3NnZUQzZ2LTVJRUc1V1FYOTJHQlBlLXdYaHFHWFBnbmp1MHNpVkl1REJJc05ia1ZjSklpc3Fveng2MTlnQ3BUQVdhemY4NWNWcnRtZmZ5eXRPRjBZT2dPd095Ui1YbF9MN3RHUm1KMnEyamdOS1ZuQl82SjJseHR0ZWZSWjdPY3Vpa21SN0ltQm5fYkF5ZGZ0TVFEVTJwSw?oc=5",
-    "link": "https://www.sofoot.com/breves/deux-hommes-inculpes-dans-une-affaire-de-menace-avec-arme-a-feu-contre-le-joueur-de-tottenham-destiny-udogie",
-    "date": "2026-12-18T10:04:25Z"
-   },
-   {
-    "id": "spurs-6c6819a9ce",
-    "title": "Deux hommes inculpés alors qu'Udogie des Spurs aurait été menacé avec une arme à feu",
-    "source": "BBC Sport",
-    "site": "bbc.co.uk",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo?at_medium=RSS&at_campaign=rss",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-17T19:24:16Z",
-    "desc": "A football agent is one of two men to be charged by police after Tottenham defender Destiny Udogie is allegedly threatened with an imitation gun."
-   },
-   {
-    "id": "spurs-8f3d482be1",
-    "title": "Destiny Udogie : Deux hommes inculpés après que le défenseur de Tottenham aurait été menacé avec une fausse arme",
-    "source": "BBC",
-    "site": "bbc.co.uk",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5uOFBpYjVKQjc5bjBGeUlwU1BQUUZmbVJzWEh4MkcwT2U3RXYxMWJaeTZfMzk4Rlh1S1RrSS1PaGpNa01hQVVzRDFVcTlDbFdwVXlhTUVoaUI0M296cmpEMWVQeHc3V3hVUlp3?oc=5",
-    "date": "2026-12-17T19:24:16Z",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo"
-   },
-   {
-    "id": "spurs-3740b637e7",
-    "title": "Destiny Udogie : Deux hommes inculpés après que la star de Tottenham et de l'Italie ait été « menacée avec une arme à feu par un agent de football »",
-    "source": "Sky Sports",
-    "site": "skysports.com",
-    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZkJOd2FJV0RPZ1pGS2xsalMwMlZPSlJmSG1MVGp0clIydjkxa0Z5azE5WGVzYkl3TDJrM0lrSVFvMUk0eXQwdW4tT0JVaUZCUEhYTG5YQ3U4eUJZWFhHRFRxWWMtWkV3dEZIcnRQYjFUMGNSdUpCNkNyV2dxd3YtNHhfNG5FbXVaNmR2aExycnVLMWMtelR6LTRGd1JmRXJQSGFIUDZtVDBfQkgwTTloQmZfbWYxRXY1UTNueW1DQzM5UXRSMGZ4OUNvMXNmMkI5SlpuSldIbUk5cElYX1p5bUZ3?oc=5",
-    "date": "2026-12-17T17:53:37Z",
-    "link": "https://www.skysports.com/football/news/13625004/destiny-udogie-two-men-charged-after-tottenham-and-italy-star-threatened-with-gun-by-football-agent"
-   },
-   {
-    "id": "spurs-92102c7121",
-    "title": "Un agent de football parmi deux accusés de chantage après que la star des Spurs ait été menacée avec une arme à feu",
-    "source": "The Independent",
-    "site": "independent.co.uk",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMmN3NzhiYTNGRllIYTl3RGxPUXZKdnRFNUF5X1k2Wm1qN0RIYVVHQTJodUZWYklMM2lwTFMtTHhEbkNscC1BNFRLX1lTX3FWeFZQUm5vSm80SjdmUDFIM1dMSXpMVHp6R0NOS2NlaW13NGVrY0hmVi1GeUJCbktIUDBheFBmOEU3MUtaN3R5SWRMMzVNTHhnMWtPbEQ5bDREMUtSZXNZTQ?oc=5",
-    "date": "2026-12-17T17:45:00Z",
-    "link": "https://www.independent.co.uk/bulletin/news/tobi-alabi-destiny-udogie-gun-threat-tottenham-b3104809.html"
-   },
-   {
-    "id": "spurs-329ef495a6",
-    "title": "Tottenham envisage-t-il de résilier le prêt de Mudryk ? De Zerbi refuse de répondre",
-    "source": "London Evening Standard",
-    "site": "standard.co.uk",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTDM1aGwxd1AxNlN6THhBZll5Q1RyY0FQb0V2c2t6RG91NWNHc3Vkd1oyVFVPVmZGeEFuLTVPVFNFMFZMS2JzdktvM1BiZ1BXckY4ZXBRNTV0RjNOTUtVMlA3VkxrNjRndGxKa0xHR3g2X19lV2V0aVV5MGRBMWY4Y0pFa0tqNC1BN1BKQm80Y2N6bHJORm13WDg2bmFWeWs?oc=5",
-    "link": "https://www.standard.co.uk/sport/football/tottenham-cancel-mudryk-loan-deal-de-zerbi-b1309575.html",
-    "date": "2026-12-18T22:30:31Z"
-   },
-   {
-    "id": "spurs-f648043d7d",
-    "title": "Deux hommes inculpés après que la star de Tottenham ait été « menacée avec une arme par un agent de football »",
-    "source": "London Evening Standard",
-    "site": "standard.co.uk",
-    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNQnd6S3FvaUxyY1h4QjN0MTM5R1h0MFdJU0w0WFJ1SjkyUXB5MWcyN2xkczlmT3ZkQWw3VVl5dk1RTld0amtoTnk2ckIxSVZWN0s0S013SnROY243MVNoZGpaaDZLUEJfMXNLUzV6Y0p3NDNXUEROS3l1VWtUeWYyeEdwX3NMenZCNDNMN3Atc1JtTk5WeEFPakhsZ2RqSnZVOXBET05oUnlCZVhH?oc=5",
-    "date": "2026-12-17T17:33:42Z"
-   },
-   {
-    "id": "spurs-d34ee99f88",
-    "title": "Inculpation de deux hommes dans l'affaire de la menace au'arme à feu contre le joueur de Tottenham Udogie",
-    "source": "Elbotola",
-    "site": "elbotola.com",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBFYm9aNURZMXBTXzk5aW52Sm9fUjFVSkZNSjU4MUxoTTlqcHFlRklYTDIzX0ZES0IxRGxxVU9rMGcwbFI0YlhEc2NaNTM0QUdyeTI3TWw2dXAxYzh0alFHaE9uLUFHajFLR3dnTHRR?oc=5",
-    "date": "2026-12-18T16:35:00Z"
-   },
-   {
-    "id": "spurs-11e4d1f347",
-    "title": "Deux hommes inculpés après que le défenseur de Tottenham, Destiny Udogie, aurait été menacé avec une arme à feu",
-    "source": "The New York Times",
-    "site": "nytimes.com",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdEc2Vl9mT29RTm1VcjVxekRjLXJvNGJZdnBKb3FnQjJRSHNfclRYSEZrWnEyazZ1blZuNFRQeDVBVlJyNDhqYVY3LVBwazFCQkQ4bHRBNWs4S05HOFhiRUdlYk1MQmw1TGhEWGpnQ2lXMTVzOUxucGNNODB2ZThmbzhqM0dnQWN0bVRlZzgyMWJjZWxHcmNIX3JMZ0xXNHNWRzFCVER5WQ?oc=5",
-    "date": "2026-12-17T21:02:19Z"
-   }
-  ]
- },
- {
   "id": "stuttgart-c8213a254a",
   "team": "stuttgart",
   "title": "Manchester United s'intéresse à Bilal El Khannouss, Stuttgart réclamerait 40 millions d'euros",
@@ -896,7 +654,7 @@
   "ai": "f00d7b42c551",
   "aiv": 2,
   "aib": 2,
-  "summary": "Selon Tribuna.com, Manchester United suit de près le milieu de terrain Bilal El Khannouss. Le VfB Stuttgart demanderait environ 40 millions d'euros pour son transfert. Cette information n'a pas encore été confirmée par les deux clubs.",
+  "summary": "Bilal El Khannouss prend de plus en plus d’importance au VfB Stuttgart. Dans son analyse, Kicker souligne le rôle grandissant de l’international marocain, qui se distingue désormais comme le principal animateur du jeu offensif stuttgartois et estime que le joueur de 22 ans est aujourd’hui «le seul élément créatif du jeu offensif incertain et sans inspiration» de l’équipe. Et le parcours d’El Khannouss à Stuttgart n’a pas toujours été aussi évident. L’été dernier, le milieu offensif figurait parmi les candidats au départ, notamment à sa propre demande.",
   "link": "https://tribuna.com/de/news/2026-12-20-manchester-united-nimmt-bilal-el-khannouss-ins-visier-vfb-stuttgart-verlangt-angeblich-40/",
   "dchk": 1,
   "more": [
@@ -906,7 +664,8 @@
     "source": "Transfermarkt",
     "site": "transfermarkt.de",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbkRZTDRZSGJuVlUtV3Z5c2trbFFjT3hha0RNOHB3Yy1wdmVwbjBHOFhtOGlKYVhYQjNjMEc3ajBJY2s1N2FCTmREYmpZdVRZcE9oOEEzdVlYR1BUNGJPdS03ejFYLWRLNHoyQXZnSGdtMjRkeUsyT0ExTzhzYjFpRVBtUzFxTHkwWERnQ1lMZTF1aG9ZcXJV?oc=5",
-    "date": "2026-12-20T17:06:00Z"
+    "date": "2026-12-20T17:06:00Z",
+    "link": "https://www.transfermarkt.de/bilal-el-khannouss-11-/thread/forum/11/thread_id/407809/page/85"
    },
    {
     "id": "stuttgart-5f3a2914e4",
@@ -914,9 +673,16 @@
     "source": "Le360 Sport",
     "site": "sport.le360.ma",
     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMGdFSjg4THVQbmZkSnZzRERmOWdwdFR5SUpmTE1iVUYwemdMNXk3S2xZMm4xZ3VfYVRsQlVYUG1jRUxiby1BMkhnaXlZQTJSM1JuOFdGd2tWTGN1OUdfRjV1Nm4xdEI1UzB6dm1Gdl8xUGpnYjEzdjJHYmVBMVU3OUhqaGllaGR4MW5DeU5qSVdkVEh0X1B3QjA3T0FmblZBOFhRMTdUazRVazZ2NWdQU2phN0tjSm5oUmx6dEdaSk0xdHQ2R293SGtR?oc=5",
-    "date": "2026-12-19T01:43:00Z"
+    "date": "2026-12-19T01:43:00Z",
+    "link": "https://sport.le360.ma/football/bilal-el-khannouss-un-capitaine-sans-brassard-a-stuttgart-selon-kicker_GO4YNSS6DBGMTKDEA7L37TNBBY/"
    }
-  ]
+  ],
+  "img": "https://sport.le360.ma/resizer/v2/3ZVSN4F42BHLTCERRMWYAFANTI.jpeg?auth=1a7b60b342257739edda1691369314423a7fbc975df0e92feeeb4011c46a77c4&smart=true&width=1200&height=630",
+  "mix": 1,
+  "sumsrc": [
+   "stuttgart-5f3a2914e4"
+  ],
+  "sv": 4
  },
  {
   "id": "benfica-8c224fcedb",
@@ -1180,22 +946,40 @@
     "date": "2026-12-20T10:58:45Z"
    },
    {
-    "id": "bayern-8d0f15828f",
-    "title": "FC Bayern : Cinq réflexions après la victoire du Werder - Upamecano brille, la porte des transferts reste ouverte",
-    "source": "Sky.de",
-    "site": "sport.sky.de",
-    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPZ2JYaHB3UW5MNm5ycVhyajNkZkUzV0dkTWpvQmRlNEYtZjQyTHV6dG13X0RZMkNITVJETzRJclYzV29Pal9QSDFDQlNjNDlpc0FLWjk5Rm5mMFZlNmJ4Z2FZanJ6QkJOZExEOFJpZzFMX1JFQTRiZExSSGxuR2ZpUm83RmNLY2QzY3I5T1pLQ0Rpb004bkM0ekF6eXY1RFZrVGUwc3hfdmpSTUptbUthMW5IQjhrd0N1NVpvZ29iYUFSeDFqV2ZQaUhLQlMyRDBlaTJqM1dyOWFPT1k?oc=5",
-    "link": "https://sport.sky.de/fussball/artikel/fc-bayern-fuenf-erkenntnisse-nach-werder-sieg-upamecano-glaenzt-transfer-tuer-bleibt-offen/13625572/34130",
-    "date": "2026-12-19T11:42:00Z"
+    "id": "bayern-f85b80acf1",
+    "title": "Mercato : Olise n’a pas d’accord avec le Bayern et sait que Paris le surveille",
+    "source": "Homme Du Match",
+    "site": "hommedumatch.fr",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNS2tBUUJzd3BBZGZnUWFjd2dGeTFpV29DRUdNRFE2R1lYUDAxaXJ5RGJDMlJHRVlVV2NIcEhDOTkxbTRWRGtsNF8tNWJhd3ZmVmwxRmVkcEhWeDFtOUFkd3dTTVY0b3F5ZGtvQ0xWTzdDNEZQQWJ4TWloTUlTeFpDaVc2bllFNzFRVVlMcjBHaXJ2TnM5djVZR2ZpUkpONUdSYndwZDJoWVpOSHJVQ3BIOC1sSkdaUQ?oc=5",
+    "link": "https://www.hommedumatch.fr/psg-mercato-olise-na-pas-daccord-avec-le-bayern-et-sait-que-paris-le-surveille-2963315/",
+    "date": "2026-12-20T17:37:00Z"
    },
    {
-    "id": "bayern-f2b9e6132c",
-    "title": "Kai Havertz pourrait renforcer le FC Bayern, selon Lothar Matthäus",
-    "source": "Sky.de",
-    "site": "sport.sky.de",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQUUdUeVVwWUtBN0lyWmhFbnZPX20yV2NvaW1rM1lGWGlfNE9FY1E3MmZfckxuMW1RWEpyeTBxRU5KbE5UaWpFYW5fUTBYOTIwdnhmSFBnMHZhV0dtVmFsZE1sc0h3dHF3WDVoQTgyM25tT0RxQmJScElhY1ZJQzJVS2VkM2EzZTl5UTZ2NmFQQzVPX2d6R3RGRG9Yb1B3clRMc3N4amdLOE9qZkVNMXRUbFY5V2pJV2NrNmtBTVJoQXB0Q20zV0Njc1ZiRUZKNEVMTnNzSGZGMG5VTkRPV1FN?oc=5",
-    "link": "https://sport.sky.de/fussball/artikel/lothar-matthaeus-koennte-sich-kai-havertz-als-verstaerkung-beim-fc-bayern-muenchen-vorstellen/13626273/34942",
-    "date": "2026-12-20T20:20:00Z"
+    "id": "bayern-7b635a3f8f",
+    "title": "Mercato PSG : Michael Olise fait patienter le Bayern Munich, le Real Madrid également à l’affût",
+    "source": "Tellement Foot",
+    "site": "tellementfoot.com",
+    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMmJuVjVMS0lBZ3RTMUp0ajdJNmtwSlp4YUd0Ulo5eUZpS0M2RXZqOWxKNTVPTGNjVzN0czVjNVdCNlV5SFBkeEtod3doOUs3c0pMMXhPS1M4NXAyb0o5dk5Gb2dPTEtub1RweTdpaWlnNmtzQkg3cExoeU1jV3VnZllBcw?oc=5",
+    "date": "2026-12-20T12:33:58Z",
+    "link": "https://tellementfoot.com/mercato-psg-michael-olise-bayern-real-madrid-27342/"
+   },
+   {
+    "id": "bayern-043c15f4ee",
+    "title": "Olise au PSG, le Bayern commence à trembler",
+    "source": "Foot01",
+    "site": "foot01.com",
+    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5QZllNTGtJdW5pTnFnSkNMcURVZ1Jwb1BPSXhURXgtVUJ0WUI4djFObWdoYy1Bd0VwZGpqSXdENTE3MTJPRTZuN2hzcEpVTUplYmRGbTkyRU1BQnhkdjRkcDZBajRSWm02al9YdkxJaDNaeEZjNE1CYXhZOA?oc=5",
+    "date": "2026-12-20T18:00:00Z",
+    "link": "https://www.foot01.com/paris/olise-au-psg-le-bayern-commence-a-trembler"
+   },
+   {
+    "id": "bayern-dcd01ec02b",
+    "title": "Bayern Munich : le silence d’Olise sur sa prolongation rappelle Mbappé et le PSG",
+    "source": "La Nouvelle Tribune",
+    "site": "lanouvelletribune.info",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZGZxaVhOTWNqaHNHZTRES0JUSS1KeEl0S2hncjBub2s0Y1pUXzVFNUg5YUlrOGhKb1BfQUVoRVZwZ3QyaG9BanBSdG4tNDFTaVVxaENZOVR0WUZBZW1vM01zV1AteEQ5cTdQNmlVdnhhYXM5aHd4Zy1XSkh4aDRpc0FTbEdZUWRtQmx4djZRbVB1YWxudzd2TTJ6RFZjYzZUR2xMU2lzNGxMSUlmT2lORElvTWxkUEVJ?oc=5",
+    "date": "2026-12-19T10:13:55Z",
+    "link": "https://lanouvelletribune.info/2026/12/bayern-munich-le-silence-dolise-sur-sa-prolongation-rappelle-mbappe-et-le-psg/"
    }
   ]
  },
@@ -1528,6 +1312,40 @@
     "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPcTRjVTBabjVVWU5LQi1NTS1nbDlOdmZCcEI3Vnp6QkdVb0J2YV9SODFTLWxoSk5hRnVNUC1ZSU9zUC1yYjFZYkl0cllObm96aVlPU1J6Z3d6cWFqaE5TUU81dlh1bHBLWGZjUVVjbi1wU1FlcU5NSTk0WnREbC0xRmNrR25IUlZfLVFMUF9mQVIxOVU4a3lCU2JMTmpyT3JpZTVnTWM0NkE1N2hvZ3p6NVZxeHVzcTZyVkpfQUxfcGcyaXhQbEw2dFBLdThZaDhlUXJEWGI2WDduOTF0aklxZlk3OVBFaDhuZVZ1UjNtdWNzTUl4ZUxuaEgxdkVTemhfbGpN?oc=5",
     "link": "https://www.rts.ch/play/tv/sport-dimanche/video/ski-alpin-camille-rast-se-rejouit-du-slalom-nocturne-de-courchevel-fra?urn=urn:rts:video:2294e2b4-70b6-3143-929b-5be8a565214c",
     "date": "2026-12-20T17:30:00Z"
+   },
+   {
+    "id": "ski-68edaba730",
+    "title": "L'Américaine Lauren Macuga remporte un super-G tronqué à Saint-Moritz",
+    "source": "L'Équipe",
+    "site": "lequipe.fr",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQODZkZkVpMW96SG5pUDBicDRnMDQ5Y2VsSjQ2dEZJS1Q5ZS04WWEzSTExODA5MHpXcEZsb3o3ZlFDUk41bC1tOXpmVlZhcGZ3eWlxeXl6dnkzbmp1VDMwZFAzUGZVbUF3cFQ1VThnTFhIOVQyVmg4M2FXYmhNMVA0blJOazB5ZkZqci1BWHhJc29mVXhEZXVmSlpIS1NqT1pFbG1BYUh6clJKaDhMYTA1SFo2akxQQQ?oc=5",
+    "link": "https://www.lequipe.fr/Ski/Actualites/L-americaine-lauren-macuga-remporte-un-super-g-tronque-a-saint-moritz/1751791",
+    "date": "2026-12-18T12:51:42Z"
+   },
+   {
+    "id": "ski-11709010c6",
+    "title": "Super-G de Saint-Moritz : la sensation Lauren Macuga victorieuse dans le chaos météo, Lara Colturi privée de départ",
+    "source": "Le Dauphiné Libéré",
+    "site": "ledauphine.com",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNMXc4cGo1NFJ4blUwX0ViMnd0Snd4Nno1RDZZeUczN3hoZmpjS3VnYjRCSWQ2WHdoNWJOOGZmdTh6Tk1kbDVjbGVMRTEySnNRTlYtcXI2dTB1dXcwRXlwRENWR2pLSjF6U21DdGRoT29OdUM0bllEUjhudXk2NEpDSWo1VFBWSGVjcnZVOHhhemlERV9mbWZwWnpJd1d1bDY0VlVLdHRSdUNqN1Y3bEJkN3kzQWhfck1Nd0Q2UmVRQ2l5MkREUk1yX0NVLWpQVU1Xc0kxZWtVdFgwZmVaMzRQTmxBNnFZRUM2TmtGM3VrakRvUQ?oc=5",
+    "date": "2026-12-18T11:59:50Z",
+    "link": "https://www.ledauphine.com/skichrono/2026/12/18/super-g-de-saint-moritz-la-sensation-lauren-macuga-victorieuse-dans-le-chaos-meteo-lara-colturi-privee-de-depart"
+   },
+   {
+    "id": "ski-c5013e75f5",
+    "title": "Ski alpin - Lauren Macuga remporte un super-G dantesque à Saint-Moritz",
+    "source": "ski-nordique.net",
+    "site": "ski-nordique.net",
+    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWWFyQl9maGtlN3BjUldDV09PUm42LXp6ckd5S1VYTS1CR3E1SUJKdTNWVDYyQS1zazZwRkhlT2Vwd004NDV2ZFVuVzU0WlNKUGN5czNwYThlWm1oMTZfNTVLSDZZVFFmVW1BVVZzWERxS055ck01N0doamhxQUg0VWJkVTJ2RlFhZUZhWmEwS2xSMUZVTWx5TlJDSG02OVQ0RFBNcHNiOEdGeVF0QVVCQjU0WDlsdnZz?oc=5",
+    "date": "2026-12-18T11:47:00Z"
+   },
+   {
+    "id": "ski-a8c2221813",
+    "title": "L’Américaine Lauren Macuga remporte le super-G de St-Moritz dans le brouillard",
+    "source": "24 Heures",
+    "site": "24heures.ch",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUDNkck1CS2ljZGpXQ3FhS3A5dTV5aEVKa0dVQlBLRjRjQmhpQm85a1BjTWN3VDZ4Ui1WVHFiOUtOWDBvU1hrQ3dmUmdEd3ZvU3hDUE1qVTRhQmphejRsa2ZaaTVFeHF6aVc0TnR0TXJIamZuR24zQXZBcmFDeEdTTzAtcmxiU29kS1BycWN6QnhzMms?oc=5",
+    "date": "2026-12-18T09:21:36Z"
    }
   ],
   "mix": 3,
@@ -1750,6 +1568,16 @@
     "link": "https://www.football.london/tottenham-hotspur-fc/news/roberto-de-zerbi-gets-response-35080056",
     "date": "2026-12-19T19:38:15Z",
     "desc": "Roberto De Zerbi has been quizzed about his interest in Liverpool winger Cody Gakpo"
+   },
+   {
+    "id": "spurs-47d63e369b",
+    "title": "Le problème de transfert cauchemardesque de Johan Lange à Tottenham alors que De Zerbi fait face au problème de Solanke",
+    "source": "Football London",
+    "site": "football.london",
+    "url": "https://www.football.london/tottenham-hotspur-fc/transfer-news/johan-lange-transfer-de-zerbi-35081278",
+    "link": "https://www.football.london/tottenham-hotspur-fc/transfer-news/johan-lange-transfer-de-zerbi-35081278",
+    "date": "2026-12-20T11:47:59Z",
+    "desc": "Here are our Tottenham talking points after the 2-1 defeat at Liverpool as the opening of the January transfer window edges closer"
    }
   ],
   "img": "https://e0.365dm.com/26/12/1600x900/skysports-de-zerbi-spurs_7437919.jpg?20261219203032&outputformat=webp",
@@ -1764,6 +1592,27 @@
   "sv": 4,
   "link": "https://www.standard.co.uk/sport/football/liverpool-fc-injury-news-van-dijk-tottenham-b1309657.html",
   "dchk": 1
+ },
+ {
+  "id": "benfica-c6459f51dd",
+  "team": "benfica",
+  "title": "Marco Silva organise le calendrier pour évaluer l'effectif de Benfica",
+  "source": "Record",
+  "site": "record.pt",
+  "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxNVV9kYmdxckgyQ242bnp4MU80N2VGZ2lqNkhaUXZrZDJ2VzJXdVBpRTFRZXF0YThmOHJqNmp2SEN1ZkxmNWNNWnlhUWZXcHhPaHpxY3g2aC1FUVZra19XdkVyUEg3ZmIyalNfSXg5ZTlCT2Q2REYyeTEzNGpibmRPcE5GQmpGR2t5ejY5MXVLdEYxR0cxVnZfc1NyaDd3TFhUQ3RYODdTQlk1d04zQ1JhZUNBSlVKamFfemx1NWRLeC1jMWRuYVlDUkVXYXdRQzVQOEFRQm9SVDFfdXlaTncxTDV0RkVILS1oVnpnTHNSOU94SUhqbTNiLWQ0RjVhSEt5Um42RHlJS1h2YkR1NklBVG10UFlGVTZCVmNtUVFnV3JkbDJQZEhpUHBidw?oc=5",
+  "date": "2026-12-19T21:07:07Z",
+  "added": 1797803390817,
+  "cat": "club",
+  "lang": "pt",
+  "tr": 1,
+  "orig": "Marco Silva organiza o calendário: como o treinador quer avaliar o plantel do Benfica",
+  "from": "pt-PT",
+  "cv": 2,
+  "imgtry": 1,
+  "ai": "2593c50a06a6",
+  "aiv": 2,
+  "aib": 1,
+  "summary": "L'entraîneur Marco Silva prépare la gestion du calendrier afin d'évaluer les joueurs de l'effectif de Benfica. L'article ne donne que le titre, sans autres détails sur les modalités ou les joueurs concernés."
  },
  {
   "id": "yverdon-8574c0e004",
@@ -1819,6 +1668,15 @@
     "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNVUVIWGVqU0VxT2o5b2dxNC1Ccnd2T2o0RUZicnVoc0RiY3pIanBqRWRWTmVBbjBEUUpGZVNUaDRyWTdGYU5Na1RVVEE4MjM2Y1pXTUpCTDlQQVYtZThzTmJBdTUwMVF4ZWR1eXFqUFFvbXhoNTJ5UDdGSlJYNFNHdUt4elhUc0N2aUV2MHNKSVhDZkkzT3N5ZVBrRTJSQnliQkk3N1l4UHlkMnpQTVlmdTF0UmxCTFVLbE12SnY0ZHdhclMwOUY0Z3Bza1VXOVVJZHByZC02Nk9lWXpUQ1BYVXdDRVphenRkUDZWVm45cGNPQdIB8gFBVV95cUxNVUVIWGVqU0VxT2o5b2dxNC1Ccnd2T2o0RUZicnVoc0RiY3pIanBqRWRWTmVBbjBEUUpGZVNUaDRyWTdGYU5Na1RVVEE4MjM2Y1pXTUpCTDlQQVYtZThzTmJBdTUwMVF4ZWR1eXFqUFFvbXhoNTJ5UDdGSlJYNFNHdUt4elhUc0N2aUV2MHNKSVhDZkkzT3N5ZVBrRTJSQnliQkk3N1l4UHlkMnpQTVlmdTF0UmxCTFVLbE12SnY0ZHdhclMwOUY0Z3Bza1VXOVVJZHByZC02Nk9lWXpUQ1BYVXdDRVphenRkUDZWVm45cGNPQQ?oc=5",
     "date": "2026-12-18T15:14:13Z",
     "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/amp/inicio-de-venda-de-bilhetes-para-o-derbi-provoca-longa-fila-de-adeptos-do-benfica-na-luz"
+   },
+   {
+    "id": "benfica-a190234e66",
+    "title": "Benfica ne renonce pas à un milieu brésilien déjà d'accord avec Naples",
+    "source": "Notícias ao Minuto",
+    "site": "noticiasaominuto.com",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWVRlbjNxbWFaemdEYkxrdmx3M3ZhekI0QndnakF4dWR2cFJuN1F1SHk1cUlLb2Riam0tcXc1Z1R5MmJrbWpGTlVUempPaWN4eUNOelFpaVRMVFMtLWtlYkp4RUFERF96bDNiWklQdFdabVdmbGhhMEdoYUlsZFpQN0VuZlJBOUkxZ0FicEVyQ2J6YkI3REhxUXFpWHoySWZadW5wbFRoVTRJWkNfSng5dXNPenB2WGJHUGxaNQ?oc=5",
+    "link": "https://www.noticiasaominuto.com/desporto/3102415/benfica-nao-desiste-de-medio-brasileiro-que-ja-tem-acordo-com-o-napoli",
+    "date": "2026-12-19T14:23:00Z"
    }
   ],
   "img": "https://cdn.record.pt/images/2026-12/img_1200x721uu2026-12-18-15-37-07-2482647.jpg",
@@ -1853,8 +1711,7 @@
     "site": "cwibc.co.id",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJSnR0SG94RjBPYmVFcTlrVlY0eTdwbG5fN2JiRF9wR19mQVFjSEtZN056WXFWbGNSVkFqbFJkWDlNSUJkVjFUNFgwOTF3MW1QUHhMQk1COFduVHh6bUNNZEZoWW5raEp6T2tjSg?oc=5",
     "link": "https://cwibc.co.id/en/tottenham-marmoush-permanent-transfer",
-    "date": "2026-12-19T19:40:00Z",
-    "summary": "Tottenham doit éviter la relégation en Premier League pour déclencher le transfert permanent d'Omar Marmoush de Manchester City, qui coûterait potentiellement 60 millions de livres sterling. L'attaquant égyptien a rejoint Manchester City le 28 août 2026, mais des performances incohérentes ont suscité des inquiétudes quant à son avenir, malgré le soutien continu de l'entraîneur-chef Roberto De Zerbi. Un autre rapport décrit l'accord comme comportant un engagement d'achat de 60 millions d'euros. Au cours de la même fenêtre de transfert, les Spurs ont également poursuivi l'ailier brésilien Savinho alors qu'ils cherchaient à renforcer leurs options offensives. Après six tours de championnat, ils occupaient la 19e place avec trois points et n'avaient marqué que trois buts, selon les informations. Il a marqué son premier et, jusqu'à présent, le seul but de Tottenham lors d'une victoire 3-1 contre Coventry au septième tour."
+    "date": "2026-12-19T19:40:00Z"
    },
    {
     "id": "spurs-6e5ee77b6b",
@@ -1922,39 +1779,149 @@
     "date": "2026-12-16T09:43:34Z"
    },
    {
-    "id": "spurs-21e6df0213",
-    "title": "Tottenham est invité à se séparer d'une star à 60 millions de livres pour la remplacer",
-    "source": "Football365",
-    "site": "football365.com",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPU055c2hmM2VmUXJFaEVTXzZ4VVJSRkFtVE9KTEtPMFc3dm5MUWtCUjRtRmgzclJNOGR4Y0pEa2ZBdWF5SkhpV1J2ekpYaTRpSUpWR2g0Ym1DdWdhRUtvX0poenplUWJUdDgyVnVzWC0wYzZBT1QzMHZmLW5ZOHozcGxwanBRNUJzSkR1ODd1T1N2YkZ1M3pQLTlfcXhuaHc?oc=5",
-    "date": "2026-12-19T23:40:22Z"
+    "id": "spurs-12471a8e67",
+    "title": "Ollie Watkins pourrait quitter Al-Hilal pour Tottenham ou Manchester United en janvier",
+    "source": "Football Whispers",
+    "site": "footballwhispers.com",
+    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZEhKLUw1ZVh6WDh1RmxIYzNKd3RGeWN6Vnpralk1NUpHV195Y1NTaVhlTlo0aWVSOFZBeDNaR0JQY1pVR3gzeXpnTWlxQ2lpbFRMMWo4OURwMjB1TG81WHNjZlBLOGFMNl9RRVFsaVVhS1dvVlFhVjg1M21mc0pzcDB4YklpeUkyWHh1YzlqTmhSZms?oc=5",
+    "link": "https://footballwhispers.com/blog/ollie-watkins-to-man-utd-football-whispers-index-score/",
+    "date": "2026-12-20T20:14:59Z"
    },
    {
-    "id": "spurs-4f93758192",
-    "title": "Tottenham s’inquiète pour Omar Marmoush, son flop à 60 M€",
+    "id": "spurs-0c5925f867",
+    "title": "Ollie Watkins a déclaré que le transfert de Tottenham était « parfait » alors que l’avertissement de « niveau » des Spurs était envoyé",
+    "source": "Football365",
+    "site": "football365.com",
+    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5HRUdVaXNSSjNkUXBRY2Z6YmpxV1NldWFqNFhaWUxfbmd5Q3NsNklCV3NFNGgzWWpKc2tlSVRua0oyWkxIdUhzWG51MUZxSklHYXBOT2hkdFdGTHQ5ajYyQl82OHhsRW10U1hJbGlsVGhrR1EzQlNlMzNMMklEZw?oc=5",
+    "date": "2026-12-19T14:59:50Z",
+    "link": "https://www.football365.com/news/ollie-watkins-tottenham-transfer-perfect"
+   },
+   {
+    "id": "spurs-897420acd3",
+    "title": "Watkins : Arsenal, United et Tottenham à l’affût",
+    "source": "Sporticos",
+    "site": "sporticos.com",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zZjB3dXp3dFd6cUx6aEtpd0VQdjVESnF0V1NPV0FTWkEwNC1YNDhuOEFIbEJxSktEVE9BRVMwNHUwMXBkODNiMWpDbkNmSnZ6OXZOZEJ4a3FSZkV3RzRGZnlxXzQ5ZklIRWxndXV0RmE1X0xQRmREZWxrZmZ1eDg?oc=5",
+    "date": "2026-12-20T14:05:27Z",
+    "link": "https://sporticos.com/fr/news/watkins-arsenal-united-et-tottenham-a-laffut"
+   },
+   {
+    "id": "spurs-5dfcc04ec0",
+    "title": "Omar Marmoush à Tottenham : un transfert définitif conditionné à une seule clause",
+    "source": "Yahoo Actualités",
+    "site": "fr.news.yahoo.com",
+    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOa05ZSVN4Yi1yNE9vRVFmeFVYdEJ0cXlJYi1GMUhrQjJ4eXN4a01EVnFCTEc1QjRWVUZNNXB0Vm1BZm1tQXFVZXBxaUtGTFRDbUpKYllKMVN4RXNod0ZKQ0NrdGRaR1N2ZHYtZUNJZEwzenl0NXZHOU1ieGxMTHZXNmFUQVo3TV9IQkxZWXVJRWxPSkVwSEViZzB3?oc=5",
+    "date": "2026-12-19T12:14:25Z"
+   },
+   {
+    "id": "spurs-c362d8ff17",
+    "title": "Richarlison pourrait quitter Tottenham cet hiver, Trabzonspor relance son intérêt",
+    "source": "Sports Mole",
+    "site": "sportsmole.co.uk",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQemd5bktMNnVJczNFS0FPR2ZkWWR0UkpneXE0aW43bEpwdmFhUlJXMmx2UnFoeUpsQldTVS1lS0VpZU1IWUQ0Yjl2WjhsQnlPQ2otMlFBd3prUzBQRWtuaWw5MmFneU5xTzMxb3RVbF9EdXZMRUtKQnRxVDdvVFlhbklkSGFTQmxBTjlxOW1zZ1VqdzZodVFJQlFPd2FkaGpCSlRyZFJMeHdVUFJpTHgzN3lZUUxhNWpNd0p0WlhZcHI2VGVhZ2ZLNHU5dllWOUE0eEs4ZVFfZXFsN2JObDZ1NTd6Zjk?oc=5",
+    "link": "https://www.sportsmole.co.uk/football/spurs/transfer-talk/news/richarlison-handed-tottenham-exit-boost-as-turkish-giants-reignite-interest_611561.html",
+    "date": "2026-12-20T12:01:03Z"
+   },
+   {
+    "id": "spurs-05b9a5160b",
+    "title": "De Zerbi s'excuse auprès de Richarlison et désigne le responsable de son échec à quitter Tottenham",
+    "orig": "Tottenham transfer news: Roberto De Zerbi \"sorry\" for Richarlison and reveals who he blames for failed Spurs exit",
+    "source": "Sports Mole",
+    "site": "sportsmole.co.uk",
+    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPRmhOdHc1NGNoVm5ETms4THVQcHY2X2h0ZlRXV3JUX2pwdldhRUEzVU1DUlU3ckF1dkZza0x3MEpZeHhXVnBCa2tEMTNoTU03REFjNVRCU0ZfMTBjN0xwaklnU1BBWUMxR2tMem9zNEZSZ05iZW1PWXNKSUxTdU96ZlZjYVJBcU5vbV9zYUk3c25obTItWVpTLW5EbDl2ekNmQXVCd3VQTTV4S05PWU9HZVc2bHJNWHJmMXRNOVBRbnY3al9heHloVWM3YW95RWJpbktEUmg4ZVZjbzZaTlNrNTVsLWc?oc=5",
+    "link": "https://www.sportsmole.co.uk/football/spurs/transfer-talk/news/de-zerbi-sorry-spurs-boss-addresses-richarlison-situation-and-assigns-blame_611506.html",
+    "date": "2026-12-19T02:51:21Z"
+   },
+   {
+    "id": "spurs-d838af210a",
+    "title": "Pourquoi Tottenham voudra vendre Richarlison rapidement en janvier",
+    "orig": "Why Tottenham will want to sell Richarlison quickly in January",
+    "source": "London Evening Standard",
+    "site": "standard.co.uk",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdkd6QjlQNGpVQXdheVY4QXhOVVpxaWVvV0RsejllMl9sVkFoSEF2akpmeFBSaXFvTU1JZ29kWGlUSVhpNFZkMnp5NEx0N09XZnMxSFB0ZndYR1pxd0RZaDdVOFJzU0REOF9QTzlRQklrNXNMb1VBSWhWb0lXQ2k0THI0TmVZZWhNdU5NUG14TkhxeWZsbmc?oc=5",
+    "link": "https://www.standard.co.uk/sport/football/tottenham-transfer-news-richarlison-b1309385.html",
+    "date": "2026-12-17T11:41:39Z"
+   },
+   {
+    "id": "spurs-58878b942d",
+    "title": "De Zerbi publie le dernier Richarlison avec la star des Spurs dans les limbes du transfert",
+    "source": "London Evening Standard",
+    "site": "standard.co.uk",
+    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNblV1cUduMG91dmJmZWdZaUtaMEVMYWZEbXlydFBGN0tvS1FjY1I3dmxCSXUya0tFRTVTXzVhOW1kbGpRS2FGeU1hOHJFc2owSm5oZ3BCckk2c18yZGlhTUFJUzJ6UzIxVkpkSnRmVnFrdnpYeUdUZlV1T0ZpY1FsWU16NHdGbzhjdWdaOElySEljMWloUmUyeUVtTzhjNFE?oc=5",
+    "date": "2026-12-18T19:47:16Z",
+    "link": "https://www.standard.co.uk/sport/football/tottenham-transfer-news-richarlison-latest-b1309570.html"
+   },
+   {
+    "id": "spurs-3cbf347e83",
+    "title": "Tottenham pourrait faire face au « désastre » de Mikey Moore alors que le Bayern Munich manifeste son intérêt pour le transfert",
+    "source": "Spurs Web",
+    "site": "spurs-web.com",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZy1QRlkxWFFCOUhEV0ZiS1pTeU1FS3F4R0psZDJrbmpoQXQtU3BHSHYwblFXb2l3OUpUWnFMQnlnSHpYbDdRUmJUc21WdEdYNE5HSVZ6VzE2VUYxYXp3ckIxcUM5eTdOaUYwN0x4QW1wRzhHX0ZiWkZQMC1OaXpnWFM1ZldabmhqTjhhWlFjeEFJNXNLNkdrNnRoTzh6a0ZIZkZwcExkR1V1OEFSdWRFNnA0RmpOUHVzc01J?oc=5",
+    "date": "2026-12-18T13:04:36Z",
+    "link": "https://www.spurs-web.com/spurs-news/tottenham-could-face-mikey-moore-disaster-as-bayern-munich-show-transfer-interest/"
+   },
+   {
+    "id": "spurs-87dd5f9e63",
+    "title": "Nouvelles du transfert de Tottenham : Richarlison « choisit le prochain club » alors que les Spurs font face à une pression croissante pour vendre…",
+    "source": "Sports Mole",
+    "site": "sportsmole.co.uk",
+    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNmdFbzBoVG5TNGpiQ0pkVU1HMlZCZVgwcmRSOTNKaHlZaUxaSU1ZeEk0T003cllYVVB1YWQ4Z2phVnB1emNYaDVLWWNETmRNNWh5Y3htZkNpcGhCYmt3c1NPZGNiWTJ4YlZLSFllMF9Uc0pNZHU1OExISDZ5cHRJb3pTOTdPd3BZUTRxT1ZpQTFTaUtjS2NPMTF3NUVra2NuT2o3ZDdPR2ZBeHhoWHJBNzgwWVJwR25qeTZwcldrTnZ6SkVEdEFYdklfcWxfQXJ4RFJTcnJrSQ?oc=5",
+    "link": "https://www.sportsmole.co.uk/football/spurs/news/tottenham-transfer-news-richarlison-chooses-vasco-da-gama-as-january-exit-looms_611309.html",
+    "date": "2026-12-16T16:34:39Z"
+   },
+   {
+    "id": "spurs-0adfbe06ef",
+    "title": "Richarlison est prêt à quitter Tottenham. Le Brésilien n’a disputé que 2 matchs cette saison",
+    "source": "Tribuna.com",
+    "site": "tribuna.com",
+    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdV9mbVdnNWJVQmc0QXdlNDdFZHhIZjR0QTRacFl2b0lmamJRVktqWEdWVExTUWpQSmJsdTg0NElwV0pzdHZWTm90RkVkZFRhQVdqcVdQa3pCUS15R1RRWTdsenpRa3JpeXJkTlB2S2tOanJzem1TdGhiRVpQeGI2RnNabE0wQkVzVXdWYy1rSy0wdkxaNGNlV0RLcWFKS2NtbktEeC03QUpSRndqSHVKLTNtaHFpUXJ0UnFfSDgxc2hvR2ZDLXNNT9IBzgFBVV95cUxNYUY4OWppZlNaRVVZc2F3SjBKWmxFb0xXNHZRajg3S0hhcjMxQnFibGFDTmh4SnR6Q2J4cXZRRjBXUFA1U2FOTDc4Xy00TFBna0VJWVZrbXYwNi1nM08wV0Y1VmRRaEFQMVNHNHFEakVZN0JRRnd0VlRDZGZUa1VScGJYUUhWWFV6TTYyXzlQVFFEbzBYRDZUZEZjTEJkSEZsMHJYVW84U2pwUDhkX2cyZXRROEhpMTVTSE1KU1Q5cEtYYkppeTVaRklnR2k1UQ?oc=5",
+    "link": "https://tribuna.com/fr/news/2026-12-16-richarlison-est-pret-a-quitter-tottenham-le-bresilien-na-dispute-que-2-matchs-cette-saiso/",
+    "date": "2026-12-16T14:25:45Z"
+   },
+   {
+    "id": "spurs-e9029b62e9",
+    "title": "De Zerbi laisse entendre que Tottenham pourrait mettre fin au prêt de Mudryk",
+    "source": "The Telegraph",
+    "site": "telegraph.co.uk",
+    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM3Q4VUxVanNPM1Rjbi03T3hqVGRDdjVZQkkycFBVeFBOZkVESkR5aXRlajVvLTJfdHBzSGJid0NqdEJjVEhxa0NRSlRBWWhzRW1JWmdJcTZpdzBQQzNKcHhYOUxjRGlDSWx1T3ZXRG1QQVhMRXpzSzNpWWxfcUVTdThNc2FqMFNzbzJFREk2Qy1Sck9oRW1HSDl0STZGbnpOdmN6aDh3?oc=5",
+    "link": "https://www.telegraph.co.uk/football/2026/12/18/de-zerbi-i-do-not-know-if-mudryk-will-stay-this-season/",
+    "date": "2026-12-18T17:29:00Z"
+   },
+   {
+    "id": "spurs-45b8132aec",
+    "title": "Tottenham : Roberto De Zerbi jette un énorme coup de froid sur l’avenir de Mykhaïlo Mudryk",
     "source": "Foot Mercato",
     "site": "footmercato.net",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWFZtZ2YtYmpNT3NPRjExQTZDMWJfU1VPdDl0cXRCQWhOUGM2RktzMzRLNDBmbHNvM1J0MFh4QWtxSUVBSWY2Vl9yTmREOWxJcmRQMEFHcFhob0tCV0JMdlJQSExETkN2d3NjS2VaaHBWdjlOa0ZQNy1heFkxbGlTVUpwNjkxTXFxcEtsZVZSbVNmNzlSb3FVbnFJU2xwaFNFdUVHV0ZFNDZKUQ?oc=5",
-    "date": "2026-12-18T17:00:00Z"
+    "url": "https://www.footmercato.net/a9019634334351912409-tottenham-roberto-de-zerbi-jette-un-enorme-coup-de-froid-sur-lavenir-de-mykhailo-mudryk",
+    "link": "https://www.footmercato.net/a9019634334351912409-tottenham-roberto-de-zerbi-jette-un-enorme-coup-de-froid-sur-lavenir-de-mykhailo-mudryk",
+    "date": "2026-12-19T11:16:31Z",
+    "desc": "Blessé depuis le début du mois de septembre, Mykhaïlo Mudryk n’est toujours pas de retour. Son prêt à Tottenham pourrait prendre fin prématurément. Le bilan de Mykhaïlo Mudryk depuis son prêt à (…)"
+   },
+   {
+    "id": "spurs-048d76f3db",
+    "title": "Vlahovic accepte de rejoindre Tottenham alors que les Spurs préparent une offre de 35 M€",
+    "source": "Tribuna.com",
+    "site": "tribuna.com",
+    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaGZmUTV5ODlSZ2V1dWRXTmt4QUZrbWQzSXVzRjNpMy16aUxzZllsYmhMQXZ2RVJyWWtuLWZNcG9tbXpYUmFHMF9LWDFPamVxZmJ3S3BLcDRtdVNvTVhHX2xRZWl4ZUg2R1ZyRmtpd3hUTlBtYWJKY1BwdFgyZ0xLZl9uQ3EyMFBBb2swR3BmSWs0b281WEtZTThwTEphT01IT3cteXhYZ0RReDIwN2gwZlVyZWFvbC1ZZWJkVWxwWjJDbldTWGfSAcsBQVVfeXFMUHFXUUE0d0RKa2NEZDI2SUxfQnluV2h0Q2xvRFlJSHFKWkIxeUdTYzJ1SnBRM01UbXlwTWNFaHc5UnN5dVF6am9jbm8xeHVTNS1UVFprNHY5Zm5GNl94QlVRaEtILXIxanliYVA0dGU5d2VzRVYzdHdDNUFVSnVfeF91Q0w3N2VLVDhyNnBfTThsbVBSbGF5Y0g3QVdtRUN3em1DUkNtdlRHMHNXMDJBb0dpN1NPeHM5Vy1jSzRYaFVaTnZQWFQ2czMxTEU?oc=5",
+    "date": "2026-12-19T13:00:43Z"
    }
   ],
-  "summary": "Tottenham fait face à un engagement potentiel de 60 millions de livres sterling pour Omar Marmoush, l'obligation de transfert permanente dépendant de la survie de la Premier League. Matt peut être contacté à matt.law@telegraph.co.uk et sur X @Matt_Law_DT. L'accord fait suite au prêt de Marmoush de Manchester City le 28 août 2026. Les deux rapports identifient la même condition de survie qui régit l'avenir de l'international égyptien.",
+  "summary": "Tottenham fait face à un engagement potentiel de 60 millions de livres sterling pour Omar Marmoush, l'obligation de transfert permanente dépendant de la survie de la Premier League. L'attaquant égyptien a rejoint Manchester City le 28 août 2026, mais des performances incohérentes ont suscité des inquiétudes quant à son avenir, malgré le soutien continu de l'entraîneur-chef Roberto De Zerbi. Matt peut être contacté à matt.law@telegraph.co.uk et sur X @Matt_Law_DT.",
   "img": "https://cdn.cwibc.co.id/media/images/2026/12/TKEBHWNiwJ.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
   "imgtry": 1,
   "ai": "07ef2dea1fa0",
   "aiv": 2,
   "aib": 4,
-  "mix": 5,
+  "mix": 4,
   "link": "https://beritajejaring.co.id/en/tottenham-marmoush-transfer-survival",
   "dchk": 1,
   "sumsrc": [
+   "spurs-241a68f471",
    "spurs-47f62dbce2",
-   "spurs-6329ed0594",
    "spurs-6e5ee77b6b",
    "spurs-84bf537b56"
   ],
-  "sv": 4,
-  "summary1": "Tottenham fait face à un engagement potentiel de 60 millions de livres sterling pour Omar Marmoush, l'obligation de transfert permanente dépendant de la survie de la Premier League. Matt peut être contacté à matt.law@telegraph.co.uk et sur X @Matt_Law_DT. L'accord fait suite au prêt de Marmoush de Manchester City le 28 août 2026. Les deux rapports identifient la même condition de survie qui régit l'avenir de l'international égyptien. Mais Marmoush a encore du travail à faire pour convaincre les fans du club qu’il vaudra ses 60 millions de livres sterling, composés de 50 millions de livres sterling plus 10 millions de livres supplémentaires, l’été prochain – même si les Spurs n’ont aucun doute sur la signature. Selon le rapport, Marmoush a rejoint Tottenham après le début de la saison et a donc raté les préparatifs de pré-saison sous la direction de l'entraîneur-chef Roberto De Zerbi."
+  "sv": 4
  },
  {
   "id": "stuttgart-3be40ffec7",
@@ -2013,38 +1980,6 @@
     "link": "https://www.tufutbolero.com/fr/actualites/le-sc-fribourg-separe-ses-tribunes-sud-et-est-face-a-ff6208"
    },
    {
-    "id": "stuttgart-d240b7d697",
-    "title": "L'attaquant du VfB pour remplacer Kane ? Conseils de transfert passionnants pour le FC Bayern",
-    "source": "Sport.de",
-    "site": "sport.de",
-    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbHM3amlXQnZtZldJTjRKbTJ1dDBfMHJpeXN1Z3p1RUh3SkdwVk1ud0E5Rnp3RVpHTDV0YWQyQUtuZWVKN3JMSGZ3OFJ5c1hwSUFRb1NuZTZqZll0THRFMEM1UkZTS09Ud0stVGwyT0h4S3dJYVF1OEJZbzVCUHRpZllHY1dLRDVWRTlEWk5LM2hlZGtmUlBfS3ljY0tSUU9zX1RtQ29YQmdmOHhFVE1sZw?oc=5",
-    "date": "2026-12-19T14:52:00Z"
-   },
-   {
-    "id": "stuttgart-faf1c0574f",
-    "title": "Match à domicile contre le VfB Stuttgart : le SC Fribourg se lance dans le duel des Ländle avec un gros coffre",
-    "source": "Stuttgarter Nachrichten",
-    "site": "stuttgarter-nachrichten.de",
-    "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQaGtMREQwamtTWUlORjJFdE9hLVpVNnFTd094N1JtVTl3a2l6QzBwQjVZa0FEV2RDZUoyeHh0R0JBek5KbXpHTkhmWExlZWswSHVabHZPeHBRWkhSanZGOW1hM1YxZndEbHc1dGJubjlXMjFtUHFpRmNQbkNBQnlEbG90OUNmS1U0SlE2ekJfM2stUGFSajNBUThTU010SjNNX0tQY0hXREJLMW1iYUFOUEpCZWZsU0pjTlhSOXBWTmo0RGNhcnIyd3R5M296YTZ3SjN2Mm1XTWxGNEIxN2l2UWJXRU1IcmpQRGFnUk8xeDk2dFZNY0E4eWlR?oc=5",
-    "date": "2026-12-20T07:00:00Z"
-   },
-   {
-    "id": "stuttgart-dd3b9c8615",
-    "title": "Résultat : SC Freiburg 2-1 VfB Stuttgart : Bundesliga",
-    "source": "Méga Sports",
-    "site": "megasportsmedia.bj",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5EMS1hZ3BTbUVnb3NBQXhHOUZYQ010R0E4XzZJVUFIdTlqTUpKcTVUZ3VHT2t6VGJVUjdNM3NxT2dVUGVWNXJKZWtubUwxdW5GY1E?oc=5",
-    "date": "2026-12-20T16:31:36Z"
-   },
-   {
-    "id": "stuttgart-ce8870dcdd",
-    "title": "Fribourg s'impose contre Stuttgart dans la dernière seconde",
-    "source": "BILD",
-    "site": "bild.de",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZnVNV0xnakhaYXF6cGQxSmF4OXo0X1N4NERBT1JjZHNtTUplY1BhS1owaC1lR2dDcTc4alRtSy0yMGN4b0s2YTYzT0tlZjFBSjFEYmJCdWhmTkZqVlNwT1B0X2Q5LWtfdElkR1FCWHAtYWtNQnZhb2o2T0ZMTnZNSXZBNDBYR3puRmJoRW1xaWJ1Y0FCM0Z1U25HU1lUazREUUZGdkFLMFB4Sm1xMDRDVENkR18tRW0zRGhuWXJNZw?oc=5",
-    "date": "2026-12-20T17:40:00Z"
-   },
-   {
     "id": "stuttgart-27539c902b",
     "title": "Stuttgart s'incline 2-1 à Fribourg et entame la trêve sous le signe du doute",
     "source": "Kicker",
@@ -2082,29 +2017,12 @@
     "link": "https://pensebet.com/bundesliga-fribourg-stuttgart-2-1-goto-suzuki/"
    },
    {
-    "id": "stuttgart-33f18c3202",
-    "title": "Résumé des meilleures statistiques : SC Fribourg 2-1 VFB Stuttgart",
-    "source": "OneFootball",
-    "site": "onefootball.com",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQamg5MmNxYzBCT0NqdVg5N3F5QUxjQUExNUlEOWRaNTNTcWJxOUEya2dVSWFWSVV3dmpaUjMycjAwRzFVLVNvc2ZXS1IySWp3ZGloUEZqQ0E2Y2pnQjQ1UmVwSWI0NWJqTFFnNHZYckw3cXVDTE80TWxXaEU3VmxiY1k3ZlI1aGhGMWZlV3pfT0R6bFNh?oc=5",
-    "date": "2026-12-20T16:32:48Z",
-    "link": "https://onefootball.com/fr/video/top-stats-round-up-sc-freiburg-2-1-vfb-stuttgart-43997587"
-   },
-   {
-    "id": "stuttgart-b35d122700",
-    "title": "Le superjoker Goto frappe encore : Fribourg bat Stuttgart au dernier moment",
-    "source": "Transfermarkt",
-    "site": "transfermarkt.de",
-    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOc3k2OHhFU0E1U0hCT1RoOThiMG9RcEhGWHh1SjJrdkc1UVVJRTlZWHNJMXRDd1Zza3liYUVwazFQRGdONmxobEIxRktuX0g1cU5yeFJ1Z3hXTEtLQ3hzUndZTmpGR01TOE1hOElmODhKUWh4NWxGVjEzdUpXRy1aQXh1b2dRekZHYWZZYVUtSVBEN29Pd19wdm5JcHpyVG9DNXRpdVNua0NoY3A4YmNzeUp5aFJiVzNTN0RRdzBVM094QQ?oc=5",
-    "date": "2026-12-20T16:27:00Z"
-   },
-   {
-    "id": "stuttgart-92fe7d0d09",
-    "title": "Goto au bout du temps, Fribourg bat Stuttgart et finit 2e",
-    "source": "Tu Futbolero",
-    "site": "tufutbolero.com",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUTJORnJuWTRpcHVrRUdjRHhUQ05aUUxYVHRuU0ZMNTZ5WktfbUppWV9CdTU0NDFwampZVV9ER3hmWTlmZXBXMjVISjNhZDg1SGhRSHZRRmtuTXprZEVhUjNDNUh0cGUtYXJXSms5TlQtNlFxTHlLV3VscjhqOEpkaWxGOGZqOHRSNW15UzM5TUx0amxRX0J4NUVCdlpTVjVjaHoxUG9vam8?oc=5",
-    "date": "2026-12-20T16:42:38Z"
+    "id": "stuttgart-45a1a5abdc",
+    "title": "Stuttgart et Freiburg se comparent sur l'argent, l'effectif, la politique et les transferts",
+    "source": "Stuttgarter Nachrichten",
+    "site": "stuttgarter-nachrichten.de",
+    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPYXMyR0gxR3A0QnlBSFRiQW1LR0MyNUNKb1Eya1lmQzdtbXlYX0NKSU9hd0I5WHhHdVp1OXhQM1dDYm1sblpKQW9Ub21aX3FGdHEwQ0EzZW81MjNQM2NVbWI4THZGWGRjT2RSUWwxVUxEdzJMQ1hwbmpSeTdMTGUzOXBkd3ExWnktN0RwU3FoSUlTT09TU25henIxRnliUnN6cDhTS0ZPTWRCYW9KdHA3RjVQYWtZZ3BvNjhxSjVIT3p5OTNpYW1ONnRwLWhkZ1ZmVDJtdS1BU21BcnFmcThOcTEzT3I2ek5McU83VDROX19nZw?oc=5",
+    "date": "2026-12-18T14:10:26Z"
    }
   ],
   "link": "https://www.lequipe.fr/Football/match-direct/championnat-d-allemagne/2026-2027/fribourg-vfb-stuttgart-live/693884",
@@ -2143,36 +2061,6 @@
   "summary": "Un titre de Sport.de évoque un possible mega-transfert pour le VfB Stuttgart. Seul le titre est disponible, sans précision sur le joueur concerné, le montant ou l'état des négociations, ce qui reste une simple rumeur.",
   "link": "https://www.sport.de/news/ne17553639/vfb-stuttgart-vor-mega-transfer/",
   "dchk": 1
- },
- {
-  "id": "benfica-a190234e66",
-  "team": "benfica",
-  "title": "Benfica ne renonce pas à un milieu brésilien déjà d'accord avec Naples",
-  "source": "Notícias ao Minuto",
-  "site": "noticiasaominuto.com",
-  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWVRlbjNxbWFaemdEYkxrdmx3M3ZhekI0QndnakF4dWR2cFJuN1F1SHk1cUlLb2Riam0tcXc1Z1R5MmJrbWpGTlVUempPaWN4eUNOelFpaVRMVFMtLWtlYkp4RUFERF96bDNiWklQdFdabVdmbGhhMEdoYUlsZFpQN0VuZlJBOUkxZ0FicEVyQ2J6YkI3REhxUXFpWHoySWZadW5wbFRoVTRJWkNfSng5dXNPenB2WGJHUGxaNQ?oc=5",
-  "date": "2026-12-19T14:23:00Z",
-  "added": 1797789181010,
-  "cat": "transfert",
-  "lang": "pt",
-  "tr": 1,
-  "orig": "Benfica não desiste de médio brasileiro que já tem acordo com o Napoli",
-  "from": "pt",
-  "rumeur": true,
-  "cv": 2,
-  "imgtry": 1,
-  "ai": "f7ff690bb89a",
-  "aiv": 2,
-  "aib": 1,
-  "summary": "André figurait sur la liste des cibles de Benfica l'été dernier et semble désormais sur le point de signer pour Naples. Benfica n'a toujours pas oublié André, le milieu de terrain brésilien qui brille pour les Corinthians, et même l'accord déjà signé avec Naples, d'Italie, ne dissuade pas les Aigles. La direction rouge a de nouveau exprimé son intérêt pour le joueur de 20 ans, mettant sur la table un contrat supérieur à celui proposé par les Italiens, explique Nicolò Schira.",
-  "link": "https://www.noticiasaominuto.com/desporto/3102415/benfica-nao-desiste-de-medio-brasileiro-que-ja-tem-acordo-com-o-napoli",
-  "img": "https://media-manager.noticiasaominuto.com/1280/naom_6b268dbf9d488.webp?crop_params=eyJwb3J0cmFpdCI6eyJjcm9wV2lkdGgiOjkyOSwiY3JvcEhlaWdodCI6MTY1MiwiY3JvcFgiOjExNjgsImNyb3BZIjo3fX0=",
-  "dchk": 1,
-  "mix": 1,
-  "sumsrc": [
-   "benfica-a190234e66"
-  ],
-  "sv": 4
  },
  {
   "id": "zsc-55ea0e28d6",
@@ -2397,22 +2285,22 @@
     "link": "https://www.rtbf.be/article/le-bayern-et-le-psg-en-quete-de-forces-vives-des-diables-a-la-croisee-des-chemins-le-mercato-hivernal-en-5-tendances-11831546"
    },
    {
-    "id": "bayern-4a3aac2e2b",
-    "title": "Les patrons du Bayern ont des avis différents sur les transferts hivernaux : « Je ne suis pas stupide »",
-    "source": "tz",
-    "site": "tz.de",
-    "url": "https://www.tz.de/sport/fc-bayern/bayern-bosse-vertreten-unterschiedliche-meinungen-bei-winter-transfers-94647793.html",
-    "link": "https://www.tz.de/sport/fc-bayern/bayern-bosse-vertreten-unterschiedliche-meinungen-bei-winter-transfers-94647793.html",
-    "date": "2026-12-20T15:00:00Z",
-    "desc": "Der FC Bayern hat sich mit einem 2:0 gegen Werder Bremen in die Winterpause gerettet. Reicht das zum Weihnachtsfrieden? Intern gibt es Gesprächsbedarf."
+    "id": "bayern-fdd3192e58",
+    "title": "Un espoir pour la Bavière ? Neuer fixe son objectif de retour",
+    "source": "FCBinside",
+    "site": "fcbinside.de",
+    "url": "https://fcbinside.de/2026/12/20/hoffnung-fuer-bayern-neuer-nennt-sein-comeback-ziel/",
+    "link": "https://fcbinside.de/2026/12/20/hoffnung-fuer-bayern-neuer-nennt-sein-comeback-ziel/",
+    "date": "2026-12-20T12:00:41Z",
+    "desc": "Seit Anfang November fehlt Manuel Neuer dem FC Bayern. Nun hat sich der Kapitän zu seiner Rückkehr geäußert. Er hält an seinem bisherigen Zeitplan fest. Manuel Neuer rechnet weiter damit, dass er dem FC Bayern im Januar wieder helfen kann. Auf die Frage, ob ein Comeback im ersten Monat des neuen Jahres möglich sei, antwortete […] Der Beitrag Hoffnung für Bayern? Neuer nennt sein Comeback-Ziel erschien zuerst auf FCBinside - Aktuelle FC Bayern News ."
    },
    {
-    "id": "bayern-ac6df68b77",
-    "title": "Blessé, Jamal Musiala ne devrait pas revenir avant février, le Bayern pourrait recruter en attaque",
+    "id": "bayern-eeda062ce6",
+    "title": "Le flou autour de Musiala pousse le Bayern à agir vite lors du mercato hivernal",
     "source": "Goal.com",
     "site": "goal.com",
-    "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRjhnbllQMUl5Y1p6V3JwWEFMc0tCUGtNSFZfcjdaNUpiTEthZTVQYnl5ZmJxLXNnN0JNQm9iWUJWWlJIbF92b3l2eFRTbjVXZ0dLWjdSdHBITW9GY012U2t6QmM3TFBubFR3anBhVENfTnQtVjE3LW1wcGpnN2NjalVRR0FEa2F0VmhXRFJOSi1DcXNzMHhaQklwZlUtaG1WV1N6eWIwOThScmlJVjluWGNJT2toejJEN1YwcmFkTl9KbjJ2OGJLZmg1clRUUGs?oc=5",
-    "link": "https://www.goal.com/fr/news/le-flou-autour-de-musiala-pousse-le-bayern-a-se-montrer-actif-lors-du-mercato-d-hiver/blt3a3941619790dbcf",
+    "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcmVDazJLQmJ6a1FoM2dpR0xTVDFjVWpIOUFITFJyZTNrRnVSRTBFQ2d6WHpCMUZBRmM4ajRlLXdjN0VYZkNnR0dBWE1vU1d3WHlNM3ZCcGQzLS1CSVBqSDU0emZ6SUdzZEVsMTI1SGNoaG9vT0I3MlNPemZvS1F4VEhOQXZTNUpzNHhrRHhpU0wyYk1FMXQxNl9UZ2RSbFNJODhhWHBKalZCZ29iTGNZVjczdnB5Q0lIN2pOY1BLUWRQaV81WGNJ?oc=5",
+    "link": "https://www.goal.com/fr/news/le-flou-autour-de-musiala-pousse-le-bayern-a-agir-vite-lors-du-mercato-hivernal/blt3a3941619790dbcf",
     "date": "2026-12-20T15:46:05Z"
    }
   ],
@@ -2522,15 +2410,6 @@
     "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUHpvcTNESWt0eVFrRTdlRjBDZDgzUUE4UnU2NGV0ZkJxR1M2TG16Vko5RWJYbEJSUGNkVzRqZVVuQXR2ejFmb3k1ekxsLU05aGZnRUdkQnhXX052dWEtUlpoQVBRbGhCZWJVTkd3Rklma2lrS1BCZmo0RFNUWE81V01JT051U3hld1ZiQXROdEc?oc=5",
     "link": "https://www.dominiodebola.com/benfica-andre-corinthians-napoles-mercado-transferencias/",
     "date": "2026-12-19T19:36:00Z"
-   },
-   {
-    "id": "benfica-7ecb11705b",
-    "title": "Benfica monte d'un cran pour convaincre le milieu de terrain André de quitter les Corinthians et de rejoindre la Luz",
-    "source": "Correio da Manhã",
-    "site": "cmjornal.pt",
-    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZmRTelZJWHA3ZElqY3BRSmtxYUZRYlhYbks4ZHI2WGY0N2JQbXNxQi1vdkxYUThKTzMzUE56M09XS3V1Z2xNbklsTkNSeDRnam9DWEIyV2lzS1Z4LW9vWmdqcVF2VGVzS2ZwSVZDRHA3MDJMNVBNVXEtSXJ5X1JyZlB2UjJmazM0eXFMTHdHNHFHQTlqRmJqTEpHQdIBlgFBVV95cUxOQ0lCbmVJQ2FCT3V4QU4tTmV4SjR3NXRuME4wRTV6LU5WSGxxYjdUMC1pZThGVG9MdFNHeVJvRG5maXRLWjBxdFEwV3ltUkpXSHZTVnVqU2VhV2tSZGUzbDN5NDZIeEcwR0k3MnQyc3kxdldrUkZoS2IzNTlUT1FjTmhwd2hQcERkUnhqeUlIQmZKNWI0WXc?oc=5",
-    "link": "https://www.cmjornal.pt/desporto/futebol/detalhe/benfica-sobe-parada-para-convencer-medio-andre",
-    "date": "2026-12-20T00:30:00Z"
    }
   ],
   "summary": "Le PSG pourrait passer à l’action pour Gianluca Prestianni. Na perspetiva de Pedro Sousa, embora o Benfica apresente um caudal ofensivo elevado e grande facilidade em marcar golos, o plantel beneficiaria de ajustes específicos no setor mais recuado. Na Liga Now desta sexta-feira, Pedro Sousa e José Manuel Freitas falaram sobreo momento do Benfica sob o comando técnico de Marco Silva e a abordagem do clube encarnado à reabertura da janela de transferências. La direction parisienne semble ainsi déterminée à étudier la possibilité de recruter le joueur, dont le profil suscite l’intérêt de ses dirigeants.",
@@ -2627,29 +2506,6 @@
   "orig": "Lausanne vs Lugano: les Tessinois veulent confirmer leur réveil"
  },
  {
-  "id": "spurs-6154fb3d05",
-  "team": "spurs",
-  "title": "Un crack de 23 ans pisté par Arsenal, Newcastle et Tottenham",
-  "source": "Sport.fr",
-  "site": "sport.fr",
-  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNjUzT2FsRXFWbVN5UklnWWFIQWU4cUV5cUdNREU1ZTRFWkw5UW1Jb2JTaWd4ZlZvUlFFdDlQVGpnMUZaYnVpcjVQdkZnekw0cHloUlVIM2FEcGdXQjF0VmlfTFpSa1lIQm9TX2E3Nmp4RFNkV1NrN1g1WkZyME56b1NSbnY1RThsOGdyV0hhZFJQWFBvMXMtTHpzaFcybVFBbnA4RnhkMnRmbW5DVlVka1JnT2RqWHVhVjF6SGxR?oc=5",
-  "date": "2026-12-19T01:20:00Z",
-  "added": 1797792519033,
-  "cat": "transfert",
-  "lang": "fr",
-  "rumeur": true,
-  "tr": 1,
-  "cv": 2,
-  "imgtry": 1,
-  "ai": "9c36720696f4",
-  "aiv": 2,
-  "aib": 1,
-  "summary": "Un joueur de 23 ans est pisté par Arsenal, Newcastle et Tottenham. L'information est issue d'un seul article, sans précision sur un montant de transfert ou une durée de contrat.",
-  "link": "https://www.sport.fr/football/arsenal-newcastle-et-tottenham-sur-un-crack-de-23-ans-1222441.shtm?query-ca9=3&noamp=mobile",
-  "dchk": 1,
-  "orig": "Un crack de 23 ans pisté par Arsenal, Newcastle et Tottenham"
- },
- {
   "id": "palace-4166c8910a",
   "team": "palace",
   "title": "Palace : Mateta, Frank persiste et signe",
@@ -2736,38 +2592,6 @@
     "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdlQ3T1IyYm83S0tDMENacnltRUhvaWFSOEo1NVF1NFk2V3VhaFI0WS1KRFlwbDNQbVBfejR2ZGliXzF3OEQtSTNlb3ZSTE5BSm9mY3BTbWdOSE9hbDdsdDBxR1NYSnVucFFZUWFPTWtqRV9LX0V0Q2pHWGhWTEd0dkRHTzNpWDNNam5mRGJCcHFSUkUzdVZUdC1iWkM2MGFFcmI2QWJ4ekFzS0kzWTlN?oc=5",
     "date": "2026-12-16T16:30:38Z",
     "link": "https://thepeoplesperson.com/2026/12/16/man-united-eye-jean-philippe-mateta-as-crystal-palace-seek-30m-325162/"
-   },
-   {
-    "id": "palace-2af4ffa05a",
-    "title": "Palace : Frank s'insurge contre le calendrier",
-    "source": "Maxifoot",
-    "site": "news.maxifoot.fr",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSTRWVlBNNnlCSWNsUHlYcmYxNkVSV0xfYkdZOTJNRFhBNFBGcjZiWDdmcFdQdUVYZlk3czEtaHN5eXQtamFrdjVlNzlyaHBZVVAyN05UMGhlLWJpV3VGUWdDbENzbm16U0wyT3MwWE9sbHhQQmx0dFJZTDlzQm5QaWliWC1uQnRiZUhNeQ?oc=5",
-    "date": "2026-12-19T12:20:00Z"
-   },
-   {
-    "id": "palace-250a8954f4",
-    "title": "14 matches en 45 jours pour Crystal Palace : Thomas Frank en colère contre le calendrier de son équipe",
-    "source": "L'Équipe",
-    "site": "lequipe.fr",
-    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQRjVYdjQwc1U1eE43b25aVThpSmxLelVyTzBBUmpLSk1mbjA4aExfMThZcERxelN5MmplczZ4WHBsTkdrX0RMelQtLUpwMmVZZFl1ZWJJVmhyRmhsel9WWFlLXzFwbUFCbTN6Y1pRY05wcmlJbU1wT3JrUjlMSDVvaVVBVlN5VzJYQmZWMzlDenNqcG1pejd3a0ZoNnVBSU9TUU5zTmdlRkw0WXE0dm5HaHBNM2Q3WlotNlZUT2RkU3JJckI2aTh2azV0cHFtR0NTQXQ1UmNwNXBsTVdhV0E1SU1uNjU5UQ?oc=5",
-    "date": "2026-12-19T08:27:18Z"
-   },
-   {
-    "id": "palace-60e8faaa67",
-    "title": "Crystal Palace : Thomas Frank ferme à son tour la porte à un départ d’Ismaïla Sarr",
-    "source": "wiwsport",
-    "site": "wiwsport.com",
-    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWjNrNHJFYmdmQ0JrRUsxUXRFa3NKd2RxdEhYcDBnbk5FdEdTUTJkY3lVdW1wbjRNTzVOcWFCOVR2S0t1Z3VyOUVjZGNZdW1WZmZYcEZzZk80OTZja3M3WlJWbzdZQmJCMWxaY3FxOGJleGFkQzBrOW00WVlCSTlWaUNHSW1pRlZUbXJ1Q1ltWFJDQ0dKbWUwYnNIZko3STZ5ZzA4YjFWSElJNDlwMm5rVjNB?oc=5",
-    "date": "2026-12-19T11:16:00Z"
-   },
-   {
-    "id": "palace-6533a25da9",
-    "title": "Thomas Frank critique le calendrier de Crystal Palace",
-    "source": "KarloBag.eu",
-    "site": "karlobag.eu",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUWxhbG44TkFfVm1CWEhRSXRPVlphUDZMNjBBczcxN1VqQnNOVGJ2VmFPX1VoVXF2dkZBRHhuQ2huY2NMTV9lMDVpaDBNLWN3NHJPOGtNWEdmSDloYzBCNDkxSGpaSFlkQ2t0dVItRndvSWd3V0pWOXJzY29CanlxN1VISWtvcFdiR290VGgzZWpPbzRtRllIZV9xR2pZWmdabUlXb2pwRjQ4djBPS2NQdnFHM2tPUnM?oc=5",
-    "date": "2026-12-19T11:19:54Z"
    }
   ],
   "summary": "Man Utd pourrait être stimulé par les affirmations selon lesquelles Crystal Palace \"pourrait agir dans le dos de Thomas Frank\" pour vendre Jean-Philippe Mateta en janvier. Les Diables Rouges espèrent recruter un nouvel attaquant pour aider à alléger le fardeau de Benjamin Sesko, actuellement blessé. Cette victoire a ajouté deux autres matches à la liste de Palace, avec une demi-finale aller-retour contre Liverpool, alors qu'ils entrent également dans la FA Cup en janvier. Et puis l’été, à mon avis, il a fait son travail, il peut laisser la porte d’entrée en hauteur comme une immense légende de Crystal Palace.",
@@ -2878,20 +2702,13 @@
     "desc": "Extremo valorizado pela atitude e polivalência tática"
    },
    {
-    "id": "benfica-77e35c656a",
-    "title": "« Je ne pense jamais à lever le pied » : la révélation du Benfica Gianluca Prestianni",
-    "source": "Tribuna.com",
-    "site": "tribuna.com",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVGRhVzgwYWM0T19QR3JFRm1MZVNjQS00X3JFZFIxanhtbzNCWHZMS0pZNHZkV1p1Q2xzM1lqcVFLN3F2VzE1Q2ViQjVjNWFDeUdjWEU1cXNBUmV6dkdMSUZSYzY5RGVBRG4wTlRVcTZpZTdEeV9tbTM0REZrR082M0hkWnd5T29zbEpEQmQ3dkNibmNzSFU5LUFIdTk5dGh4amNiRkF2NGdNcW5JMFVFVjluMW8ta0p6XzNj0gHAAUFVX3lxTE0zRllQVUV5MlRNMDNCTHZHeTJjVUVxRFlyV3pZT2tSUTlaMGRnR3RGdlNEbDRGaEE1V1RsSW83YURVMlNPdzlEMTNpTUhiU2NULVlhdVhoZFh3M0c0X0g1OTFtWk9WVlkwdy13eTZQTGRNV1hoSHRUanZualByT1ZnNUc0bm9nMjB4WTBSZS1lM2RHUmpPUWpDX1dxdjNkdkNtQVEwT0x1TV81ZUpMd2Z1YlFrUGRBVnNvSjhGOE91UQ?oc=5",
-    "date": "2026-12-19T08:27:26Z"
-   },
-   {
-    "id": "benfica-9f7ebdacb6",
-    "title": "Benfica : Gianluca Prestianni dévoile les deux champions du monde qui l’ont aidé",
-    "source": "BeFoot",
-    "site": "befoot.net",
-    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5GRlpyNnZqYXdSUW9WZ2FFSVkyQ0J4WTMyTmdLQ2k5T3Z4NUNOaXAtZ1ZtMWx2RTBWaTRPM1JkNlphWHBBNC1oTWx2VWkzMFhkS3dfaE9XbHJSZVROek9QdlFZakxoX1ppOHkxLWpQck1wYVdWSElDXw?oc=5",
-    "date": "2026-12-18T20:55:04Z"
+    "id": "benfica-e61b290da0",
+    "title": "Gestion de l'énergie : comment Benfica reprend son souffle",
+    "source": "Record",
+    "site": "record.pt",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZDJJLTRHaklyaWx1d2M1cXViRm5URGExS1pfUm14RW9UbU0xV041Z1lWZ2FueHUyOVRwMngyRU5VUTJDZm9rc2YxbmdIZ0VZRXFKUm1HZzRWOXJuTV9ZUmdYWmR3WWFwUnZoTy1DQVFqTnpZbE5Oc3hKYmdPTW1CTVIyTXRwUXBqQnN2SDlfRXhmSHROWEZ6VDNvVU5LWEpNdVJBc2k3V2lZX3NHbWN3Y0otXzFmTFRQRmVhWNIBvAFBVV95cUxQZDJJLTRHaklyaWx1d2M1cXViRm5URGExS1pfUm14RW9UbU0xV041Z1lWZ2FueHUyOVRwMngyRU5VUTJDZm9rc2YxbmdIZ0VZRXFKUm1HZzRWOXJuTV9ZUmdYWmR3WWFwUnZoTy1DQVFqTnpZbE5Oc3hKYmdPTW1CTVIyTXRwUXBqQnN2SDlfRXhmSHROWEZ6VDNvVU5LWEpNdVJBc2k3V2lZX3NHbWN3Y0otXzFmTFRQRmVhWA?oc=5",
+    "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/amp/gestao-de-energia-como-o-benfica-recupera-folego",
+    "date": "2026-12-20T08:03:06Z"
    }
   ],
   "link": "https://www.dominiodebola.com/rui-costa-benfica-conquista-titulos-2027-mensagem-natal/",
@@ -3016,17 +2833,45 @@
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLXdaTTU3T2ZIejlBMFZySDNVSUVpa2ttQlNHeTU3dW9ZN3lGV3FuS20xc0w4X0RxRkFsVlZFX2FjdElrMkF5bjg5TlUyY3pIaG9pTGRad3Iwc3Rmc0ZwaGU2czU4VDl2ZG1QaVdLUmEycWF0aG9RbGtrYk9DNXRCNU1INVZ3UHRpby1RcmZsSTE1enRtTWdnOFA5WUFpZnNaU0szTkFIdw?oc=5",
     "date": "2026-12-19T17:45:00Z",
     "link": "https://www.watson.ch/sport/ev-zug/759560991-ambri-schafft-das-unmoegliche-der-zsc-verliert-schon-wieder"
-   },
-   {
-    "id": "zsc-e429dcaf8e",
-    "title": "Résultat ZSC Lions Ajoie 4-3 - National League (29/11/2026)",
-    "source": "Ruedesjoueurs.com",
-    "site": "ruedesjoueurs.com",
-    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE91TXZlTElJeDc1b2g0cWNQTGUtYkdYUG9SdkI1Q3ljczRqdzdCZDVwVElxdlVKcFpmMDdUZTJLT0pWOXlibk1YNWt0SlpVNDV3NWI2STRzUno4R2lENXEzR0FrUkpKbDdQVTJ5Y2YwTXBxVUdSbXJF?oc=5",
-    "date": "2026-12-18T09:28:52Z"
    }
   ],
   "rumeur": true
+ },
+ {
+  "id": "nl-8b45cadc5f",
+  "team": "nl",
+  "title": "HCD plonge également après le bang – tous les résultats du vendredi",
+  "source": "Blick",
+  "site": "blick.ch",
+  "url": "https://www.blick.ch/sport/eishockey/nl/national-league-heutige-resultate-und-aktuelle-tabelle/b0hdfb3",
+  "date": "2026-12-18T21:33:54Z",
+  "added": 1797803423242,
+  "cat": "club",
+  "lang": "de",
+  "link": "https://www.blick.ch/sport/eishockey/nl/national-league-heutige-resultate-und-aktuelle-tabelle/b0hdfb3",
+  "desc": "Wer ist auf der Siegerstrasse und wer musste einen Rückschlag hinnehmen? Verschaff dir einen Überblick über die heutigen Ergebnisse der National League – und klick dich direkt weiter zu den Spielberichten.",
+  "tr": 1,
+  "orig": "HCD taucht auch nach dem Knall – alle Freitags-Resultate",
+  "from": "de",
+  "cv": 2,
+  "img": "https://images.blick.ch/1/rsOk9l7aHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMtdHJhbnNmb3Jtcy8xL3RhY2t0a3VUVVJCWHk4M05ERm1NREF3TUMxaU1qVmxMVFJsWlRBdFlXSmpNaTFpTkRRMk5EQXpOamN6TUdJdWFuQmxaNUdWQTgwQlBnN05CVFhOQXU0kIGhMAc",
+  "dchk": 1,
+  "summary": "Qui est sur la bonne voie et qui a subi un revers ?",
+  "mix": 1,
+  "sumsrc": [
+   "nl-8b45cadc5f"
+  ],
+  "sv": 4,
+  "more": [
+   {
+    "id": "nl-ee52790fad",
+    "title": "Check-out à l’Hôtel HCD – le festival commence",
+    "source": "Watson",
+    "site": "watson.ch",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaVhIdEhjNmRUQmxkVzY5Z1YxTG5rZ25lNU0xRXVscVd0d19jc255WDVTVGxINmVENkNxSFJjUGdVN05DM1NUWVBHVFcyZDE5eTJHb0c3UEs2NUVqRWk1Y212ZEtYQkpXLVNGWF9LWXkyY3I3Z2ZvYVVCdlhJVlJyLVJBV00tbGFEWHRxTGcyLXlHa2RzaUJqQWFwcUwydEZDU1NNOW8tQzRKbkpqUDBoanJrUFpsX3pFOHZUQVZ2SjVYVEJ6?oc=5",
+    "date": "2026-12-18T19:05:57Z"
+   }
+  ]
  },
  {
   "id": "bayern-dc15a62b1d",
@@ -3136,21 +2981,30 @@
   "sv": 4
  },
  {
-  "id": "nl-ee52790fad",
-  "team": "nl",
-  "title": "Check-out à l’Hôtel HCD – le festival commence",
-  "source": "Watson",
-  "site": "watson.ch",
-  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaVhIdEhjNmRUQmxkVzY5Z1YxTG5rZ25lNU0xRXVscVd0d19jc255WDVTVGxINmVENkNxSFJjUGdVN05DM1NUWVBHVFcyZDE5eTJHb0c3UEs2NUVqRWk1Y212ZEtYQkpXLVNGWF9LWXkyY3I3Z2ZvYVVCdlhJVlJyLVJBV00tbGFEWHRxTGcyLXlHa2RzaUJqQWFwcUwydEZDU1NNOW8tQzRKbkpqUDBoanJrUFpsX3pFOHZUQVZ2SjVYVEJ6?oc=5",
-  "date": "2026-12-18T19:05:57Z",
-  "added": 1797800279711,
-  "cat": "club",
-  "lang": "de",
+  "id": "benfica-a693f582bb",
+  "team": "benfica",
+  "title": "Benfica renouvelle Pavlidis: \"Seul un âne ne comprendrait pas qu'il faut garder celui-ci\"",
+  "source": "Now Canal",
+  "site": "nowcanal.pt",
+  "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX2d2OU9hdVVJelFFeWFuUHA3QnYwUGJqblBDTVJUMWNEZ1JKWXlPUnNuV1JLRzc2VHpyMFYzd0JzVHZOTEdhblQ0S2ROZ29icnZXczBmcnpubVU3MnFQVWU5Nk1BTW1vb0FjcDYxNWFqeW1JWVZvQ2tJQkRCSDN0ODg4RWI2eDZRY05GSnRJa283cFZ4c0ltVGxUcl9fYzNqMWVjY1pTOHhhZkU4bDRVOTVCZEpwWWRkNmZKRk13ZXdxb3lJajZVRDRn?oc=5",
+  "date": "2026-12-18T20:12:00Z",
+  "added": 1797803392245,
+  "cat": "transfert",
+  "lang": "pt",
+  "rumeur": false,
   "tr": 1,
-  "orig": "Auschecken im Hotel HCD – die Festspiele beginnen",
-  "from": "de",
+  "orig": "Benfica renova Pavlidis: «Só um burro é que não perceberia que este é para manter»",
+  "from": "pt-PT",
   "cv": 2,
-  "imgtry": 1
+  "link": "https://www.nowcanal.pt/programas/liga-now/detalhe/benfica-renova-pavlidis-so-um-burro-e-que-nao-perceberia-que-este-e-para-manter",
+  "img": "https://cdn.nowcanal.pt/images/2026-12/img_1280x721uu2026-12-18-20-38-54-73541.jpg",
+  "dchk": 1,
+  "summary": "En Liga Now ce vendredi, Pedro Sousa et José Manuel Freitas ont parlé du moment de Vangelis Pavlidis et de sa valorisation boursière. Pour Pedro Sousa, Pavlidis a été injustement dévalorisé dans le passé en raison d'échecs collectifs, refusant l'étiquette de vilain petit canard : « Ce n'était pas un canard, c'était un cygne ». Il a souligné la régularité des buts et les buts décisifs face aux grands clubs européens, rappelant que le Grec est déjà le troisième meilleur buteur étranger de l'histoire des Aigles.",
+  "mix": 1,
+  "sumsrc": [
+   "benfica-a693f582bb"
+  ],
+  "sv": 4
  },
  {
   "id": "lhc-b4e841f3f5",
@@ -3433,31 +3287,37 @@
     "link": "https://www.tz.de/sport/fc-bayern/fc-bayern-wintertransfers-dreesen-schliesst-neuzugaenge-aus-94646987.html",
     "date": "2026-12-19T10:25:42Z",
     "desc": "Trotz Verletztenmisere schließt Vorstandschef Jan-Christian Dreesen Winterkäufe aus. Während Rückkehrer national reichen könnten, droht in Europa das Aus."
+   },
+   {
+    "id": "bayern-0ee3aeccc0",
+    "title": "Kai Havertz serait ouvert à un transfert au Bayern Munich",
+    "source": "Tribuna.com",
+    "site": "tribuna.com",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYjVZbXZ3VnNXTE1vMUFxZUlXUlpjM1F4TkVfMXhuYzdlMVlGVEZtRWtiVUxfUTdONGNMX3JZM3FCZ2t2Tm5GSXFnd25FUk85TmpFZS1vOGhSNVVHNkpUbWVBZVpvaFg5ZDVQd0UwQWV2ZlNQNHdYSkF6TVVzZnNybTlBUnE4VDB3THZaUHFETHFZVjNHSWZpX1B6QXJNUdIBowFBVV95cUxPSmRXeDAtVnZITEktVzM2Wm1QVXNnZTNWZUdBVlpRcUppai1CM0d1RjNJRVBvNjlrYTZLTXR6cVMtdldjQXc5VzBkaUgtSHU0UmFSOXd4TEx4U1diVnVWbHJ3ZGZtRWxvU1UwR0k0X2tuVnZfTVFsX0NROEpUdE84NVpzb1JBeDh1bjU2azlMc21rQmVvdFpFMTNNaVZmQl9mQ3BR?oc=5",
+    "link": "https://tribuna.com/fr/news/2026-12-20-kai-havertz-serait-ouvert-a-un-transfert-au-bayern-munich/",
+    "date": "2026-12-20T08:44:00Z"
+   },
+   {
+    "id": "bayern-0b2a7be272",
+    "title": "Kai Havertz au Bayern, Jamal Musiala à Arsenal… pourquoi l’échange ne se fera pas",
+    "source": "TOP Mercato",
+    "site": "topmercato.com",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQenlYMVhkYjJsMURCMDFYZFROVWxvZE9wUTRSQmhvZTNfMDFndnNwMTRXaUVlQWtkdkVaMzZZV1hnMlRwVks4YmdyTnZycWZ5NVZTcnZMY0dlUjNkWkUtanFGejJHemtHSnU2LWItWFZjV0RVdGxZdGNrc3Q2NjBlYVV6dS1OSWZtOEpmdk52NWdKVzhaY0RsYWVOT3RudzFlNU5KeHhTcVlWVWJrUlpBWERWR3k?oc=5",
+    "date": "2026-12-20T21:42:18Z",
+    "link": "https://www.topmercato.com/2163603-kai-havertz-au-bayern-jamal-musiala-a-arsenal-pourquoi-lechange-ne-se-fera-pas/"
+   },
+   {
+    "id": "bayern-41fcd6924c",
+    "title": "Un retour spectaculaire ? Le Bayern réfléchit à un retour à Zirkzee",
+    "source": "FCBinside",
+    "site": "fcbinside.de",
+    "url": "https://fcbinside.de/2026/12/20/spektakulaeres-comeback-bayern-denkt-ueber-zirkzee-rueckkehr-nach/",
+    "link": "https://fcbinside.de/2026/12/20/spektakulaeres-comeback-bayern-denkt-ueber-zirkzee-rueckkehr-nach/",
+    "date": "2026-12-20T18:00:03Z",
+    "desc": "Auf der Suche nach einem möglichen Ersatz für den verletzten Harry Kane könnte der FC Bayern auf einen alten Bekannten zurückgreifen. Aktuellen Meldungen zufolge beschäftigen sich die Münchner mit einer Rückkehr von Joshua Zirkzee. Der Niederländer steht bei Manchester United offenbar vor dem Aus. Die Liste der Stürmer, die derzeit mit dem deutschen Rekordmeister in […] Der Beitrag Spektakuläres Comeback? Bayern denkt über Zirkzee-Rückkehr nach erschien zuerst auf FCBinside - Aktuelle FC Bayern News ."
    }
   ],
   "aib": 4
- },
- {
-  "id": "stuttgart-45a1a5abdc",
-  "team": "stuttgart",
-  "title": "Stuttgart et Freiburg se comparent sur l'argent, l'effectif, la politique et les transferts",
-  "source": "Stuttgarter Nachrichten",
-  "site": "stuttgarter-nachrichten.de",
-  "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPYXMyR0gxR3A0QnlBSFRiQW1LR0MyNUNKb1Eya1lmQzdtbXlYX0NKSU9hd0I5WHhHdVp1OXhQM1dDYm1sblpKQW9Ub21aX3FGdHEwQ0EzZW81MjNQM2NVbWI4THZGWGRjT2RSUWwxVUxEdzJMQ1hwbmpSeTdMTGUzOXBkd3ExWnktN0RwU3FoSUlTT09TU25henIxRnliUnN6cDhTS0ZPTWRCYW9KdHA3RjVQYWtZZ3BvNjhxSjVIT3p5OTNpYW1ONnRwLWhkZ1ZmVDJtdS1BU21BcnFmcThOcTEzT3I2ek5McU83VDROX19nZw?oc=5",
-  "date": "2026-12-18T14:10:26Z",
-  "added": 1797759021554,
-  "cat": "transfert",
-  "lang": "de",
-  "rumeur": true,
-  "tr": 1,
-  "orig": "VfB Stuttgart beim SC Freiburg: Geld, Personal, Politik und Transfers: Der große Vergleich",
-  "from": "de",
-  "cv": 2,
-  "imgtry": 1,
-  "ai": "38819a748e3b",
-  "aiv": 2,
-  "aib": 1,
-  "summary": "Le journal Stuttgarter Nachrichten dresse un grand comparatif entre le VfB Stuttgart et le SC Freiburg, portant sur les finances, l'effectif, la politique sportive et les transferts. Seul le titre de l'article est disponible, le détail des analyses n'est donc pas connu. Le match entre les deux clubs est prévu le 20 décembre 2026."
  },
  {
   "id": "nl-b942760388",
@@ -3508,49 +3368,6 @@
   "ai": "5da61572806b",
   "aiv": 2,
   "aib": 2
- },
- {
-  "id": "ski-68edaba730",
-  "team": "ski",
-  "title": "L'Américaine Lauren Macuga remporte un super-G tronqué à Saint-Moritz",
-  "source": "L'Équipe",
-  "site": "lequipe.fr",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQODZkZkVpMW96SG5pUDBicDRnMDQ5Y2VsSjQ2dEZJS1Q5ZS04WWEzSTExODA5MHpXcEZsb3o3ZlFDUk41bC1tOXpmVlZhcGZ3eWlxeXl6dnkzbmp1VDMwZFAzUGZVbUF3cFQ1VThnTFhIOVQyVmg4M2FXYmhNMVA0blJOazB5ZkZqci1BWHhJc29mVXhEZXVmSlpIS1NqT1pFbG1BYUh6clJKaDhMYTA1SFo2akxQQQ?oc=5",
-  "date": "2026-12-18T12:51:42Z",
-  "added": 1797775279749,
-  "cat": "match",
-  "lang": "fr",
-  "cv": 2,
-  "more": [
-   {
-    "id": "ski-11709010c6",
-    "title": "Super-G de Saint-Moritz : la sensation Lauren Macuga victorieuse dans le chaos météo, Lara Colturi privée de départ",
-    "source": "Le Dauphiné Libéré",
-    "site": "ledauphine.com",
-    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNMXc4cGo1NFJ4blUwX0ViMnd0Snd4Nno1RDZZeUczN3hoZmpjS3VnYjRCSWQ2WHdoNWJOOGZmdTh6Tk1kbDVjbGVMRTEySnNRTlYtcXI2dTB1dXcwRXlwRENWR2pLSjF6U21DdGRoT29OdUM0bllEUjhudXk2NEpDSWo1VFBWSGVjcnZVOHhhemlERV9mbWZwWnpJd1d1bDY0VlVLdHRSdUNqN1Y3bEJkN3kzQWhfck1Nd0Q2UmVRQ2l5MkREUk1yX0NVLWpQVU1Xc0kxZWtVdFgwZmVaMzRQTmxBNnFZRUM2TmtGM3VrakRvUQ?oc=5",
-    "date": "2026-12-18T11:59:50Z",
-    "link": "https://www.ledauphine.com/skichrono/2026/12/18/super-g-de-saint-moritz-la-sensation-lauren-macuga-victorieuse-dans-le-chaos-meteo-lara-colturi-privee-de-depart"
-   },
-   {
-    "id": "ski-c5013e75f5",
-    "title": "Ski alpin - Lauren Macuga remporte un super-G dantesque à Saint-Moritz",
-    "source": "ski-nordique.net",
-    "site": "ski-nordique.net",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWWFyQl9maGtlN3BjUldDV09PUm42LXp6ckd5S1VYTS1CR3E1SUJKdTNWVDYyQS1zazZwRkhlT2Vwd004NDV2ZFVuVzU0WlNKUGN5czNwYThlWm1oMTZfNTVLSDZZVFFmVW1BVVZzWERxS055ck01N0doamhxQUg0VWJkVTJ2RlFhZUZhWmEwS2xSMUZVTWx5TlJDSG02OVQ0RFBNcHNiOEdGeVF0QVVCQjU0WDlsdnZz?oc=5",
-    "date": "2026-12-18T11:47:00Z"
-   }
-  ],
-  "imgtry": 1,
-  "tr": 1,
-  "link": "https://www.lequipe.fr/Ski/Actualites/L-americaine-lauren-macuga-remporte-un-super-g-tronque-a-saint-moritz/1751791",
-  "dchk": 1,
-  "img": "https://cdn-s-www.ledauphine.com/images/5A5FE151-DBA7-4B0E-BDDC-88628A5E032D/FB1200/photo-1797593809.jpg",
-  "summary": "Après une première interruption et dans des conditions météorologique très inégale, l'Américaine Lauren Macuga a remporté le premier super-G de Saint-Moritz ce vendredi devant Cornelia Huetter et Sofia Goggia. Le résultat a finalement été enterriné après le passage de 31 dossards. Vous gardez la possibilité de retirer votre consentement à tout moment en consultant notre politique de protection des données. Dans son match à distance avec Lara Colturi, Mikaela Shiffrin a grappillé quelques points grâce à sa 9e place.",
-  "mix": 1,
-  "sumsrc": [
-   "ski-11709010c6"
-  ],
-  "sv": 4
  },
  {
   "id": "bayern-f30105948e",
@@ -3662,6 +3479,31 @@
   "aib": 4
  },
  {
+  "id": "spurs-b863695841",
+  "team": "spurs",
+  "title": "Lucas Chevalier : Course aux transferts perdue ! Le gardien du PSG choisit l’Inter plutôt que Tottenham",
+  "source": "Dailysports",
+  "site": "dailysports.net",
+  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQX210VTYyN1g1S2U2VFJmSExfcTdPSjdRQV9vYUJCSWRJNEg4a0JVT3EtYXpjVmNGU2hReklRTzVQZzR5QVA5aGszal95LURjcUdiT0FMaHZiZHJhNzNua3NyWE5pZGFPem9YUmRWWW94U1dROEhENVczTGZSclg3bGh4N2JteFBNbVkydS1OOWp4S3RLYjBwLVZZczA2Y2xVYlQxN3U4azEwZFdTSk4xOEZXb1I2Zw?oc=5",
+  "date": "2026-12-18T10:40:00Z",
+  "added": 1797803375656,
+  "cat": "transfert",
+  "lang": "fr",
+  "rumeur": true,
+  "tr": 1,
+  "cv": 2,
+  "link": "https://dailysports.net/fr/news/course-aux-transferts-perdue-le-gardien-du-psg-choisit-linter-plutot-que-tottenham/",
+  "img": "https://cdn.dailysports.net/dailysports/20261218/f9c1d3f9be769969f164f9c3acb8187ec0ac355fb4ceb25a0c4c8a24a775f014-1200-675.webp",
+  "dchk": 1,
+  "summary": "Tottenham Hotspur a été devancé par l’Inter Milan dans la course à la signature du gardien du PSG Lucas Chevalier lors du mercato hivernal. La conclusion de l’opération dépend toutefois directement de la position du PSG : le club parisien ne serait prêt à laisser partir Chevalier cet hiver que s’il parvient à lui trouver un remplaçant de qualité avant la clôture du mercato de janvier. Le Français a disputé son dernier match officiel le 23 janvier 2026 (victoire 1-0 contre Auxerre en Ligue 1) et n’a pas joué la moindre minute en compétition officielle lors de la saison 2026/27.",
+  "mix": 1,
+  "sumsrc": [
+   "spurs-b863695841"
+  ],
+  "sv": 4,
+  "named": 1
+ },
+ {
   "id": "zsc-f8919af017",
   "team": "zsc",
   "title": "Patrick Geering veut disputer le Spengler Cup avec Ilves Tampere, Sven Leuenberger hésite",
@@ -3718,6 +3560,33 @@
    "spurs-f6dfe20ae6"
   ],
   "sv": 4
+ },
+ {
+  "id": "stuttgart-c4d43d7c96",
+  "team": "stuttgart",
+  "title": "Schalke trois fois le soir : la Bundesliga programme les journées 19 à 22",
+  "source": "Kicker",
+  "site": "kicker.de",
+  "url": "https://www.kicker.de/schalke-dreimal-abends-bundesliga-setzt-spieltage-19-bis-22-an-1280388/artikel#omrss",
+  "date": "2026-12-18T09:27:15Z",
+  "added": 1797803454821,
+  "cat": "club",
+  "lang": "de",
+  "link": "https://www.kicker.de/schalke-dreimal-abends-bundesliga-setzt-spieltage-19-bis-22-an-1280388/artikel#omrss",
+  "desc": "Einen Tag nach dem Weiterkommen des SC Freiburg als Zweiter der Conference League hat die Bundesliga die Planungssicherheit genutzt und vier weitere Spieltage angesetzt. Schalke und der HSV erhielten Schwerpunkte am Abend.",
+  "feed_all": 1,
+  "tr": 1,
+  "orig": "Schalke dreimal abends: Bundesliga setzt Spieltage 19 bis 22 an",
+  "from": "de",
+  "cv": 2,
+  "dchk": 1,
+  "summary": "Un jour après que le SC Fribourg ait terminé deuxième de la Conference League, la Bundesliga a profité de la sécurité de la planification et a programmé quatre journées de match supplémentaires. Schalke et HSV ont reçu des points focaux dans la soirée.",
+  "mix": 1,
+  "sumsrc": [
+   "stuttgart-c4d43d7c96"
+  ],
+  "sv": 4,
+  "imgtry": 1
  },
  {
   "id": "palace-8f98fe72cb",
@@ -3809,15 +3678,6 @@
     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdEJfVEtBQTQ1UXhYeTNmb0JsLTUtUHBHT1lpUGdUUk9JekVWYmtZZ2tTT2FFX1IzUFNrdnRyTlVNLVNfaE9ta1FaejVSX2o3bXNwVnU4XzBTLXBPdHNWeGNiUXlWVlhUVUlHem80SzZRME03Y3BvSUJOSEVXT0Fvd0Zjd2t2WDZZcTNTQ251Tmd5RFo3UFBxYVRvWEk3T1VTN0FwdFM2WmdJUlMwWmlIVkpwQTVZMWhIanNHZTA2cw?oc=5",
     "date": "2026-12-15T14:22:19Z",
     "link": "https://www.standard.co.uk/sport/football/frank-crystal-palace-sunderland-carabao-cup-mitchell-injury-latest-b1309002.html"
-   },
-   {
-    "id": "palace-9cfaaa5f99",
-    "title": "Ville de Coventry / Palais de Cristal",
-    "source": "CANAL+",
-    "site": "canalplus.com",
-    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOTDNjSzRmd2EzbDgwd29KVFBnSktJNTBoeXo2TUI5MV9jYmxTNjVrTllwZk56MVpQUG5kaWdWaVlmMXB2V0dUWl9RWl9tTFgzb0p6eG5UVmpKYV9aWF9ZU2g5NnV3V0ppYVFXcVE5eHVTSS0yNGVGbVg2anJUamxIX3JQYTI0SDlOUkhCazZoWGRlaEhyN0JIY25wU1lBRlRxUFp6d0NERHFJU1pXN091MjN5dUZhOWpxMk5TV0hTOUJEZ010d0FGVGk2bVNMV0hndG5oSDNtY0RfcHFwRlBjcEJxdkg?oc=5",
-    "link": "https://www.canalplus.com/ne/sport/coventry-crystal-palace/h/32354414_59999/fonctionnalites/mode-expert/premier-league/pid103629-compositions-epl.html",
-    "date": "2026-12-19T20:27:15Z"
    }
   ],
   "summary": "Crystal Palace s'est qualifié pour les demi-finales de la Carabao Cup en battant Sunderland 1-0 à Selhurst Park, grâce à un but de Quinten Timber en première période. Thomas Frank avait aligné une équipe remaniée, Jean-Philippe Mateta étant notamment laissé au repos, et Palace atteint les demi-finales pour la première fois depuis quinze ans. Le tirage au sort a opposé Liverpool à Crystal Palace, les matchs aller se disputant à Anfield en janvier puis le retour à Selhurst Park en février.",
@@ -3837,26 +3697,6 @@
   "sv": 4,
   "summary1": "Crystal Palace s'est qualifié pour les demi-finales de la Carabao Cup en battant Sunderland 1-0 à Selhurst Park, grâce à un but de Quinten Timber en première période. Thomas Frank avait aligné une équipe remaniée, Jean-Philippe Mateta étant notamment laissé au repos, et Palace atteint les demi-finales pour la première fois depuis quinze ans. Le tirage au sort a opposé Liverpool à Crystal Palace, les matchs aller se disputant à Anfield en janvier puis le retour à Selhurst Park en février. Le Guardian souligne toutefois que cette course en coupe s'ajoute à un calendrier déjà chargé, alors que Sunderland, dernier de Premier League, doit affronter Palace dimanche dans un match de maintien.",
   "aib": 4
- },
- {
-  "id": "nl-8ffd33d7fc",
-  "team": "nl",
-  "title": "Le LHC a enfin trouvé la recette pour ne plus prendre l’eau en défense",
-  "source": "24 Heures",
-  "site": "24heures.ch",
-  "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNX2pZeEljLWtFZ3VGVkFwdm8zZGV3N3Q3MXdKcDhrc0xtbERMTzUyRm9SckFWOElwWnNLRVRkVkJ4UUdiMUpuQjVhMUNhdVR4X2FiT2Vta2ktM2hUTUxHWWluT3lWNm1jb0J2cGpEN1J6dDAwZ3NncFJSOHgyWDlTb2xsbWlXVE54aFN0a093?oc=5",
-  "date": "2026-12-18T08:03:01Z",
-  "added": 1797687765862,
-  "cat": "club",
-  "lang": "fr",
-  "tr": 1,
-  "cv": 2,
-  "imgtry": 1,
-  "ai": "84bfc29598bd",
-  "aiv": 2,
-  "aib": 4,
-  "summary": "Lausanne HC se déplace vendredi à Langnau pour affronter les SCL Tigers, lors d'une rencontre de National League fixée à 19h45. Les Vaudois, battus après prolongation par Zoug, reprennent la compétition après près de deux semaines sans match, tandis que les Emmentalois reviennent d'une large victoire 7-1 à Davos. Les extraits disponibles ne précisent toutefois pas les raisons de l'absence de Ray Fust.",
-  "mix": 2
  },
  {
   "id": "yverdon-c5cae0b8e3",
@@ -4211,22 +4051,6 @@
     "site": "sport.ch",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTWZHd2V5d3Z2TzN6R05ZUDF2T0ZoR0hLeG51eHJXbExTNndqOG90MTA4bkVGUE1mYmxoRWRsZnBpOE05VGN2VXZiajJJend5akhmaDBDNVczQ3J0X2N3Qk02YzJlQjBLVlRNRkRyY3ZJTlFMZjFmSlV0dmR3cVJsaS1RX0c1UzBFcmg5SF9WM1hnRm5faGw3WnBnMk5WNGF6azdwaUNhYkZQVEtIaExvVGl3QQ?oc=5",
     "date": "2026-12-17T15:44:00Z"
-   },
-   {
-    "id": "lhc-f34434f065",
-    "title": "Antti Suomela prolonge pour deux saisons supplémentaires à Lausanne, soit jusqu'en 2029, annonce le LHC",
-    "source": "rts.ch",
-    "site": "rts.ch",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1SXhnZnJaQTU5aExTMjkxOG80dVhuVXBuRzUtcHFubzltUHJtTXZwUzFOejVOMUVqZkQtN0F3YmtTZFJCaGpMYlhwUnlHZThWYkNWWA?oc=5",
-    "date": "2026-12-18T21:32:22Z"
-   },
-   {
-    "id": "lhc-54ca432b6f",
-    "title": "Le Lausanne HC a prolongé le contrat de son défenseur Connor Carrick",
-    "source": "rts.ch",
-    "site": "rts.ch",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBEdEVwak05UnAxYzlDTmt5WW12SndfQ1daM1JuOHVUNmJZcEttMVhsVnNYQjBVbExkMjJQUEdEUkpDbUxLTk5TMzEyaUVsamk3U2ZjMA?oc=5",
-    "date": "2026-12-17T16:25:34Z"
    }
   ],
   "ai": "962eaa6ce65b",
@@ -4340,58 +4164,6 @@
   "aiv": 2,
   "title0": "Denis Malgin suspendu un match pour un coup de coude sur Simas Ignatavicius",
   "aib": 4
- },
- {
-  "id": "spurs-cfa26bf3cb",
-  "team": "spurs",
-  "title": "Tottenham bénéficie d'une double blessure alors que deux joueurs ont été repérés en train de s'entraîner avant le choc de Liverpool",
-  "source": "Football London",
-  "site": "football.london",
-  "url": "https://www.football.london/tottenham-hotspur-fc/news/tottenham-boost-van-hecke-tonali-35070426",
-  "date": "2026-12-17T14:19:23Z",
-  "added": 1797792517560,
-  "cat": "coulisses",
-  "lang": "en",
-  "link": "https://www.football.london/tottenham-hotspur-fc/news/tottenham-boost-van-hecke-tonali-35070426",
-  "desc": "Tottenham are gearing up for Saturday's Premier League trip to Liverpool as Spurs bid to get back to winning ways following Monday night's 2-0 defeat at Hull City",
-  "feed_all": 1,
-  "tr": 1,
-  "orig": "Tottenham get double injury boost as two players spotted training before Liverpool clash",
-  "from": "en",
-  "cv": 2,
-  "img": "https://i2-prod.football.london/article35070312.ece/ALTERNATES/s1200d/0_GettyImages-2291111917.jpg",
-  "dchk": 1,
-  "summary": "Tottenham a reçu un double coup de pouce avant le voyage de ce week-end à Liverpool alors que les recrues estivales Jan Paul van Hecke et Sandro Tonali ont tous deux repris l'entraînement. Le défenseur néerlandais a raté le déplacement de lundi à Hull City en raison d'un virus, mais il est désormais de retour sur l'herbe et devrait être disponible pour le match de samedi à Anfield. Il en va de même pour Tonali, une recrue de 100 millions de livres sterling, qui a rencontré un problème lors du match nul 1-1 du North London Derby contre Arsenal, ce qui signifie qu'il était reposé à Humberside.",
-  "mix": 1,
-  "sumsrc": [
-   "spurs-cfa26bf3cb"
-  ],
-  "sv": 4
- },
- {
-  "id": "nl-94e4742ec4",
-  "team": "nl",
-  "title": "La raison de la crise au HC Davos réside dans le bureau du directeur sportif",
-  "source": "Watson",
-  "site": "watson.ch",
-  "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPczZXeG96ZThPZFRpTDNNSWVRNUc1ZkJnX2Uxek5fUklVUjNoRlpYSHJWbHBITEFzTTdueTdocWVKODhoNFU4UkRqTkFyNkNWYm96eXN6ZV91X212aUtJZjhXcG5FOFlBV3hmTGh4bTF5QUJ2dmVsakNDalVyV180UUR0V1UtNnBrcUdWc1d4bzNBejdEZXNTQWVuTUdKM2ZVSFowSC1uZ0Z2dk0ySkNPVEFzMFM2dw?oc=5",
-  "date": "2026-12-17T13:33:26Z",
-  "added": 1797792578119,
-  "cat": "club",
-  "lang": "de",
-  "tr": 1,
-  "orig": "Der Grund für die Krise beim HC Davos sitzt im Sportchef-Büro",
-  "from": "de",
-  "cv": 2,
-  "link": "https://www.watson.ch/sport/analyse/371737831-der-ursprung-der-hcd-krise-ist-sportchef-jan-alston-nicht-josh-holden",
-  "img": "https://www.watson.ch/imgdb/eddf/Z1200,675,806,-54,101,101/734388066133034",
-  "dchk": 1,
-  "summary": "Au lieu de se battre à nouveau pour le titre, le HC Davos se retrouve en pleine bataille de relégation. Le directeur sportif Jan Alston a commis quelques erreurs avant et cette saison. Avant la pause de l'équipe nationale, l'équipe des Grisons a battu les ZSC Lions, Filip Zadina et Tino Kessler sont revenus de blessures, puis ils ont pris l'avantage à domicile contre Langnau après 70 secondes grâce à Zadina. Alors qu'au début de la saison on pouvait relativiser que l'écart était faible en raison d'un championnat équilibré, la situation de Davos est désormais inconfortable.",
-  "mix": 1,
-  "sumsrc": [
-   "nl-94e4742ec4"
-  ],
-  "sv": 4
  },
  {
   "id": "benfica-4f5839a013",
@@ -4570,6 +4342,33 @@
    "spurs-e597409f3f"
   ],
   "sv": 4
+ },
+ {
+  "id": "stuttgart-b465627032",
+  "team": "stuttgart",
+  "title": "Un capitaine sans brassard : El Khannouss rembourse la nouvelle confiance",
+  "source": "Kicker",
+  "site": "kicker.de",
+  "url": "https://www.kicker.de/ein-kapitaen-ohne-binde-el-khannouss-zahlt-das-neue-vertrauen-zurueck-1281662/artikel#omrss",
+  "date": "2026-12-17T05:17:26Z",
+  "added": 1797803454822,
+  "cat": "club",
+  "lang": "de",
+  "link": "https://www.kicker.de/ein-kapitaen-ohne-binde-el-khannouss-zahlt-das-neue-vertrauen-zurueck-1281662/artikel#omrss",
+  "desc": "Während in Stuttgart fast alle um ihn herum kriseln, zeigt Bilal El Khannouss (22) auf einmal Führungsqualitäten. Der Marokkaner blüht in neuer Rolle und mit neuem Vertrauen ausgestattet auf.",
+  "feed_all": 1,
+  "tr": 1,
+  "orig": "Ein Kapitän ohne Binde: El Khannouss zahlt das neue Vertrauen zurück",
+  "from": "de",
+  "cv": 2,
+  "dchk": 1,
+  "summary": "Alors que presque tout son entourage à Stuttgart est en crise, Bilal El Khannouss (22 ans) fait soudain preuve de qualités de leader. Le Marocain s’épanouit dans un nouveau rôle et avec une nouvelle confiance.",
+  "mix": 1,
+  "sumsrc": [
+   "stuttgart-b465627032"
+  ],
+  "sv": 4,
+  "imgtry": 1
  },
  {
   "id": "zsc-cb0f61fe4f",
@@ -4940,16 +4739,6 @@
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWDN1TU9QclZlMFcwMlFGZjNSUXZ4emoxVDFrMElhcVQ2TXJuUTYwYWNzZ1ZENmpvYVN6UTZaWThWX3RULUZzRWg0aHpLN3pXREU4dExpQ0EtRDNESndvSWZVT0tvQmNjemtLdUZMTTBBU2tYMnpQV2tEMlJLZVpaNk9zVm12VzNEX3A2NWVySmc5aGNCbjhDTWhCQkZ4WHd2dm9mWjlCODRiUVhqXzdtdkpqSUo?oc=5",
     "link": "https://www.sport.de/news/ne17542170/boss-des-vfb-stuttgart-fegt-geruecht-vom-tisch-verkaeufe-nicht-geplant-aber-/",
     "date": "2026-12-16T08:55:00Z"
-   },
-   {
-    "id": "stuttgart-3af1fe6724",
-    "title": "Hoeneß à propos de la discussion sur l'Undav : « Il faut que la chose se repose maintenant »",
-    "source": "Kicker",
-    "site": "kicker.de",
-    "url": "https://www.kicker.de/hoeness-ueber-undav-diskussion-das-ding-muss-jetzt-ruhen-1282351/artikel#omrss",
-    "link": "https://www.kicker.de/hoeness-ueber-undav-diskussion-das-ding-muss-jetzt-ruhen-1282351/artikel#omrss",
-    "date": "2026-12-18T16:37:31Z",
-    "desc": "Wer hat zuletzt nicht alles etwas zu Deniz Undav und dessen Schaffenskrise gesagt. VfB-Trainer Sebastian Hoeneß findet, dass dazu alles gesagt sei. Teilweise sogar zu viel."
    }
   ],
   "aiv": 2
@@ -5154,6 +4943,40 @@
   "imgtry": 1,
   "ai": "5c8f626391cb",
   "aiv": 2
+ },
+ {
+  "id": "palace-fafdaf4be2",
+  "team": "palace",
+  "title": "Thomas Frank déplore les « horribles » demi-finales aller-retour de la Coupe Carabao",
+  "source": "The Guardian",
+  "site": "theguardian.com",
+  "url": "https://www.theguardian.com/football/2026/dec/15/thomas-frank-carabao-cup-semi-final-crystal-palace-sunderland",
+  "date": "2026-12-15T13:30:27Z",
+  "added": 1797803460736,
+  "cat": "match",
+  "lang": "en",
+  "link": "https://www.theguardian.com/football/2026/dec/15/thomas-frank-carabao-cup-semi-final-crystal-palace-sunderland",
+  "desc": "Crystal Palace play Sunderland in last eight on Wednesday Frank says quarter-final is a ‘win-win situation’ for Palace Thomas Frank has said it is ­“horrendous” the Carabao Cup semi-finals are still played over two legs and suggested he would not be too disappointed if Crystal Palace lost against Sunderland in the last eight because of their hectic schedule. Palace will play on Wednesday in their eighth match in 25 days before ­travelling to the Stadium of Light on Sunday in the Premier League and are facing the prospect of an extremely busy January too. As well as an FA Cup third-round tie at Leeds and their two remaining group-stage fixtures in the Europa League, ­Palace also have five crucial matches in the league as they attempt to escape relegation. Continue reading...",
+  "feed_all": 1,
+  "tr": 1,
+  "orig": "Thomas Frank bemoans ‘horrendous’ two-leg Carabao Cup semi-finals",
+  "from": "en",
+  "cv": 2,
+  "game": {
+   "opp": "Sunderland",
+   "score": "1-0",
+   "result": "V",
+   "home": true,
+   "comp": "Coupe de la Ligue"
+  },
+  "img": "https://i.guim.co.uk/img/media/bb2a38cd1039c2796dc1ed6c33d32f09048bf0ae/739_375_3804_3043/master/3804.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1b01965581cfca3e9ffac03b34bb0832",
+  "dchk": 1,
+  "summary": "Thomas Frank a déclaré qu'il était « horrible » que les demi-finales de la Coupe Carabao se jouent toujours en aller-retour et a suggéré qu'il ne serait pas trop déçu si Crystal Palace perdait contre Sunderland lors des huitièmes de finale en raison de leur calendrier chargé. J’en parle depuis cinq, six ans, donc il faut que ça change. C’est une compétition tellement fantastique à laquelle participer. Mais quand vous êtes dans une mauvaise situation, comme nous le sommes en Premier League, ou pas aussi bon que nous le souhaiterions, et que nous jouons en Europe, c’est très difficile.",
+  "mix": 1,
+  "sumsrc": [
+   "palace-fafdaf4be2"
+  ],
+  "sv": 4
  },
  {
   "id": "spurs-43fb5f84b0",
@@ -5366,6 +5189,46 @@
   "ai": "227c6497f665"
  },
  {
+  "id": "palace-f2fc11af8e",
+  "team": "palace",
+  "title": "Le choc des têtes de Maguire et Heaven résume la tragi-comédie de United",
+  "source": "The Guardian",
+  "site": "theguardian.com",
+  "url": "https://www.theguardian.com/football/2026/dec/13/mauricio-pochettino-manchester-united-crystal-palace-premier-league",
+  "date": "2026-12-13T23:05:05Z",
+  "added": 1797803460738,
+  "cat": "coulisses",
+  "lang": "en",
+  "link": "https://www.theguardian.com/football/2026/dec/13/mauricio-pochettino-manchester-united-crystal-palace-premier-league",
+  "desc": "Senne Lammens set the tone when he collided with a post in the warm-up but Heaven’s injury led to the decisive goal If there was a moment that summed up the predicament Mauricio Pochettino and Manchester United find themselves in, it came in the 54th minute at Selhurst Park. With his team already trailing in this relegation six-pointer to Jean-Philippe Mateta’s strike just before half-time, Crystal Palace pumped a harmless long ball forward as they attempted to clear their lines. Ayden Heaven and Harry Maguire both went to head it away, only to collide in a slapstick moment that seemed to be the perfect metaphor for their disastrous season so far. Continue reading...",
+  "feed_all": 1,
+  "tr": 1,
+  "orig": "Maguire and Heaven’s clash of heads sums up United’s tragi-comedy",
+  "from": "en",
+  "cv": 2,
+  "more": [
+   {
+    "id": "palace-e12a404cf8",
+    "title": "Un fan de Crystal Palace salue la \"vraie star de la série\"",
+    "source": "BBC Sport",
+    "site": "bbc.co.uk",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cmx20z5e2dpgo?at_medium=RSS&at_campaign=rss",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cmx20z5e2dpgo?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-14T08:41:24Z",
+    "desc": "Crystal Palace fan Ollie Thomas reserved special praise for Dario Osorio after the Chilean made his second Premier League start for the club, contributing two assists in the win against Man Utd"
+   }
+  ],
+  "img": "https://i.guim.co.uk/img/media/39d1eadc42a152cf4d8888ddae3e0b14dd1256a7/0_480_3517_2814/master/3517.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ac13b39d09ada3a3965e44237b8392f5",
+  "dchk": 1,
+  "summary": "Le fan de Crystal Palace, Ollie Thomas, a réservé des éloges particuliers à Dario Osorio après que le Chilien ait effectué son deuxième départ en Premier League pour le club, contribuant deux passes décisives lors de la victoire contre Man Utd. Ayden Heaven et Harry Maguire sont tous deux allés s'en aller, pour ensuite entrer en collision dans un moment burlesque qui semblait être la métaphore parfaite de leur saison désastreuse jusqu'à présent.",
+  "mix": 2,
+  "sumsrc": [
+   "palace-e12a404cf8",
+   "palace-f2fc11af8e"
+  ],
+  "sv": 4
+ },
+ {
   "id": "yverdon-0976462e2b",
   "team": "yverdon",
   "title": "Challenge League: Yverdon Sport et FC Rapperswil-Jona font match nul 1-1",
@@ -5463,5 +5326,32 @@
   "sv": 4,
   "img": "https://www.watson.ch/fr/imgdb/426a/Z1200,675,859,359,95,96/3647380227012754",
   "imgtry": 1
+ },
+ {
+  "id": "palace-21dcb83e3c",
+  "team": "palace",
+  "title": "\"Non négociable\" - Frank exclut la sortie du Palais en janvier pour Mateta",
+  "source": "BBC Sport",
+  "site": "bbc.co.uk",
+  "url": "https://www.bbc.co.uk/sport/football/articles/c6ewvqjw4keyo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-10T23:39:26Z",
+  "added": 1797803459214,
+  "cat": "club",
+  "lang": "en",
+  "link": "https://www.bbc.co.uk/sport/football/articles/c6ewvqjw4keyo?at_medium=RSS&at_campaign=rss",
+  "desc": "Crystal Palace manager Thomas Frank has given a guarantee that striker Jean-Philippe Mateta will not leave the club in January.",
+  "feed_all": 1,
+  "tr": 1,
+  "orig": "'Non-negotiable' - Frank rules out January Palace exit for Mateta",
+  "from": "en",
+  "cv": 2,
+  "img": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/8ef6/live/2b78c720-f4f0-11f1-a5fc-d3cea71a83a2.jpg",
+  "dchk": 1,
+  "summary": "Le manager de Crystal Palace, Thomas Frank, a donné la garantie que l'attaquant Jean-Philippe Mateta ne quitterait pas le club en janvier. Le joueur de 29 ans a marqué trois buts en six matches de Premier League cette saison, même si les Eagles restent en bas du classement et à quatre points de la sécurité. \"Je pense que ce n'est pas négociable, il ne peut pas quitter le club en janvier. Au cours de l'été, Mateta a contesté la validité des 10 derniers mois de son contrat, portant son cas devant la Fifa après qu'il ait été entendu par un tribunal indépendant selon les règles de la Premier League.",
+  "mix": 1,
+  "sumsrc": [
+   "palace-21dcb83e3c"
+  ],
+  "sv": 4
  }
 ]
