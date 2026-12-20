@@ -2,7 +2,7 @@
  "bundesliga": {
   "name": "Bundesliga",
   "sport": "foot",
-  "updated": "2026-12-20T17:58:20Z",
+  "updated": "2026-12-20T18:54:19Z",
   "rows": [
    {
     "rank": 1,
@@ -110,6 +110,19 @@
    },
    {
     "rank": 9,
+    "team": "TSG Hoffenheim",
+    "short": "TSG",
+    "gp": 14,
+    "w": 6,
+    "d": 1,
+    "l": 7,
+    "gd": 0,
+    "pts": 19,
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
+    "club": ""
+   },
+   {
+    "rank": 10,
     "team": "Werder Bremen",
     "short": "SVW",
     "gp": 14,
@@ -122,7 +135,7 @@
     "club": ""
    },
    {
-    "rank": 10,
+    "rank": 11,
     "team": "FC Cologne",
     "short": "KOE",
     "gp": 14,
@@ -135,7 +148,7 @@
     "club": ""
    },
    {
-    "rank": 11,
+    "rank": 12,
     "team": "Mainz",
     "short": "M05",
     "gp": 14,
@@ -148,7 +161,7 @@
     "club": ""
    },
    {
-    "rank": 12,
+    "rank": 13,
     "team": "VfB Stuttgart",
     "short": "VFB",
     "gp": 14,
@@ -161,7 +174,7 @@
     "club": "stuttgart"
    },
    {
-    "rank": 13,
+    "rank": 14,
     "team": "Hamburg SV",
     "short": "HSV",
     "gp": 14,
@@ -171,19 +184,6 @@
     "gd": -15,
     "pts": 17,
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/127.png",
-    "club": ""
-   },
-   {
-    "rank": 14,
-    "team": "TSG Hoffenheim",
-    "short": "TSG",
-    "gp": 13,
-    "w": 5,
-    "d": 1,
-    "l": 7,
-    "gd": -4,
-    "pts": 16,
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7911.png",
     "club": ""
    },
    {
@@ -216,11 +216,11 @@
     "rank": 17,
     "team": "1. FC Union Berlin",
     "short": "FCU",
-    "gp": 13,
+    "gp": 14,
     "w": 1,
     "d": 4,
-    "l": 8,
-    "gd": -21,
+    "l": 9,
+    "gd": -25,
     "pts": 7,
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/598.png",
     "club": ""
@@ -243,18 +243,18 @@
  "premier": {
   "name": "Premier League",
   "sport": "foot",
-  "updated": "2026-12-20T17:58:20Z",
+  "updated": "2026-12-20T18:54:19Z",
   "rows": [
    {
     "rank": 1,
     "team": "Arsenal",
     "short": "ARS",
-    "gp": 15,
-    "w": 10,
+    "gp": 16,
+    "w": 11,
     "d": 4,
     "l": 1,
-    "gd": 13,
-    "pts": 34,
+    "gd": 14,
+    "pts": 37,
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
     "club": ""
    },
@@ -496,11 +496,11 @@
     "rank": 20,
     "team": "Manchester United",
     "short": "MAN",
-    "gp": 15,
+    "gp": 16,
     "w": 2,
     "d": 5,
-    "l": 8,
-    "gd": -13,
+    "l": 9,
+    "gd": -14,
     "pts": 11,
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/360.png",
     "club": ""
@@ -510,7 +510,7 @@
  "liga_pt": {
   "name": "Liga Portugal",
   "sport": "foot",
-  "updated": "2026-12-20T17:58:20Z",
+  "updated": "2026-12-20T18:54:19Z",
   "rows": [
    {
     "rank": 1,
@@ -751,7 +751,7 @@
  "nl": {
   "name": "National League",
   "sport": "hockey",
-  "updated": "2026-12-20T17:58:20Z",
+  "updated": "2026-12-20T18:54:19Z",
   "rows": [
    {
     "rank": 1,
@@ -996,7 +996,7 @@
  "challenge": {
   "name": "Challenge League",
   "sport": "foot",
-  "updated": "2026-12-20T17:58:20Z",
+  "updated": "2026-12-20T18:54:19Z",
   "rows": [
    {
     "team": "Lausanne Ouchy",
@@ -1596,7 +1596,7 @@
   "info": "Après 11 courses sur 40 (dernière le 20.12.)",
   "name": "Coupe du monde · Hommes",
   "sport": "ski",
-  "updated": "2026-12-20T17:58:20Z"
+  "updated": "2026-12-20T18:54:19Z"
  },
  "ski_W": {
   "disc": {
@@ -2064,12 +2064,12 @@
   "info": "Après 9 courses sur 37 (dernière le 18.12.)",
   "name": "Coupe du monde · Femmes",
   "sport": "ski",
-  "updated": "2026-12-20T17:58:20Z"
+  "updated": "2026-12-20T18:54:19Z"
  },
  "ucl": {
   "name": "Ligue des champions",
   "sport": "foot",
-  "updated": "2026-12-20T17:58:20Z",
+  "updated": "2026-12-20T18:54:19Z",
   "rows": [
    {
     "rank": 1,
@@ -2544,7 +2544,7 @@
  "uel": {
   "name": "Ligue Europa",
   "sport": "foot",
-  "updated": "2026-12-20T17:58:20Z",
+  "updated": "2026-12-20T18:54:19Z",
   "rows": [
    {
     "rank": 1,
