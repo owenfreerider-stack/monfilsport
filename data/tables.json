@@ -2,7 +2,7 @@
  "bundesliga": {
   "name": "Bundesliga",
   "sport": "foot",
-  "updated": "2026-12-20T15:00:09Z",
+  "updated": "2026-12-20T15:45:32Z",
   "rows": [
    {
     "rank": 1,
@@ -243,7 +243,7 @@
  "premier": {
   "name": "Premier League",
   "sport": "foot",
-  "updated": "2026-12-20T15:00:09Z",
+  "updated": "2026-12-20T15:45:32Z",
   "rows": [
    {
     "rank": 1,
@@ -510,7 +510,7 @@
  "liga_pt": {
   "name": "Liga Portugal",
   "sport": "foot",
-  "updated": "2026-12-20T15:00:09Z",
+  "updated": "2026-12-20T15:45:32Z",
   "rows": [
    {
     "rank": 1,
@@ -751,7 +751,7 @@
  "nl": {
   "name": "National League",
   "sport": "hockey",
-  "updated": "2026-12-20T15:00:09Z",
+  "updated": "2026-12-20T15:45:32Z",
   "rows": [
    {
     "rank": 1,
@@ -996,7 +996,7 @@
  "challenge": {
   "name": "Challenge League",
   "sport": "foot",
-  "updated": "2026-12-20T15:00:09Z",
+  "updated": "2026-12-20T15:45:32Z",
   "rows": [
    {
     "team": "Lausanne Ouchy",
@@ -1173,7 +1173,7 @@
      "rank": 7,
      "name": "Atle Lie Mcgrath",
      "nat": "NOR",
-     "pts": 179
+     "pts": 184
     },
     {
      "rank": 8,
@@ -1185,7 +1185,7 @@
      "rank": 9,
      "name": "Alex Vinatzer",
      "nat": "ITA",
-     "pts": 167
+     "pts": 168
     },
     {
      "rank": 10,
@@ -1194,10 +1194,10 @@
      "pts": 152
     },
     {
-     "rank": 11,
+     "rank": 10,
      "name": "Joshua Sturm",
      "nat": "AUT",
-     "pts": 150
+     "pts": 152
     },
     {
      "rank": 12,
@@ -1235,7 +1235,7 @@
      "rank": 2,
      "name": "Fabian Ax Swartz",
      "nat": "SWE",
-     "pts": 119
+     "pts": 122
     },
     {
      "rank": 3,
@@ -1251,38 +1251,38 @@
     },
     {
      "rank": 5,
-     "name": "Antoine Azzolin",
-     "nat": "FRA",
-     "pts": 94
+     "name": "Armand Marchant",
+     "nat": "BEL",
+     "pts": 95
     },
     {
      "rank": 6,
-     "name": "Armand Marchant",
-     "nat": "BEL",
-     "pts": 90
-    },
-    {
-     "rank": 7,
      "name": "Eduard Hallberg",
      "nat": "FIN",
-     "pts": 82
+     "pts": 92
     },
     {
      "rank": 7,
+     "name": "Atle Lie Mcgrath",
+     "nat": "NOR",
+     "pts": 86
+    },
+    {
+     "rank": 8,
      "name": "Tanguy Nef",
      "nat": "SUI",
      "pts": 82
     },
     {
      "rank": 9,
-     "name": "Atle Lie Mcgrath",
-     "nat": "NOR",
-     "pts": 81
-    },
-    {
-     "rank": 10,
      "name": "Eirik Hystad Solberg",
      "nat": "NOR",
+     "pts": 80
+    },
+    {
+     "rank": 9,
+     "name": "Victor Muffat-Jeandet",
+     "nat": "FRA",
      "pts": 80
     },
     {
@@ -1293,15 +1293,15 @@
     },
     {
      "rank": 12,
-     "name": "Samuel Kolega",
-     "nat": "CRO",
+     "name": "Michael Matt",
+     "nat": "AUT",
      "pts": 69
     },
     {
-     "rank": 13,
-     "name": "Michael Matt",
-     "nat": "AUT",
-     "pts": 67
+     "rank": 12,
+     "name": "Samuel Kolega",
+     "nat": "CRO",
+     "pts": 69
     },
     {
      "rank": 14,
@@ -1311,9 +1311,9 @@
     },
     {
      "rank": 15,
-     "name": "Victor Muffat-Jeandet",
-     "nat": "FRA",
-     "pts": 60
+     "name": "Laurie Taylor",
+     "nat": "GBR",
+     "pts": 61
     }
    ],
    "GS": [
@@ -1596,7 +1596,7 @@
   "info": "Après 11 courses sur 40 (dernière le 20.12.)",
   "name": "Coupe du monde · Hommes",
   "sport": "ski",
-  "updated": "2026-12-20T15:00:09Z"
+  "updated": "2026-12-20T15:45:32Z"
  },
  "ski_W": {
   "disc": {
@@ -2064,12 +2064,12 @@
   "info": "Après 9 courses sur 37 (dernière le 18.12.)",
   "name": "Coupe du monde · Femmes",
   "sport": "ski",
-  "updated": "2026-12-20T15:00:09Z"
+  "updated": "2026-12-20T15:45:32Z"
  },
  "ucl": {
   "name": "Ligue des champions",
   "sport": "foot",
-  "updated": "2026-12-20T15:00:09Z",
+  "updated": "2026-12-20T15:45:32Z",
   "rows": [
    {
     "rank": 1,
@@ -2544,7 +2544,7 @@
  "uel": {
   "name": "Ligue Europa",
   "sport": "foot",
-  "updated": "2026-12-20T15:00:09Z",
+  "updated": "2026-12-20T15:45:32Z",
   "rows": [
    {
     "rank": 1,
