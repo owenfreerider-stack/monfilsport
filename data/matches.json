@@ -207,29 +207,36 @@
  },
  "stuttgart": {
   "last": {
-   "date": "2026-12-12",
-   "opp": "1. FC Union Berlin",
-   "home": true,
-   "score": "2-1",
-   "result": "V",
+   "date": "2026-12-20",
+   "opp": "SC Freiburg",
+   "home": false,
+   "score": "1-2",
+   "result": "D",
    "comp": "Bundesliga"
   },
   "next": {
-   "date": "2026-12-20T14:30:00Z",
-   "opp": "SC Freiburg",
-   "home": false,
+   "date": "2027-01-09T14:30:00Z",
+   "opp": "FC Augsburg",
+   "home": true,
    "comp": "Bundesliga",
-   "tv": "beIN SPORTS",
-   "id": "2508847"
+   "tv": "beIN SPORTS"
   },
   "form": [
-   "N",
    "V",
    "D",
    "D",
-   "V"
+   "V",
+   "D"
   ],
   "results": [
+   {
+    "date": "2026-12-20T14:30:00Z",
+    "opp": "SC Freiburg",
+    "home": false,
+    "comp": "Bundesliga",
+    "score": "1-2",
+    "result": "D"
+   },
    {
     "date": "2026-12-12T14:30:00Z",
     "opp": "1. FC Union Berlin",
@@ -317,24 +324,9 @@
     "comp": "Coupe d'Allemagne",
     "score": "1-0",
     "result": "V"
-   },
-   {
-    "date": "2026-10-23T18:30:00Z",
-    "opp": "Borussia Mönchengladbach",
-    "home": true,
-    "comp": "Bundesliga",
-    "score": "2-3",
-    "result": "D"
    }
   ],
   "fixtures": [
-   {
-    "date": "2026-12-20T14:30:00Z",
-    "opp": "SC Freiburg",
-    "home": false,
-    "comp": "Bundesliga",
-    "tv": "beIN SPORTS"
-   },
    {
     "date": "2027-01-09T14:30:00Z",
     "opp": "FC Augsburg",
@@ -383,34 +375,48 @@
     "home": false,
     "comp": "Bundesliga",
     "tv": "beIN SPORTS"
+   },
+   {
+    "date": "2027-02-06T14:30:00Z",
+    "opp": "TSG Hoffenheim",
+    "home": true,
+    "comp": "Bundesliga",
+    "tv": "beIN SPORTS"
    }
   ]
  },
  "palace": {
   "last": {
-   "date": "2026-12-16",
-   "opp": "Sunderland",
-   "home": true,
-   "score": "1-0",
-   "result": "V",
-   "comp": "Coupe de la Ligue"
-  },
-  "next": {
-   "date": "2026-12-20T14:00:00Z",
+   "date": "2026-12-20",
    "opp": "Sunderland",
    "home": false,
+   "score": "2-2",
+   "result": "N",
+   "comp": "Premier League"
+  },
+  "next": {
+   "date": "2026-12-27T19:00:00Z",
+   "opp": "Arsenal",
+   "home": true,
    "comp": "Premier League",
-   "tv": "Canal+",
-   "id": "2494159"
+   "tv": "Canal+"
   },
   "form": [
-   "D",
    "N",
    "N",
    "V",
-   "V"
+   "V",
+   "N"
   ],
   "results": [
+   {
+    "date": "2026-12-20T14:00:00Z",
+    "opp": "Sunderland",
+    "home": false,
+    "comp": "Premier League",
+    "score": "2-2",
+    "result": "N"
+   },
    {
     "date": "2026-12-16T19:30:00Z",
     "opp": "Sunderland",
@@ -498,24 +504,9 @@
     "comp": "Premier League",
     "score": "0-2",
     "result": "D"
-   },
-   {
-    "date": "2026-10-28T19:45:00Z",
-    "opp": "Fulham",
-    "home": false,
-    "comp": "Coupe de la Ligue",
-    "score": "1-0",
-    "result": "V"
    }
   ],
   "fixtures": [
-   {
-    "date": "2026-12-20T14:00:00Z",
-    "opp": "Sunderland",
-    "home": false,
-    "comp": "Premier League",
-    "tv": "Canal+"
-   },
    {
     "date": "2026-12-27T19:00:00Z",
     "opp": "Arsenal",
@@ -563,6 +554,13 @@
     "opp": "Liverpool",
     "home": false,
     "comp": "Premier League",
+    "tv": "Canal+"
+   },
+   {
+    "date": "2027-01-21T20:00:00Z",
+    "opp": "Sparta Prague",
+    "home": true,
+    "comp": "Ligue Europa",
     "tv": "Canal+"
    }
   ]

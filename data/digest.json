@@ -15,38 +15,29 @@
   ]
  },
  "spurs": {
-  "text": "Tottenham s'est incliné 2-1 à Anfield, De Zerbi dénonçant un penalty refusé sur Udogie. Marmoush pourrait être acquis pour 60 millions si le club se maintient, Richarlison est exclu du groupe et Trabzonspor relance son intérêt.",
-  "at": "2026-12-20T15:00:35Z",
-  "key": "efbb051499",
+  "text": "Défaite 2-1 de Tottenham à Anfield, De Zerbi dénonce un penalty refusé sur Udogie. Marmoush pourrait rester pour 60 millions si le club se maintient. Richarlison pourrait quitter le club cet hiver, Trabzonspor relance son intérêt.",
+  "at": "2026-12-20T17:06:46Z",
+  "key": "74b0b3e690",
   "n": 4,
   "ids": [
+   "spurs-897420acd3",
    "spurs-c362d8ff17",
-   "spurs-5cfc5644f5",
    "spurs-c8e4ec04be",
    "spurs-241a68f471"
   ]
  },
  "benfica": {
-  "text": "Vítor Pinto juge Jhon Durán fondamental dans l'effectif de Benfica. Après la victoire 3-1 contre Tondela, le staff cherche à gérer la charge physique avant des matchs décisifs. Le derby contre le Sporting, 11e journée du Campeonato Nacional, approche.",
-  "at": "2026-12-20T15:00:35Z",
-  "key": "b4afd0f087",
-  "n": 5,
+  "text": "Le derby Sporting-Benfica se joue lors de la 11e journée du Campeonato Nacional, sans score connu pour l'instant. Vítor Pinto juge Jhon Durán fondamental dans l'effectif, tandis que Cagliari et la Real Sociedad s'intéressent à Lorenzo Lucca, ancienne cible de Benfica.",
+  "at": "2026-12-20T17:06:46Z",
+  "key": "f414ab5e71",
+  "n": 6,
   "ids": [
+   "benfica-8c59d8ff20",
    "benfica-073141adcf",
    "benfica-8c224fcedb",
-   "benfica-e61b290da0",
+   "benfica-774a89cbbc",
    "benfica-e74cae20bb",
    "benfica-d8996dc7d2"
-  ]
- },
- "ski": {
-  "text": "Loïc Meillard (SUI) prend la 2e place du géant d'Alta Badia, derrière le Brésilien, devant l'Autrichien Stefan Brennsteiner, à quelques centièmes près. Camille Rast se dit ambitieuse avant le slalom géant de St-Moritz.",
-  "at": "2026-12-20T15:00:35Z",
-  "key": "3a1af6e92f",
-  "n": 2,
-  "ids": [
-   "ski-e344e0098b",
-   "ski-6f07a1f8a0"
   ]
  },
  "yverdon": {
@@ -57,6 +48,16 @@
   "ids": [
    "yverdon-051587aa75",
    "yverdon-c643911486"
+  ]
+ },
+ "nl": {
+  "text": "Théo Rochette reste bloqué à Detroit, sans club, et Lausanne prépare une nouvelle démarche pour débloquer son retour. À l'extérieur, Bienne a perdu à Kloten et Ajoie s'est incliné à Berne, après un déficit de 2:5 à 194 secondes de la fin.",
+  "at": "2026-12-20T17:06:46Z",
+  "key": "9afceda54b",
+  "n": 2,
+  "ids": [
+   "nl-4b21489f4b",
+   "nl-823581eaf9"
   ]
  }
 }
