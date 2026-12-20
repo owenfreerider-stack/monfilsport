@@ -2,7 +2,7 @@
  "bundesliga": {
   "name": "Bundesliga",
   "sport": "foot",
-  "updated": "2026-12-19T16:44:23Z",
+  "updated": "2026-12-20T09:35:18Z",
   "rows": [
    {
     "rank": 1,
@@ -21,11 +21,11 @@
     "rank": 2,
     "team": "Borussia Dortmund",
     "short": "DOR",
-    "gp": 13,
+    "gp": 14,
     "w": 9,
     "d": 3,
-    "l": 1,
-    "gd": 12,
+    "l": 2,
+    "gd": 10,
     "pts": 30,
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/124.png",
     "club": ""
@@ -60,12 +60,12 @@
     "rank": 5,
     "team": "RB Leipzig",
     "short": "RBL",
-    "gp": 13,
-    "w": 7,
+    "gp": 14,
+    "w": 8,
     "d": 1,
     "l": 5,
-    "gd": 13,
-    "pts": 22,
+    "gd": 15,
+    "pts": 25,
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/11420.png",
     "club": ""
    },
@@ -243,7 +243,7 @@
  "premier": {
   "name": "Premier League",
   "sport": "foot",
-  "updated": "2026-12-19T16:44:23Z",
+  "updated": "2026-12-20T09:35:18Z",
   "rows": [
    {
     "rank": 1,
@@ -262,17 +262,30 @@
     "rank": 2,
     "team": "Manchester City",
     "short": "MNC",
-    "gp": 15,
-    "w": 8,
+    "gp": 16,
+    "w": 9,
     "d": 4,
     "l": 3,
-    "gd": 10,
-    "pts": 28,
+    "gd": 11,
+    "pts": 31,
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
     "club": ""
    },
    {
     "rank": 3,
+    "team": "Liverpool",
+    "short": "LIV",
+    "gp": 16,
+    "w": 8,
+    "d": 5,
+    "l": 3,
+    "gd": 7,
+    "pts": 29,
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+    "club": ""
+   },
+   {
+    "rank": 4,
     "team": "Brighton & Hove Albion",
     "short": "BHA",
     "gp": 15,
@@ -285,20 +298,20 @@
     "club": ""
    },
    {
-    "rank": 4,
-    "team": "Liverpool",
-    "short": "LIV",
-    "gp": 15,
+    "rank": 5,
+    "team": "Leeds United",
+    "short": "LEE",
+    "gp": 16,
     "w": 7,
-    "d": 5,
+    "d": 6,
     "l": 3,
-    "gd": 6,
-    "pts": 26,
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
+    "gd": 10,
+    "pts": 27,
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "club": ""
    },
    {
-    "rank": 5,
+    "rank": 6,
     "team": "Brentford",
     "short": "BRE",
     "gp": 16,
@@ -311,7 +324,7 @@
     "club": ""
    },
    {
-    "rank": 6,
+    "rank": 7,
     "team": "Newcastle United",
     "short": "NEW",
     "gp": 16,
@@ -324,29 +337,16 @@
     "club": ""
    },
    {
-    "rank": 7,
+    "rank": 8,
     "team": "Hull City",
     "short": "HUL",
-    "gp": 15,
+    "gp": 16,
     "w": 6,
     "d": 6,
-    "l": 3,
-    "gd": 7,
+    "l": 4,
+    "gd": 6,
     "pts": 24,
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-    "club": ""
-   },
-   {
-    "rank": 8,
-    "team": "Leeds United",
-    "short": "LEE",
-    "gp": 15,
-    "w": 6,
-    "d": 6,
-    "l": 3,
-    "gd": 7,
-    "pts": 24,
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "club": ""
    },
    {
@@ -364,6 +364,19 @@
    },
    {
     "rank": 10,
+    "team": "AFC Bournemouth",
+    "short": "BOU",
+    "gp": 16,
+    "w": 6,
+    "d": 5,
+    "l": 5,
+    "gd": 0,
+    "pts": 23,
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+    "club": ""
+   },
+   {
+    "rank": 11,
     "team": "Aston Villa",
     "short": "AVL",
     "gp": 15,
@@ -376,27 +389,14 @@
     "club": ""
    },
    {
-    "rank": 11,
-    "team": "AFC Bournemouth",
-    "short": "BOU",
-    "gp": 15,
-    "w": 6,
-    "d": 4,
-    "l": 5,
-    "gd": 0,
-    "pts": 22,
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-    "club": ""
-   },
-   {
     "rank": 12,
     "team": "Tottenham Hotspur",
     "short": "TOT",
-    "gp": 15,
+    "gp": 16,
     "w": 5,
     "d": 5,
-    "l": 5,
-    "gd": 1,
+    "l": 6,
+    "gd": 0,
     "pts": 20,
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "club": "spurs"
@@ -416,6 +416,19 @@
    },
    {
     "rank": 14,
+    "team": "Coventry City",
+    "short": "COV",
+    "gp": 16,
+    "w": 5,
+    "d": 1,
+    "l": 10,
+    "gd": -17,
+    "pts": 16,
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+    "club": ""
+   },
+   {
+    "rank": 15,
     "team": "Nottingham Forest",
     "short": "NFO",
     "gp": 15,
@@ -428,27 +441,14 @@
     "club": ""
    },
    {
-    "rank": 15,
-    "team": "Coventry City",
-    "short": "COV",
-    "gp": 15,
-    "w": 5,
-    "d": 0,
-    "l": 10,
-    "gd": -17,
-    "pts": 15,
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
-    "club": ""
-   },
-   {
     "rank": 16,
     "team": "Fulham",
     "short": "FUL",
-    "gp": 15,
+    "gp": 16,
     "w": 2,
     "d": 7,
-    "l": 6,
-    "gd": -5,
+    "l": 7,
+    "gd": -8,
     "pts": 13,
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
     "club": ""
@@ -510,7 +510,7 @@
  "liga_pt": {
   "name": "Liga Portugal",
   "sport": "foot",
-  "updated": "2026-12-19T16:44:23Z",
+  "updated": "2026-12-20T09:35:18Z",
   "rows": [
    {
     "rank": 1,
@@ -566,45 +566,32 @@
    },
    {
     "rank": 5,
-    "team": "Arouca",
-    "short": "FCA",
-    "gp": 14,
-    "w": 6,
-    "d": 4,
-    "l": 4,
-    "gd": 4,
-    "pts": 22,
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/15784.png",
-    "club": ""
-   },
-   {
-    "rank": 6,
     "team": "Gil Vicente",
     "short": "GVFC",
-    "gp": 14,
-    "w": 6,
+    "gp": 15,
+    "w": 7,
     "d": 3,
     "l": 5,
-    "gd": 0,
-    "pts": 21,
+    "gd": 1,
+    "pts": 24,
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3699.png",
     "club": ""
    },
    {
-    "rank": 7,
-    "team": "Académico de Viseu",
-    "short": "ACV",
-    "gp": 14,
+    "rank": 6,
+    "team": "Arouca",
+    "short": "FCA",
+    "gp": 15,
     "w": 6,
-    "d": 3,
-    "l": 5,
-    "gd": -1,
-    "pts": 21,
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21607.png",
+    "d": 5,
+    "l": 4,
+    "gd": 4,
+    "pts": 23,
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/15784.png",
     "club": ""
    },
    {
-    "rank": 8,
+    "rank": 7,
     "team": "Braga",
     "short": "SCB",
     "gp": 14,
@@ -617,14 +604,27 @@
     "club": ""
    },
    {
+    "rank": 8,
+    "team": "Académico de Viseu",
+    "short": "ACV",
+    "gp": 14,
+    "w": 6,
+    "d": 3,
+    "l": 5,
+    "gd": -1,
+    "pts": 21,
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21607.png",
+    "club": ""
+   },
+   {
     "rank": 9,
     "team": "Alverca",
     "short": "ALV",
-    "gp": 14,
+    "gp": 15,
     "w": 5,
     "d": 3,
-    "l": 6,
-    "gd": 1,
+    "l": 7,
+    "gd": 0,
     "pts": 18,
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21613.png",
     "club": ""
@@ -711,12 +711,12 @@
     "rank": 16,
     "team": "Casa Pia",
     "short": "CPAC",
-    "gp": 14,
+    "gp": 15,
     "w": 2,
-    "d": 4,
+    "d": 5,
     "l": 8,
     "gd": -15,
-    "pts": 10,
+    "pts": 11,
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21581.png",
     "club": ""
    },
@@ -751,22 +751,22 @@
  "nl": {
   "name": "National League",
   "sport": "hockey",
-  "updated": "2026-12-19T16:44:23Z",
+  "updated": "2026-12-20T09:35:18Z",
   "rows": [
    {
     "rank": 1,
     "team": "ZSC Lions",
     "short": "ZSC",
-    "gp": 29,
+    "gp": 30,
     "logo": "https://www.nationalleague.ch/api/teams/101139/logo",
-    "pts": 64,
-    "gd": 40,
+    "pts": 65,
+    "gd": 39,
     "form": [
-     "L",
      "W",
      "W",
      "W",
-     "OW"
+     "OW",
+     "W"
     ],
     "club": "zsc"
    },
@@ -774,16 +774,16 @@
     "rank": 2,
     "team": "SC Bern",
     "short": "SCB",
-    "gp": 29,
+    "gp": 30,
     "logo": "https://www.nationalleague.ch/api/teams/102126/logo",
-    "pts": 58,
-    "gd": 17,
+    "pts": 61,
+    "gd": 19,
     "form": [
      "W",
      "W",
      "W",
-     "W",
-     "L"
+     "L",
+     "W"
     ],
     "club": ""
    },
@@ -791,13 +791,13 @@
     "rank": 3,
     "team": "EV Zug",
     "short": "EVZ",
-    "gp": 26,
+    "gp": 27,
     "logo": "https://www.nationalleague.ch/api/teams/101144/logo",
-    "pts": 56,
-    "gd": 40,
+    "pts": 59,
+    "gd": 42,
     "form": [
-     "W",
      "OL",
+     "W",
      "W",
      "W",
      "W"
@@ -806,14 +806,14 @@
    },
    {
     "rank": 4,
-    "team": "SCL Tigers",
-    "short": "SCL",
+    "team": "HC Ambri-Piotta",
+    "short": "HCAP",
     "gp": 31,
-    "logo": "https://www.nationalleague.ch/api/teams/102127/logo",
-    "pts": 51,
-    "gd": 23,
+    "logo": "https://www.nationalleague.ch/api/teams/101152/logo",
+    "pts": 53,
+    "gd": 8,
     "form": [
-     "W",
+     "OW",
      "L",
      "W",
      "W",
@@ -823,18 +823,18 @@
    },
    {
     "rank": 5,
-    "team": "HC Ambri-Piotta",
-    "short": "HCAP",
-    "gp": 30,
-    "logo": "https://www.nationalleague.ch/api/teams/101152/logo",
+    "team": "SCL Tigers",
+    "short": "SCL",
+    "gp": 32,
+    "logo": "https://www.nationalleague.ch/api/teams/102127/logo",
     "pts": 51,
-    "gd": 7,
+    "gd": 21,
     "form": [
      "L",
-     "OW",
-     "L",
      "W",
-     "W"
+     "W",
+     "L",
+     "L"
     ],
     "club": ""
    },
@@ -842,82 +842,82 @@
     "rank": 6,
     "team": "Genève-Servette HC",
     "short": "GSHC",
-    "gp": 30,
+    "gp": 31,
     "logo": "https://www.nationalleague.ch/api/teams/103140/logo",
-    "pts": 45,
-    "gd": -15,
+    "pts": 48,
+    "gd": -14,
     "form": [
-     "W",
      "L",
      "OL",
      "W",
+     "L",
      "L"
     ],
     "club": ""
    },
    {
     "rank": 7,
-    "team": "HC Lugano",
-    "short": "HCL",
-    "gp": 30,
-    "logo": "https://www.nationalleague.ch/api/teams/101150/logo",
-    "pts": 44,
-    "gd": 1,
-    "form": [
-     "W",
-     "OL",
-     "L",
-     "L",
-     "W"
-    ],
-    "club": ""
-   },
-   {
-    "rank": 8,
-    "team": "HC Ajoie",
-    "short": "HCA",
-    "gp": 30,
-    "logo": "https://www.nationalleague.ch/api/teams/103144/logo",
-    "pts": 42,
-    "gd": -6,
-    "form": [
-     "L",
-     "OW",
-     "W",
-     "L",
-     "OW"
-    ],
-    "club": ""
-   },
-   {
-    "rank": 9,
     "team": "Lausanne HC",
     "short": "LHC",
-    "gp": 30,
+    "gp": 31,
     "logo": "https://www.nationalleague.ch/api/teams/103141/logo",
-    "pts": 42,
-    "gd": -10,
+    "pts": 45,
+    "gd": -7,
     "form": [
      "L",
-     "L",
      "OW",
      "OW",
+     "W",
      "W"
     ],
     "club": "lhc"
    },
    {
-    "rank": 10,
-    "team": "Fribourg-Gottéron",
-    "short": "FRI",
-    "gp": 28,
-    "logo": "https://www.nationalleague.ch/api/teams/103138/logo",
-    "pts": 40,
-    "gd": 13,
+    "rank": 8,
+    "team": "HC Lugano",
+    "short": "HCL",
+    "gp": 31,
+    "logo": "https://www.nationalleague.ch/api/teams/101150/logo",
+    "pts": 44,
+    "gd": -2,
     "form": [
      "OL",
      "L",
+     "L",
      "W",
+     "W"
+    ],
+    "club": ""
+   },
+   {
+    "rank": 9,
+    "team": "HC Ajoie",
+    "short": "HCA",
+    "gp": 31,
+    "logo": "https://www.nationalleague.ch/api/teams/103144/logo",
+    "pts": 42,
+    "gd": -8,
+    "form": [
+     "OW",
+     "W",
+     "L",
+     "OW",
+     "L"
+    ],
+    "club": ""
+   },
+   {
+    "rank": 10,
+    "team": "Fribourg-Gottéron",
+    "short": "FRI",
+    "gp": 29,
+    "logo": "https://www.nationalleague.ch/api/teams/103138/logo",
+    "pts": 40,
+    "gd": 12,
+    "form": [
+     "L",
+     "W",
+     "L",
      "L",
      "L"
     ],
@@ -927,16 +927,16 @@
     "rank": 11,
     "team": "SCRJ Lakers",
     "short": "SCRJ",
-    "gp": 30,
+    "gp": 31,
     "logo": "https://www.nationalleague.ch/api/teams/101060/logo",
-    "pts": 34,
-    "gd": -23,
+    "pts": 35,
+    "gd": -24,
     "form": [
-     "L",
      "L",
      "W",
      "OL",
-     "OL"
+     "OL",
+     "L"
     ],
     "club": ""
    },
@@ -944,16 +944,16 @@
     "rank": 12,
     "team": "EHC Kloten",
     "short": "EHCK",
-    "gp": 30,
+    "gp": 31,
     "logo": "https://www.nationalleague.ch/api/teams/101149/logo",
-    "pts": 30,
-    "gd": -37,
+    "pts": 33,
+    "gd": -34,
     "form": [
-     "L",
      "L",
      "W",
      "L",
-     "L"
+     "L",
+     "W"
     ],
     "club": ""
    },
@@ -961,12 +961,12 @@
     "rank": 13,
     "team": "HC Davos",
     "short": "HCD",
-    "gp": 29,
+    "gp": 30,
     "logo": "https://www.nationalleague.ch/api/teams/101151/logo",
-    "pts": 30,
-    "gd": -23,
+    "pts": 32,
+    "gd": -22,
     "form": [
-     "W",
+     "L",
      "L",
      "L",
      "L",
@@ -978,16 +978,16 @@
     "rank": 14,
     "team": "EHC Biel-Bienne",
     "short": "EHCB",
-    "gp": 28,
+    "gp": 29,
     "logo": "https://www.nationalleague.ch/api/teams/102128/logo",
     "pts": 28,
-    "gd": -27,
+    "gd": -30,
     "form": [
-     "OL",
      "L",
      "L",
      "W",
-     "OL"
+     "OL",
+     "L"
     ],
     "club": ""
    }
@@ -996,7 +996,7 @@
  "challenge": {
   "name": "Challenge League",
   "sport": "foot",
-  "updated": "2026-12-19T16:44:23Z",
+  "updated": "2026-12-20T09:35:18Z",
   "rows": [
    {
     "team": "Lausanne Ouchy",
@@ -1596,7 +1596,7 @@
   "info": "Après 10 courses sur 40 (dernière le 17.12.)",
   "name": "Coupe du monde · Hommes",
   "sport": "ski",
-  "updated": "2026-12-19T16:44:23Z"
+  "updated": "2026-12-20T09:35:18Z"
  },
  "ski_W": {
   "disc": {
@@ -2061,15 +2061,15 @@
     }
    ]
   },
-  "info": "Après 9 courses sur 38 (dernière le 18.12.)",
+  "info": "Après 9 courses sur 37 (dernière le 18.12.)",
   "name": "Coupe du monde · Femmes",
   "sport": "ski",
-  "updated": "2026-12-19T16:44:23Z"
+  "updated": "2026-12-20T09:35:18Z"
  },
  "ucl": {
   "name": "Ligue des champions",
   "sport": "foot",
-  "updated": "2026-12-19T16:44:23Z",
+  "updated": "2026-12-20T09:35:18Z",
   "rows": [
    {
     "rank": 1,
@@ -2544,7 +2544,7 @@
  "uel": {
   "name": "Ligue Europa",
   "sport": "foot",
-  "updated": "2026-12-19T16:44:23Z",
+  "updated": "2026-12-20T09:35:18Z",
   "rows": [
    {
     "rank": 1,

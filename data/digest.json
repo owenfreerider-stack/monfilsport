@@ -1,93 +1,63 @@
 {
  "bayern": {
-  "text": "Kompany loue Gnabry et Olise après le 2-0 contre Brême, avant la trêve hivernale. Une rumeur évoque un intérêt du Bayern pour Ronald Araújo, sans confirmation. SPOX soulève un doute sur Lennart Karl, sans précision.",
-  "at": "2026-12-19T15:58:39Z",
-  "key": "b13996fd9a",
+  "text": "Le Bayern s'est imposé 2-0 face au Werder Brême et part en trêve hivernale sur une victoire, Serge Gnabry étant de retour dans le onze après sa blessure d'octobre. Le club serait favori pour recruter Nicolò Tresoldi, devant l'AC Milan. Le Bayern aurait aussi abandonné la piste Amine Gouiri, tandis que Ronald Araújo serait une cible en rumeur.",
+  "at": "2026-12-20T09:36:32Z",
+  "key": "44b04e3441",
   "n": 6,
   "ids": [
+   "bayern-f9854a3757",
+   "bayern-384d03397e",
+   "bayern-4b5c9deb8c",
    "bayern-a75c332d68",
-   "bayern-d4b894d63e",
-   "bayern-207bedebdf",
-   "bayern-0b67484d2d",
-   "bayern-669bfa88f0",
-   "bayern-9c9c84b30a"
+   "bayern-f9e04c8fc2",
+   "bayern-0b67484d2d"
   ]
  },
  "spurs": {
-  "text": "Marmoush rejoindra Tottenham définitivement l'été prochain pour 60 millions, selon les informations. Le club a subi 56 blessures cette saison, pour un coût estimé à 32,5 millions de livres. De Zerbi s'est excusé auprès de Richarlison, et Mikey Moore pourrait être disputé l'été prochain. Arsenal, Newcastle et Tottenham suivent un attaquant de 23 ans.",
-  "at": "2026-12-19T15:58:39Z",
-  "key": "27f6ed60a8",
-  "n": 3,
+  "text": "Tottenham a perdu 2-1 contre Liverpool, prolongeant sa série de 53 matchs sans victoire après avoir encaissé le premier but. Omar Marmoush rejoindra Tottenham à titre définitif l'été prochain pour 60 millions. De Zerbi n'exclut pas un retour pour Cody Gakpo en janvier.",
+  "at": "2026-12-20T09:36:32Z",
+  "key": "75667bbd32",
+  "n": 4,
   "ids": [
-   "spurs-6e5ee77b6b",
-   "spurs-05b9a5160b",
-   "spurs-6154fb3d05"
+   "spurs-68908022bf",
+   "spurs-c8e4ec04be",
+   "spurs-10a7321c9d",
+   "spurs-6e5ee77b6b"
   ]
  },
  "benfica": {
-  "text": "Benfica a battu Tondela 3-1 et se qualifie pour la Coupe du Portugal, avec des buts de Prestianni et Pavlidis. Benfica n'a pris qu'un point face à l'Estoril (0-0), relégué au 9e rang. Rumeurs : Benfica voudrait recruter Gustavo Santana (São Paulo), et Schjelderup ne souhaiterait plus rester.",
-  "at": "2026-12-19T15:58:39Z",
-  "key": "bdd87e9d53",
+  "text": "Benfica a payé la fatigue lors de son succès 3-1 à Tondela, malgré une rotation de dix joueurs après le match contre Braga. Rúben Pinto pourrait manquer plusieurs matchs, sans confirmation officielle. Jakub Kaminski devrait rester, et le PSG serait intéressé par Pedro Almeida, selon une rumeur.",
+  "at": "2026-12-20T09:36:32Z",
+  "key": "b2a7376b67",
   "n": 5,
   "ids": [
-   "benfica-3fbda656e7",
-   "benfica-f5c2906a9a",
-   "benfica-ecb660ef67",
-   "benfica-f0eadd9dcd",
-   "benfica-c2cd4e784a"
-  ]
- },
- "nl": {
-  "text": "Ajoie s'impose 4-3 aux tirs au but à Ambri-Piotta, Noah Patenaude étincelant dans la cage jurassienne. Davos suspend Brendan Lemieux et Valentin Nussbaumer avant le duel contre Fribourg, en pleine crise après une défaite 1:7 face à la SCL Tigres. Bienne, toujours sans victoire avec Olli Jokinen, a été battu par Ambri.",
-  "at": "2026-12-19T11:40:09Z",
-  "key": "22ad99b4f3",
-  "n": 4,
-  "ids": [
-   "nl-64d8c06f7a",
-   "nl-3d7b514d32",
-   "nl-8ef99684ad",
-   "nl-968b69f586"
-  ]
- },
- "lhc": {
-  "text": "Lausanne s'est incliné 3-1 à Langnau, malgré une domination des tirs (28 contre 20), pénalisé par l'indiscipline et les infériorités numériques. Ray Fust manque à l'appel. Lausanne accueille Lugano ce vendredi à 19h45.",
-  "at": "2026-12-19T09:46:18Z",
-  "key": "510334f845",
-  "n": 3,
-  "ids": [
-   "lhc-dfee3333fa",
-   "lhc-286aeca6f2",
-   "lhc-b4e841f3f5"
+   "benfica-e61b290da0",
+   "benfica-26d39e6ad6",
+   "benfica-6e8b9feaf9",
+   "benfica-5c314b6a34",
+   "benfica-f5c2906a9a"
   ]
  },
  "ski": {
-  "text": "La descente masculine de Val Gardena a été annulée samedi à cause d'un épais brouillard, après le super-G annulé la veille, privant Marco Odermatt et les Suisses d'une deuxième course d'affilée. Cyprien Sarrazin fait l'impasse sur l'étape de Coupe du monde de Bormio, où il s'était gravement blessé il y a deux ans.",
-  "at": "2026-12-19T15:41:53Z",
-  "key": "72cbee76dc",
-  "n": 2,
+  "text": "Cyprien Sarrazin fait l'impasse sur l'étape de Coupe du monde de Bormio, là où il s'était gravement blessé il y a deux ans. À Val Gardena, la descente masculine a été annulée samedi à cause du brouillard, après le super-G de la veille, privant Marco Odermatt et les Suisses d'une deuxième course. À Saint-Moritz, le départ du second super-G reste en suspens, sans nouvelle échéance.",
+  "at": "2026-12-20T09:36:32Z",
+  "key": "923041a81b",
+  "n": 3,
   "ids": [
    "ski-0cdcc4d727",
-   "ski-195f1eff10"
+   "ski-195f1eff10",
+   "ski-2bb0b68e2d"
   ]
  },
  "zsc": {
-  "text": "Le ZSC Lions a été battu en prolongation par Bern (3-2), prolongeant sa série de défaites. Bern n'est plus qu'à six points du leader. Le ZSC doit travailler sur les tirs de pénalité, selon la presse.",
-  "at": "2026-12-19T13:47:00Z",
-  "key": "d534760535",
-  "n": 2,
+  "text": "Cinquième défaite de suite pour les ZSC Lions : Ambri les a renversés 6-5 après prolongation, avec un but décisif de Michael Joly, alors que Zurich menait 5-2 à trois minutes de la fin. Davos s'est imposé face aux Zurichois dans une fin de match douloureuse. Le Blick évoque aussi un possible entraînement de tirs de pénalty après une séance de Hürlimann.",
+  "at": "2026-12-20T09:36:32Z",
+  "key": "59f2920b06",
+  "n": 3,
   "ids": [
-   "zsc-55ea0e28d6",
-   "zsc-de6dce7eb0"
-  ]
- },
- "palace": {
-  "text": "Mateta pourrait quitter Crystal Palace en janvier : Manchester United serait prêt à tenter de le recruter, malgré des affirmations selon lesquelles le club agirait dans le dos de Thomas Frank. Hindolo Mustapha, prêté à Notts County, pourrait être transféré définitivement lors du mercato de janvier.",
-  "at": "2026-12-19T15:58:39Z",
-  "key": "3e50f48f0b",
-  "n": 2,
-  "ids": [
-   "palace-6e009c84ac",
-   "palace-4166c8910a"
+   "zsc-0f8226c699",
+   "zsc-ce08c2e430",
+   "zsc-55ea0e28d6"
   ]
  }
 }
