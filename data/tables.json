@@ -2,7 +2,7 @@
  "bundesliga": {
   "name": "Bundesliga",
   "sport": "foot",
-  "updated": "2026-12-20T12:55:40Z",
+  "updated": "2026-12-20T14:04:16Z",
   "rows": [
    {
     "rank": 1,
@@ -243,7 +243,7 @@
  "premier": {
   "name": "Premier League",
   "sport": "foot",
-  "updated": "2026-12-20T12:55:40Z",
+  "updated": "2026-12-20T14:04:16Z",
   "rows": [
    {
     "rank": 1,
@@ -510,7 +510,7 @@
  "liga_pt": {
   "name": "Liga Portugal",
   "sport": "foot",
-  "updated": "2026-12-20T12:55:40Z",
+  "updated": "2026-12-20T14:04:16Z",
   "rows": [
    {
     "rank": 1,
@@ -751,7 +751,7 @@
  "nl": {
   "name": "National League",
   "sport": "hockey",
-  "updated": "2026-12-20T12:55:40Z",
+  "updated": "2026-12-20T14:04:16Z",
   "rows": [
    {
     "rank": 1,
@@ -996,7 +996,7 @@
  "challenge": {
   "name": "Challenge League",
   "sport": "foot",
-  "updated": "2026-12-20T12:55:40Z",
+  "updated": "2026-12-20T14:04:16Z",
   "rows": [
    {
     "team": "Lausanne Ouchy",
@@ -1137,91 +1137,91 @@
      "rank": 1,
      "name": "Lucas Pinheiro Braathen",
      "nat": "BRA",
-     "pts": 580
+     "pts": 680
     },
     {
      "rank": 2,
      "name": "Marco Odermatt",
      "nat": "SUI",
-     "pts": 492
+     "pts": 524
     },
     {
      "rank": 3,
      "name": "Loic Meillard",
      "nat": "SUI",
-     "pts": 300
+     "pts": 380
     },
     {
      "rank": 4,
      "name": "Raphael Haaser",
      "nat": "AUT",
-     "pts": 291
+     "pts": 317
     },
     {
      "rank": 5,
      "name": "Marco Schwarz",
      "nat": "AUT",
-     "pts": 233
+     "pts": 273
     },
     {
      "rank": 6,
      "name": "Stefan Brennsteiner",
      "nat": "AUT",
-     "pts": 190
+     "pts": 250
     },
     {
      "rank": 7,
-     "name": "Alex Vinatzer",
-     "nat": "ITA",
-     "pts": 151
+     "name": "Atle Lie Mcgrath",
+     "nat": "NOR",
+     "pts": 179
     },
     {
      "rank": 8,
-     "name": "Vincent Kriechmayr",
-     "nat": "AUT",
-     "pts": 142
+     "name": "River Radamus",
+     "nat": "USA",
+     "pts": 170
     },
     {
      "rank": 9,
-     "name": "River Radamus",
-     "nat": "USA",
-     "pts": 141
+     "name": "Alex Vinatzer",
+     "nat": "ITA",
+     "pts": 167
     },
     {
      "rank": 10,
      "name": "Anton Grammel",
      "nat": "GER",
-     "pts": 138
+     "pts": 152
     },
     {
      "rank": 11,
-     "name": "Atle Lie Mcgrath",
-     "nat": "NOR",
-     "pts": 134
+     "name": "Joshua Sturm",
+     "nat": "AUT",
+     "pts": 150
     },
     {
      "rank": 12,
-     "name": "Joshua Sturm",
+     "name": "Vincent Kriechmayr",
      "nat": "AUT",
-     "pts": 128
+     "pts": 142
     },
     {
      "rank": 13,
+     "name": "Leo Anguenot",
+     "nat": "FRA",
+     "pts": 135
+    },
+    {
+     "rank": 14,
      "name": "Eirik Hystad Solberg",
      "nat": "NOR",
      "pts": 124
     },
     {
-     "rank": 14,
+     "rank": 15,
      "name": "Timon Haugan",
      "nat": "NOR",
      "pts": 123
-    },
-    {
-     "rank": 15,
-     "name": "Dominik Paris",
-     "nat": "ITA",
-     "pts": 121
     }
    ],
    "SL": [
@@ -1321,91 +1321,91 @@
      "rank": 1,
      "name": "Lucas Pinheiro Braathen",
      "nat": "BRA",
-     "pts": 380
+     "pts": 480
     },
     {
      "rank": 2,
-     "name": "Marco Odermatt",
+     "name": "Loic Meillard",
      "nat": "SUI",
-     "pts": 232
+     "pts": 309
     },
     {
      "rank": 3,
-     "name": "Loic Meillard",
+     "name": "Marco Odermatt",
      "nat": "SUI",
-     "pts": 229
+     "pts": 264
     },
     {
      "rank": 4,
      "name": "Stefan Brennsteiner",
      "nat": "AUT",
-     "pts": 190
+     "pts": 250
     },
     {
      "rank": 5,
      "name": "Raphael Haaser",
      "nat": "AUT",
-     "pts": 151
+     "pts": 177
     },
     {
      "rank": 6,
      "name": "River Radamus",
      "nat": "USA",
-     "pts": 141
+     "pts": 170
     },
     {
      "rank": 7,
      "name": "Anton Grammel",
      "nat": "GER",
-     "pts": 138
+     "pts": 152
     },
     {
      "rank": 8,
      "name": "Marco Schwarz",
      "nat": "AUT",
-     "pts": 101
+     "pts": 141
     },
     {
      "rank": 9,
-     "name": "Fabian Gratz",
-     "nat": "GER",
-     "pts": 100
+     "name": "Leo Anguenot",
+     "nat": "FRA",
+     "pts": 135
     },
     {
      "rank": 10,
-     "name": "Alex Vinatzer",
-     "nat": "ITA",
-     "pts": 92
+     "name": "Fabian Gratz",
+     "nat": "GER",
+     "pts": 113
     },
     {
      "rank": 11,
-     "name": "Leo Anguenot",
-     "nat": "FRA",
-     "pts": 85
+     "name": "Alex Vinatzer",
+     "nat": "ITA",
+     "pts": 108
     },
     {
      "rank": 12,
      "name": "Joshua Sturm",
      "nat": "AUT",
-     "pts": 82
+     "pts": 104
     },
     {
      "rank": 13,
      "name": "Thibaut Favrot",
      "nat": "FRA",
-     "pts": 76
+     "pts": 100
     },
     {
      "rank": 14,
-     "name": "Alexander Schmid",
-     "nat": "GER",
-     "pts": 62
+     "name": "Atle Lie Mcgrath",
+     "nat": "NOR",
+     "pts": 98
     },
     {
      "rank": 15,
-     "name": "Henrik Kristoffersen",
-     "nat": "NOR",
-     "pts": 58
+     "name": "Sam Maes",
+     "nat": "BEL",
+     "pts": 79
     }
    ],
    "DH": [
@@ -1593,10 +1593,10 @@
     }
    ]
   },
-  "info": "Après 10 courses sur 40 (dernière le 17.12.)",
+  "info": "Après 11 courses sur 40 (dernière le 20.12.)",
   "name": "Coupe du monde · Hommes",
   "sport": "ski",
-  "updated": "2026-12-20T12:55:40Z"
+  "updated": "2026-12-20T14:04:16Z"
  },
  "ski_W": {
   "disc": {
@@ -2064,12 +2064,12 @@
   "info": "Après 9 courses sur 37 (dernière le 18.12.)",
   "name": "Coupe du monde · Femmes",
   "sport": "ski",
-  "updated": "2026-12-20T12:55:40Z"
+  "updated": "2026-12-20T14:04:16Z"
  },
  "ucl": {
   "name": "Ligue des champions",
   "sport": "foot",
-  "updated": "2026-12-20T12:55:40Z",
+  "updated": "2026-12-20T14:04:16Z",
   "rows": [
    {
     "rank": 1,
@@ -2544,7 +2544,7 @@
  "uel": {
   "name": "Ligue Europa",
   "sport": "foot",
-  "updated": "2026-12-20T12:55:40Z",
+  "updated": "2026-12-20T14:04:16Z",
   "rows": [
    {
     "rank": 1,
