@@ -1870,10 +1870,12 @@ def apply_saved_merges(news):
     by_id = {d["id"]: d for d in news}
     n = 0
     for child, (head_id, _) in pairs.items():
-        while head_id in pairs and pairs[head_id][0] != head_id:  # chaine a -> b -> c
+        seen_ids = {child}
+        while head_id in pairs and head_id not in seen_ids:  # chaine a -> b -> c (sans tourner en rond)
+            seen_ids.add(head_id)
             head_id = pairs[head_id][0]
-            if head_id == child:
-                break
+        if head_id == child:
+            continue
         b, h = by_id.get(child), by_id.get(head_id)
         if b and h and b is not h and not b.get("drop") and not h.get("drop"):
             merge_into(h, b)
