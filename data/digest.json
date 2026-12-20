@@ -1,11 +1,12 @@
 {
  "bayern": {
-  "text": "Neuer vise un retour en janvier après une blessure au tendon du pied droit, et Harry Kane reste absent jusqu'à la mi-février. Le Bayern pourrait frapper cet hiver pour Rio Ngumoha, tandis que Lennart Karl est jugé « un peu trop hypé » par Dreesen.",
-  "at": "2026-12-20T15:00:35Z",
-  "key": "7d82958be2",
-  "n": 7,
+  "text": "Le Bayern recule au 4e rang de Bundesliga, Fribourg prenant la 2e place. Neuer vise un retour en janvier après sa blessure au tendon du pied droit. Le Bayern serait prêt à faire une offre à Rio Ngumoha dès janvier si Liverpool ne prolonge pas.",
+  "at": "2026-12-20T17:58:49Z",
+  "key": "37a3b7128d",
+  "n": 8,
   "ids": [
-   "bayern-b48b5d876a",
+   "bayern-2eb0880e67",
+   "bayern-1d23179fa5",
    "bayern-cf35463737",
    "bayern-fdd3192e58",
    "bayern-cdf5375ecd",
@@ -15,28 +16,28 @@
   ]
  },
  "spurs": {
-  "text": "Défaite 2-1 de Tottenham à Anfield, De Zerbi dénonce un penalty refusé sur Udogie. Marmoush pourrait rester pour 60 millions si le club se maintient. Richarlison pourrait quitter le club cet hiver, Trabzonspor relance son intérêt.",
-  "at": "2026-12-20T17:06:46Z",
-  "key": "74b0b3e690",
-  "n": 4,
+  "text": "Défaite 2-1 à Anfield : De Zerbi dénonce un penalty refusé à Udogie sur une contre-attaque de Barcola. Marmoush pourrait rester à Tottenham pour 60 millions de livres si le club se maintient. Richarlison pourrait quitter le club cet hiver, Trabzonspor relançant son intérêt.",
+  "at": "2026-12-20T17:58:49Z",
+  "key": "3efcb414c5",
+  "n": 3,
   "ids": [
-   "spurs-897420acd3",
    "spurs-c362d8ff17",
    "spurs-c8e4ec04be",
    "spurs-241a68f471"
   ]
  },
  "benfica": {
-  "text": "Le derby Sporting-Benfica se joue lors de la 11e journée du Campeonato Nacional, sans score connu pour l'instant. Vítor Pinto juge Jhon Durán fondamental dans l'effectif, tandis que Cagliari et la Real Sociedad s'intéressent à Lorenzo Lucca, ancienne cible de Benfica.",
-  "at": "2026-12-20T17:06:46Z",
-  "key": "f414ab5e71",
-  "n": 6,
+  "text": "Samuel Dahl s'apprête à disputer son 100e match avec Benfica face au Rio Ave, moins de deux ans après son arrivée à la Luz. Le derby contre le Sporting compte pour la 11e journée du Campeonato Nacional. Cagliari et la Real Sociedad s'intéressent à Lorenzo Lucca, ancienne cible de Benfica.",
+  "at": "2026-12-20T17:58:49Z",
+  "key": "d196b8285c",
+  "n": 7,
   "ids": [
+   "benfica-de420728f3",
    "benfica-8c59d8ff20",
    "benfica-073141adcf",
    "benfica-8c224fcedb",
-   "benfica-774a89cbbc",
    "benfica-e74cae20bb",
+   "benfica-c6459f51dd",
    "benfica-d8996dc7d2"
   ]
  },
@@ -50,14 +51,24 @@
    "yverdon-c643911486"
   ]
  },
- "nl": {
-  "text": "Théo Rochette reste bloqué à Detroit, sans club, et Lausanne prépare une nouvelle démarche pour débloquer son retour. À l'extérieur, Bienne a perdu à Kloten et Ajoie s'est incliné à Berne, après un déficit de 2:5 à 194 secondes de la fin.",
-  "at": "2026-12-20T17:06:46Z",
-  "key": "9afceda54b",
+ "ski": {
+  "text": "Loïc Meillard prend la 3e place du géant d'Alta Badia, derrière le Brésilien Lucas Pinheiro Braathen et l'Autrichien Stefan Brennsteiner, dans une manche finale très serrée. Camille Rast, championne du monde de slalom, réclame davantage de soutien à Swiss-Ski avant le géant de St-Moritz.",
+  "at": "2026-12-20T17:58:49Z",
+  "key": "192f6e2a66",
   "n": 2,
   "ids": [
-   "nl-4b21489f4b",
-   "nl-823581eaf9"
+   "ski-4b46a3fa19",
+   "ski-6f07a1f8a0"
+  ]
+ },
+ "palace": {
+  "text": "Crystal Palace a dépassé Manchester United, désormais dernier de Premier League. Nottingham Forest pourrait relancer son intérêt pour un cadre de Crystal Palace, selon bet365, sans détails sur le montant ou les négociations.",
+  "at": "2026-12-20T17:58:49Z",
+  "key": "1ac04da739",
+  "n": 2,
+  "ids": [
+   "palace-38de84581d",
+   "palace-ab2bf7af41"
   ]
  }
 }
