@@ -1,13 +1,13 @@
 {
  "bayern": {
-  "text": "Matthäus juge que le Bayern a connu un net recul lors de sa dernière prestation. Fribourg prend la deuxième place, le Bayern est 4e. Le Bayern serait prêt à faire une offre à Rio Ngumoha dès janvier si Liverpool ne prolonge pas son contrat.",
-  "at": "2026-12-20T19:46:34Z",
-  "key": "28ecad55ff",
+  "text": "Matthäus juge que le Bayern a fait un léger pas en arrière lors de sa dernière prestation. Max Eberl prend la défense de Lennart Karl, jugé trop attendu alors que Manuel Neuer et Harry Kane sont blessés. Le Bayern serait prêt à faire une offre à Rio Ngumoha dès janvier si Liverpool ne prolonge pas son contrat.",
+  "at": "2026-12-20T21:02:29Z",
+  "key": "ade9a9f6c4",
   "n": 6,
   "ids": [
    "bayern-e426edfbfc",
-   "bayern-2eb0880e67",
    "bayern-1d23179fa5",
+   "bayern-398b56b081",
    "bayern-a9fb4858e7",
    "bayern-f9854a3757",
    "bayern-384d03397e"
@@ -65,6 +65,16 @@
   "ids": [
    "palace-38de84581d",
    "palace-ab2bf7af41"
+  ]
+ },
+ "stuttgart": {
+  "text": "Stuttgart perd le contact avec la Ligue des champions avant la trêve hivernale, après une défaite amère qui confirme son retrait par rapport à ses ambitions selon Kicker. Côté mercato, Manchester United suivrait Bilal El Khannouss, et Stuttgart demanderait environ 40 millions d'euros, une information non confirmée par les deux clubs.",
+  "at": "2026-12-20T21:02:29Z",
+  "key": "7fb26b904f",
+  "n": 2,
+  "ids": [
+   "stuttgart-1cd2dfc5e7",
+   "stuttgart-c8213a254a"
   ]
  }
 }
