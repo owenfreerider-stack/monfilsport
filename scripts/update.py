@@ -16,6 +16,9 @@ from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
 
 START = time.time()
+import faulthandler, socket
+socket.setdefaulttimeout(30)  # aucune connexion ne peut bloquer indefiniment
+faulthandler.dump_traceback_later(19 * 60, exit=False)  # si ca bloque encore : on saura ou
 BUDGET = 13 * 60  # au-dela, on arrete les extras (resumes, lectures) et on enregistre
 
 def time_left():
