@@ -1,38 +1,36 @@
 {
  "bayern": {
-  "text": "Le Bayern s'est imposé 2-0 face au Werder Brême et part en trêve hivernale sur une victoire, Serge Gnabry étant de retour dans le onze après sa blessure d'octobre. Le club serait favori pour recruter Nicolò Tresoldi, devant l'AC Milan. Le Bayern aurait aussi abandonné la piste Amine Gouiri, tandis que Ronald Araújo serait une cible en rumeur.",
-  "at": "2026-12-20T09:36:32Z",
-  "key": "44b04e3441",
+  "text": "Le Bayern serait le mieux placé pour recruter Nicolò Tresoldi (Club Bruges), devant l'AC Milan, selon Fabrizio Romano. Upamecano termine le premier semestre en étant décisif en défense comme en attaque, selon Kicker. Le Bayern aurait abandonné la piste Amine Gouiri, selon Sport.fr.",
+  "at": "2026-12-20T09:43:40Z",
+  "key": "cdba02fddd",
   "n": 6,
   "ids": [
    "bayern-f9854a3757",
    "bayern-384d03397e",
    "bayern-4b5c9deb8c",
    "bayern-a75c332d68",
-   "bayern-f9e04c8fc2",
-   "bayern-0b67484d2d"
+   "bayern-d02f4afbbe",
+   "bayern-207bedebdf"
   ]
  },
  "spurs": {
-  "text": "Tottenham a perdu 2-1 contre Liverpool, prolongeant sa série de 53 matchs sans victoire après avoir encaissé le premier but. Omar Marmoush rejoindra Tottenham à titre définitif l'été prochain pour 60 millions. De Zerbi n'exclut pas un retour pour Cody Gakpo en janvier.",
-  "at": "2026-12-20T09:36:32Z",
-  "key": "75667bbd32",
-  "n": 4,
+  "text": "Tottenham s'est incliné 2-1 à Anfield, Gakpo ayant marqué tardivement; De Zerbi et Maddison dénoncent un penalty refusé sur Udogie après une faute de Barcola. Marmoush rejoindra Tottenham définitivement l'été prochain pour 60 millions. Gakpo pourrait aussi revenir dans les radars en janvier.",
+  "at": "2026-12-20T09:43:40Z",
+  "key": "2168a2d769",
+  "n": 3,
   "ids": [
-   "spurs-68908022bf",
    "spurs-c8e4ec04be",
    "spurs-10a7321c9d",
    "spurs-6e5ee77b6b"
   ]
  },
  "benfica": {
-  "text": "Benfica a payé la fatigue lors de son succès 3-1 à Tondela, malgré une rotation de dix joueurs après le match contre Braga. Rúben Pinto pourrait manquer plusieurs matchs, sans confirmation officielle. Jakub Kaminski devrait rester, et le PSG serait intéressé par Pedro Almeida, selon une rumeur.",
-  "at": "2026-12-20T09:36:32Z",
-  "key": "b2a7376b67",
-  "n": 5,
+  "text": "Benfica a battu Tondela 3-1 en Taça de Portugal malgré un fort désgaste physique, Marco Silva ayant aligné dix changements trois jours après Braga. Rúben Pinto pourrait manquer plusieurs matchs, sans confirmation officielle. Le Napoli serait ciblé par Benfica pour un jeune Brésilien, et le PSG aurait approché Pedro Almeida, rumeurs non confirmées.",
+  "at": "2026-12-20T09:43:40Z",
+  "key": "89e7f4baab",
+  "n": 4,
   "ids": [
    "benfica-e61b290da0",
-   "benfica-26d39e6ad6",
    "benfica-6e8b9feaf9",
    "benfica-5c314b6a34",
    "benfica-f5c2906a9a"
@@ -58,6 +56,26 @@
    "zsc-0f8226c699",
    "zsc-ce08c2e430",
    "zsc-55ea0e28d6"
+  ]
+ },
+ "nl": {
+  "text": "Bienne s'est incliné 6-3 à Kloten, où Olli Jokinen attend toujours une première victoire après cinq matchs. Lausanne a perdu 5-2 face à Lugano, après une défaite 3-1 aux SCL Tigers la veille. Ajoie a chuté 5-3 à Berne malgré un but de Yonas Berthoud.",
+  "at": "2026-12-20T09:43:40Z",
+  "key": "adc2f6f027",
+  "n": 2,
+  "ids": [
+   "nl-823581eaf9",
+   "nl-6eea4a556e"
+  ]
+ },
+ "palace": {
+  "text": "Coventry City et Crystal Palace se sont affrontés en Coupe, sur le score de 2 à 3, selon la liste des matchs de Palace. Oliver Glasner critique le calendrier jugé trop dense de son équipe.",
+  "at": "2026-12-20T09:43:40Z",
+  "key": "9fa608c660",
+  "n": 2,
+  "ids": [
+   "palace-9cfaaa5f99",
+   "palace-2af4ffa05a"
   ]
  }
 }
