@@ -2,7 +2,7 @@
  "bundesliga": {
   "name": "Bundesliga",
   "sport": "foot",
-  "updated": "2026-12-20T21:54:21Z",
+  "updated": "2026-12-20T22:52:12Z",
   "rows": [
    {
     "rank": 1,
@@ -243,7 +243,7 @@
  "premier": {
   "name": "Premier League",
   "sport": "foot",
-  "updated": "2026-12-20T21:54:21Z",
+  "updated": "2026-12-20T22:52:12Z",
   "rows": [
    {
     "rank": 1,
@@ -510,7 +510,7 @@
  "liga_pt": {
   "name": "Liga Portugal",
   "sport": "foot",
-  "updated": "2026-12-20T21:54:21Z",
+  "updated": "2026-12-20T22:52:12Z",
   "rows": [
    {
     "rank": 1,
@@ -555,12 +555,12 @@
     "rank": 4,
     "team": "Santa Clara",
     "short": "CDSC",
-    "gp": 14,
+    "gp": 15,
     "w": 7,
-    "d": 4,
+    "d": 5,
     "l": 3,
     "gd": 8,
-    "pts": 25,
+    "pts": 26,
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12215.png",
     "club": ""
    },
@@ -670,6 +670,19 @@
    },
    {
     "rank": 13,
+    "team": "Vitória de Guimaraes",
+    "short": "VSC",
+    "gp": 15,
+    "w": 3,
+    "d": 6,
+    "l": 6,
+    "gd": 0,
+    "pts": 15,
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5309.png",
+    "club": ""
+   },
+   {
+    "rank": 14,
     "team": "Estrela",
     "short": "EST",
     "gp": 15,
@@ -679,19 +692,6 @@
     "gd": -5,
     "pts": 15,
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21610.png",
-    "club": ""
-   },
-   {
-    "rank": 14,
-    "team": "Vitória de Guimaraes",
-    "short": "VSC",
-    "gp": 14,
-    "w": 3,
-    "d": 5,
-    "l": 6,
-    "gd": 0,
-    "pts": 14,
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5309.png",
     "club": ""
    },
    {
@@ -751,7 +751,7 @@
  "nl": {
   "name": "National League",
   "sport": "hockey",
-  "updated": "2026-12-20T21:54:21Z",
+  "updated": "2026-12-20T22:52:12Z",
   "rows": [
    {
     "rank": 1,
@@ -996,7 +996,7 @@
  "challenge": {
   "name": "Challenge League",
   "sport": "foot",
-  "updated": "2026-12-20T21:54:21Z",
+  "updated": "2026-12-20T22:52:12Z",
   "rows": [
    {
     "team": "Lausanne Ouchy",
@@ -1596,7 +1596,7 @@
   "info": "Après 11 courses sur 40 (dernière le 20.12.)",
   "name": "Coupe du monde · Hommes",
   "sport": "ski",
-  "updated": "2026-12-20T21:54:21Z"
+  "updated": "2026-12-20T22:52:12Z"
  },
  "ski_W": {
   "disc": {
@@ -2064,12 +2064,12 @@
   "info": "Après 9 courses sur 37 (dernière le 18.12.)",
   "name": "Coupe du monde · Femmes",
   "sport": "ski",
-  "updated": "2026-12-20T21:54:21Z"
+  "updated": "2026-12-20T22:52:12Z"
  },
  "ucl": {
   "name": "Ligue des champions",
   "sport": "foot",
-  "updated": "2026-12-20T21:54:21Z",
+  "updated": "2026-12-20T22:52:12Z",
   "rows": [
    {
     "rank": 1,
@@ -2544,7 +2544,7 @@
  "uel": {
   "name": "Ligue Europa",
   "sport": "foot",
-  "updated": "2026-12-20T21:54:21Z",
+  "updated": "2026-12-20T22:52:12Z",
   "rows": [
    {
     "rank": 1,
