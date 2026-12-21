@@ -2,7 +2,7 @@
  "bundesliga": {
   "name": "Bundesliga",
   "sport": "foot",
-  "updated": "2026-12-21T19:52:48Z",
+  "updated": "2026-12-21T20:49:32Z",
   "rows": [
    {
     "rank": 1,
@@ -243,7 +243,7 @@
  "premier": {
   "name": "Premier League",
   "sport": "foot",
-  "updated": "2026-12-21T19:52:48Z",
+  "updated": "2026-12-21T20:49:32Z",
   "rows": [
    {
     "rank": 1,
@@ -510,7 +510,7 @@
  "liga_pt": {
   "name": "Liga Portugal",
   "sport": "foot",
-  "updated": "2026-12-21T19:52:48Z",
+  "updated": "2026-12-21T20:49:32Z",
   "rows": [
    {
     "rank": 1,
@@ -529,12 +529,12 @@
     "rank": 2,
     "team": "Benfica",
     "short": "SLB",
-    "gp": 14,
-    "w": 12,
+    "gp": 15,
+    "w": 13,
     "d": 1,
     "l": 1,
-    "gd": 29,
-    "pts": 37,
+    "gd": 32,
+    "pts": 40,
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/1929.png",
     "club": "benfica"
    },
@@ -698,11 +698,11 @@
     "rank": 15,
     "team": "Rio Ave",
     "short": "RAFC",
-    "gp": 14,
+    "gp": 15,
     "w": 3,
     "d": 3,
-    "l": 8,
-    "gd": -14,
+    "l": 9,
+    "gd": -17,
     "pts": 12,
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3822.png",
     "club": ""
@@ -751,7 +751,7 @@
  "nl": {
   "name": "National League",
   "sport": "hockey",
-  "updated": "2026-12-21T19:52:48Z",
+  "updated": "2026-12-21T20:49:32Z",
   "rows": [
    {
     "rank": 1,
@@ -996,7 +996,7 @@
  "challenge": {
   "name": "Challenge League",
   "sport": "foot",
-  "updated": "2026-12-21T19:52:48Z",
+  "updated": "2026-12-21T20:49:32Z",
   "rows": [
    {
     "team": "Lausanne Ouchy",
@@ -1596,7 +1596,7 @@
   "info": "Après 11 courses sur 40 (dernière le 20.12.)",
   "name": "Coupe du monde · Hommes",
   "sport": "ski",
-  "updated": "2026-12-21T19:52:48Z"
+  "updated": "2026-12-21T20:49:32Z"
  },
  "ski_W": {
   "disc": {
@@ -2064,12 +2064,12 @@
   "info": "Après 9 courses sur 37 (dernière le 18.12.)",
   "name": "Coupe du monde · Femmes",
   "sport": "ski",
-  "updated": "2026-12-21T19:52:48Z"
+  "updated": "2026-12-21T20:49:32Z"
  },
  "ucl": {
   "name": "Ligue des champions",
   "sport": "foot",
-  "updated": "2026-12-21T19:52:48Z",
+  "updated": "2026-12-21T20:49:32Z",
   "rows": [
    {
     "rank": 1,
@@ -2544,7 +2544,7 @@
  "uel": {
   "name": "Ligue Europa",
   "sport": "foot",
-  "updated": "2026-12-21T19:52:48Z",
+  "updated": "2026-12-21T20:49:32Z",
   "rows": [
    {
     "rank": 1,

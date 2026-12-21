@@ -753,17 +753,9 @@
    "date": "2026-12-21",
    "opp": "Rio Ave",
    "home": false,
-   "score": "2-1",
+   "score": "5-2",
    "result": "V",
    "comp": "Liga Portugal"
-  },
-  "next": {
-   "date": "2026-12-21T18:45:00Z",
-   "opp": "Rio Ave",
-   "home": false,
-   "comp": "Liga Portugal",
-   "tv": "Sport TV / BTV",
-   "id": "2514062"
   },
   "form": [
    "V",
@@ -773,6 +765,14 @@
    "V"
   ],
   "results": [
+   {
+    "date": "2026-12-21T18:45:00Z",
+    "opp": "Rio Ave",
+    "home": false,
+    "comp": "Liga Portugal",
+    "score": "5-2",
+    "result": "V"
+   },
    {
     "date": "2026-12-17T20:45:00Z",
     "opp": "Tondela",
@@ -860,24 +860,9 @@
     "comp": "Liga Portugal",
     "score": "2-1",
     "result": "V"
-   },
-   {
-    "date": "2026-10-22T19:00:00Z",
-    "opp": "Omonia Nicosia",
-    "home": false,
-    "comp": "Ligue Europa",
-    "score": "4-1",
-    "result": "V"
    }
   ],
   "fixtures": [
-   {
-    "date": "2026-12-21T18:45:00Z",
-    "opp": "Rio Ave",
-    "home": false,
-    "comp": "Liga Portugal",
-    "tv": "Sport TV / BTV"
-   },
    {
     "date": "2026-12-29T20:45:00Z",
     "opp": "Sporting CP",
@@ -926,8 +911,22 @@
     "home": true,
     "comp": "Liga Portugal",
     "tv": "Sport TV / BTV"
+   },
+   {
+    "date": "2027-02-07T20:00:00Z",
+    "opp": "Estoril",
+    "home": false,
+    "comp": "Liga Portugal",
+    "tv": "Sport TV / BTV"
    }
-  ]
+  ],
+  "next": {
+   "date": "2026-12-29T20:45:00Z",
+   "opp": "Sporting CP",
+   "home": true,
+   "comp": "Liga Portugal",
+   "tv": "Sport TV / BTV"
+  }
  },
  "bayern": {
   "last": {
@@ -1294,15 +1293,6 @@
    "id": "2654658",
    "tv": "blue Sport"
   },
-  "fixtures": [
-   {
-    "date": "2027-01-22T19:15:00Z",
-    "opp": "Aarau",
-    "home": true,
-    "comp": "Challenge League",
-    "tv": "blue Sport"
-   }
-  ],
   "results": [
    {
     "date": "2026-12-18",
