@@ -1,28 +1,35 @@
 {
  "bayern": {
-  "text": "Tresoldi (Club Brugge, 17 buts) est la cible prioritaire du Bayern pour l'hiver, selon FCBinside et Fabrizio Romano, mais le joueur reste concentré sur son jeu. Harry Kane pourrait revenir vers mi-février, sans recrutement d'attaquant en janvier. Manuel Neuer vise un retour dans les buts dès janvier.",
-  "at": "2026-12-21T13:03:58Z",
-  "key": "0cf4eaa835",
-  "n": 7,
+  "text": "Kompany est soutenu par Hoeneß, qui rejette les critiques après trois victoires en huit matchs. Kane pourrait revenir dès mi-février, le Bayern renonçant à recruter un attaquant. Neuer doit passer un rendez-vous important en janvier.",
+  "at": "2026-12-21T15:01:40Z",
+  "key": "d9684aadb9",
+  "n": 9,
   "ids": [
-   "bayern-02acb1aa08",
+   "bayern-311fd296a4",
+   "bayern-b55e45509f",
+   "bayern-9bfde98b36",
+   "bayern-ea1caac5ea",
+   "bayern-c0993d18be",
+   "bayern-85de571eaf",
    "bayern-b42b47309c",
-   "bayern-f930b5d4fb",
    "bayern-d83be967ce",
-   "bayern-bd68332e5f",
-   "bayern-e426edfbfc",
    "bayern-1d23179fa5"
   ]
  },
  "benfica": {
-  "text": "Samuel Dahl va disputer son 100e match avec Benfica face au Rio Ave lundi, moins de deux ans après son arrivée à la Luz. Vasco Seabra attend un Rio Ave à la hauteur face à un Benfica « très puissant ». Vítor Pinto juge Jhon Durán fondamental dans l'effectif.",
-  "at": "2026-12-21T07:28:49Z",
-  "key": "0d8cca2438",
-  "n": 3,
+  "text": "Benfica s'est incliné 2-0 face à Morabeza en Supertaça, sans précision sur le contexte. Manchester United et Tottenham suivent Vangelis Pavlidis (27 buts en 26 matches), mais rien n'est officialisé. Luis Suárez appelle au calme avant le dérby face au Sporting.",
+  "at": "2026-12-21T15:01:40Z",
+  "key": "960b0e38ad",
+  "n": 8,
   "ids": [
+   "benfica-44d545325b",
+   "benfica-8916b0c390",
+   "benfica-2f939478d6",
+   "benfica-586d073f06",
+   "benfica-79a80e4fa3",
+   "benfica-3f9bb52574",
    "benfica-de420728f3",
-   "benfica-8c59d8ff20",
-   "benfica-8c224fcedb"
+   "benfica-8c59d8ff20"
   ]
  },
  "palace": {
@@ -36,25 +43,28 @@
   ]
  },
  "stuttgart": {
-  "text": "Stuttgart perd le contact avec la Ligue des champions : défaite 2-1 à Fribourg (90e+4, Keisuke Goto), le VfB recule à la 12e place. Angelo Stiller reconnaît sa responsabilité après son carton jaune-rouge à la 89e minute. Bilal El Khannouss attire Manchester United, qui se heurterait à une exigence de 40 M€.",
-  "at": "2026-12-21T07:28:49Z",
-  "key": "81a0744e41",
-  "n": 3,
+  "text": "Stuttgart s'incline 1-2 à Fribourg le 20 décembre 2026 : Goto marque à la 90e+4, et Stiller, exclu à la 89e, reconnaît avoir pénalisé l'équipe. Le VfB recule à la 12e place et perd le contact avec la Ligue des champions avant la trêve.",
+  "at": "2026-12-21T15:01:40Z",
+  "key": "84318e5f8d",
+  "n": 2,
   "ids": [
    "stuttgart-1cd2dfc5e7",
-   "stuttgart-0eef4e7f11",
-   "stuttgart-c8213a254a"
+   "stuttgart-0eef4e7f11"
   ]
  },
  "spurs": {
-  "text": "Van de Ven et Araujo risquent une suspension avant Noël : un carton jaune à Anfield samedi les priverait du match contre Bournemouth. Odobert pourrait reprendre l'entraînement collectif en janvier et être disponible face à Sunderland le 31 janvier. Van Hecke, blessé au mollet à Hull, pourrait manquer le prochain match.",
-  "at": "2026-12-21T09:05:22Z",
-  "key": "45c1343a9a",
-  "n": 3,
+  "text": "Richarlison serait proche d'un départ vers Trabzonspor pour 10 millions de livres, Tottenham ayant accepté l'offre selon les informations rapportées. Van de Ven et Barcola risquent une suspension avant Anfield, et Van Hecke souffre d'une blessure au mollet. Côté mercato, Beljo et Kroupi font partie des pistes pour l'attaque, sans accord confirmé.",
+  "at": "2026-12-21T15:01:40Z",
+  "key": "6da1a94c13",
+  "n": 7,
   "ids": [
+   "spurs-9ebe5ca457",
+   "spurs-ba51157bb1",
+   "spurs-51c4f770e9",
+   "spurs-173554ce49",
+   "spurs-ca916452e7",
    "spurs-261ce02c65",
-   "spurs-3347cc8213",
-   "spurs-18895f8f16"
+   "spurs-3347cc8213"
   ]
  },
  "lhc": {
@@ -65,6 +75,16 @@
   "ids": [
    "lhc-fc26dbfd24",
    "lhc-dd543ac1d4"
+  ]
+ },
+ "yverdon": {
+  "text": "Un attaquant d'Yverdon Sport est en tête du classement des buteurs après la 29e journée, mais son nom n'est pas précisé. Des statistiques ont été publiées pour le huitième de finale de Coupe de Suisse contre Thoune, portant sur les 20 premières minutes.",
+  "at": "2026-12-21T15:01:40Z",
+  "key": "ea1491f6ea",
+  "n": 2,
+  "ids": [
+   "yverdon-bdad921cd9",
+   "yverdon-a9b1eea220"
   ]
  }
 }
