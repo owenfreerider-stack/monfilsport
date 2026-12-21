@@ -2,7 +2,7 @@
  "bundesliga": {
   "name": "Bundesliga",
   "sport": "foot",
-  "updated": "2026-12-21T17:49:44Z",
+  "updated": "2026-12-21T18:56:02Z",
   "rows": [
    {
     "rank": 1,
@@ -243,7 +243,7 @@
  "premier": {
   "name": "Premier League",
   "sport": "foot",
-  "updated": "2026-12-21T17:49:44Z",
+  "updated": "2026-12-21T18:56:02Z",
   "rows": [
    {
     "rank": 1,
@@ -510,7 +510,7 @@
  "liga_pt": {
   "name": "Liga Portugal",
   "sport": "foot",
-  "updated": "2026-12-21T17:49:44Z",
+  "updated": "2026-12-21T18:56:02Z",
   "rows": [
    {
     "rank": 1,
@@ -751,7 +751,7 @@
  "nl": {
   "name": "National League",
   "sport": "hockey",
-  "updated": "2026-12-21T17:49:44Z",
+  "updated": "2026-12-21T18:56:02Z",
   "rows": [
    {
     "rank": 1,
@@ -825,9 +825,9 @@
     "rank": 5,
     "team": "SCL Tigers",
     "short": "SCL",
-    "gp": 32,
+    "gp": 33,
     "logo": "https://www.nationalleague.ch/api/teams/102127/logo",
-    "pts": 51,
+    "pts": 52,
     "gd": 21,
     "form": [
      "L",
@@ -910,9 +910,9 @@
     "rank": 10,
     "team": "Fribourg-Gottéron",
     "short": "FRI",
-    "gp": 29,
+    "gp": 30,
     "logo": "https://www.nationalleague.ch/api/teams/103138/logo",
-    "pts": 40,
+    "pts": 41,
     "gd": 12,
     "form": [
      "L",
@@ -996,7 +996,7 @@
  "challenge": {
   "name": "Challenge League",
   "sport": "foot",
-  "updated": "2026-12-21T17:49:44Z",
+  "updated": "2026-12-21T18:56:02Z",
   "rows": [
    {
     "team": "Lausanne Ouchy",
@@ -1596,7 +1596,7 @@
   "info": "Après 11 courses sur 40 (dernière le 20.12.)",
   "name": "Coupe du monde · Hommes",
   "sport": "ski",
-  "updated": "2026-12-21T17:49:44Z"
+  "updated": "2026-12-21T18:56:02Z"
  },
  "ski_W": {
   "disc": {
@@ -2064,12 +2064,12 @@
   "info": "Après 9 courses sur 37 (dernière le 18.12.)",
   "name": "Coupe du monde · Femmes",
   "sport": "ski",
-  "updated": "2026-12-21T17:49:44Z"
+  "updated": "2026-12-21T18:56:02Z"
  },
  "ucl": {
   "name": "Ligue des champions",
   "sport": "foot",
-  "updated": "2026-12-21T17:49:44Z",
+  "updated": "2026-12-21T18:56:02Z",
   "rows": [
    {
     "rank": 1,
@@ -2544,7 +2544,7 @@
  "uel": {
   "name": "Ligue Europa",
   "sport": "foot",
-  "updated": "2026-12-21T17:49:44Z",
+  "updated": "2026-12-21T18:56:02Z",
   "rows": [
    {
     "rank": 1,

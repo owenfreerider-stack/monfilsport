@@ -750,12 +750,12 @@
  },
  "benfica": {
   "last": {
-   "date": "2026-12-17",
-   "opp": "Tondela",
-   "home": true,
-   "score": "3-1",
-   "result": "V",
-   "comp": "Coupe du Portugal"
+   "date": "2026-12-21",
+   "opp": "Rio Ave",
+   "home": false,
+   "score": "0-0",
+   "result": "N",
+   "comp": "Liga Portugal"
   },
   "next": {
    "date": "2026-12-21T18:45:00Z",
@@ -1294,15 +1294,6 @@
    "id": "2654658",
    "tv": "blue Sport"
   },
-  "fixtures": [
-   {
-    "date": "2027-01-22T19:15:00Z",
-    "opp": "Aarau",
-    "home": true,
-    "comp": "Challenge League",
-    "tv": "blue Sport"
-   }
-  ],
   "results": [
    {
     "date": "2026-12-18",
