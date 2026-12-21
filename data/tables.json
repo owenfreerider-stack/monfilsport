@@ -2,7 +2,7 @@
  "bundesliga": {
   "name": "Bundesliga",
   "sport": "foot",
-  "updated": "2026-12-21T21:48:29Z",
+  "updated": "2026-12-21T22:49:21Z",
   "rows": [
    {
     "rank": 1,
@@ -243,7 +243,7 @@
  "premier": {
   "name": "Premier League",
   "sport": "foot",
-  "updated": "2026-12-21T21:48:29Z",
+  "updated": "2026-12-21T22:49:21Z",
   "rows": [
    {
     "rank": 1,
@@ -325,6 +325,19 @@
    },
    {
     "rank": 7,
+    "team": "Aston Villa",
+    "short": "AVL",
+    "gp": 16,
+    "w": 6,
+    "d": 7,
+    "l": 3,
+    "gd": 6,
+    "pts": 25,
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+    "club": ""
+   },
+   {
+    "rank": 8,
     "team": "Newcastle United",
     "short": "NEW",
     "gp": 16,
@@ -337,7 +350,7 @@
     "club": ""
    },
    {
-    "rank": 8,
+    "rank": 9,
     "team": "Hull City",
     "short": "HUL",
     "gp": 16,
@@ -350,20 +363,20 @@
     "club": ""
    },
    {
-    "rank": 9,
+    "rank": 10,
     "team": "Chelsea",
     "short": "CHE",
-    "gp": 15,
+    "gp": 16,
     "w": 7,
     "d": 2,
-    "l": 6,
-    "gd": 3,
+    "l": 7,
+    "gd": 1,
     "pts": 23,
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
     "club": ""
    },
    {
-    "rank": 10,
+    "rank": 11,
     "team": "AFC Bournemouth",
     "short": "BOU",
     "gp": 16,
@@ -373,19 +386,6 @@
     "gd": 0,
     "pts": 23,
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
-    "club": ""
-   },
-   {
-    "rank": 11,
-    "team": "Aston Villa",
-    "short": "AVL",
-    "gp": 15,
-    "w": 5,
-    "d": 7,
-    "l": 3,
-    "gd": 4,
-    "pts": 22,
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "club": ""
    },
    {
@@ -510,18 +510,18 @@
  "liga_pt": {
   "name": "Liga Portugal",
   "sport": "foot",
-  "updated": "2026-12-21T21:48:29Z",
+  "updated": "2026-12-21T22:49:21Z",
   "rows": [
    {
     "rank": 1,
     "team": "FC Porto",
     "short": "FCP",
-    "gp": 14,
-    "w": 13,
+    "gp": 15,
+    "w": 14,
     "d": 1,
     "l": 0,
-    "gd": 25,
-    "pts": 40,
+    "gd": 26,
+    "pts": 43,
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/437.png",
     "club": ""
    },
@@ -633,11 +633,11 @@
     "rank": 10,
     "team": "FC Famalicao",
     "short": "FCF",
-    "gp": 14,
+    "gp": 15,
     "w": 4,
     "d": 5,
-    "l": 5,
-    "gd": -1,
+    "l": 6,
+    "gd": -2,
     "pts": 17,
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12698.png",
     "club": ""
@@ -751,7 +751,7 @@
  "nl": {
   "name": "National League",
   "sport": "hockey",
-  "updated": "2026-12-21T21:48:29Z",
+  "updated": "2026-12-21T22:49:21Z",
   "rows": [
    {
     "rank": 1,
@@ -996,7 +996,7 @@
  "challenge": {
   "name": "Challenge League",
   "sport": "foot",
-  "updated": "2026-12-21T21:48:29Z",
+  "updated": "2026-12-21T22:49:21Z",
   "rows": [
    {
     "team": "Lausanne Ouchy",
@@ -1596,7 +1596,7 @@
   "info": "Après 12 courses sur 40 (dernière le 21.12.)",
   "name": "Coupe du monde · Hommes",
   "sport": "ski",
-  "updated": "2026-12-21T21:48:29Z"
+  "updated": "2026-12-21T22:49:21Z"
  },
  "ski_W": {
   "disc": {
@@ -2064,12 +2064,12 @@
   "info": "Après 9 courses sur 37 (dernière le 18.12.)",
   "name": "Coupe du monde · Femmes",
   "sport": "ski",
-  "updated": "2026-12-21T21:48:29Z"
+  "updated": "2026-12-21T22:49:21Z"
  },
  "ucl": {
   "name": "Ligue des champions",
   "sport": "foot",
-  "updated": "2026-12-21T21:48:29Z",
+  "updated": "2026-12-21T22:49:21Z",
   "rows": [
    {
     "rank": 1,
@@ -2544,7 +2544,7 @@
  "uel": {
   "name": "Ligue Europa",
   "sport": "foot",
-  "updated": "2026-12-21T21:48:29Z",
+  "updated": "2026-12-21T22:49:21Z",
   "rows": [
    {
     "rank": 1,
