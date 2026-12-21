@@ -1,29 +1,29 @@
 {
  "bayern": {
-  "text": "Kompany est soutenu par Hoeneß, qui rejette les critiques après trois victoires en huit matchs. Kane pourrait revenir dès mi-février, le Bayern renonçant à recruter un attaquant. Neuer doit passer un rendez-vous important en janvier.",
-  "at": "2026-12-21T15:01:40Z",
-  "key": "d9684aadb9",
+  "text": "Kane pourrait revenir dès mi-février, le Bayern renonçant à recruter un attaquant cet hiver. Le Bayern est 4e à Noël, sa moins bonne place à cette date depuis 16 ans. Kompany est défendu par Hoeneß après trois victoires en huit matchs. Gnabry travaille pendant la trêve.",
+  "at": "2026-12-21T15:55:51Z",
+  "key": "afe791f0a7",
   "n": 9,
   "ids": [
-   "bayern-311fd296a4",
-   "bayern-b55e45509f",
+   "bayern-f70752a88f",
+   "bayern-e53a0cd972",
    "bayern-9bfde98b36",
    "bayern-ea1caac5ea",
    "bayern-c0993d18be",
    "bayern-85de571eaf",
+   "bayern-d7f07fb113",
    "bayern-b42b47309c",
-   "bayern-d83be967ce",
-   "bayern-1d23179fa5"
+   "bayern-d83be967ce"
   ]
  },
  "benfica": {
-  "text": "Benfica s'est incliné 2-0 face à Morabeza en Supertaça, sans précision sur le contexte. Manchester United et Tottenham suivent Vangelis Pavlidis (27 buts en 26 matches), mais rien n'est officialisé. Luis Suárez appelle au calme avant le dérby face au Sporting.",
-  "at": "2026-12-21T15:01:40Z",
-  "key": "960b0e38ad",
+  "text": "Benfica pourrait retrouver le FC Porto en demi-finales de la Coupe du Portugal, après sa victoire contre Tondela. Manchester United et Tottenham suivraient Vangelis Pavlidis, auteur de 27 buts en 26 matches. Samuel Dahl disputera son 100e match face au Rio Ave.",
+  "at": "2026-12-21T15:55:51Z",
+  "key": "46fce8f49e",
   "n": 8,
   "ids": [
+   "benfica-350e94b56d",
    "benfica-44d545325b",
-   "benfica-8916b0c390",
    "benfica-2f939478d6",
    "benfica-586d073f06",
    "benfica-79a80e4fa3",
@@ -53,28 +53,17 @@
   ]
  },
  "spurs": {
-  "text": "Richarlison serait proche d'un départ vers Trabzonspor pour 10 millions de livres, Tottenham ayant accepté l'offre selon les informations rapportées. Van de Ven et Barcola risquent une suspension avant Anfield, et Van Hecke souffre d'une blessure au mollet. Côté mercato, Beljo et Kroupi font partie des pistes pour l'attaque, sans accord confirmé.",
-  "at": "2026-12-21T15:01:40Z",
-  "key": "6da1a94c13",
-  "n": 7,
+  "text": "Tottenham a perdu 2-1 à Anfield contre Liverpool, Cody Gakpo ayant inscrit un doublé. Richarlison est proche d'un départ vers Trabzonspor pour 10 millions de livres. Bayern Munich relance sa piste pour Rio Ngumoha, tandis que Tottenham est lié à Mateta, Solanke étant critiqué.",
+  "at": "2026-12-21T15:55:51Z",
+  "key": "592f320d9c",
+  "n": 6,
   "ids": [
-   "spurs-9ebe5ca457",
    "spurs-ba51157bb1",
    "spurs-51c4f770e9",
    "spurs-173554ce49",
    "spurs-ca916452e7",
    "spurs-261ce02c65",
    "spurs-3347cc8213"
-  ]
- },
- "lhc": {
-  "text": "Lancer de peluches prévu le 10 janvier à 14h à la Vaudoise aréna contre les SCL Tigers, le public étant invité à apporter des peluches. Théo Rochette, sous contrat avec les Detroit Red Wings et sans club, pourrait faire l'objet de discussions entre John Fust et les dirigeants des Red Wings dans les prochains jours.",
-  "at": "2026-12-21T11:54:50Z",
-  "key": "0e92fa58c8",
-  "n": 2,
-  "ids": [
-   "lhc-fc26dbfd24",
-   "lhc-dd543ac1d4"
   ]
  },
  "yverdon": {
@@ -85,6 +74,16 @@
   "ids": [
    "yverdon-bdad921cd9",
    "yverdon-a9b1eea220"
+  ]
+ },
+ "nl": {
+  "text": "Ambri-Piotta a renversé le ZSC Lions après un retard de 2:5 à 194 secondes de la fin, un exploit inédit depuis 1985/86. Blick s'interroge sur le SCB, candidat au titre, et sur une éventuelle crise des ZSC Lions, sans réponse chiffrée.",
+  "at": "2026-12-21T15:55:51Z",
+  "key": "1bfa784735",
+  "n": 2,
+  "ids": [
+   "nl-a8350eab62",
+   "nl-a598494187"
   ]
  }
 }
