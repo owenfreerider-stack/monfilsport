@@ -2,7 +2,7 @@
  "bundesliga": {
   "name": "Bundesliga",
   "sport": "foot",
-  "updated": "2026-12-21T20:49:32Z",
+  "updated": "2026-12-21T21:48:29Z",
   "rows": [
    {
     "rank": 1,
@@ -243,7 +243,7 @@
  "premier": {
   "name": "Premier League",
   "sport": "foot",
-  "updated": "2026-12-21T20:49:32Z",
+  "updated": "2026-12-21T21:48:29Z",
   "rows": [
    {
     "rank": 1,
@@ -510,7 +510,7 @@
  "liga_pt": {
   "name": "Liga Portugal",
   "sport": "foot",
-  "updated": "2026-12-21T20:49:32Z",
+  "updated": "2026-12-21T21:48:29Z",
   "rows": [
    {
     "rank": 1,
@@ -751,7 +751,7 @@
  "nl": {
   "name": "National League",
   "sport": "hockey",
-  "updated": "2026-12-21T20:49:32Z",
+  "updated": "2026-12-21T21:48:29Z",
   "rows": [
    {
     "rank": 1,
@@ -828,13 +828,13 @@
     "gp": 33,
     "logo": "https://www.nationalleague.ch/api/teams/102127/logo",
     "pts": 51,
-    "gd": 18,
+    "gd": 19,
     "form": [
-     "L",
      "W",
      "W",
      "L",
-     "L"
+     "L",
+     "OL"
     ],
     "club": ""
    },
@@ -896,10 +896,10 @@
     "gp": 30,
     "logo": "https://www.nationalleague.ch/api/teams/103138/logo",
     "pts": 43,
-    "gd": 15,
+    "gd": 14,
     "form": [
-     "L",
      "W",
+     "L",
      "L",
      "L",
      "L"
@@ -996,7 +996,7 @@
  "challenge": {
   "name": "Challenge League",
   "sport": "foot",
-  "updated": "2026-12-21T20:49:32Z",
+  "updated": "2026-12-21T21:48:29Z",
   "rows": [
    {
     "team": "Lausanne Ouchy",
@@ -1137,7 +1137,7 @@
      "rank": 1,
      "name": "Lucas Pinheiro Braathen",
      "nat": "BRA",
-     "pts": 680
+     "pts": 716
     },
     {
      "rank": 2,
@@ -1149,7 +1149,7 @@
      "rank": 3,
      "name": "Loic Meillard",
      "nat": "SUI",
-     "pts": 380
+     "pts": 480
     },
     {
      "rank": 4,
@@ -1173,55 +1173,55 @@
      "rank": 7,
      "name": "Atle Lie Mcgrath",
      "nat": "NOR",
-     "pts": 184
+     "pts": 224
     },
     {
      "rank": 8,
-     "name": "River Radamus",
-     "nat": "USA",
-     "pts": 170
+     "name": "Clement Noel",
+     "nat": "FRA",
+     "pts": 184
     },
     {
      "rank": 9,
      "name": "Alex Vinatzer",
      "nat": "ITA",
-     "pts": 168
+     "pts": 179
     },
     {
      "rank": 10,
+     "name": "Henrik Kristoffersen",
+     "nat": "NOR",
+     "pts": 172
+    },
+    {
+     "rank": 11,
+     "name": "River Radamus",
+     "nat": "USA",
+     "pts": 170
+    },
+    {
+     "rank": 12,
+     "name": "Eduard Hallberg",
+     "nat": "FIN",
+     "pts": 167
+    },
+    {
+     "rank": 13,
      "name": "Anton Grammel",
      "nat": "GER",
      "pts": 152
     },
     {
-     "rank": 10,
+     "rank": 13,
      "name": "Joshua Sturm",
      "nat": "AUT",
      "pts": 152
     },
     {
-     "rank": 12,
+     "rank": 15,
      "name": "Vincent Kriechmayr",
      "nat": "AUT",
      "pts": 142
-    },
-    {
-     "rank": 13,
-     "name": "Leo Anguenot",
-     "nat": "FRA",
-     "pts": 135
-    },
-    {
-     "rank": 14,
-     "name": "Eirik Hystad Solberg",
-     "nat": "NOR",
-     "pts": 124
-    },
-    {
-     "rank": 15,
-     "name": "Timon Haugan",
-     "nat": "NOR",
-     "pts": 123
     }
    ],
    "SL": [
@@ -1229,91 +1229,91 @@
      "rank": 1,
      "name": "Lucas Pinheiro Braathen",
      "nat": "BRA",
-     "pts": 200
+     "pts": 236
     },
     {
      "rank": 2,
-     "name": "Fabian Ax Swartz",
-     "nat": "SWE",
-     "pts": 122
+     "name": "Clement Noel",
+     "nat": "FRA",
+     "pts": 184
     },
     {
      "rank": 3,
+     "name": "Loic Meillard",
+     "nat": "SUI",
+     "pts": 171
+    },
+    {
+     "rank": 4,
+     "name": "Eduard Hallberg",
+     "nat": "FIN",
+     "pts": 152
+    },
+    {
+     "rank": 5,
+     "name": "Fabian Ax Swartz",
+     "nat": "SWE",
+     "pts": 132
+    },
+    {
+     "rank": 6,
+     "name": "Atle Lie Mcgrath",
+     "nat": "NOR",
+     "pts": 126
+    },
+    {
+     "rank": 7,
      "name": "Timon Haugan",
      "nat": "NOR",
      "pts": 113
     },
     {
-     "rank": 4,
-     "name": "Clement Noel",
+     "rank": 8,
+     "name": "Tanguy Nef",
+     "nat": "SUI",
+     "pts": 108
+    },
+    {
+     "rank": 8,
+     "name": "Armand Marchant",
+     "nat": "BEL",
+     "pts": 108
+    },
+    {
+     "rank": 10,
+     "name": "Paco Rassat",
+     "nat": "FRA",
+     "pts": 107
+    },
+    {
+     "rank": 11,
+     "name": "Victor Muffat-Jeandet",
      "nat": "FRA",
      "pts": 104
     },
     {
-     "rank": 5,
-     "name": "Armand Marchant",
-     "nat": "BEL",
-     "pts": 95
-    },
-    {
-     "rank": 6,
-     "name": "Eduard Hallberg",
-     "nat": "FIN",
-     "pts": 92
-    },
-    {
-     "rank": 7,
-     "name": "Atle Lie Mcgrath",
+     "rank": 12,
+     "name": "Henrik Kristoffersen",
      "nat": "NOR",
-     "pts": 86
+     "pts": 102
     },
     {
-     "rank": 8,
-     "name": "Tanguy Nef",
-     "nat": "SUI",
-     "pts": 82
+     "rank": 13,
+     "name": "Michael Matt",
+     "nat": "AUT",
+     "pts": 87
     },
     {
-     "rank": 9,
+     "rank": 14,
      "name": "Eirik Hystad Solberg",
      "nat": "NOR",
      "pts": 80
     },
     {
-     "rank": 9,
-     "name": "Victor Muffat-Jeandet",
-     "nat": "FRA",
-     "pts": 80
-    },
-    {
-     "rank": 11,
-     "name": "Loic Meillard",
-     "nat": "SUI",
-     "pts": 71
-    },
-    {
-     "rank": 12,
-     "name": "Michael Matt",
-     "nat": "AUT",
-     "pts": 69
-    },
-    {
-     "rank": 12,
+     "rank": 15,
      "name": "Samuel Kolega",
      "nat": "CRO",
-     "pts": 69
-    },
-    {
-     "rank": 14,
-     "name": "Paco Rassat",
-     "nat": "FRA",
-     "pts": 62
-    },
-    {
-     "rank": 15,
-     "name": "Laurie Taylor",
-     "nat": "GBR",
-     "pts": 61
+     "pts": 74
     }
    ],
    "GS": [
@@ -1593,10 +1593,10 @@
     }
    ]
   },
-  "info": "Après 11 courses sur 40 (dernière le 20.12.)",
+  "info": "Après 12 courses sur 40 (dernière le 21.12.)",
   "name": "Coupe du monde · Hommes",
   "sport": "ski",
-  "updated": "2026-12-21T20:49:32Z"
+  "updated": "2026-12-21T21:48:29Z"
  },
  "ski_W": {
   "disc": {
@@ -2064,12 +2064,12 @@
   "info": "Après 9 courses sur 37 (dernière le 18.12.)",
   "name": "Coupe du monde · Femmes",
   "sport": "ski",
-  "updated": "2026-12-21T20:49:32Z"
+  "updated": "2026-12-21T21:48:29Z"
  },
  "ucl": {
   "name": "Ligue des champions",
   "sport": "foot",
-  "updated": "2026-12-21T20:49:32Z",
+  "updated": "2026-12-21T21:48:29Z",
   "rows": [
    {
     "rank": 1,
@@ -2544,7 +2544,7 @@
  "uel": {
   "name": "Ligue Europa",
   "sport": "foot",
-  "updated": "2026-12-21T20:49:32Z",
+  "updated": "2026-12-21T21:48:29Z",
   "rows": [
    {
     "rank": 1,
