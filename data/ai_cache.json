@@ -6070,10 +6070,10 @@
   "m": 2
  },
  "0cab82ac45b4": {
-  "at": "2026-12-20",
-  "b": 2,
-  "t": "Théo Rochette toujours bloqué à Detroit, Lausanne tente de débloquer son retour",
-  "s": "Théo Rochette, 24 ans, reste sous contrat avec les Detroit Red Wings et sans club, la situation étant toujours au statu quo selon John Fust, directeur sportif du Lausanne HC. Le LHC prépare une nouvelle démarche et John Fust doit discuter avec les dirigeants des Red Wings dans les prochains jours. Rochette, qui a quitté Lausanne l'été dernier grâce à une clause NHL pour un contrat d'entrée d'un an, s'est mis en retrait début novembre pour des raisons personnelles après neuf matches et cinq points en AHL. Il est toujours lié au LHC jusqu'en 2031, mais Detroit refuse pour l'instant de le libérer.",
+  "at": "2026-12-21",
+  "b": 4,
+  "t": "Théo Rochette toujours bloqué à Detroit, le LHC tente de débloquer son retour",
+  "s": "Théo Rochette, 24 ans, reste sous contrat avec les Detroit Red Wings et sans club, la situation étant toujours au statu quo selon John Fust, directeur sportif du Lausanne HC. Le LHC prépare une nouvelle stratégie et doit discuter avec les dirigeants de Detroit dans les prochains jours pour tenter de le libérer. Lié au LHC jusqu'en 2031, le joueur souhaite revenir à Lausanne, mais Detroit a jusqu'ici refusé de le laisser partir, après un passage de neuf matches et cinq points avec les Grand Rapids Griffins en AHL.",
   "m": 2
  },
  "2b17e0a825a6": {
@@ -7474,9 +7474,9 @@
  },
  "9227d46ae956": {
   "at": "2026-12-21",
-  "b": 1,
-  "t": "Luis Suárez demande de la sérénité à Benfica et Paulo Fonseca le met en garde avant le dérby",
-  "s": "Luis Suárez affirme ne pas être inquiet pour Benfica et demande du calme à son entourage. Dans le même temps, l'entraîneur du Sporting, Paulo Fonseca, estime que l'attaquant colombien, en tant que capitaine, devra être « plus équilibré » à certains moments. Le joueur risque une suspension pour le dérby contre le Sporting CP, prévu le 29 décembre."
+  "b": 2,
+  "t": "Luis Suárez demande de la sérénité à Benfica et reste confiant avant le derby",
+  "s": "Luis Suárez affirme ne pas être inquiet pour Benfica et demande du calme à ses coéquipiers. Paulo Fonseca, entraîneur du Sporting, estime que l'attaquant colombien, en tant que capitaine, devra être plus équilibré à certains moments. Suárez risque une suspension pour le derby."
  },
  "a0b4b938e9bb": {
   "at": "2026-12-21",
@@ -7717,9 +7717,9 @@
  },
  "69611729d1f0": {
   "at": "2026-12-21",
-  "b": 1,
-  "t": "Un fan grimpé sur un mât d'éclairage fait intervenir la police devant la maison de Joshua Kimmich",
-  "s": "Un supporter visiblement désorienté est monté sur un mât d'éclairage avant de se rendre devant le domicile de Joshua Kimmich, obligeant la police à intervenir. Le titre de Bild ne précise ni l'heure ni les suites donnée à cette intervention."
+  "b": 2,
+  "t": "Joshua Kimmich visé par un homme admis en psychiatrie, interpellé à son domicile",
+  "s": "Un homme de 26 ans, déjà connu pour avoir tenté de rencontrer le capitaine du Bayern Munich, s'est présenté au domicile de Joshua Kimmich à Grünwald, près de Munich. Son épouse Lina Kimmich a alerté la police après qu'il a refusé de quitter les lieux, et l'homme a été interpellé dans la foulée. Quelques jours plus tôt, il avait déjà été pris en charge par la police au centre d'entraînement du Bayern, puis admis provisoirement dans un établissement psychiatrique, d'où il se serait enfui avant de se rendre chez le joueur. Selon Bild, il a de nouveau été placé dans une structure psychiatrique, les autorités n'ayant pas communiqué davantage de détails."
  },
  "298e548a30d3": {
   "at": "2026-12-21",
@@ -7806,5 +7806,145 @@
   "at": "2026-12-21",
   "b": 2,
   "drop": 1
+ },
+ "98686d6606a3": {
+  "at": "2026-12-21",
+  "b": 1,
+  "t": "Bayern : Saibari franchit une nouvelle étape vers son retour",
+  "s": "Le joueur Saibari franchit une nouvelle étape dans son processus de retour à la compétition avec le FC Bayern. L'information est donnée par Méga Sports, qui ne fournit que le titre de l'article, sans détails supplémentaires."
+ },
+ "020a09c853b7": {
+  "at": "2026-12-21",
+  "b": 1,
+  "drop": 1
+ },
+ "13505008f1ae": {
+  "at": "2026-12-21",
+  "b": 2,
+  "t": "Le SC Bern est-il un candidat au titre, et les ZSC Lions traversent-ils une crise ?",
+  "s": "Dans sa rubrique de questions de lecteurs, Blick se demande si le SC Bern peut prétendre au titre et si les ZSC Lions, favoris, traversent une crise. L'article n'apporte pas de réponse chiffrée ni de fait nouveau : il s'agit d'une analyse d'opinion d'un journaliste, présentée sous forme de question à un lecteur.",
+  "m": 2
+ },
+ "d1e4319c71b7": {
+  "at": "2026-12-21",
+  "b": 1,
+  "drop": 1
+ },
+ "6d0227070aab": {
+  "at": "2026-12-21",
+  "b": 2,
+  "t": "Joshua Kimmich visé par un homme admis en psychiatrie, interpellé à son domicile",
+  "s": "Un homme de 26 ans, déjà connu pour avoir tenté de rencontrer le capitaine du Bayern Munich, s'est présenté au domicile de Joshua Kimmich à Grünwald, près de Munich. Son épouse Lina Kimmich a alerté la police après qu'il a refusé de quitter les lieux, et l'homme a été interpellé dans la foulée. Quelques jours plus tôt, il avait déjà été pris en charge par la police au centre d'entraînement du Bayern, puis admis provisoirement dans un établissement psychiatrique, d'où il se serait enfui avant de se rendre chez le joueur. Selon Bild, il a de nouveau été placé dans une structure psychiatrique, les autorités n'ayant pas communiqué davantage de détails."
+ },
+ "e775eab94d7f": {
+  "at": "2026-12-21",
+  "b": 1,
+  "t": "Tottenham n'a pas besoin de recruter un attaquant en janvier, selon le London Evening Standard",
+  "s": "Le London Evening Standard estime que Tottenham n'a pas besoin de recruter un attaquant lors du mercato hivernal. L'article ne contient que le titre, sans argument détaillé ni source complémentaire."
+ },
+ "1b95c98b186f": {
+  "at": "2026-12-21",
+  "b": 1,
+  "t": "Stiller et Stuttgart encaissent une journée difficile à Fribourg",
+  "s": "Le titre évoque une défaite amère de VfB Stuttgart et une journée difficile pour son joueur Stiller. Le seul élément disponible est ce titre : le détail du match et les causes de la contre-performance ne figurent pas dans l'extrait. Le match à Fribourg, le 20 décembre 2026, a été perdu 1-2."
+ },
+ "d794a3421b41": {
+  "at": "2026-12-21",
+  "b": 1,
+  "drop": 1
+ },
+ "ad72f8b65ba0": {
+  "at": "2026-12-21",
+  "b": 2,
+  "drop": 1
+ },
+ "f26c52f43f42": {
+  "at": "2026-12-21",
+  "b": 2,
+  "drop": 1
+ },
+ "36f054685521": {
+  "at": "2026-12-21",
+  "b": 1,
+  "t": "VfB Stuttgart : tempo, tactique, caractère et finition, les quatre faiblesses identifiées",
+  "s": "La Stuttgarter Zeitung pointe quatre problèmes récurrents du VfB Stuttgart : le tempo, la tactique, la personnalité des joueurs et la finition devant le but. L'article ne détaille que le titre, sans développer l'analyse de chaque point."
+ },
+ "1ec4e7655b52": {
+  "at": "2026-12-21",
+  "b": 2,
+  "t": "Luis Suárez demande de la sérénité à Benfica et reste confiant avant le derby",
+  "s": "Luis Suárez affirme ne pas être inquiet pour Benfica et demande du calme à ses coéquipiers. Paulo Fonseca, entraîneur du Sporting, estime que l'attaquant colombien, en tant que capitaine, devra être plus équilibré à certains moments. Suárez risque une suspension pour le derby."
+ },
+ "6b9f8fc98c46": {
+  "at": "2026-12-21",
+  "b": 1,
+  "t": "Une réaction hâtive au poste d'entraîneur du Bayern serait une erreur, selon Kicker",
+  "s": "Le journal Kicker estime qu'un changement d'entraîneur réflexe au FC Bayern serait fatal pour le club. L'article ne donne que le titre, sans détails supplémentaires sur le contexte ou les personnes concernées."
+ },
+ "c5078f390895": {
+  "at": "2026-12-21",
+  "b": 1,
+  "t": "Julian Schuster salue la progression de Maximilian Mittelstädt au poste d'arrière gauche du VfB Stuttgart",
+  "s": "L'entraîneur Julian Schuster a adressé de grands éloges à Maximilian Mittelstädt, qu'il considère comme un élément majeur du VfB Stuttgart sur le côté gauche de la défense. Le Stuttgarter Zeitung rapporte ces déclarations, sans autre détail chiffré ni information supplémentaire dans les extraits disponibles."
+ },
+ "8dee8ed2f3c5": {
+  "at": "2026-12-21",
+  "b": 1,
+  "t": "Richarlison proche d'un départ de Tottenham, un accord de transfert trouvé",
+  "s": "Selon The Independent, Richarlison va enfin quitter Tottenham, un accord de transfert ayant été trouvé. L'information concerne l'équipe première masculine et porte sur un départ imminent du joueur."
+ },
+ "307344c35a52": {
+  "at": "2026-12-21",
+  "b": 1,
+  "drop": 1
+ },
+ "89ac7f607ece": {
+  "at": "2026-12-21",
+  "b": 1,
+  "t": "Bendegúz Kovács, 19 ans, attire l'intérêt de Sporting et Benfica",
+  "s": "Selon la presse italienne, Sporting et Benfica ont récemment approché le Hongrois Bendegúz Kovács, 19 ans, qui s'impose à l'AZ Alkmaar et en sélection hongroise. Son contrat, prolongé en 2026 jusqu'en 2029 avec une option d'une année supplémentaire, lui rapporte environ 30 000 euros nets par saison. Son prix est estimé à un peu plus de cinq millions d'euros, un montant appelé à grimper selon les observateurs."
+ },
+ "a62c110b6c66": {
+  "at": "2026-12-21",
+  "b": 1,
+  "drop": 1
+ },
+ "b37fdec6c641": {
+  "at": "2026-12-21",
+  "b": 1,
+  "drop": 1
+ },
+ "c0e0fdccb631": {
+  "at": "2026-12-21",
+  "b": 1,
+  "drop": 1
+ },
+ "a9d449fa4c4a": {
+  "at": "2026-12-21",
+  "b": 4,
+  "t": "Théo Rochette toujours bloqué à Detroit, le LHC tente de débloquer son retour",
+  "s": "Théo Rochette, 24 ans, reste sous contrat avec les Detroit Red Wings et sans club, la situation étant toujours au statu quo selon John Fust, directeur sportif du Lausanne HC. Le LHC prépare une nouvelle stratégie et doit discuter avec les dirigeants de Detroit dans les prochains jours pour tenter de le libérer. Lié au LHC jusqu'en 2031, le joueur souhaite revenir à Lausanne, mais Detroit a jusqu'ici refusé de le laisser partir, après un passage de neuf matches et cinq points avec les Grand Rapids Griffins en AHL.",
+  "m": 2
+ },
+ "6956f8c22d18": {
+  "at": "2026-12-21",
+  "b": 4,
+  "t": "Théo Rochette toujours bloqué à Detroit, le LHC tente de débloquer son retour",
+  "s": "Théo Rochette, 24 ans, reste sous contrat avec les Detroit Red Wings et sans club, la situation étant toujours au statu quo selon John Fust, directeur sportif du Lausanne HC. Le LHC prépare une nouvelle stratégie et doit discuter avec les dirigeants de Detroit dans les prochains jours pour tenter de le libérer. Lié au LHC jusqu'en 2031, le joueur souhaite revenir à Lausanne, mais Detroit a jusqu'ici refusé de le laisser partir, après un passage de neuf matches et cinq points avec les Grand Rapids Griffins en AHL.",
+  "m": 2
+ },
+ "c2ee4219d8f2": {
+  "at": "2026-12-21",
+  "b": 4,
+  "t": "Théo Rochette toujours bloqué à Detroit, le LHC tente de débloquer son retour",
+  "s": "Théo Rochette, 24 ans, reste sous contrat avec les Detroit Red Wings et sans club, la situation étant toujours au statu quo selon John Fust, directeur sportif du Lausanne HC. Le LHC prépare une nouvelle stratégie et doit discuter avec les dirigeants de Detroit dans les prochains jours pour tenter de le libérer. Lié au LHC jusqu'en 2031, le joueur souhaite revenir à Lausanne, mais Detroit a jusqu'ici refusé de le laisser partir, après un passage de neuf matches et cinq points avec les Grand Rapids Griffins en AHL.",
+  "m": 2
+ },
+ "8cedb1c5b780": {
+  "at": "2026-12-21",
+  "b": 2,
+  "t": "Le SC Bern est-il un candidat au titre, et les ZSC Lions traversent-ils une crise ?",
+  "s": "Dans sa rubrique de questions de lecteurs, Blick se demande si le SC Bern peut prétendre au titre et si les ZSC Lions, favoris, traversent une crise. L'article n'apporte pas de réponse chiffrée ni de fait nouveau : il s'agit d'une analyse d'opinion d'un journaliste, présentée sous forme de question à un lecteur.",
+  "m": 2
  }
 }
