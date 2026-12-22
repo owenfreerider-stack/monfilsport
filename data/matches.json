@@ -757,6 +757,14 @@
    "result": "V",
    "comp": "Liga Portugal"
   },
+  "next": {
+   "date": "2026-12-29T20:45:00Z",
+   "opp": "Sporting CP",
+   "home": true,
+   "comp": "Liga Portugal",
+   "tv": "Sport TV / BTV",
+   "id": "2514069"
+  },
   "form": [
    "V",
    "V",
@@ -919,14 +927,7 @@
     "comp": "Liga Portugal",
     "tv": "Sport TV / BTV"
    }
-  ],
-  "next": {
-   "date": "2026-12-29T20:45:00Z",
-   "opp": "Sporting CP",
-   "home": true,
-   "comp": "Liga Portugal",
-   "tv": "Sport TV / BTV"
-  }
+  ]
  },
  "bayern": {
   "last": {
@@ -1112,13 +1113,6 @@
  "ski": {
   "races": [
    {
-    "date": "2026-12-21T16:45:00Z",
-    "label": "Slalom · Alta Badia",
-    "who": "Hommes",
-    "tv": "RTS 2",
-    "rid": "131714"
-   },
-   {
     "date": "2026-12-23T16:45:00Z",
     "label": "Slalom · Madonna di Campiglio",
     "who": "Hommes",
@@ -1166,6 +1160,12 @@
     "who": "Hommes",
     "tv": "RTS 2",
     "rid": "131719"
+   },
+   {
+    "date": "2027-01-15",
+    "label": "Super-G · Wengen",
+    "who": "Hommes",
+    "tv": "RTS 2"
    },
    {
     "date": "2026-12-22T16:45:00Z",
