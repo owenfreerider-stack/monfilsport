@@ -1,15 +1,14 @@
 {
  "bayern": {
-  "text": "Upamecano, buteur et gardien de sa cage inviolée, s'impose comme pilier du Bayern après le 2-0 contre Werder Brême. Manuel Neuer vise un retour dans les buts dès janvier après sa blessure au tendon. Le harceleur de Joshua Kimmich, évadé d'un hôpital psychiatrique, a été arrêté chez le joueur.",
-  "at": "2026-12-22T15:55:10Z",
-  "key": "258b95ef69",
-  "n": 6,
+  "text": "Klopp critique la direction du Bayern pour ses déclarations sur la santé de Jamal Musiala, écarté par une blessure musculaire. Manuel Neuer vise un retour dans les buts dès janvier après sa blessure au tendon. Un homme obsédé par Joshua Kimmich s'est introduit à son domicile avant d'être arrêté par la police.",
+  "at": "2026-12-22T17:50:58Z",
+  "key": "e7e06f84ac",
+  "n": 5,
   "ids": [
-   "bayern-13f4481a8b",
+   "bayern-611efee09f",
+   "bayern-e50d02c656",
    "bayern-1e0a9da627",
-   "bayern-364b5e4a12",
    "bayern-0810b61085",
-   "bayern-5df5173414",
    "bayern-8794b7a491"
   ]
  },
@@ -27,17 +26,28 @@
   ]
  },
  "spurs": {
-  "text": "Défaite 2-1 à Anfield face à Liverpool, avec un penalty refusé à Tottenham après une chute de Destiny Udogie suite au contact de Bradley Barcola. Omar Marmoush devrait être acheté pour 50 millions de livres plus 10 millions de bonus, sous réserve du maintien en Premier League. Tottenham, par la voix de Johan Lange, garde une clause de revente de 20 % sur Udogie et un droit de surenchère.",
-  "at": "2026-12-22T15:55:10Z",
-  "key": "d500ac1de7",
-  "n": 6,
+  "text": "Tottenham s'est incliné 2-1 à Anfield face à Liverpool, Van Hecke et Tonali ayant repris leur place dans le onze. Richarlison est proche de rejoindre Trabzonspor pour environ 10 millions de livres. Omar Marmoush devrait être acheté pour 50 millions de livres plus 10 millions de bonus.",
+  "at": "2026-12-22T17:50:58Z",
+  "key": "86faed0efe",
+  "n": 7,
   "ids": [
+   "spurs-7db0799ac5",
    "spurs-bcab69629b",
-   "spurs-8e6c5df4cc",
+   "spurs-156e6202f0",
    "spurs-d5babe14eb",
    "spurs-7960a902d8",
-   "spurs-173554ce49",
+   "spurs-74dd26a588",
    "spurs-5c6e826028"
+  ]
+ },
+ "palace": {
+  "text": "Mateta est ouvert à un départ pour Manchester United en janvier, selon Fabrizio Romano, mais Crystal Palace bloque la vente face à un rival direct. Liverpool a aussi vu une approche pour le joueur. Un match Crystal Palace / Real Sociedad est évoqué, sans autre précision.",
+  "at": "2026-12-22T17:50:58Z",
+  "key": "ec0aa9fee0",
+  "n": 2,
+  "ids": [
+   "palace-75a1b57a86",
+   "palace-a41af2d874"
   ]
  }
 }
