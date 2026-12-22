@@ -1,32 +1,33 @@
 {
  "bayern": {
-  "text": "Olise est conseillé par Trezeguet de rester au Bayern, qui ne recruterait pas d'avant-centre en janvier malgré la blessure de Harry Kane. Le jeune Cassiano Kiala a quitté Gestifute, attirant Chelsea et le Bayern. Saibari s'est remis à l'entraînement avec le ballon.",
-  "at": "2026-12-22T11:50:40Z",
-  "key": "3b35682b93",
+  "text": "Harry Kane étant blessé, le Bayern pourrait renoncer à recruter un nouveau numéro 9 en janvier, selon Bild. Michael Olise est visé par le Real Madrid et le PSG, mais Trezeguet lui conseille de rester au Bayern. Un homme obsédé par Joshua Kimmich s'est présenté à son domicile avant d'être arrêté par la police.",
+  "at": "2026-12-22T13:02:27Z",
+  "key": "b5160b981d",
   "n": 9,
   "ids": [
+   "bayern-5700c64adb",
    "bayern-b2f6d4a6cc",
    "bayern-eb48486e64",
    "bayern-0810b61085",
    "bayern-5df5173414",
    "bayern-8794b7a491",
-   "bayern-4c640973af",
    "bayern-4e3de68e94",
    "bayern-9bfde98b36",
    "bayern-4925ebb4e3"
   ]
  },
  "benfica": {
-  "text": "Benfica abordera la trêve de Noël avec un record de 94 buts en 30 matchs sous Marco Silva, le meilleur bilan offensif de son histoire pour une équipe portugaise. Manchester United et Tottenham suivent Vangelis Pavlidis, auteur de 27 buts, dont un transfert en Premier League est poussé par des intermédiaires. Deux joueurs sont absents pour la réception du Rio Ave.",
-  "at": "2026-12-22T09:58:29Z",
-  "key": "ba2db63dfb",
-  "n": 5,
+  "text": "Benfica s'est imposé 5-2 à Rio Ave avec un doublé de Pavlidis, et reprend provisoirement la tête de la Première Ligue devant le FC Porto. Pavlidis, Echeverri et l'ailier portugais souffrent de blessures, et la mairie de Lisbonne menace un chantier de plusieurs millions au stade de la Luz.",
+  "at": "2026-12-22T13:02:27Z",
+  "key": "0b98020527",
+  "n": 6,
   "ids": [
+   "benfica-e56d5a214c",
    "benfica-277574a2c0",
-   "benfica-c21fa96ab1",
+   "benfica-6bf7f2b1f7",
    "benfica-28eb46c992",
-   "benfica-350e94b56d",
-   "benfica-2f939478d6"
+   "benfica-841c150fd3",
+   "benfica-350e94b56d"
   ]
  },
  "stuttgart": {
@@ -51,6 +52,16 @@
    "spurs-5c6e826028",
    "spurs-2f939478d6",
    "spurs-4c78b6a828"
+  ]
+ },
+ "nl": {
+  "text": "Olli Jokinen n'a pas encore gagné le moindre point avec le HC Bienne : cinq défaites d'affilée depuis son arrivée à la place de Christian Dubé, avec dix buts marqués et vingt-sept encaissés. Blick se demande si le SCB est redevenu prétendant au titre et si les ZSC Lions, favoris, traversent une crise, sans réponse chiffrée.",
+  "at": "2026-12-22T13:02:27Z",
+  "key": "c088ef93cc",
+  "n": 2,
+  "ids": [
+   "nl-808ba3d4bf",
+   "nl-a8350eab62"
   ]
  }
 }
