@@ -1,17 +1,17 @@
 {
  "zsc": {
   "last": {
-   "date": "2026-12-19",
-   "opp": "HC Ambri-Piotta",
+   "date": "2026-12-22",
+   "opp": "EHC Kloten",
    "home": false,
-   "score": "5-6",
-   "result": "D",
+   "score": "4-1",
+   "result": "V",
    "comp": "National League"
   },
   "next": {
-   "date": "2026-12-22T18:45:00Z",
-   "opp": "EHC Kloten",
-   "home": false,
+   "date": "2026-12-23T18:45:00Z",
+   "opp": "EHC Biel-Bienne",
+   "home": true,
    "comp": "National League",
    "tv": "MySports"
   },
@@ -20,9 +20,17 @@
    "D",
    "D",
    "D",
-   "D"
+   "V"
   ],
   "results": [
+   {
+    "date": "2026-12-22T18:45:00Z",
+    "opp": "EHC Kloten",
+    "home": false,
+    "comp": "National League",
+    "score": "4-1",
+    "result": "V"
+   },
    {
     "date": "2026-12-19T18:45:00Z",
     "opp": "HC Ambri-Piotta",
@@ -54,24 +62,9 @@
     "comp": "National League",
     "score": "3-4",
     "result": "D"
-   },
-   {
-    "date": "2026-12-05T18:45:00Z",
-    "opp": "SCL Tigers",
-    "home": true,
-    "comp": "National League",
-    "score": "1-5",
-    "result": "D"
    }
   ],
   "fixtures": [
-   {
-    "date": "2026-12-22T18:45:00Z",
-    "opp": "EHC Kloten",
-    "home": false,
-    "comp": "National League",
-    "tv": "MySports"
-   },
    {
     "date": "2026-12-23T18:45:00Z",
     "opp": "EHC Biel-Bienne",
@@ -97,6 +90,13 @@
     "date": "2027-01-08T18:45:00Z",
     "opp": "HC Lugano",
     "home": true,
+    "comp": "National League",
+    "tv": "MySports"
+   },
+   {
+    "date": "2027-01-09T18:45:00Z",
+    "opp": "Fribourg-Gottéron",
+    "home": false,
     "comp": "National League",
     "tv": "MySports"
    }

@@ -2,7 +2,7 @@
  "bundesliga": {
   "name": "Bundesliga",
   "sport": "foot",
-  "updated": "2026-12-22T20:51:01Z",
+  "updated": "2026-12-22T21:43:45Z",
   "rows": [
    {
     "rank": 1,
@@ -243,7 +243,7 @@
  "premier": {
   "name": "Premier League",
   "sport": "foot",
-  "updated": "2026-12-22T20:51:01Z",
+  "updated": "2026-12-22T21:43:45Z",
   "rows": [
    {
     "rank": 1,
@@ -510,7 +510,7 @@
  "liga_pt": {
   "name": "Liga Portugal",
   "sport": "foot",
-  "updated": "2026-12-22T20:51:01Z",
+  "updated": "2026-12-22T21:43:45Z",
   "rows": [
    {
     "rank": 1,
@@ -751,7 +751,7 @@
  "nl": {
   "name": "National League",
   "sport": "hockey",
-  "updated": "2026-12-22T20:51:01Z",
+  "updated": "2026-12-22T21:43:45Z",
   "rows": [
    {
     "rank": 1,
@@ -760,13 +760,13 @@
     "gp": 31,
     "logo": "https://www.nationalleague.ch/api/teams/101139/logo",
     "pts": 68,
-    "gd": 41,
+    "gd": 42,
     "form": [
      "W",
      "W",
-     "W",
      "OW",
-     "W"
+     "W",
+     "L"
     ],
     "club": "zsc"
    },
@@ -779,11 +779,11 @@
     "pts": 62,
     "gd": 46,
     "form": [
-     "OL",
      "W",
      "W",
      "W",
-     "W"
+     "W",
+     "OL"
     ],
     "club": ""
    },
@@ -798,9 +798,9 @@
     "form": [
      "W",
      "W",
-     "W",
      "L",
-     "W"
+     "W",
+     "OW"
     ],
     "club": ""
    },
@@ -810,14 +810,14 @@
     "short": "HCAP",
     "gp": 32,
     "logo": "https://www.nationalleague.ch/api/teams/101152/logo",
-    "pts": 54,
-    "gd": 8,
+    "pts": 55,
+    "gd": 9,
     "form": [
-     "OW",
      "L",
      "W",
      "W",
-     "L"
+     "L",
+     "W"
     ],
     "club": ""
    },
@@ -862,11 +862,11 @@
     "gp": 32,
     "logo": "https://www.nationalleague.ch/api/teams/101150/logo",
     "pts": 45,
-    "gd": -2,
+    "gd": -3,
     "form": [
-     "OL",
      "L",
      "L",
+     "W",
      "W",
      "W"
     ],
@@ -891,6 +891,23 @@
    },
    {
     "rank": 9,
+    "team": "HC Ajoie",
+    "short": "HCA",
+    "gp": 32,
+    "logo": "https://www.nationalleague.ch/api/teams/103144/logo",
+    "pts": 44,
+    "gd": -7,
+    "form": [
+     "W",
+     "L",
+     "OW",
+     "L",
+     "OW"
+    ],
+    "club": ""
+   },
+   {
+    "rank": 10,
     "team": "Fribourg-Gottéron",
     "short": "FRI",
     "gp": 30,
@@ -907,70 +924,53 @@
     "club": ""
    },
    {
-    "rank": 10,
-    "team": "HC Ajoie",
-    "short": "HCA",
-    "gp": 32,
-    "logo": "https://www.nationalleague.ch/api/teams/103144/logo",
-    "pts": 43,
-    "gd": -8,
-    "form": [
-     "OW",
-     "W",
-     "L",
-     "OW",
-     "L"
-    ],
-    "club": ""
-   },
-   {
     "rank": 11,
     "team": "SCRJ Lakers",
     "short": "SCRJ",
     "gp": 32,
     "logo": "https://www.nationalleague.ch/api/teams/101060/logo",
     "pts": 36,
-    "gd": -24,
+    "gd": -25,
     "form": [
-     "L",
      "W",
      "OL",
      "OL",
-     "L"
-    ],
-    "club": ""
-   },
-   {
-    "rank": 12,
-    "team": "EHC Kloten",
-    "short": "EHCK",
-    "gp": 32,
-    "logo": "https://www.nationalleague.ch/api/teams/101149/logo",
-    "pts": 33,
-    "gd": -36,
-    "form": [
-     "L",
-     "W",
-     "L",
      "L",
      "W"
     ],
     "club": ""
    },
    {
-    "rank": 13,
+    "rank": 12,
     "team": "HC Davos",
     "short": "HCD",
     "gp": 31,
     "logo": "https://www.nationalleague.ch/api/teams/101151/logo",
-    "pts": 33,
-    "gd": -22,
+    "pts": 35,
+    "gd": -20,
     "form": [
      "L",
      "L",
      "L",
      "L",
      "L"
+    ],
+    "club": ""
+   },
+   {
+    "rank": 13,
+    "team": "EHC Kloten",
+    "short": "EHCK",
+    "gp": 32,
+    "logo": "https://www.nationalleague.ch/api/teams/101149/logo",
+    "pts": 33,
+    "gd": -37,
+    "form": [
+     "W",
+     "L",
+     "L",
+     "W",
+     "OL"
     ],
     "club": ""
    },
@@ -980,13 +980,13 @@
     "short": "EHCB",
     "gp": 30,
     "logo": "https://www.nationalleague.ch/api/teams/102128/logo",
-    "pts": 29,
-    "gd": -30,
+    "pts": 28,
+    "gd": -32,
     "form": [
-     "L",
      "L",
      "W",
      "OL",
+     "L",
      "L"
     ],
     "club": ""
@@ -996,7 +996,7 @@
  "challenge": {
   "name": "Challenge League",
   "sport": "foot",
-  "updated": "2026-12-22T20:51:01Z",
+  "updated": "2026-12-22T21:43:45Z",
   "rows": [
    {
     "team": "Lausanne Ouchy",
@@ -1596,7 +1596,7 @@
   "info": "Après 12 courses sur 40 (dernière le 21.12.)",
   "name": "Coupe du monde · Hommes",
   "sport": "ski",
-  "updated": "2026-12-22T20:51:01Z"
+  "updated": "2026-12-22T21:43:45Z"
  },
  "ski_W": {
   "disc": {
@@ -2064,12 +2064,12 @@
   "info": "Après 10 courses sur 37 (dernière le 22.12.)",
   "name": "Coupe du monde · Femmes",
   "sport": "ski",
-  "updated": "2026-12-22T20:51:01Z"
+  "updated": "2026-12-22T21:43:45Z"
  },
  "ucl": {
   "name": "Ligue des champions",
   "sport": "foot",
-  "updated": "2026-12-22T20:51:01Z",
+  "updated": "2026-12-22T21:43:45Z",
   "rows": [
    {
     "rank": 1,
@@ -2544,7 +2544,7 @@
  "uel": {
   "name": "Ligue Europa",
   "sport": "foot",
-  "updated": "2026-12-22T20:51:01Z",
+  "updated": "2026-12-22T21:43:45Z",
   "rows": [
    {
     "rank": 1,
