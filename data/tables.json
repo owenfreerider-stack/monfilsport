@@ -2,7 +2,7 @@
  "bundesliga": {
   "name": "Bundesliga",
   "sport": "foot",
-  "updated": "2026-12-22T18:57:32Z",
+  "updated": "2026-12-22T20:01:55Z",
   "rows": [
    {
     "rank": 1,
@@ -243,7 +243,7 @@
  "premier": {
   "name": "Premier League",
   "sport": "foot",
-  "updated": "2026-12-22T18:57:32Z",
+  "updated": "2026-12-22T20:01:55Z",
   "rows": [
    {
     "rank": 1,
@@ -510,7 +510,7 @@
  "liga_pt": {
   "name": "Liga Portugal",
   "sport": "foot",
-  "updated": "2026-12-22T18:57:32Z",
+  "updated": "2026-12-22T20:01:55Z",
   "rows": [
    {
     "rank": 1,
@@ -751,7 +751,7 @@
  "nl": {
   "name": "National League",
   "sport": "hockey",
-  "updated": "2026-12-22T18:57:32Z",
+  "updated": "2026-12-22T20:01:55Z",
   "rows": [
    {
     "rank": 1,
@@ -777,7 +777,7 @@
     "gp": 28,
     "logo": "https://www.nationalleague.ch/api/teams/101144/logo",
     "pts": 62,
-    "gd": 44,
+    "gd": 46,
     "form": [
      "OL",
      "W",
@@ -794,7 +794,7 @@
     "gp": 31,
     "logo": "https://www.nationalleague.ch/api/teams/102126/logo",
     "pts": 61,
-    "gd": 17,
+    "gd": 15,
     "form": [
      "W",
      "W",
@@ -810,8 +810,8 @@
     "short": "HCAP",
     "gp": 32,
     "logo": "https://www.nationalleague.ch/api/teams/101152/logo",
-    "pts": 53,
-    "gd": 7,
+    "pts": 54,
+    "gd": 8,
     "form": [
      "OW",
      "L",
@@ -857,12 +857,29 @@
    },
    {
     "rank": 7,
+    "team": "HC Ajoie",
+    "short": "HCA",
+    "gp": 32,
+    "logo": "https://www.nationalleague.ch/api/teams/103144/logo",
+    "pts": 45,
+    "gd": -7,
+    "form": [
+     "OW",
+     "W",
+     "L",
+     "OW",
+     "L"
+    ],
+    "club": ""
+   },
+   {
+    "rank": 8,
     "team": "HC Lugano",
     "short": "HCL",
     "gp": 32,
     "logo": "https://www.nationalleague.ch/api/teams/101150/logo",
-    "pts": 47,
-    "gd": -1,
+    "pts": 45,
+    "gd": -2,
     "form": [
      "OL",
      "L",
@@ -873,7 +890,7 @@
     "club": ""
    },
    {
-    "rank": 8,
+    "rank": 9,
     "team": "Lausanne HC",
     "short": "LHC",
     "gp": 31,
@@ -890,7 +907,7 @@
     "club": "lhc"
    },
    {
-    "rank": 9,
+    "rank": 10,
     "team": "Fribourg-Gottéron",
     "short": "FRI",
     "gp": 30,
@@ -907,30 +924,13 @@
     "club": ""
    },
    {
-    "rank": 10,
-    "team": "HC Ajoie",
-    "short": "HCA",
-    "gp": 32,
-    "logo": "https://www.nationalleague.ch/api/teams/103144/logo",
-    "pts": 43,
-    "gd": -8,
-    "form": [
-     "OW",
-     "W",
-     "L",
-     "OW",
-     "L"
-    ],
-    "club": ""
-   },
-   {
     "rank": 11,
     "team": "SCRJ Lakers",
     "short": "SCRJ",
     "gp": 32,
     "logo": "https://www.nationalleague.ch/api/teams/101060/logo",
-    "pts": 36,
-    "gd": -24,
+    "pts": 35,
+    "gd": -25,
     "form": [
      "L",
      "W",
@@ -963,8 +963,8 @@
     "short": "HCD",
     "gp": 31,
     "logo": "https://www.nationalleague.ch/api/teams/101151/logo",
-    "pts": 33,
-    "gd": -22,
+    "pts": 32,
+    "gd": -23,
     "form": [
      "L",
      "L",
@@ -980,8 +980,8 @@
     "short": "EHCB",
     "gp": 30,
     "logo": "https://www.nationalleague.ch/api/teams/102128/logo",
-    "pts": 29,
-    "gd": -30,
+    "pts": 31,
+    "gd": -29,
     "form": [
      "L",
      "L",
@@ -996,7 +996,7 @@
  "challenge": {
   "name": "Challenge League",
   "sport": "foot",
-  "updated": "2026-12-22T18:57:32Z",
+  "updated": "2026-12-22T20:01:55Z",
   "rows": [
    {
     "team": "Lausanne Ouchy",
@@ -1596,7 +1596,7 @@
   "info": "Après 12 courses sur 40 (dernière le 21.12.)",
   "name": "Coupe du monde · Hommes",
   "sport": "ski",
-  "updated": "2026-12-22T18:57:32Z"
+  "updated": "2026-12-22T20:01:55Z"
  },
  "ski_W": {
   "disc": {
@@ -2064,12 +2064,12 @@
   "info": "Après 9 courses sur 37 (dernière le 18.12.)",
   "name": "Coupe du monde · Femmes",
   "sport": "ski",
-  "updated": "2026-12-22T18:57:32Z"
+  "updated": "2026-12-22T20:01:55Z"
  },
  "ucl": {
   "name": "Ligue des champions",
   "sport": "foot",
-  "updated": "2026-12-22T18:57:32Z",
+  "updated": "2026-12-22T20:01:55Z",
   "rows": [
    {
     "rank": 1,
@@ -2544,7 +2544,7 @@
  "uel": {
   "name": "Ligue Europa",
   "sport": "foot",
-  "updated": "2026-12-22T18:57:32Z",
+  "updated": "2026-12-22T20:01:55Z",
   "rows": [
    {
     "rank": 1,
