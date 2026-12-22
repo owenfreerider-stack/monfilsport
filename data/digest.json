@@ -1,57 +1,67 @@
 {
  "bayern": {
-  "text": "Manuel Neuer vise un retour dans les buts du Bayern dès janvier, après sa blessure au tendon. Le défenseur Cassiano Kiala, 17 ans, a quitté Gestifute, l'agence de Jorge Mendes, et plusieurs agents se disputent désormais sa gestion. Chelsea et le Bayern viseraient ce prodige brésilien.",
-  "at": "2026-12-22T21:44:02Z",
-  "key": "4f0d5192fe",
+  "text": "Jonathan Tah perd sa place de titulaire au Bayern au profit de Minjae Kim, préféré par Vincent Kompany lors du succès 2-0 contre Werder Brême. Manuel Neuer, blessé depuis début novembre, vise un retour dans les buts dès janvier, mais Kompany reste prudent. Une ancienne gloire du football français conseille à Michael Olise de rester au Bayern.",
+  "at": "2026-12-22T23:49:59Z",
+  "key": "6759cfb82f",
   "n": 3,
   "ids": [
-   "bayern-e50d02c656",
-   "bayern-1e0a9da627",
-   "bayern-0810b61085"
+   "bayern-7ea906bad3",
+   "bayern-c27c0943f9",
+   "bayern-e50d02c656"
   ]
  },
  "benfica": {
-  "text": "Benfica s'est imposé 5-2 contre Rio Ave, Pavlidis signant un doublé, et prend provisoirement la tête de la Première Ligue devant le FC Porto. Pavlidis, Echeverri et l'ailier portugais sont touchés par des blessures. Une rumeur évoque un départ de Gustavo Varela du Monza pour 10 millions d'euros.",
-  "at": "2026-12-22T15:55:10Z",
-  "key": "dba17afc72",
-  "n": 5,
+  "text": "Benfica a battu Rio Ave 5-2 et place provisoirement Porto en tête de la Liga Portugal, avec un record de 94 buts en 30 matchs. Pavlidis a marqué deux fois. Selon Tuttomercatoweb, Gustavo Varela pourrait quitter Monza pour 10 millions d'euros en cas de relégation.",
+  "at": "2026-12-22T23:49:59Z",
+  "key": "34b227ef32",
+  "n": 3,
   "ids": [
    "benfica-e56d5a214c",
-   "benfica-277574a2c0",
-   "benfica-6bf7f2b1f7",
-   "benfica-28eb46c992",
-   "benfica-841c150fd3"
+   "benfica-f0eadd9dcd",
+   "benfica-277574a2c0"
   ]
  },
  "spurs": {
-  "text": "De Zerbi réclame quatre recrues après cinq victoires en six matchs, qui lui ont valu le titre de manager du mois de novembre de Premier League. Van de Ven et Barcola risquent une suspension avant Anfield, un carton jaune de plus suffisant. Van Hecke, revenu de blessure, a joué à Anfield, où Tonali a aussi retrouvé le onze de départ.",
-  "at": "2026-12-22T21:44:02Z",
-  "key": "3dd6ca6992",
-  "n": 3,
+  "text": "Penalty refusé à Anfield : Tottenham s'est incliné 2-1 à Liverpool, De Zerbi refuse de faire simuler ses joueurs pour obtenir un penalty. Van Hecke est revenu de blessure, et De Zerbi réclame quatre recrues après cinq victoires en six matchs.",
+  "at": "2026-12-22T23:49:59Z",
+  "key": "2888efe08e",
+  "n": 4,
   "ids": [
+   "spurs-c2bfd782c7",
+   "spurs-bcab69629b",
    "spurs-d5babe14eb",
-   "spurs-dffaa5a5f8",
    "spurs-74dd26a588"
   ]
  },
  "palace": {
-  "text": "Mateta est ouvert à un départ pour Manchester United en janvier, selon Fabrizio Romano, mais Crystal Palace bloque la vente face à un rival direct. Liverpool a aussi vu une approche pour le joueur. Un match Crystal Palace / Real Sociedad est évoqué, sans autre précision.",
-  "at": "2026-12-22T17:50:58Z",
-  "key": "ec0aa9fee0",
+  "text": "Crystal Palace cible Michael Keane, défenseur d'Everton de 33 ans, disponible pour environ 3 millions de livres dès janvier pour lutter contre la relégation. Selon des rumeurs, le club anglais serait aussi intéressé par Sané, avec un budget de 10 à 15 millions de livres, alors que Galatasaray serait prêt à conclure.",
+  "at": "2026-12-22T23:49:59Z",
+  "key": "63be37517d",
   "n": 2,
   "ids": [
-   "palace-75a1b57a86",
-   "palace-a41af2d874"
+   "palace-200c4f0525",
+   "palace-18576457e8"
   ]
  },
  "nl": {
-  "text": "Ajoie a battu Rapperswil-Jona aux tirs au but après un 4-4, Logan Brown signant un doublé. Ajoie a prolongé Daniel Carr jusqu'en 2027/28. Thermell reste assistant des SCL Young Tigers, responsable du développement des gardiens.",
-  "at": "2026-12-22T21:44:02Z",
-  "key": "56d873f4e0",
+  "text": "Jeff Skinner (HC Bienne) s'est exprimé dans une interview publiée par la RTS, dont le contenu n'est pas détaillé. Selon Blick, le HC Ajoie garde deux joueurs importés pour la suite de la saison. Thermell reste assistant des SCL Tigers, le club misant sur la continuité.",
+  "at": "2026-12-22T23:49:59Z",
+  "key": "39e22a57bf",
+  "n": 3,
+  "ids": [
+   "nl-8ef198c699",
+   "nl-8ac2ff614d",
+   "nl-b6729c1d51"
+  ]
+ },
+ "zsc": {
+  "text": "Les ZSC Lions ont mis fin à leur série de cinq défaites en battant Kloten dans le derby zurichois, Denis Malgin se réjouissant de cette victoire. Le club reste toutefois sous la menace d'un décembre sans succès, après cinq revers dont une défaite 6-5 à Ambri, avec deux dernières chances pour l'éviter.",
+  "at": "2026-12-22T23:49:59Z",
+  "key": "19bebbc4cd",
   "n": 2,
   "ids": [
-   "nl-cae12ca3c6",
-   "nl-b6729c1d51"
+   "zsc-907ded887a",
+   "zsc-cd67f7e71a"
   ]
  }
 }
