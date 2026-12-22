@@ -207,27 +207,27 @@
    ]
   },
   "Femmes": {
-   "rid": "131604",
-   "date": "2026-12-18T09:30:00Z",
-   "label": "Super-G · Saint-Moritz",
+   "rid": "131607",
+   "date": "2026-12-22T16:45:00Z",
+   "label": "Slalom · Courchevel",
    "podium": [
     {
      "rank": 1,
-     "name": "Lauren Macuga",
-     "nat": "USA",
-     "time": "1:15.52"
+     "name": "Lara Colturi",
+     "nat": "ALB",
+     "time": "1:36.12"
     },
     {
      "rank": 2,
-     "name": "Cornelia Huetter",
-     "nat": "AUT",
-     "time": "+0.35"
+     "name": "Camille Rast",
+     "nat": "SUI",
+     "time": "+1.07"
     },
     {
      "rank": 3,
-     "name": "Sofia Goggia",
-     "nat": "ITA",
-     "time": "+0.64"
+     "name": "Katharina Truppe",
+     "nat": "AUT",
+     "time": "+1.15"
     }
    ]
   }

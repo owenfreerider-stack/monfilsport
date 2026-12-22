@@ -2,7 +2,7 @@
  "bundesliga": {
   "name": "Bundesliga",
   "sport": "foot",
-  "updated": "2026-12-22T20:01:55Z",
+  "updated": "2026-12-22T20:51:01Z",
   "rows": [
    {
     "rank": 1,
@@ -243,7 +243,7 @@
  "premier": {
   "name": "Premier League",
   "sport": "foot",
-  "updated": "2026-12-22T20:01:55Z",
+  "updated": "2026-12-22T20:51:01Z",
   "rows": [
    {
     "rank": 1,
@@ -510,7 +510,7 @@
  "liga_pt": {
   "name": "Liga Portugal",
   "sport": "foot",
-  "updated": "2026-12-22T20:01:55Z",
+  "updated": "2026-12-22T20:51:01Z",
   "rows": [
    {
     "rank": 1,
@@ -579,6 +579,19 @@
    },
    {
     "rank": 6,
+    "team": "Braga",
+    "short": "SCB",
+    "gp": 15,
+    "w": 7,
+    "d": 3,
+    "l": 5,
+    "gd": 3,
+    "pts": 24,
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
+    "club": ""
+   },
+   {
+    "rank": 7,
     "team": "Arouca",
     "short": "FCA",
     "gp": 15,
@@ -591,27 +604,14 @@
     "club": ""
    },
    {
-    "rank": 7,
-    "team": "Braga",
-    "short": "SCB",
-    "gp": 14,
-    "w": 6,
-    "d": 3,
-    "l": 5,
-    "gd": 2,
-    "pts": 21,
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2994.png",
-    "club": ""
-   },
-   {
     "rank": 8,
     "team": "Académico de Viseu",
     "short": "ACV",
-    "gp": 14,
+    "gp": 15,
     "w": 6,
     "d": 3,
-    "l": 5,
-    "gd": -1,
+    "l": 6,
+    "gd": -2,
     "pts": 21,
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21607.png",
     "club": ""
@@ -751,7 +751,7 @@
  "nl": {
   "name": "National League",
   "sport": "hockey",
-  "updated": "2026-12-22T20:01:55Z",
+  "updated": "2026-12-22T20:51:01Z",
   "rows": [
    {
     "rank": 1,
@@ -759,8 +759,8 @@
     "short": "ZSC",
     "gp": 31,
     "logo": "https://www.nationalleague.ch/api/teams/101139/logo",
-    "pts": 66,
-    "gd": 39,
+    "pts": 68,
+    "gd": 41,
     "form": [
      "W",
      "W",
@@ -857,23 +857,6 @@
    },
    {
     "rank": 7,
-    "team": "HC Ajoie",
-    "short": "HCA",
-    "gp": 32,
-    "logo": "https://www.nationalleague.ch/api/teams/103144/logo",
-    "pts": 45,
-    "gd": -7,
-    "form": [
-     "OW",
-     "W",
-     "L",
-     "OW",
-     "L"
-    ],
-    "club": ""
-   },
-   {
-    "rank": 8,
     "team": "HC Lugano",
     "short": "HCL",
     "gp": 32,
@@ -890,7 +873,7 @@
     "club": ""
    },
    {
-    "rank": 9,
+    "rank": 8,
     "team": "Lausanne HC",
     "short": "LHC",
     "gp": 31,
@@ -907,7 +890,7 @@
     "club": "lhc"
    },
    {
-    "rank": 10,
+    "rank": 9,
     "team": "Fribourg-Gottéron",
     "short": "FRI",
     "gp": 30,
@@ -924,13 +907,30 @@
     "club": ""
    },
    {
+    "rank": 10,
+    "team": "HC Ajoie",
+    "short": "HCA",
+    "gp": 32,
+    "logo": "https://www.nationalleague.ch/api/teams/103144/logo",
+    "pts": 43,
+    "gd": -8,
+    "form": [
+     "OW",
+     "W",
+     "L",
+     "OW",
+     "L"
+    ],
+    "club": ""
+   },
+   {
     "rank": 11,
     "team": "SCRJ Lakers",
     "short": "SCRJ",
     "gp": 32,
     "logo": "https://www.nationalleague.ch/api/teams/101060/logo",
-    "pts": 35,
-    "gd": -25,
+    "pts": 36,
+    "gd": -24,
     "form": [
      "L",
      "W",
@@ -946,8 +946,8 @@
     "short": "EHCK",
     "gp": 32,
     "logo": "https://www.nationalleague.ch/api/teams/101149/logo",
-    "pts": 34,
-    "gd": -34,
+    "pts": 33,
+    "gd": -36,
     "form": [
      "L",
      "W",
@@ -963,8 +963,8 @@
     "short": "HCD",
     "gp": 31,
     "logo": "https://www.nationalleague.ch/api/teams/101151/logo",
-    "pts": 32,
-    "gd": -23,
+    "pts": 33,
+    "gd": -22,
     "form": [
      "L",
      "L",
@@ -980,8 +980,8 @@
     "short": "EHCB",
     "gp": 30,
     "logo": "https://www.nationalleague.ch/api/teams/102128/logo",
-    "pts": 31,
-    "gd": -29,
+    "pts": 29,
+    "gd": -30,
     "form": [
      "L",
      "L",
@@ -996,7 +996,7 @@
  "challenge": {
   "name": "Challenge League",
   "sport": "foot",
-  "updated": "2026-12-22T20:01:55Z",
+  "updated": "2026-12-22T20:51:01Z",
   "rows": [
    {
     "team": "Lausanne Ouchy",
@@ -1596,7 +1596,7 @@
   "info": "Après 12 courses sur 40 (dernière le 21.12.)",
   "name": "Coupe du monde · Hommes",
   "sport": "ski",
-  "updated": "2026-12-22T20:01:55Z"
+  "updated": "2026-12-22T20:51:01Z"
  },
  "ski_W": {
   "disc": {
@@ -1605,91 +1605,91 @@
      "rank": 1,
      "name": "Lara Colturi",
      "nat": "ALB",
-     "pts": 366
+     "pts": 466
     },
     {
      "rank": 2,
      "name": "Emma Aicher",
      "nat": "GER",
-     "pts": 290
+     "pts": 340
     },
     {
      "rank": 3,
+     "name": "Camille Rast",
+     "nat": "SUI",
+     "pts": 334
+    },
+    {
+     "rank": 4,
      "name": "Cornelia Huetter",
      "nat": "AUT",
      "pts": 280
     },
     {
-     "rank": 4,
+     "rank": 5,
      "name": "Sofia Goggia",
      "nat": "ITA",
      "pts": 279
     },
     {
-     "rank": 5,
-     "name": "Camille Rast",
-     "nat": "SUI",
-     "pts": 254
+     "rank": 6,
+     "name": "Paula Moltzan",
+     "nat": "USA",
+     "pts": 233
     },
     {
-     "rank": 6,
+     "rank": 7,
      "name": "Mikaela Shiffrin",
      "nat": "USA",
      "pts": 231
     },
     {
-     "rank": 6,
+     "rank": 7,
      "name": "Sara Hector",
      "nat": "SWE",
      "pts": 231
     },
     {
-     "rank": 8,
+     "rank": 9,
      "name": "Alice Robinson",
      "nat": "NZL",
      "pts": 219
     },
     {
-     "rank": 9,
-     "name": "Paula Moltzan",
-     "nat": "USA",
-     "pts": 204
+     "rank": 10,
+     "name": "Zrinka Ljutic",
+     "nat": "CRO",
+     "pts": 214
     },
     {
-     "rank": 10,
+     "rank": 11,
      "name": "Marta Bassino",
      "nat": "ITA",
      "pts": 185
     },
     {
-     "rank": 11,
+     "rank": 12,
+     "name": "Anna Swenn Larsson",
+     "nat": "SWE",
+     "pts": 182
+    },
+    {
+     "rank": 13,
      "name": "A J Hurt",
      "nat": "USA",
      "pts": 181
     },
     {
-     "rank": 12,
-     "name": "Zrinka Ljutic",
-     "nat": "CRO",
-     "pts": 174
-    },
-    {
-     "rank": 13,
-     "name": "Ester Ledecka",
-     "nat": "CZE",
-     "pts": 159
-    },
-    {
      "rank": 14,
-     "name": "Laura Pirovano",
-     "nat": "ITA",
-     "pts": 157
+     "name": "Katharina Truppe",
+     "nat": "AUT",
+     "pts": 170
     },
     {
      "rank": 15,
-     "name": "Corinne Suter",
-     "nat": "SUI",
-     "pts": 140
+     "name": "Ester Ledecka",
+     "nat": "CZE",
+     "pts": 159
     }
    ],
    "SL": [
@@ -1697,91 +1697,91 @@
      "rank": 1,
      "name": "Lara Colturi",
      "nat": "ALB",
-     "pts": 260
+     "pts": 360
     },
     {
      "rank": 2,
      "name": "Camille Rast",
      "nat": "SUI",
-     "pts": 169
+     "pts": 249
     },
     {
      "rank": 3,
      "name": "Emma Aicher",
      "nat": "GER",
-     "pts": 168
+     "pts": 218
     },
     {
      "rank": 4,
+     "name": "Anna Swenn Larsson",
+     "nat": "SWE",
+     "pts": 182
+    },
+    {
+     "rank": 5,
+     "name": "Katharina Truppe",
+     "nat": "AUT",
+     "pts": 170
+    },
+    {
+     "rank": 6,
      "name": "Sara Hector",
      "nat": "SWE",
      "pts": 145
     },
     {
-     "rank": 5,
-     "name": "Anna Swenn Larsson",
-     "nat": "SWE",
-     "pts": 137
-    },
-    {
-     "rank": 6,
-     "name": "Katharina Truppe",
-     "nat": "AUT",
-     "pts": 110
-    },
-    {
      "rank": 7,
      "name": "Zrinka Ljutic",
      "nat": "CRO",
-     "pts": 100
+     "pts": 140
     },
     {
      "rank": 8,
+     "name": "Marion Chevrier",
+     "nat": "FRA",
+     "pts": 122
+    },
+    {
+     "rank": 9,
      "name": "A J Hurt",
      "nat": "USA",
      "pts": 95
     },
     {
-     "rank": 9,
+     "rank": 10,
      "name": "Hanna Aronsson Elfman",
      "nat": "SWE",
      "pts": 94
     },
     {
-     "rank": 10,
-     "name": "Marion Chevrier",
-     "nat": "FRA",
-     "pts": 86
-    },
-    {
      "rank": 11,
-     "name": "Marie Lamure",
-     "nat": "FRA",
-     "pts": 69
-    },
-    {
-     "rank": 12,
-     "name": "Mikaela Shiffrin",
-     "nat": "USA",
-     "pts": 60
+     "name": "Dzenifera Germane",
+     "nat": "LAT",
+     "pts": 86
     },
     {
      "rank": 12,
      "name": "Lara Della Mea",
      "nat": "ITA",
-     "pts": 60
+     "pts": 84
+    },
+    {
+     "rank": 13,
+     "name": "Marie Lamure",
+     "nat": "FRA",
+     "pts": 79
     },
     {
      "rank": 14,
-     "name": "Dzenifera Germane",
-     "nat": "LAT",
-     "pts": 57
+     "name": "Paula Moltzan",
+     "nat": "USA",
+     "pts": 73
     },
     {
      "rank": 15,
-     "name": "Neja Dvornik",
-     "nat": "SLO",
-     "pts": 45
+     "name": "Lena Duerr",
+     "nat": "GER",
+     "pts": 72
     }
    ],
    "GS": [
@@ -2061,15 +2061,15 @@
     }
    ]
   },
-  "info": "Après 9 courses sur 37 (dernière le 18.12.)",
+  "info": "Après 10 courses sur 37 (dernière le 22.12.)",
   "name": "Coupe du monde · Femmes",
   "sport": "ski",
-  "updated": "2026-12-22T20:01:55Z"
+  "updated": "2026-12-22T20:51:01Z"
  },
  "ucl": {
   "name": "Ligue des champions",
   "sport": "foot",
-  "updated": "2026-12-22T20:01:55Z",
+  "updated": "2026-12-22T20:51:01Z",
   "rows": [
    {
     "rank": 1,
@@ -2544,7 +2544,7 @@
  "uel": {
   "name": "Ligue Europa",
   "sport": "foot",
-  "updated": "2026-12-22T20:01:55Z",
+  "updated": "2026-12-22T20:51:01Z",
   "rows": [
    {
     "rank": 1,
