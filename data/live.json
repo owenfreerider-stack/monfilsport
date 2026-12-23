@@ -4,23 +4,23 @@
   "away": "HC Ajoie",
   "h": 0,
   "a": 5,
-  "state": "in",
-  "status": "thirdThirdRunning",
+  "state": "post",
+  "status": "finished",
   "ot": false,
   "so": false,
   "date": "2026-12-23T18:45:00Z",
-  "at": "2026-12-23T20:48:03Z"
+  "at": "2026-12-23T21:20:56Z"
  },
  "zsc": {
   "home": "ZSC Lions",
   "away": "EHC Biel-Bienne",
-  "h": 2,
-  "a": 3,
-  "state": "in",
-  "status": "thirdThirdRunning",
-  "ot": false,
+  "h": 3,
+  "a": 4,
+  "state": "post",
+  "status": "finished",
+  "ot": true,
   "so": false,
   "date": "2026-12-23T18:45:00Z",
-  "at": "2026-12-23T20:48:03Z"
+  "at": "2026-12-23T21:20:56Z"
  }
 }
