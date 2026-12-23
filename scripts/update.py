@@ -1731,6 +1731,7 @@ def ai_rewrite(news, cache, teams, limit=30):
         limit = min(limit, 25)  # Gemini gratuit : ~25 news par passage, une toutes les 4 s
     names = {t["id"]: t["name"] for t in teams}
     done = errs = 0
+    triage = []
     cutoff = (datetime.now(timezone.utc) - timedelta(hours=48)).strftime("%Y-%m-%dT%H:%M")
     for d in sorted(news, key=lambda x: x.get("date", ""), reverse=True):  # les plus recentes d'abord
         if d.get("date", "") < cutoff:
@@ -1768,8 +1769,17 @@ def ai_rewrite(news, cache, teams, limit=30):
                             break
                 if c:
                     break
+        important = d.get("cat") in ("transfert", "blessure", "match") or nm >= 1 or vague_title(d["title"])  # vrai fait, 2 journaux+, ou titre vague
         if c and int(c.get("b", 1)) < bucket and not c.get("drop"):
             c = None  # de nouveaux journaux se sont ajoutes : un resume plus complet vaut la peine
+        if c and c.get("light") and important:
+            c = None  # la petite news est devenue importante : resume complet
+        if not c and not important:
+            triage.append((d, key))  # mode economique : petite news -> simple tri en lot (garder ou non), pas de resume
+            continue
+        if c and c.get("light"):
+            d["ai"], d["aiv"], d["aib"] = key, 2, 1
+            continue
         if c:  # deja paye lors d'un passage precedent (la news a ete reconstruite) : on reprend la reponse gratuitement
             d["ai"], d["aiv"], d["aib"] = key, 2, max(bucket, int(c.get("b", 1)))
             if c.get("drop"):
@@ -1838,9 +1848,53 @@ def ai_rewrite(news, cache, teams, limit=30):
             if len(parts) > 1:
                 d["mix"] = AI_CACHE[key]["m"] = len(parts)
         time.sleep(0.3 if AI_KEY else 4)
-    print(f"IA ({'Claude' if AI_KEY else 'Gemini ' + (GEM_MODELS[0] if GEM_MODELS else '?')}): {done} news reecrites"
-          f" (jetons lus {AI_STATE.get('in', 0)}, ecrits {AI_STATE.get('out', 0)})")
+    light = triage_small(triage, names) if triage and not AI_STATE["blocked"] else 0
+    print(f"IA ({'Claude' if AI_KEY else 'Gemini ' + (GEM_MODELS[0] if GEM_MODELS else '?')}): {done} news reecrites,"
+          f" {light} petites news triees (jetons lus {AI_STATE.get('in', 0)}, ecrits {AI_STATE.get('out', 0)})")
     return [d for d in news if not d.get("drop")]
+
+TRIAGE_PROMPT = """Date du jour : {today}. Voici de petites news de sport, numerotees, avec le club suivi entre crochets.
+On ne garde que ce qui concerne l'equipe premiere MASCULINE actuelle du club (ou, pour le ski, les skieurs pros de Coupe
+du monde, hommes et femmes). A retirer : equipe feminine ou jeunes, ancien joueur, autre sport, fait divers de la ville
+(circulation, police, metro...), pages sans info (« dernieres actualites », « informations sur le jeu », statistiques),
+vieilles infos republiees, para-ski, coupe d'Europe, juniors.
+
+{items}
+
+Reponds uniquement avec un objet JSON : {{"retirer": [numeros des news a retirer]}} ({{"retirer": []}} si tout est bon)."""
+
+def triage_small(items, names):
+    """Mode economique : les petites news (pas de transfert, blessure, match, une seule source) sont triees en un
+    seul appel pour 40 (titres seulement), au lieu d'un resume chacune."""
+    n = 0
+    for k in range(0, len(items), 40):
+        chunk = items[k:k + 40]
+        lines = "\n".join(f"{i + 1}. [{names.get(d['team'], d['team'])}] {d.get('orig') or d['title']}"
+                          for i, (d, _) in enumerate(chunk))
+        try:
+            r = ai_call(TRIAGE_PROMPT.format(today=datetime.now(timezone.utc).strftime("%d.%m.%Y"), items=lines))
+        except AIBusy:
+            AI_STATE["blocked"] = True
+            break
+        except Exception as e:
+            print(f"  ! tri des petites news: {e}", file=sys.stderr)
+            continue
+        out = set()
+        for x in (r or {}).get("retirer", []) if isinstance(r, dict) else []:
+            try:
+                out.add(int(x) - 1)
+            except Exception:
+                pass
+        today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+        for i, (d, key) in enumerate(chunk):
+            AI_CACHE[key] = {"at": today, "b": 1, "light": 1}
+            d["ai"], d["aiv"], d["aib"] = key, 2, 1
+            if i in out:
+                AI_CACHE[key]["drop"] = 1
+                d["drop"] = 1
+                print(f"  - retire (tri IA): {d['title'][:80]}")
+        n += len(chunk)
+    return n
 
 DEDUPE_PROMPT = """Voici des news recentes sur {team}, numerotees :
 
