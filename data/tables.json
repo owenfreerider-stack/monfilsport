@@ -2,7 +2,7 @@
  "bundesliga": {
   "name": "Bundesliga",
   "sport": "foot",
-  "updated": "2026-12-23T18:58:50Z",
+  "updated": "2026-12-23T19:54:13Z",
   "rows": [
    {
     "rank": 1,
@@ -243,7 +243,7 @@
  "premier": {
   "name": "Premier League",
   "sport": "foot",
-  "updated": "2026-12-23T18:58:50Z",
+  "updated": "2026-12-23T19:54:13Z",
   "rows": [
    {
     "rank": 1,
@@ -510,7 +510,7 @@
  "liga_pt": {
   "name": "Liga Portugal",
   "sport": "foot",
-  "updated": "2026-12-23T18:58:50Z",
+  "updated": "2026-12-23T19:54:13Z",
   "rows": [
    {
     "rank": 1,
@@ -751,7 +751,7 @@
  "nl": {
   "name": "National League",
   "sport": "hockey",
-  "updated": "2026-12-23T18:58:50Z",
+  "updated": "2026-12-23T19:54:13Z",
   "rows": [
    {
     "rank": 1,
@@ -776,8 +776,8 @@
     "short": "EVZ",
     "gp": 29,
     "logo": "https://www.nationalleague.ch/api/teams/101144/logo",
-    "pts": 63,
-    "gd": 46,
+    "pts": 65,
+    "gd": 47,
     "form": [
      "W",
      "W",
@@ -793,8 +793,8 @@
     "short": "SCB",
     "gp": 32,
     "logo": "https://www.nationalleague.ch/api/teams/102126/logo",
-    "pts": 62,
-    "gd": 15,
+    "pts": 64,
+    "gd": 16,
     "form": [
      "W",
      "W",
@@ -811,7 +811,7 @@
     "gp": 33,
     "logo": "https://www.nationalleague.ch/api/teams/101152/logo",
     "pts": 58,
-    "gd": 10,
+    "gd": 13,
     "form": [
      "L",
      "W",
@@ -827,8 +827,8 @@
     "short": "SCL",
     "gp": 34,
     "logo": "https://www.nationalleague.ch/api/teams/102127/logo",
-    "pts": 51,
-    "gd": 18,
+    "pts": 52,
+    "gd": 19,
     "form": [
      "W",
      "W",
@@ -857,46 +857,12 @@
    },
    {
     "rank": 7,
-    "team": "HC Lugano",
-    "short": "HCL",
-    "gp": 33,
-    "logo": "https://www.nationalleague.ch/api/teams/101150/logo",
-    "pts": 48,
-    "gd": -2,
-    "form": [
-     "L",
-     "L",
-     "W",
-     "W",
-     "W"
-    ],
-    "club": ""
-   },
-   {
-    "rank": 8,
-    "team": "Lausanne HC",
-    "short": "LHC",
-    "gp": 32,
-    "logo": "https://www.nationalleague.ch/api/teams/103141/logo",
-    "pts": 46,
-    "gd": -7,
-    "form": [
-     "L",
-     "OW",
-     "OW",
-     "W",
-     "W"
-    ],
-    "club": "lhc"
-   },
-   {
-    "rank": 9,
     "team": "HC Ajoie",
     "short": "HCA",
     "gp": 33,
     "logo": "https://www.nationalleague.ch/api/teams/103144/logo",
-    "pts": 45,
-    "gd": -7,
+    "pts": 47,
+    "gd": -5,
     "form": [
      "W",
      "L",
@@ -907,13 +873,47 @@
     "club": ""
    },
    {
+    "rank": 8,
+    "team": "HC Lugano",
+    "short": "HCL",
+    "gp": 33,
+    "logo": "https://www.nationalleague.ch/api/teams/101150/logo",
+    "pts": 46,
+    "gd": -3,
+    "form": [
+     "L",
+     "L",
+     "W",
+     "W",
+     "W"
+    ],
+    "club": ""
+   },
+   {
+    "rank": 9,
+    "team": "Lausanne HC",
+    "short": "LHC",
+    "gp": 32,
+    "logo": "https://www.nationalleague.ch/api/teams/103141/logo",
+    "pts": 45,
+    "gd": -9,
+    "form": [
+     "L",
+     "OW",
+     "OW",
+     "W",
+     "W"
+    ],
+    "club": "lhc"
+   },
+   {
     "rank": 10,
     "team": "Fribourg-Gottéron",
     "short": "FRI",
     "gp": 31,
     "logo": "https://www.nationalleague.ch/api/teams/103138/logo",
-    "pts": 44,
-    "gd": 14,
+    "pts": 43,
+    "gd": 13,
     "form": [
      "W",
      "L",
@@ -929,8 +929,8 @@
     "short": "SCRJ",
     "gp": 33,
     "logo": "https://www.nationalleague.ch/api/teams/101060/logo",
-    "pts": 37,
-    "gd": -25,
+    "pts": 36,
+    "gd": -26,
     "form": [
      "W",
      "OL",
@@ -947,7 +947,7 @@
     "gp": 32,
     "logo": "https://www.nationalleague.ch/api/teams/101151/logo",
     "pts": 35,
-    "gd": -21,
+    "gd": -24,
     "form": [
      "L",
      "L",
@@ -996,7 +996,7 @@
  "challenge": {
   "name": "Challenge League",
   "sport": "foot",
-  "updated": "2026-12-23T18:58:50Z",
+  "updated": "2026-12-23T19:54:13Z",
   "rows": [
    {
     "team": "Lausanne Ouchy",
@@ -1596,7 +1596,7 @@
   "info": "Après 12 courses sur 40 (dernière le 21.12.)",
   "name": "Coupe du monde · Hommes",
   "sport": "ski",
-  "updated": "2026-12-23T18:58:50Z"
+  "updated": "2026-12-23T19:54:13Z"
  },
  "ski_W": {
   "disc": {
@@ -2064,12 +2064,12 @@
   "info": "Après 10 courses sur 37 (dernière le 22.12.)",
   "name": "Coupe du monde · Femmes",
   "sport": "ski",
-  "updated": "2026-12-23T18:58:50Z"
+  "updated": "2026-12-23T19:54:13Z"
  },
  "ucl": {
   "name": "Ligue des champions",
   "sport": "foot",
-  "updated": "2026-12-23T18:58:50Z",
+  "updated": "2026-12-23T19:54:13Z",
   "rows": [
    {
     "rank": 1,
@@ -2544,7 +2544,7 @@
  "uel": {
   "name": "Ligue Europa",
   "sport": "foot",
-  "updated": "2026-12-23T18:58:50Z",
+  "updated": "2026-12-23T19:54:13Z",
   "rows": [
    {
     "rank": 1,

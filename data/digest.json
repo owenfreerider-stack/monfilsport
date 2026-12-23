@@ -15,31 +15,30 @@
   ]
  },
  "benfica": {
-  "text": "Benfica reçoit le Sporting avec sept points d'avance en 15e journée. Prestianni est sur le point de prolonger, avec une forte hausse de salaire. Le club envisage une défense brésilienne évaluée à 15 millions d'euros. Mikel Arteta refuse Marco Silva et veut garder une cible convoitée par Benfica.",
-  "at": "2026-12-23T17:53:55Z",
-  "key": "5e171886b3",
+  "text": "Benfica a battu Rio Ave 5-2, Marco Silva conservant sa confiance en Trubin. Gianluca Prestianni prolonge au Benfica malgré l'intérêt du PSG, avec 15 buts et 8 passes décisives. Benfica suit Wallace de Grémio, défenseur évalué à 15 millions d'euros.",
+  "at": "2026-12-23T19:54:31Z",
+  "key": "5fd3e521b1",
   "n": 8,
   "ids": [
+   "benfica-05174952e0",
+   "benfica-24c9feba7a",
+   "benfica-bb915887e0",
+   "benfica-9d84f0c01b",
    "benfica-8840314da3",
-   "benfica-ffc990124a",
    "benfica-010b2b766c",
    "benfica-a1b72edf7b",
-   "benfica-0d6240b744",
-   "benfica-7f5e46af77",
-   "benfica-3cac932767",
-   "benfica-c5a8ce8ebd"
+   "benfica-3cac932767"
   ]
  },
  "spurs": {
-  "text": "Tottenham est 12e de Premier League et De Zerbi réclame des renforts pour janvier, avec une piste à 35 M€ pour un numéro 9 face au bilan décevant de Solanke (2 buts en 15 matchs). Piero Ausilio serait pressenti comme directeur sportif. Défaite 2-1 à Anfield, De Zerbi regrettant le refus d'un penalty pour Udogie.",
-  "at": "2026-12-23T17:53:55Z",
-  "key": "a60f2994cd",
-  "n": 5,
+  "text": "Défaite 2-1 à Anfield face à Liverpool : De Zerbi regrette qu'aucun penalty n'ait été sifflé pour un contact Barcola-Udogie. Rumeurs : Tottenham viserait Gustavo Varela (35 M€) cet hiver et Piero Ausilio comme directeur sportif.",
+  "at": "2026-12-23T19:54:31Z",
+  "key": "b9999fe1ea",
+  "n": 4,
   "ids": [
    "spurs-e120d77086",
    "spurs-5e52282f9d",
    "spurs-bab22e0baf",
-   "spurs-87ba7308a1",
    "spurs-c2bfd782c7"
   ]
  },
@@ -65,13 +64,36 @@
   ]
  },
  "palace": {
-  "text": "Thomas Frank veut garder Ismaïla Sarr à Crystal Palace lors du mercato hivernal, malgré les rumeurs de départ. Tottenham - Palace fait aussi l'actu du jour.",
-  "at": "2026-12-23T17:53:55Z",
-  "key": "3a1aef1fa9",
-  "n": 2,
+  "text": "Dean Henderson s'engage avec Crystal Palace, alors que Nottingham Forest était cité comme prétendant. Oliver Glasner annonce de nouvelles blessures avant le match à Arsenal, sans détails précis. Palace cible Michael Keane (Everton) pour le mercato d'hiver, pour environ 3 millions de livres.",
+  "at": "2026-12-23T19:54:31Z",
+  "key": "24ceeaedce",
+  "n": 3,
   "ids": [
-   "palace-56e35c998e",
-   "palace-5eebabe7e3"
+   "palace-5a469434dd",
+   "palace-dc9c3532b9",
+   "palace-328c64574f"
+  ]
+ },
+ "nl": {
+  "text": "Ambrì-Piotta obtient le prêt du jeune défenseur zougois Mischa Geisser (EVZ, né en 2006), disponible dès ce soir, face à trois blessés en défense. Miro Aaltonen, Jamiro Reber et Loris Wey font leur grand retour en Ligue nationale. Un attaquant du HCD, expulsé, a trouvé un nouveau club.",
+  "at": "2026-12-23T19:54:31Z",
+  "key": "24bf4b60f9",
+  "n": 3,
+  "ids": [
+   "nl-42c70dfb31",
+   "nl-162926ed82",
+   "nl-cc2e2138e8"
+  ]
+ },
+ "stuttgart": {
+  "text": "Le VfB Stuttgart pointe à la 13e place de Bundesliga avec 17 points en 14 matchs, à la trêve hivernale. Selon BILD, ses recrues estivales ont surtout peu joué, ce qui fait débat sur le mercato. Alexander Wehrle soutient toutefois Sebastian Hoeneß et veut prolonger son contrat.",
+  "at": "2026-12-23T19:54:31Z",
+  "key": "e5a9db3262",
+  "n": 3,
+  "ids": [
+   "stuttgart-a558d9bb82",
+   "stuttgart-ec3f8a34a0",
+   "stuttgart-287f91bb25"
   ]
  }
 }
