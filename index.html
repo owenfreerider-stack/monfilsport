@@ -830,7 +830,7 @@ body.dense .feed{gap:6px}
   <div class="set-head"><h2>Réglages</h2><button class="sh-x" data-sclose aria-label="Fermer">✕</button></div>
   <div class="cred" id="cred" hidden></div>
   <h3 class="set-t">Notifications</h3>
-  <div class="ntf"><p>Le point des news à <b>8h · 12h · 16h · 20h</b>, directement dans News Sport. Gratuit.</p>
+  <div class="ntf"><p>Le point des news à <b>8h et 18h</b> (seulement l'important), directement dans News Sport. Gratuit.</p>
   <button type="button" class="allr big" id="pushOn">🔔 Activer les notifications</button>
   <p class="set-note" id="pushMsg" style="text-align:left;margin:6px 0 0"></p><p class="set-note" style="text-align:left;margin:4px 0 0;opacity:.5;font-size:11px">Version 35</p>
   <details style="margin-top:8px"><summary style="font-size:13px;opacity:.75">Ou avec l'appli ntfy</summary><p style="font-size:13px;margin:6px 0 0">Dans ntfy, touche <b>+</b> et entre : <code id="ntfT">newssport-1fc91f05</code> <button type="button" class="ntf-c" id="ntfC">Copier</button></p></details></div>
@@ -957,7 +957,7 @@ let VAPID='',PUSH_T='newssport-1fc91f05-sub';
 function pushUI(){const b=$('pushOn'),m=$('pushMsg');if(!b)return;const st=window.matchMedia&&matchMedia('(display-mode: standalone)').matches||navigator.standalone;
  if(!('serviceWorker' in navigator)||!('PushManager' in window)||!('Notification' in window)){b.hidden=true;m.textContent=st?"Ton téléphone ne permet pas les notifications ici. Mets à jour iOS (16.4 ou plus).":"Ouvre News Sport depuis son icône sur l'écran d'accueil, puis reviens ici.";return}
  let on=false;try{on=localStorage.getItem('pushOn')==='1'}catch(e){}
- if(on&&Notification.permission==='granted'){b.textContent='✓ Notifications activées';b.classList.add('done');m.textContent="Tu recevras le point des news à 8h, 12h, 16h et 20h. Touche le bouton pour réactiver si besoin."}
+ if(on&&Notification.permission==='granted'){b.textContent='✓ Notifications activées';b.classList.add('done');m.textContent="Tu recevras le point des news à 8h et 18h. Touche le bouton pour réactiver si besoin."}
  else if(Notification.permission==='denied'){m.textContent="Les notifications sont bloquées. Réglages de l'iPhone → Notifications → News Sport → Autoriser."}}
 async function pushSub(){const b=$('pushOn'),m=$('pushMsg');try{b.disabled=true;m.textContent='Activation…';
  if(!VAPID){const j=await fetch('data/vapid_pub.json?t='+Date.now(),{cache:'no-store'}).then(r=>r.json()).catch(()=>null);VAPID=j&&j.key||''}
