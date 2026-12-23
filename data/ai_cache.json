@@ -9796,9 +9796,9 @@
  },
  "b00c9667e8ef": {
   "at": "2026-12-23",
-  "b": 2,
-  "t": "Lausanne HC reçoit Ajoie mercredi pour clore 2026 et chercher enfin de la régularité",
-  "s": "Le Lausanne HC accueille Ajoie mercredi à la Vaudoise aréna (19h45) pour le dernier match de l'année 2026, après un automne marqué par des contrariétés. Les Vaudois, vainqueurs 5-2 de Lugano samedi, veulent confirmer leur réaction, tandis que les Jurassiens reviennent de leur succès 5-4 aux tirs au but contre Rapperswil-Jona. Les deux équipes en sont à leur troisième confrontation de la saison, avec un bilan partagé.",
+  "b": 4,
+  "t": "Lausanne HC veut conclure 2026 par une victoire face à Ajoie, à la recherche de régularité",
+  "s": "Le Lausanne HC reçoit Ajoie mercredi 23 décembre à la Vaudoise aréna pour le dernier match de l'année 2026, après un automne irrégulier. Les Vaudois, vainqueurs de Lugano 5-2 samedi, veulent confirmer leur réaction, tandis qu'Ajoie revient d'une victoire aux tirs au but contre Rapperswil-Jona mardi. Le match est prévu à 19h45.",
   "m": 2
  },
  "c63f816ba002": {
@@ -10340,9 +10340,10 @@
  },
  "bd9d3e6d5a7a": {
   "at": "2026-12-23",
-  "b": 1,
-  "light": 1,
-  "drop": 1
+  "b": 4,
+  "t": "Lausanne HC veut conclure 2026 par une victoire face à Ajoie, à la recherche de régularité",
+  "s": "Le Lausanne HC reçoit Ajoie mercredi 23 décembre à la Vaudoise aréna pour le dernier match de l'année 2026, après un automne irrégulier. Les Vaudois, vainqueurs de Lugano 5-2 samedi, veulent confirmer leur réaction, tandis qu'Ajoie revient d'une victoire aux tirs au but contre Rapperswil-Jona mardi. Le match est prévu à 19h45.",
+  "m": 2
  },
  "f6f5e7af35ac": {
   "at": "2026-12-23",
@@ -11026,9 +11027,10 @@
  },
  "b08015b29755": {
   "at": "2026-12-23",
-  "b": 1,
-  "t": "Renovação de Prestianni : un renouvellement qui serait une victoire pour Benfica",
-  "s": "Selon Now Canal, le renouvellement du contrat de Prestianni est évoqué, et le journal estime que s'il se concrétise, ce serait une victoire pour Benfica. L'information reste à confirmer, les extraits ne donnant ni durée ni montant."
+  "b": 2,
+  "t": "Renouvellement de Gianluca Prestianni : Benfica pourrait fixer sa clause libératoire à 110 millions d'euros",
+  "s": "Selon le jornal Record, Benfica est sur le point d'officialiser la prolongation de Gianluca Prestianni jusqu'en 2031, avec un salaire plus que doublé, pendant la pause de fin d'année. La clause de rescission, qui devait initialement être ramenée à 80 millions d'euros, serait fixée à 110 millions, ce que les consultants de Now Canal considèrent comme une victoire pour le club. Auteur de 15 buts et huit passes décisives cette saison, le joueur argentin est, avec Vangelis Pavlidis, le principal atout de l'effectif.",
+  "m": 2
  },
  "82ae94739f80": {
   "at": "2026-12-23",
@@ -11151,5 +11153,48 @@
   "b": 4,
   "t": "Benfica prolonge le contrat de Prestianni, l'annonce est officielle",
   "s": "Benfica a officiellement annoncé la prolongation du contrat de Prestianni. Les informations disponibles ne précisent ni la durée du nouveau contrat ni ses conditions financières."
+ },
+ "95a5d9bbd6f3": {
+  "at": "2026-12-23",
+  "b": 2,
+  "drop": 1
+ },
+ "7353fa13fb5d": {
+  "at": "2026-12-23",
+  "b": 2,
+  "drop": 1
+ },
+ "75fd191eab8b": {
+  "at": "2026-12-23",
+  "b": 1,
+  "t": "Prestianni prolonge avec Benfica jusqu'en 2031 et vise les quatre trophées",
+  "s": "Gianluca Prestianni a renouvelé son contrat avec Benfica jusqu'en 2031, un accord qui prévoit également une augmentation de salaire. Le jeune attaquant se dit heureux au club et affirme que Benfica doit gagner toutes les compétitions, dont les quatre coupes auxquelles le club participe. Il remercie aussi les supporters pour leur soutien."
+ },
+ "a4d6c81aeba4": {
+  "at": "2026-12-23",
+  "b": 1,
+  "t": "Gianluca Prestianni prolonge jusqu'en 2031 avec Benfica et sa clause passe à 110 millions d'euros",
+  "s": "Benfica a annoncé la prolongation du contrat de Gianluca Prestianni jusqu'en juin 2031, avec une clause de rescission portée à 110 millions d'euros et une hausse de salaire pour l'international argentin. Le club récompense ainsi le bon début de saison de l'ailier, auteur de 15 buts et 8 passes décisives en 27 matchs toutes compétitions confondues. Arrivé en 2023 de Vélez Sarsfield pour environ neuf millions d'euros, plus deux millions de bonus, le joueur est devenu un élément clé de l'équipe."
+ },
+ "0b967ee5514b": {
+  "at": "2026-12-23",
+  "b": 2,
+  "t": "Renouvellement de Gianluca Prestianni : Benfica pourrait fixer sa clause libératoire à 110 millions d'euros",
+  "s": "Selon le jornal Record, Benfica est sur le point d'officialiser la prolongation de Gianluca Prestianni jusqu'en 2031, avec un salaire plus que doublé, pendant la pause de fin d'année. La clause de rescission, qui devait initialement être ramenée à 80 millions d'euros, serait fixée à 110 millions, ce que les consultants de Now Canal considèrent comme une victoire pour le club. Auteur de 15 buts et huit passes décisives cette saison, le joueur argentin est, avec Vangelis Pavlidis, le principal atout de l'effectif.",
+  "m": 2
+ },
+ "69bab485dce1": {
+  "at": "2026-12-23",
+  "b": 4,
+  "t": "Lausanne HC veut conclure 2026 par une victoire face à Ajoie, à la recherche de régularité",
+  "s": "Le Lausanne HC reçoit Ajoie mercredi 23 décembre à la Vaudoise aréna pour le dernier match de l'année 2026, après un automne irrégulier. Les Vaudois, vainqueurs de Lugano 5-2 samedi, veulent confirmer leur réaction, tandis qu'Ajoie revient d'une victoire aux tirs au but contre Rapperswil-Jona mardi. Le match est prévu à 19h45.",
+  "m": 2
+ },
+ "0c13456c78d0": {
+  "at": "2026-12-23",
+  "b": 4,
+  "t": "Lausanne HC veut conclure 2026 par une victoire face à Ajoie, à la recherche de régularité",
+  "s": "Le Lausanne HC reçoit Ajoie mercredi 23 décembre à la Vaudoise aréna pour le dernier match de l'année 2026, après un automne irrégulier. Les Vaudois, vainqueurs de Lugano 5-2 samedi, veulent confirmer leur réaction, tandis qu'Ajoie revient d'une victoire aux tirs au but contre Rapperswil-Jona mardi. Le match est prévu à 19h45.",
+  "m": 2
  }
 }

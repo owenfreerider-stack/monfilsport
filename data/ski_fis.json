@@ -182,27 +182,27 @@
  },
  "_podium": {
   "Hommes": {
-   "rid": "131714",
-   "date": "2026-12-21T16:45:00Z",
-   "label": "Slalom · Alta Badia",
+   "rid": "131715",
+   "date": "2026-12-23T16:45:00Z",
+   "label": "Slalom · Madonna di Campiglio",
    "podium": [
     {
      "rank": 1,
-     "name": "Loic Meillard",
-     "nat": "SUI",
-     "time": "1:42.65"
+     "name": "Paco Rassat",
+     "nat": "FRA",
+     "time": "1:40.47"
     },
     {
      "rank": 2,
-     "name": "Clement Noel",
-     "nat": "FRA",
-     "time": "+0.48"
+     "name": "Lucas Pinheiro Braathen",
+     "nat": "BRA",
+     "time": "+0.43"
     },
     {
      "rank": 3,
-     "name": "Eduard Hallberg",
-     "nat": "FIN",
-     "time": "+0.56"
+     "name": "Tanguy Nef",
+     "nat": "SUI",
+     "time": "+1.05"
     }
    ]
   },

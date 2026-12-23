@@ -1,16 +1,16 @@
 {
  "zsc": {
   "last": {
-   "date": "2026-12-22",
-   "opp": "EHC Kloten",
-   "home": false,
-   "score": "4-1",
-   "result": "V",
+   "date": "2026-12-23",
+   "opp": "EHC Biel-Bienne",
+   "home": true,
+   "score": "3-4",
+   "result": "D",
    "comp": "National League"
   },
   "next": {
-   "date": "2026-12-23T18:45:00Z",
-   "opp": "EHC Biel-Bienne",
+   "date": "2027-01-02T18:45:00Z",
+   "opp": "EV Zug",
    "home": true,
    "comp": "National League",
    "tv": "MySports"
@@ -19,10 +19,18 @@
    "D",
    "D",
    "D",
-   "D",
-   "V"
+   "V",
+   "D"
   ],
   "results": [
+   {
+    "date": "2026-12-23T18:45:00Z",
+    "opp": "EHC Biel-Bienne",
+    "home": true,
+    "comp": "National League",
+    "score": "3-4 (a.p.)",
+    "result": "D"
+   },
    {
     "date": "2026-12-22T18:45:00Z",
     "opp": "EHC Kloten",
@@ -54,24 +62,9 @@
     "comp": "National League",
     "score": "1-3",
     "result": "D"
-   },
-   {
-    "date": "2026-12-06T14:45:00Z",
-    "opp": "HC Davos",
-    "home": false,
-    "comp": "National League",
-    "score": "3-4",
-    "result": "D"
    }
   ],
   "fixtures": [
-   {
-    "date": "2026-12-23T18:45:00Z",
-    "opp": "EHC Biel-Bienne",
-    "home": true,
-    "comp": "National League",
-    "tv": "MySports"
-   },
    {
     "date": "2027-01-02T18:45:00Z",
     "opp": "EV Zug",
@@ -99,33 +92,48 @@
     "home": false,
     "comp": "National League",
     "tv": "MySports"
+   },
+   {
+    "date": "2027-01-14T19:00:00Z",
+    "opp": "SC Rapperswil-Jona Lakers",
+    "home": false,
+    "comp": "National League",
+    "tv": "MySports"
    }
   ]
  },
  "lhc": {
   "last": {
-   "date": "2026-12-19",
-   "opp": "HC Lugano",
+   "date": "2026-12-23",
+   "opp": "HC Ajoie",
    "home": true,
-   "score": "5-2",
-   "result": "V",
+   "score": "0-5",
+   "result": "D",
    "comp": "National League"
   },
   "next": {
-   "date": "2026-12-23T18:45:00Z",
-   "opp": "HC Ajoie",
-   "home": true,
+   "date": "2027-01-02T18:45:00Z",
+   "opp": "HC Ambri-Piotta",
+   "home": false,
    "comp": "National League",
    "tv": "MySports"
   },
   "form": [
    "V",
+   "D",
+   "D",
    "V",
-   "D",
-   "D",
-   "V"
+   "D"
   ],
   "results": [
+   {
+    "date": "2026-12-23T18:45:00Z",
+    "opp": "HC Ajoie",
+    "home": true,
+    "comp": "National League",
+    "score": "0-5",
+    "result": "D"
+   },
    {
     "date": "2026-12-19T18:55:00Z",
     "opp": "HC Lugano",
@@ -157,24 +165,9 @@
     "comp": "National League",
     "score": "2-1 (t.a.b.)",
     "result": "V"
-   },
-   {
-    "date": "2026-12-02T18:45:00Z",
-    "opp": "SCL Tigers",
-    "home": true,
-    "comp": "National League",
-    "score": "2-1",
-    "result": "V"
    }
   ],
   "fixtures": [
-   {
-    "date": "2026-12-23T18:45:00Z",
-    "opp": "HC Ajoie",
-    "home": true,
-    "comp": "National League",
-    "tv": "MySports"
-   },
    {
     "date": "2027-01-02T18:45:00Z",
     "opp": "HC Ambri-Piotta",
@@ -200,6 +193,13 @@
     "date": "2027-01-07T19:00:00Z",
     "opp": "Genève-Servette HC",
     "home": false,
+    "comp": "National League",
+    "tv": "MySports"
+   },
+   {
+    "date": "2027-01-10T13:00:00Z",
+    "opp": "SC Rapperswil-Jona Lakers",
+    "home": true,
     "comp": "National League",
     "tv": "MySports"
    }
@@ -1224,27 +1224,27 @@
   ],
   "podium": {
    "Hommes": {
-    "rid": "131714",
-    "date": "2026-12-21T16:45:00Z",
-    "label": "Slalom · Alta Badia",
+    "rid": "131715",
+    "date": "2026-12-23T16:45:00Z",
+    "label": "Slalom · Madonna di Campiglio",
     "podium": [
      {
       "rank": 1,
-      "name": "Loic Meillard",
-      "nat": "SUI",
-      "time": "1:42.65"
+      "name": "Paco Rassat",
+      "nat": "FRA",
+      "time": "1:40.47"
      },
      {
       "rank": 2,
-      "name": "Clement Noel",
-      "nat": "FRA",
-      "time": "+0.48"
+      "name": "Lucas Pinheiro Braathen",
+      "nat": "BRA",
+      "time": "+0.43"
      },
      {
       "rank": 3,
-      "name": "Eduard Hallberg",
-      "nat": "FIN",
-      "time": "+0.56"
+      "name": "Tanguy Nef",
+      "nat": "SUI",
+      "time": "+1.05"
      }
     ]
    },
