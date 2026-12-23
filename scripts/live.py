@@ -11,7 +11,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 D = lambda f: os.path.join(ROOT, "data", f)
 TZ = ZoneInfo("Europe/Zurich")
 SITE = "https://owenfreerider-stack.github.io/monfilsport/"
-SLOTS = [8, 12, 16, 20]
+SLOTS = [8, 18]  # 2 points par jour, seulement les news importantes
 SHORT = {"bayern": "Bayern", "spurs": "Tottenham", "benfica": "Benfica", "yverdon": "Yverdon", "lhc": "LHC",
          "nl": "Hockey suisse", "ski": "Ski", "zsc": "ZSC", "stuttgart": "Stuttgart", "palace": "Palace"}
 CAT_W = {"transfert": 0, "blessure": 1, "match": 2, "club": 3, "tifo": 3, "coulisses": 4}
@@ -75,15 +75,25 @@ def notify():
     floor = int((now - timedelta(hours=14)).timestamp() * 1000)
     fresh = [n for n in news if isinstance(n, dict) and n.get("title") and (n.get("added") or 0) > since
              and pub_ms(n) > max(floor, since - 3 * 3600 * 1000) and not womenish(n)]
-    fresh.sort(key=lambda n: (CAT_W.get(n.get("cat"), 5), -(n.get("added") or 0)))
+    def important(n):
+        nsrc = max(int(n.get("mix") or 1), 1 + len(n.get("more") or []))  # nombre de journaux qui en parlent
+        cat, rum = n.get("cat"), bool(n.get("rumeur"))
+        if nsrc >= 3:
+            return True  # beaucoup de journaux en parlent : c'est important
+        if cat in ("blessure", "match") and nsrc >= 2:
+            return True
+        return cat == "transfert" and not rum  # transfert officiel (signature, prolongation, depart)
+    fresh = [n for n in fresh if important(n)]
+    fresh.sort(key=lambda n: (-max(int(n.get("mix") or 1), 1 + len(n.get("more") or [])),
+                              CAT_W.get(n.get("cat"), 5), -(n.get("added") or 0)))
     pick, per = [], {}
     for n in fresh:
         t = n.get("team", "")
-        if per.get(t, 0) >= 2:
+        if per.get(t, 0) >= 1:
             continue
         per[t] = per.get(t, 0) + 1
         pick.append(n)
-        if len(pick) >= 5:
+        if len(pick) >= 3:
             break
     st.setdefault("sent", {})[today] = sent + [slot]
     st["sent"] = {k: v for k, v in st["sent"].items() if k >= (now - timedelta(days=3)).strftime("%Y-%m-%d")}
@@ -91,7 +101,7 @@ def notify():
         save("notif.json", st)
         print(f"notif {slot}h : rien de neuf")
         return True
-    names = {"8": "Le point du matin", "12": "Le point de midi", "16": "Le point de l'après-midi", "20": "Le point du soir"}
+    names = {"8": "L'essentiel du matin", "18": "L'essentiel du soir"}
     lines = [f"• {SHORT.get(n.get('team'), '')} : {n['title']}" for n in pick]
     body = {"topic": topic, "title": f"News Sport · {names[str(slot)]}", "message": "\n".join(lines),
             "tags": ["newspaper"], "priority": 3}

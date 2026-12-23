@@ -832,7 +832,7 @@ body.dense .feed{gap:6px}
   <h3 class="set-t">Notifications</h3>
   <div class="ntf"><p>Le point des news à <b>8h · 12h · 16h · 20h</b>, directement dans News Sport. Gratuit.</p>
   <button type="button" class="allr big" id="pushOn">🔔 Activer les notifications</button>
-  <p class="set-note" id="pushMsg" style="text-align:left;margin:6px 0 0"></p><p class="set-note" style="text-align:left;margin:4px 0 0;opacity:.5;font-size:11px">Version 34</p>
+  <p class="set-note" id="pushMsg" style="text-align:left;margin:6px 0 0"></p><p class="set-note" style="text-align:left;margin:4px 0 0;opacity:.5;font-size:11px">Version 35</p>
   <details style="margin-top:8px"><summary style="font-size:13px;opacity:.75">Ou avec l'appli ntfy</summary><p style="font-size:13px;margin:6px 0 0">Dans ntfy, touche <b>+</b> et entre : <code id="ntfT">newssport-1fc91f05</code> <button type="button" class="ntf-c" id="ntfC">Copier</button></p></details></div>
   <h3 class="set-t">Affichage</h3>
   <div class="seg" id="themeSeg" role="group" aria-label="Thème"><button type="button" data-th="auto">Auto</button><button type="button" data-th="dark">Sombre</button><button type="button" data-th="light">Clair</button></div>
@@ -1231,7 +1231,7 @@ function relTag(i){const t=norm([i.source,i.site,i.title,i.orig].concat(moreOf(i
 function weight(i){let w=playersOf(i).length?3:0;const tr=i.cat==='transfert';if(tr&&i.rumeur===false)w+=6;else if(tr)w+=2+(relTag(i).includes('rel"')?2:0);
  if(i.cat==='blessure')w+=4;if(i.cat==='match')w+=i.summary?4:2;if(i.cat==='coulisses')w+=1;if(i.cat==='club')w+=1;w+=1.5*Math.min(4,nMore(i));if(i.summary)w+=1;return w}
 const ESS_NO=/composition|compos |onze probable|probables|en direct|\blive\b|programme tv|quelle cha[iî]ne/i;
-function renderEss(){const now=Date.now();const ok=i=>known(i)&&inSel(i)&&!ESS_NO.test(i.title);let pool=items.filter(i=>ok(i)&&now-(+(toD(i.date)||0))<26*36e5);
+function renderEss(){const now=Date.now();const ok=i=>known(i)&&inSel(i)&&!ESS_NO.test(i.title)&&!(read[i.id]&&now-read[i.id]>3e5);let pool=items.filter(i=>ok(i)&&now-(+(toD(i.date)||0))<26*36e5);
  if(pool.length<3)pool=items.filter(i=>ok(i)&&now-(+(toD(i.date)||0))<48*36e5);
  const top=pool.sort((a,b)=>weight(b)-weight(a)||String(b.date).localeCompare(String(a.date))).slice(0,5);
  $('ess').hidden=top.length<2||!!q||view!=='news';if($('ess').hidden)return;
