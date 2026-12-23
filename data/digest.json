@@ -1,11 +1,11 @@
 {
  "bayern": {
-  "text": "Musiala : le Bayern et les agents du joueur se sont mis d'accord sur une retenue publique, après un tapage qui a entraîné plusieurs départs selon Herbert Hainer. Neuer vise un retour dans les buts dès janvier après sa rupture de tendon. Laimer, blessé, décrit une situation « presque surréaliste » au club.",
-  "at": "2026-12-23T11:50:01Z",
-  "key": "e2cf449ac9",
+  "text": "Neuer vise un retour dans les buts dès janvier après sa blessure au tendon. Laimer, blessé, qualifie la situation du Bayern de « presque surréaliste ». Brown a été aligné au milieu défensif lors du 2-0 contre Werder Brême. Le Ballon d'Or de Harry Kane serait désormais au Bayern, selon Bild.",
+  "at": "2026-12-23T13:04:56Z",
+  "key": "2cbafadb3a",
   "n": 5,
   "ids": [
-   "bayern-4c653a16c1",
+   "bayern-6bf93c7dbd",
    "bayern-642fb58230",
    "bayern-2d97fd9731",
    "bayern-f32e34d93d",
@@ -23,13 +23,15 @@
   ]
  },
  "spurs": {
-  "text": "De Zerbi furieux après la défaite 2-1 à Anfield : il estime que Barcola a touché Udogie dans la surface sans qu'un penalty soit sifflé, mais refuse de demander à ses joueurs de simuler. Il réclame quatre recrues, Tottenham visant la course au top 4 après cinq victoires en six matches.",
-  "at": "2026-12-23T05:59:02Z",
-  "key": "7d17507a25",
-  "n": 2,
+  "text": "Luca Williams-Barnett est apte pour la réception de Bournemouth le 26 décembre, Tosin Adarabioyo et Mykhailo Mudryk ne seront pas prêts. Hope Bouhe a officiellement rejoint Arsenal. Tottenham serait proche de recruter Piero Ausilio comme directeur sportif.",
+  "at": "2026-12-23T13:04:56Z",
+  "key": "13290d34dc",
+  "n": 4,
   "ids": [
-   "spurs-c2bfd782c7",
-   "spurs-d5babe14eb"
+   "spurs-87ba7308a1",
+   "spurs-2082801c27",
+   "spurs-99a8f5f68d",
+   "spurs-c2bfd782c7"
   ]
  },
  "palace": {
@@ -43,23 +45,36 @@
   ]
  },
  "stuttgart": {
-  "text": "Le directeur sportif Fabian Wehrle souhaite prolonger Sebastian Hoeneß, qualifié de « bon homme pour le VfB » par la Stuttgarter Zeitung, sans détails sur la durée ou les conditions. Sportfive prolonge son partenariat marketing avec le VfB Stuttgart, dans des conditions modifiées.",
-  "at": "2026-12-23T05:59:02Z",
-  "key": "43c626dd8e",
+  "text": "Wehrle veut prolonger Hoeneß, qu'il juge homme de la situation malgré les critiques. Le VfB Stuttgart traverse une crise avec une 13e place et seulement quatre points, selon BILD.",
+  "at": "2026-12-23T13:04:56Z",
+  "key": "bd91d8d1ec",
   "n": 2,
   "ids": [
    "stuttgart-287f91bb25",
-   "stuttgart-af05088102"
+   "stuttgart-cebab5d4ca"
   ]
  },
  "nl": {
-  "text": "Ajoie bat Rapperswil-Jona aux tirs au but après un nul 4-4 ; Logan Brown auteur d'un doublé. Ajoie prolonge aussi Daniel Carr jusqu'en 2027/28. Emil Pettersson quitte Langnau pour Bienne pour deux ans dès la saison prochaine.",
-  "at": "2026-12-23T11:50:01Z",
-  "key": "5fe6eec4f4",
-  "n": 2,
+  "text": "Ajoie s'impose aux tirs au but face à Rapperswil-Jona après un 4-4, grâce au doublé de Logan Brown, et prolonge Daniel Carr jusqu'en 2027/28. Les ZSC Lions brisent leur série de cinq défaites en battant Kloten dans le derby zurichois. Tobias Thermell reste assistant aux SCL Tigers jusqu'en 2027/28.",
+  "at": "2026-12-23T13:04:56Z",
+  "key": "4b936254a0",
+  "n": 4,
   "ids": [
-   "nl-d6609f3388",
+   "nl-f728d518ff",
+   "nl-bcf6b7ce60",
+   "nl-907ded887a",
    "nl-b6729c1d51"
+  ]
+ },
+ "lhc": {
+  "text": "Raphael Prassl met fin à sa saison après une opération du genou, selon SwissHabs. Le LHC reçoit Ajoie mercredi à la Vaudoise aréna (19h45) pour clore 2026. Une enchère exceptionnelle au profit de la Fondation LHC est organisée ce soir.",
+  "at": "2026-12-23T13:04:56Z",
+  "key": "3549f8cd93",
+  "n": 3,
+  "ids": [
+   "lhc-2fcab34a00",
+   "lhc-5faf2accbc",
+   "lhc-6c8d519388"
   ]
  }
 }
