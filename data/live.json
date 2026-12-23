@@ -1,1 +1,26 @@
-{}
+{
+ "lhc": {
+  "home": "Lausanne HC",
+  "away": "HC Ajoie",
+  "h": 0,
+  "a": 0,
+  "state": "in",
+  "status": "firstThirdRunning",
+  "ot": false,
+  "so": false,
+  "date": "2026-12-23T18:45:00Z",
+  "at": "2026-12-23T18:53:56Z"
+ },
+ "zsc": {
+  "home": "ZSC Lions",
+  "away": "EHC Biel-Bienne",
+  "h": 0,
+  "a": 0,
+  "state": "in",
+  "status": "firstThirdRunning",
+  "ot": false,
+  "so": false,
+  "date": "2026-12-23T18:45:00Z",
+  "at": "2026-12-23T18:53:56Z"
+ }
+}
