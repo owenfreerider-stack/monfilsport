@@ -12,13 +12,12 @@
   ]
  },
  "benfica": {
-  "text": "Prestianni devrait prolonger avec Benfica jusqu'en 2031 pendant la trêve, selon Record, mais la signature n'est pas encore officielle. Paulo Fonseca admet avoir pensé au derby face à Benfica tout en refusant de prendre davantage de risques. Une clause de 10 millions pourrait faire partir Gustavo Varela du Monza si le club est relégué en Serie B.",
-  "at": "2026-12-23T05:59:02Z",
-  "key": "2e198decfe",
-  "n": 3,
+  "text": "Prestianni devrait prolonger avec Benfica jusqu'en 2031, l'accord serait scellé mais pas encore annoncé officiellement, selon Record. Pour Gustavo Varela, prêté au Monza, une clause de 10 millions d'euros en cas de relégation en Serie B pourrait réduire le gain de Benfica, loin des 30 à 40 millions évoqués, selon Tuttomercatoweb.",
+  "at": "2026-12-23T07:07:11Z",
+  "key": "cb0bd5a271",
+  "n": 2,
   "ids": [
    "benfica-44cdb57f67",
-   "benfica-c2b035df96",
    "benfica-e56d5a214c"
   ]
  },
@@ -44,16 +43,14 @@
   ]
  },
  "nl": {
-  "text": "Les ZSC Lions ont mis fin à cinq défaites consécutives en battant Kloten dans le derby zurichois, Denis Malgin étant le meilleur marqueur. Ajoie garde deux joueurs importés pour la suite de la saison, et Thermell reste assistant des SCL Tigers.",
-  "at": "2026-12-23T05:59:02Z",
-  "key": "ceffe7f146",
-  "n": 5,
+  "text": "Les ZSC Lions ont stoppé leur série de cinq défaites en battant Kloten dans le derby zurichois, Denis Malgin se réjouissant de la fin de cette période difficile. Thermell reste assistant des SCL Tigers, le club misant sur la continuité. Jeff Skinner (HC Bienne) s'est livré dans une interview RTS en deuxième partie.",
+  "at": "2026-12-23T07:07:11Z",
+  "key": "329bafc779",
+  "n": 3,
   "ids": [
+   "nl-c56fd52bde",
    "nl-8ef198c699",
-   "nl-8ac2ff614d",
-   "nl-907ded887a",
-   "nl-b6729c1d51",
-   "nl-3848a5a914"
+   "nl-b6729c1d51"
   ]
  },
  "stuttgart": {
@@ -64,6 +61,16 @@
   "ids": [
    "stuttgart-287f91bb25",
    "stuttgart-af05088102"
+  ]
+ },
+ "zsc": {
+  "text": "Les ZSC Lions brisent leur série de cinq défaites en battant Kloten dans le derby zurichois. Ils restent sans victoire en décembre après une défaite 5-6 aux prolongations à Ambri, avec deux dernières chances pour éviter un mois blanc, dont mardi à Kloten.",
+  "at": "2026-12-23T07:07:11Z",
+  "key": "e6e53ce774",
+  "n": 2,
+  "ids": [
+   "zsc-907ded887a",
+   "zsc-3848a5a914"
   ]
  }
 }
