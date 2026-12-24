@@ -1,9 +1,9 @@
 {
  "bayern": {
-  "text": "Konrad Laimer, toujours absent pour blessure, sera honoré en Autriche avant la fin de l'année. Le Bayern prévoit une tournée d'été 2027 au Mexique avec un duel contre le Real Madrid, selon une rumeur. David Santos Daiber pourrait être prêté cet hiver, le club cherchant encore un repreneur.",
-  "at": "2026-12-23T23:46:29Z",
-  "key": "3fc817d43d",
-  "n": 9,
+  "text": "Konrad Laimer, toujours blessé, sera honoré en Autriche avant la fin de l'année. Un rapport affirme que Rummenigge a songé à démissionner du Bayern à cause d'Eberl. Le Bayern pourrait disputer sa tournée d'été 2027 au Mexique, selon une rumeur non confirmée.",
+  "at": "2026-12-24T07:07:40Z",
+  "key": "ee02274441",
+  "n": 8,
   "ids": [
    "bayern-24d6b044da",
    "bayern-ea0588f25e",
@@ -12,31 +12,32 @@
    "bayern-34df2a42f6",
    "bayern-36c68ec3dc",
    "bayern-9c2e06e585",
-   "bayern-f32e34d93d",
-   "bayern-86781e661c"
+   "bayern-03b041cc3a"
   ]
  },
  "benfica": {
-  "text": "Prestianni a prolongé son contrat jusqu'en juin 2031, officiel. Benfica suivrait le jeune Tobías Andrada (19 ans, River Plate) pour le mercato d'hiver, sur le modèle Enzo Fernández. Rui Costa a rencontré la mairie de Sintra pour la Cidade Benfica.",
-  "at": "2026-12-23T23:46:29Z",
-  "key": "6fb120c68f",
-  "n": 7,
+  "text": "Gianluca Prestianni a prolongé son contrat avec Benfica jusqu'au 30 juin 2031, officiel. Benfica aurait contacté Wallace, défenseur de Grémio valorisé 15 millions d'euros, selon la presse brésilienne. Benfica reçoit le Sporting avec sept points d'avance en quinzième journée.",
+  "at": "2026-12-24T07:07:40Z",
+  "key": "1df0d7a4a9",
+  "n": 8,
   "ids": [
-   "benfica-cb907d83b6",
+   "benfica-fc80dfdd2a",
+   "benfica-73dc149cc1",
    "benfica-8f9da92f80",
    "benfica-2bdcabf375",
    "benfica-bb915887e0",
-   "benfica-9d84f0c01b",
-   "benfica-a1b72edf7b",
+   "benfica-010b2b766c",
+   "benfica-a3fe2a10b0",
    "benfica-3cac932767"
   ]
  },
  "spurs": {
-  "text": "Défaite 2-1 à Anfield : De Zerbi furieux, les Spurs ont vu refuser un penalty clair après un contact entre Barcola et Udogie. Conor Gallagher pourrait quitter Tottenham cet hiver, Monaco surveille la situation. Piero Ausilio serait pressenti comme nouveau directeur sportif.",
-  "at": "2026-12-23T23:46:29Z",
-  "key": "d14a8e8eee",
-  "n": 4,
+  "text": "Kinsky demande à Tottenham d'arrêter de se plaindre de la malchance et de viser une victoire contre Bournemouth le lendemain de Noël. Conor Gallagher pourrait quitter le club en janvier, Tottenham étant prêt à l'accepter. Piero Ausilio serait pressenti comme directeur sportif. De Zerbi reste furieux après la défaite 2-1 à Anfield, un penalty refusé selon lui.",
+  "at": "2026-12-24T07:07:40Z",
+  "key": "946a4cf001",
+  "n": 5,
   "ids": [
+   "spurs-af9527cf83",
    "spurs-62a396fbe9",
    "spurs-5e52282f9d",
    "spurs-bab22e0baf",
@@ -44,14 +45,13 @@
   ]
  },
  "lhc": {
-  "text": "Raphael Prassl met fin à sa saison après une opération du genou, selon SwissHabs. Le LHC reçoit Ajoie mercredi à la Vaudoise aréna (19h45) pour clore 2026. Une enchère exceptionnelle au profit de la Fondation LHC est organisée ce soir.",
-  "at": "2026-12-23T13:04:56Z",
-  "key": "3549f8cd93",
-  "n": 3,
+  "text": "Le LHC organise ce soir une enchère exceptionnelle au profit de la Fondation LHC, avec à la clé bien plus qu'un maillot : une immersion au cœur du club. Raphael Prassl est déjà forfait pour le reste de la saison : il doit subir une opération du genou.",
+  "at": "2026-12-24T07:07:40Z",
+  "key": "0b5f47bf4a",
+  "n": 2,
   "ids": [
    "lhc-2fcab34a00",
-   "lhc-5faf2accbc",
-   "lhc-6c8d519388"
+   "lhc-5faf2accbc"
   ]
  },
  "ski": {
@@ -65,36 +65,39 @@
   ]
  },
  "palace": {
-  "text": "Dean Henderson s'engage avec Crystal Palace, alors que Nottingham Forest était cité comme prétendant. Oliver Glasner annonce de nouvelles blessures avant le match à Arsenal, sans détails précis. Palace cible Michael Keane (Everton) pour le mercato d'hiver, pour environ 3 millions de livres.",
-  "at": "2026-12-23T19:54:31Z",
-  "key": "24ceeaedce",
-  "n": 3,
+  "text": "Frank annonce de nouveaux soucis de blessures avant Arsenal, Jean-Philippe Mateta étant touché aux ischio-jambiers et absent. Palace cible Michael Keane (Everton) pour renforcer la défense, et veut garder Dean Henderson malgré les rumeurs liées à Nottingham Forest. Germán Valera (Elche) est aussi suivi, Manchester United étant sur le dossier.",
+  "at": "2026-12-24T07:07:40Z",
+  "key": "eb39c394f8",
+  "n": 5,
   "ids": [
+   "palace-0c6efbb181",
    "palace-5a469434dd",
    "palace-dc9c3532b9",
-   "palace-328c64574f"
+   "palace-328c64574f",
+   "palace-56e35c998e"
   ]
  },
  "nl": {
-  "text": "Ambrì-Piotta obtient le prêt du jeune défenseur zougois Mischa Geisser (EVZ, né en 2006), disponible dès ce soir, face à trois blessés en défense. Miro Aaltonen, Jamiro Reber et Loris Wey font leur grand retour en Ligue nationale. Un attaquant du HCD, expulsé, a trouvé un nouveau club.",
-  "at": "2026-12-23T19:54:31Z",
-  "key": "24bf4b60f9",
-  "n": 3,
+  "text": "Bienne s'impose à Zurich en prolongation grâce à Toni Rajala à 4 contre 5, après l'égalisation de Simon Knak à 41 secondes de la sirène. Au Tessin, Sandro Aeschlimann signe son premier blanchissage de la saison à Ambri, pendant que le HCD s'incline. Ambri-Piotta obtient le prêt du défenseur Mischa Geisser (EVZ), disponible dès ce soir.",
+  "at": "2026-12-24T07:07:40Z",
+  "key": "c75a98097a",
+  "n": 4,
   "ids": [
+   "nl-c062e6f022",
+   "nl-f724cd618c",
    "nl-42c70dfb31",
-   "nl-162926ed82",
-   "nl-cc2e2138e8"
+   "nl-162926ed82"
   ]
  },
  "stuttgart": {
-  "text": "Le VfB Stuttgart pointe à la 13e place de Bundesliga avec 17 points en 14 matchs, à la trêve hivernale. Selon BILD, ses recrues estivales ont surtout peu joué, ce qui fait débat sur le mercato. Alexander Wehrle soutient toutefois Sebastian Hoeneß et veut prolonger son contrat.",
-  "at": "2026-12-23T19:54:31Z",
-  "key": "e5a9db3262",
+  "text": "Les recrues estivales coûteuses du VfB Stuttgart peinent à convaincre et manquent de temps de jeu, selon BILD, qui juge la fenêtre de transfert mal gérée. Le club a perdu 2-1 à Fribourg en fin d'année.",
+  "at": "2026-12-24T07:07:40Z",
+  "key": "57b9897ec3",
   "n": 3,
   "ids": [
+   "stuttgart-64cd3833ae",
    "stuttgart-a558d9bb82",
-   "stuttgart-ec3f8a34a0",
-   "stuttgart-287f91bb25"
+   "stuttgart-ec3f8a34a0"
   ]
  }
 }
