@@ -1,30 +1,27 @@
 {
  "bayern": {
-  "text": "Le Bayern prépare vraisemblablement des renforts pour le mercato d'hiver, selon Florian Plettenberg (Sky), malgré les démentis publics. Manuel Neuer vise un retour dans les buts en janvier après une déchirure partielle d'un tendon. Harry Kane expose son Ballon d'Or au musée du club.",
-  "at": "2026-12-24T19:51:01Z",
-  "key": "2f109a0185",
-  "n": 6,
+  "text": "Harry Kane expose son Ballon d'Or au musée du FC Bayern. Manuel Neuer, qui souffre d'une déchirure partielle d'un tendon, vise un retour entre les poteaux en janvier. Le patron Dreesen rêve d'un agrandissement de l'arène à 100 000 places.",
+  "at": "2026-12-24T21:45:05Z",
+  "key": "4ea54b6e6f",
+  "n": 5,
   "ids": [
-   "bayern-f027e72f9a",
+   "bayern-068a0c909a",
    "bayern-6439144d26",
    "bayern-b5ef3a48c2",
-   "bayern-b2d66d446c",
    "bayern-c11a4e31bd",
    "bayern-ca09f8847f"
   ]
  },
  "benfica": {
-  "text": "Prolongation officielle de Gianluca Prestianni jusqu'au 30 juin 2031 avec Benfica. Le club cible Nik Skafar Zucic, mais la concurrence est forte. Les joueurs, dont Marco Silva, ont offert des cadeaux à 26 enfants de la Casa de Acolhimento do Relvado au Seixal.",
-  "at": "2026-12-24T19:51:01Z",
-  "key": "d8c7d3fdab",
-  "n": 6,
+  "text": "Marco Silva et les joueurs de Benfica ont offert des cadeaux à 26 enfants de la Casa de Acolhimento do Relvado, au Seixal. Le président de Benfica a rencontré la municipalité de Sintra pour analyser des partenariats, dans l'optique d'une « Benfica City ». Le défenseur António Silva regrette parfois l'exigence qui régnait autrefois au club.",
+  "at": "2026-12-24T21:45:05Z",
+  "key": "ffe42e94ba",
+  "n": 4,
   "ids": [
-   "benfica-b43ad5dd02",
+   "benfica-3bd3af724d",
    "benfica-e0b55cf961",
    "benfica-fc80dfdd2a",
-   "benfica-73dc149cc1",
-   "benfica-8f9da92f80",
-   "benfica-2bdcabf375"
+   "benfica-73dc149cc1"
   ]
  },
  "spurs": {
@@ -49,27 +46,34 @@
   ]
  },
  "nl": {
-  "text": "Bienne s'impose à Zurich en prolongation, le ZSC s'incline face à l'équipe inférieure. Au Tessin, le HCD s'incline à Ambri, Sandro Aeschlimann signe son seul blanchissage de la saison. Pause des Noëls pour la NL, les joueurs racontent leurs vacances.",
-  "at": "2026-12-24T17:49:32Z",
-  "key": "e7f213efe3",
-  "n": 5,
+  "text": "Christof von Burg a signé le premier blanchissage de la saison pour le SC Bern, victoire 2:0 face à Fribourg, et a fêté l'exploit par un superman devant les supporters. Pendant la pause de Noël, les joueurs de NL ont surtout profité de bons repas et de fléchettes.",
+  "at": "2026-12-24T21:45:05Z",
+  "key": "9f6a6aea40",
+  "n": 2,
   "ids": [
-   "nl-caf6e54e60",
-   "nl-e166c7f8a6",
-   "nl-7527a7fa4d",
-   "nl-c062e6f022",
-   "nl-f724cd618c"
+   "nl-aede062924",
+   "nl-caf6e54e60"
   ]
  },
- "stuttgart": {
-  "text": "Les joueurs du VfB veulent relancer la saison dès janvier après une première moitié décevante, en se tournant vers leurs supporters. Une campagne d'aide solidaire est lancée à Stuttgart et dans la région. Côté festif, un réveillon de Noël démarre tôt le matin à Stuttgart, avec rhum, champagne et DJ.",
-  "at": "2026-12-24T19:51:01Z",
-  "key": "f54b4da33f",
+ "lhc": {
+  "text": "Antoine Keller a critiqué le LHC : «On a surtout pris ce qu'ils nous ont donné». Peter Andersson, 61 ans, refuse la retraite et dit avoir décliné une offre de SHL pour revenir au Lausanne HC comme entraîneur assistant.",
+  "at": "2026-12-24T21:45:05Z",
+  "key": "72a6b2419f",
+  "n": 2,
+  "ids": [
+   "lhc-b6b68e55a9",
+   "lhc-b1da0fa34b"
+  ]
+ },
+ "palace": {
+  "text": "Thomas Frank confirme le maintien d'Ismaïla Sarr. Coup dur : Jean-Philippe Mateta manquera Arsenal après une blessure aux ischio-jambiers, et sept joueurs de Palace sont absents pour le choc de dimanche. Palace a déjà encaissé 38 buts.",
+  "at": "2026-12-24T21:45:05Z",
+  "key": "73934538eb",
   "n": 3,
   "ids": [
-   "stuttgart-91c8649a43",
-   "stuttgart-1c4d8227d2",
-   "stuttgart-feca7993ed"
+   "palace-c786e46b50",
+   "palace-552a9333c4",
+   "palace-aed122b8c4"
   ]
  }
 }
