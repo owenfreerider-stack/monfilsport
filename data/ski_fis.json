@@ -180,6 +180,58 @@
    }
   ]
  },
+ "62946": {
+  "at": 1798092118.7282565,
+  "races": [
+   {
+    "date": "2027-01-15T11:30:00Z",
+    "label": "Super-G · Wengen",
+    "who": "Hommes",
+    "tv": "RTS 2",
+    "rid": "131723"
+   },
+   {
+    "date": "2027-01-16T11:30:00Z",
+    "label": "Descente · TCM: 15.01.2027, 17:00",
+    "who": "Hommes",
+    "tv": "RTS 2",
+    "rid": "131724"
+   },
+   {
+    "date": "2027-01-17T09:00:00Z",
+    "label": "Slalom · Wengen",
+    "who": "Hommes",
+    "tv": "RTS 2",
+    "rid": "131725"
+   }
+  ]
+ },
+ "62889": {
+  "at": 1798092122.3372264,
+  "races": [
+   {
+    "date": "2027-01-15T10:00:00Z",
+    "label": "Descente · Cortina",
+    "who": "Femmes",
+    "tv": "RTS 2",
+    "rid": "131664"
+   },
+   {
+    "date": "2027-01-16T10:00:00Z",
+    "label": "Descente · Cortina",
+    "who": "Femmes",
+    "tv": "RTS 2",
+    "rid": "131665"
+   },
+   {
+    "date": "2027-01-17T10:15:00Z",
+    "label": "Super-G · Cortina",
+    "who": "Femmes",
+    "tv": "RTS 2",
+    "rid": "131666"
+   }
+  ]
+ },
  "_podium": {
   "Hommes": {
    "rid": "131715",

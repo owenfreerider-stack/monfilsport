@@ -1113,13 +1113,6 @@
  "ski": {
   "races": [
    {
-    "date": "2026-12-23T16:45:00Z",
-    "label": "Slalom · Madonna di Campiglio",
-    "who": "Hommes",
-    "tv": "RTS 2",
-    "rid": "131715"
-   },
-   {
     "date": "2026-12-28T10:30:00Z",
     "label": "Descente · Bormio",
     "who": "Hommes",
@@ -1162,10 +1155,18 @@
     "rid": "131719"
    },
    {
-    "date": "2027-01-15",
+    "date": "2027-01-15T11:30:00Z",
     "label": "Super-G · Wengen",
     "who": "Hommes",
-    "tv": "RTS 2"
+    "tv": "RTS 2",
+    "rid": "131723"
+   },
+   {
+    "date": "2027-01-16T11:30:00Z",
+    "label": "Descente · TCM: 15.01.2027, 17:00",
+    "who": "Hommes",
+    "tv": "RTS 2",
+    "rid": "131724"
    },
    {
     "date": "2026-12-28T09:00:00Z",
@@ -1210,16 +1211,18 @@
     "rid": "131659"
    },
    {
-    "date": "2027-01-15",
-    "label": "Descente · Cortina d'Ampezzo",
+    "date": "2027-01-15T10:00:00Z",
+    "label": "Descente · Cortina",
     "who": "Femmes",
-    "tv": "RTS 2"
+    "tv": "RTS 2",
+    "rid": "131664"
    },
    {
-    "date": "2027-01-16",
-    "label": "Descente · Cortina d'Ampezzo",
+    "date": "2027-01-16T10:00:00Z",
+    "label": "Descente · Cortina",
     "who": "Femmes",
-    "tv": "RTS 2"
+    "tv": "RTS 2",
+    "rid": "131665"
    }
   ],
   "podium": {
