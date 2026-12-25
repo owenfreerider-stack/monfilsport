@@ -1,20 +1,32 @@
 [
  {
-  "id": "spurs-f8d1864c88",
-  "team": "spurs",
-  "title": "Fin du bras de fer: cette star des Spurs a trouvé un nouveau club",
-  "source": "Blick",
-  "site": "blick.ch",
-  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVTZsa2xwWklCM2xFSWw4dk5MSEI2Z1lqTzFIYnU0RHBBXzNGS2FlMkpVRUd2NTJWd2YyVV9HM3pBdTBqa3dWSUljNVg0WjdtYkpTWGk3dE9BNk4xbnN4c1oxYkUxVDNLRVhXQ1VzLW41M25tVmgwM1U0ekxWeVF1RVFCZUZNNnRyQzB1NzBrVHlsUWZuZlFfVHdYdEszeGREUHljOV9ScWF0dHZlX1pJTGJ1MW9HSF9Nb3kyRDN2ZXhqeWd0?oc=5",
-  "date": "2026-12-25T09:21:55Z",
-  "added": 1798192164843,
-  "cat": "club",
-  "lang": "fr",
+  "id": "bayern-8a49731ad5",
+  "team": "bayern",
+  "title": "Le Bayern cible six attaquants de Bundesliga pour renforcer son attaque l'été prochain",
+  "source": "FCBinside",
+  "site": "fcbinside.de",
+  "url": "https://fcbinside.de/2026/12/25/bayern-transferplaene-fuer-2027-sechs-bundesliga-spieler-im-visier/",
+  "date": "2026-12-25T10:00:00Z",
+  "added": 1798195552070,
+  "cat": "transfert",
+  "lang": "de",
+  "rumeur": true,
+  "link": "https://fcbinside.de/2026/12/25/bayern-transferplaene-fuer-2027-sechs-bundesliga-spieler-im-visier/",
+  "desc": "Die Verstärkung der Offensive gehört zu den zentralen Aufgaben von Max Eberl und Christoph Freund bei der Kaderplanung des FC Bayern. Dabei richten die Münchner ihren Blick nicht nur ins Ausland. Gleich sechs Offensivspieler aus der Bundesliga wurden zuletzt mit dem deutschen Rekordmeister in Verbindung gebracht. Die zahlreichen personellen Ausfälle haben die Schwachstellen im Münchner […] Der Beitrag Bayern-Transferpläne für 2027: Sechs Bundesliga-Spieler im Visier erschien zuerst auf FCBinside - Aktuelle FC Bayern News .",
+  "feed_all": 1,
   "tr": 1,
+  "orig": "Bayern-Transferpläne für 2027: Sechs Bundesliga-Spieler im Visier",
+  "from": "de",
   "cv": 2,
-  "imgtry": 1,
-  "orig": "Fin du bras de fer: cette star des Spurs a trouvé un nouveau club",
-  "ai": "5b3907ff6369",
+  "img": "https://fcbinside.de/wp-content/uploads/2026/12/imago1087154143h.jpg",
+  "dchk": 1,
+  "summary": "Le FC Bayern s'intéresse à six joueurs offensifs évoluant en Bundesliga pour l'été 2027, alors que les nombreuses absences ont mis en évidence les faiblesses de l'effectif sur les ailes et au centre de l'attaque. Parmi eux, Brajan Gruda, de RB Leipzig, est cité comme une solution possible sur le côté droit, avec une clause d'achat de 25 millions d'euros convenue avec Brighton & Hove Albion qui devrait bientôt entrer en vigueur. Un transfert ne serait toutefois envisageable qu'au plus tôt l'été prochain.",
+  "mix": 1,
+  "sumsrc": [
+   "bayern-8a49731ad5"
+  ],
+  "sv": 4,
+  "ai": "097e0b00652c",
   "aiv": 2,
   "aib": 1
  },
@@ -36,12 +48,21 @@
   "imgtry": 1,
   "ai": "9330b603c236",
   "aiv": 2,
-  "aib": 1
+  "aib": 1,
+  "link": "https://megasportsmedia.bj/match/crystal-palace-tottenham-2027-01-23",
+  "img": "https://megasportsmedia.bj/api/og?type=match&id=crystal-palace-tottenham-2027-01-23",
+  "dchk": 1,
+  "summary": "Crystal Palace affronte Tottenham en Premier League, le samedi 23 janvier 2027 à 16:00. Quel est l'historique des confrontations entre Crystal Palace et Tottenham ? Les deux équipes se sont affrontées 1 fois récemment dans nos données : Tottenham 2-0 Crystal Palace. Dernière rencontre : Tottenham 2-0 Crystal Palace, le 31 octobre 2026.",
+  "mix": 1,
+  "sumsrc": [
+   "spurs-57f8fa4a45"
+  ],
+  "sv": 4
  },
  {
   "id": "nl-7a25f1261e",
   "team": "nl",
-  "title": "Julian Fehl : la famille aide l’attaquant des Tigres – Un match en tant que spectateur change la donne pour Schlitz",
+  "title": "Fin novembre, avant le match à domicile de ses Tigres face à l'Ajoie, Julian Fehl dit soudain : surplus",
   "source": "SRF",
   "site": "srf.ch",
   "url": "https://www.srf.ch/sport/eishockey/national-league/familie-hilft-tigers-stuermer-ein-spiel-als-zuschauer-bringt-fuer-schmutz-die-wende",
@@ -57,7 +78,7 @@
   "cv": 2,
   "img": "https://www.srf.ch/static/cms/images/960w/d74940.jpg",
   "dchk": 1,
-  "summary": "Fin novembre, avant le match à domicile de ses Tigres face à l'Ajoie, Julian Fehl dit soudain : surplus. Le centre, qui était auparavant sur la glace à chaque match, n'a pas été rappelé. «Nous avons commencé à jouer moins bien en tant que ligne. Sa solution espérée : « Faites encore plus de travail.",
+  "summary": "Le centre, qui était auparavant sur la glace à chaque match, n'a pas été rappelé. «Nous avons commencé à jouer moins bien en tant que ligne. Sa solution espérée : « Faites encore plus de travail.",
   "mix": 1,
   "sumsrc": [
    "nl-7a25f1261e"
@@ -66,7 +87,8 @@
   "named": 1,
   "ai": "d0cba54507a4",
   "aiv": 2,
-  "aib": 1
+  "aib": 1,
+  "title0": "Julian Fehl : la famille aide l’attaquant des Tigres – Un match en tant que spectateur change la donne pour Schlitz"
  },
  {
   "id": "spurs-0a069d7a03",
@@ -173,7 +195,8 @@
     "source": "Foot Mercato",
     "site": "footmercato.net",
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeVU3QndRMDY5dlFkSGpVSF84MzZNQVpVLTE1d2NUV1I3c1lvRnRZY3dZNW5sVWxjbWFaMi1jRk1yOFV4c3ludnUya3h0MlJxb0lfSnhOZlEyYXpGVlV5dUl3TXFIX2phTHBGQVhHT0Vua2dqZWk4Vi1JZUV4LXcyYVpTY0ZzRHhBeThpeVRubVEyUmJRX3phVjB2MGlJVWhHanRFbg?oc=5",
-    "date": "2026-12-22T16:58:12Z"
+    "date": "2026-12-22T16:58:12Z",
+    "link": "https://www.footmercato.net/videos/9043832883372985669-jt-foot-mercato-le-bayern-fonce-sur-rio-ngumoha"
    }
   ]
  },
@@ -302,35 +325,6 @@
   "aib": 1
  },
  {
-  "id": "stuttgart-be6230c8ec",
-  "team": "stuttgart",
-  "title": "« Cent pour cent » – Wehrle pense qu’Undav est le bon choix en tant que capitaine du VfB",
-  "source": "Stuttgarter Zeitung",
-  "site": "stuttgarter-zeitung.de",
-  "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZDAydFJaUGJQSkd6Y0NlQ1Z1eE5qc2swMDBpcXhzMi15Qms5MWgwclo3VDdfY1YzTXA1andQdUFVVzBtRGsza3RIMDJoUk55Rm1SUkRaNjZmNTd2ZU9MZ0lZQjZSVEV0X0ZMOUVTWWpvUDlRWEJmamNlRElJdm9oY21lSi1QOC1aa3BWdnBVaDhKbzFaUi1vQ3VGSnYyT3pYWDBEUUlUaUsyS0FzRkRGREg1SlR0ZGRpYTg3S3JucEtRdi1KY241b2ExQm52MlR3UnF0RHpUYWlYZkNjY1VRem1mSmNHZk83UFlDNw?oc=5",
-  "date": "2026-12-25T05:00:00Z",
-  "added": 1798178190260,
-  "cat": "club",
-  "lang": "de",
-  "tr": 1,
-  "orig": "„Zu hundert Prozent“ – Wehrle hält Undav für die richtige Wahl als VfB-Kapitän",
-  "from": "de",
-  "cv": 2,
-  "imgtry": 1,
-  "ai": "d8497023cfdb",
-  "aiv": 2,
-  "aib": 1,
-  "link": "https://www.stuttgarter-zeitung.de/sport/sport-mix/vfb-stuttgart-zu-hundert-prozent-wehrle-haelt-undav-fuer-die-richtige-wahl-als-vfb-kapitaen-79886465.html",
-  "img": "https://cdn.stuttgarter-zeitung.de/2026/04/21/9039ae59-cd72-438e-b82c-3d58de691f91.jpg?width=1200&crop=1920%2C1080%2C0%2C0&format=webp&token=02dc770eecc0a59d1e14b2ce9512b944c5db9fa1a16aae99c08d0a442438d192",
-  "dchk": 1,
-  "summary": "Parce qu’il n’est pas dans la meilleure condition physique. Le patron de l’AG du participant à la Ligue des champions estime toujours qu’il était juste que Hoeneß ait nommé Undav capitaine du VfB au début de la saison : « Cent pour cent.",
-  "mix": 1,
-  "sumsrc": [
-   "stuttgart-be6230c8ec"
-  ],
-  "sv": 4
- },
- {
   "id": "stuttgart-edda35c5fb",
   "team": "stuttgart",
   "title": "Expositions d'art à Stuttgart 2027 (conseils)",
@@ -348,30 +342,16 @@
   "imgtry": 1,
   "ai": "ea33efc5bb41",
   "aiv": 2,
-  "aib": 1
- },
- {
-  "id": "bayern-859b619528",
-  "team": "bayern",
-  "title": "Le Bayern Munich devrait réaliser au moins une recrue en janvier – Sky",
-  "source": "Tribuna.com",
-  "site": "tribuna.com",
-  "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQmNZbFZUNkZHaE1aQ2RoNC1QbGlMQ3Y5UHYtYlBHXzFhUmNuaXFEM0xLTEFaLVR2Mk95RkI1TFpLNV9Xa3dTTEVxMUtSR3hBTVFqcWN4ZnN2bjhuQTliemMwdXRuWUg2ZE1aSzZGdHpieWtmQWpGVWVGTk5GY29WdFB5T3JheFl5bDc1UnpDbGFHX3ZDckZreUl2MnhOSWxRbHd5NEEtdnNfbWpw0gGyAUFVX3lxTFBJVDlBeW12Z1BTZmdHeElGc2NURU5OZ0ZsVjU3VXotNkxxU3hGQTdsUGpxVlZvOWRlMElPekRHOHhmVE1WOFB2T0FJUFFCYWJjN0h4cGZ2MWl3cDZZOXdZVWh1a2tzbUgzNEZvYVFYLUtaWmlhbGFIR3RfZ1ZPc2RBM1FnU29WbHFhM3kydTh2ZUhuMGFDcFFsNXU4UzhmQmRVUGluMGFVV0huQVBLTE0zV2c?oc=5",
-  "date": "2026-12-24T22:13:22Z",
-  "added": 1798178083600,
-  "cat": "transfert",
-  "lang": "fr",
-  "rumeur": true,
-  "tr": 1,
-  "cv": 2,
-  "imgtry": 1,
-  "ai": "c0fe9b90436c",
-  "aiv": 2,
   "aib": 1,
-  "summary": "Selon Sky, le Bayern Munich devrait effectuer au moins un renfort lors du mercato hivernal de janvier. L'information reste à confirmer, les détails sur les profils et les montants n'étant pas précisés dans l'extrait disponible.",
-  "link": "https://tribuna.com/fr/news/2026-12-24-le-bayern-munich-devrait-realiser-au-moins-une-recrue-en-janvier-sky/",
+  "link": "https://www.stuttgarter-zeitung.de/wissen/showroom/stuttgart-diese-kunstausstellungen-sollte-man-2027-nicht-verpassen-79812431.html",
+  "img": "https://cdn.stuttgarter-zeitung.de/2026/12/03/ebf3b912-460f-4898-af41-529fd5b4bb36.jpg?width=1200&crop=1000%2C562%2C0%2C53&format=webp&token=dc82f637442cf662ba70d3bf2bdcc47cf7578b40dc53533f4cfbe15265aacb43",
   "dchk": 1,
-  "orig": "Le Bayern Munich devrait réaliser au moins une recrue en janvier – Sky"
+  "summary": "Ces expositions d'art auront lieu à Stuttgart en 2027. L’art peut surprendre, soulever des questions et changer notre regard sur le familier. Cette sélection personnelle vous invite à déambuler dans les espaces d'exposition de la ville et à faire de nouvelles découvertes. Des artistes radicaux des archives Sohm sont présentés dans « THE GÄELLERY – Space for Photography ».",
+  "mix": 1,
+  "sumsrc": [
+   "stuttgart-edda35c5fb"
+  ],
+  "sv": 4
  },
  {
   "id": "benfica-a15a3e4509",
@@ -461,15 +441,6 @@
     "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOTEdHNHlfa0JNZmxrZVRyTXliamNsS0VVaHpHT2VDYmxZVVk1VVhIV3dvdUJ2bk9TLU5rUDdPeDhCMHpscXVONVJ6MDU5MmdjQV9lcGo5M1ZISFRfOWJJRTAwZG04S3IzbzdXN25jbVZiNGJtRWxObzhkWTFxY2N4VkNWZU1ERUJDbllNbENsR3pidmRYX0t5VTI1ci1WTU5TM2VjWFFmTnR3SG9PQTl3aUIwdnlkTUNQaWVCbjJqMUw1UWpVbC1sd3pIdENCWl9YaEtTUVg5SlZBWU1fcVdfT3lma3hhVWdjazNqYy1n?oc=5",
     "date": "2026-12-21T16:36:38Z",
     "link": "https://www.dn.pt/desporto/paulo-fonseca-vinca-que-luis-surez-no-entra-condicionado-contra-o-estoril-por-poder-ficar-de-fora-com-o-benfica-em-caso-de-amarelo"
-   },
-   {
-    "id": "benfica-7f9633f963",
-    "title": "Luis Suárez libre pour le classique avec Benfica",
-    "source": "Record",
-    "site": "record.pt",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPODBEU24xeVB4b0h2QXdVVGZiQXZET2tIQ293OHY2UVF4QmNZRWFUd1drREJKaFZTMVpfVlJoOU01VnI3S05LQU8wSGp0ZVdVRWVIdVgxSEdmNE5NVzFJM1drbVFLVnNBZUdwQXBDWHJoQ3BOcU9aMEhVc0duNHpweENWbDRFbV85NFk3dUE1VnpkbkRfSUY0MlMyMnh6d2d2NUlnUWZTN2w2bkdnOGVFLXljX1BGWEJU0gG4AUFVX3lxTE84MERTbjF5UHhvSHZBd1VUZmJBdkRPa0hDb3c4djZRUXhCY1lFYVR3V2tEQkpoVlMxWl9WUmg5TTVWcjdLTktBTzBIanRlV1VFZUh1WDFIR2Y0Tk1XMUkzV2ttUUtWc0FlR3BBcENYcmhDcE5xT1owSFVzR240enB4Q1ZsNEVtXzk0WTd1QTVWemRuRF9JRjQyUzIyeHp3Z3Y1SWdRZlM3bDZuR2c4ZUUteWNfUEZYQlQ?oc=5",
-    "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/sporting/amp/luis-suarez-livre-para-o-derbi-com-o-benfica",
-    "date": "2026-12-23T03:52:09Z"
    }
   ],
   "summary": "Porto, Benfica et le Sporting ont utilisé les réseaux sociaux pour souhaiter de joyeuses fêtes à leurs membres et supporters. Contrairement à l'habitude, la quinzième journée de la I League s'est déroulée entre samedi et mardi prochain. Même si c'est la période de Noël, le football ne s'arrête pas à beaucoup de matchs et beaucoup d'émotions à voir. Braga-Académico de Viseu, qui a été plus fou à la fin, après deux buts dans les arrêts de jeu, qui ont donné la victoire à Braga (3-2) et au Sporting-Estoril terminant par une victoire 3-1 des lions.",
@@ -539,59 +510,6 @@
   "orig": "Crystal Palace : Thomas Frank confirme le maintien d’Ismaïla Sarr"
  },
  {
-  "id": "nl-aede062924",
-  "team": "nl",
-  "title": "Christof von Burg réussit le premier shutout de la saison pour le SC Bern, un superman à la clé",
-  "source": "Blick",
-  "site": "blick.ch",
-  "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQei03SktoQTRFdkZuR09oY05BZXFoQUhLTXA4aVhsblBUOU5udWRvLWpCZ2UzU18tRWx0M3BoaDBaWXg5STVoYzhyWkJDN0I2QlNUZ1FSZG1hLTFGcmp0X0ZadGExMFJuYzRRLV8yU0EyZDc4WUlHQ0V1WTliRjUtMThPOXA0enJpZUZRNmczTGlxSllZNWpuekYwZF9XSE8xUDJYWV9RVjY?oc=5",
-  "date": "2026-12-24T19:00:29Z",
-  "added": 1798148459781,
-  "cat": "club",
-  "lang": "de",
-  "tr": 1,
-  "orig": "SCB hat einen Superman, Coaches zeigen ihre Weihnachtspullis",
-  "from": "de",
-  "cv": 2,
-  "more": [
-   {
-    "id": "nl-e166c7f8a6",
-    "title": "Le SCB Superman, le problème ZSC et les pulls de Noël formateurs",
-    "orig": "Der SCB-Superman, das ZSC-Problem und Trainer-Weihnachtspullis",
-    "source": "Blick",
-    "site": "blick.ch",
-    "url": "https://www.blick.ch/sport/eishockey/nl/liga-inside-scb-superman-und-weihnachtspullis-der-trainer/45ws77s",
-    "link": "https://www.blick.ch/sport/eishockey/nl/liga-inside-scb-superman-und-weihnachtspullis-der-trainer/45ws77s",
-    "date": "2026-12-24T07:30:52Z",
-    "desc": "Ambri wird Opfer eines Cyberangriffes. Dominik Kubalik erzielt zwei Hattricks in einem Monat. Und welche zwei Bundesräte sind Hockey-Fans? Hier kommt das Liga-Inside."
-   },
-   {
-    "id": "nl-62e4c303e9",
-    "title": "C’est là que réside la résurrection du SCB",
-    "source": "Blick",
-    "site": "blick.ch",
-    "url": "https://www.blick.ch/sport/eishockey/nl/die-scb-sportchefs-haben-die-hausaufgaben-gemacht/lhd4331",
-    "link": "https://www.blick.ch/sport/eishockey/nl/die-scb-sportchefs-haben-die-hausaufgaben-gemacht/lhd4331",
-    "date": "2026-12-24T17:04:37Z",
-    "desc": "Der SC Bern geht als Dritter in die Weihnachtspause und hat unter dem neuen Trainer Serge Aubin wieder zu Mut und Heimstärke gefunden. Auch dank der Volltreffer von Martin Plüss und Pascal Signer."
-   }
-  ],
-  "link": "https://www.blick.ch/sport/eishockey/nl/liga-inside-scb-superman-und-weihnachtspullis-der-trainer/45ws77s",
-  "img": "https://images.blick.ch/1/B7mk9l7aHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMtdHJhbnNmb3Jtcy8xLzFCcWt0a3VUVVJCWHk5bFpqQTVZV0kwT0MxbE5qUmpMVFE1T1dFdFlqYzNZUzB3TlRBeU1ESTJOV0ZtWXprdWFuQmxaNUdWQTBmTkFVek5CblhOQTZFkIGhMAc",
-  "dchk": 1,
-  "summary": "Contre Fribourg (2-0), où il a joué autrefois chez les juniors, Christof von Burg (26 ans) a gardé sa première cage inviolée en Ligue nationale. «J'avais trop de respect pour les partisans et tous les gardiens qui jouaient pour ce club. Ce sont les joueurs titulaires de licences suisses qui assurent la musique offensivement, alors que les étrangers n'ont pas été très productifs ces derniers temps.",
-  "mix": 3,
-  "sumsrc": [
-   "nl-62e4c303e9",
-   "nl-aede062924",
-   "nl-e166c7f8a6"
-  ],
-  "sv": 4,
-  "ai": "3518a40f7684",
-  "aiv": 2,
-  "aib": 2
- },
- {
   "id": "bayern-8248933fed",
   "team": "bayern",
   "title": "Donnarumma pourrait quitter Manchester City cet hiver, le Bayern lui préférerait Urbig",
@@ -649,6 +567,15 @@
     "site": "onzemondial.com",
     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNR2VwckgxcE52eXpwT01xbjlaUEJ2Y3hjWTFkMVpUaGNVWngtMlQ1Rkh1cGROZFJhUzRmR0ZKQW5lMzZtWmZsWF9jakZ3UDljOFZCWUZ1NEZaUnFaRUF2ZlgyaklGZ3pub1EtVW1RUEJtUWpmcEF5LUVNNWYyOWRFQ1EzQWRleXN6dFFDTGxWRjdRNXJpZVE3X1B2SGdpV0FEQUJXSmxYY0VPbWRZaTdRSmpIbndPUVY0NkI5bDlqZTFSZFIweXRV?oc=5",
     "date": "2026-12-24T10:29:00Z"
+   },
+   {
+    "id": "bayern-859b619528",
+    "title": "Le Bayern Munich devrait réaliser au moins une recrue en janvier – Sky",
+    "source": "Tribuna.com",
+    "site": "tribuna.com",
+    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQmNZbFZUNkZHaE1aQ2RoNC1QbGlMQ3Y5UHYtYlBHXzFhUmNuaXFEM0xLTEFaLVR2Mk95RkI1TFpLNV9Xa3dTTEVxMUtSR3hBTVFqcWN4ZnN2bjhuQTliemMwdXRuWUg2ZE1aSzZGdHpieWtmQWpGVWVGTk5GY29WdFB5T3JheFl5bDc1UnpDbGFHX3ZDckZreUl2MnhOSWxRbHd5NEEtdnNfbWpw0gGyAUFVX3lxTFBJVDlBeW12Z1BTZmdHeElGc2NURU5OZ0ZsVjU3VXotNkxxU3hGQTdsUGpxVlZvOWRlMElPekRHOHhmVE1WOFB2T0FJUFFCYWJjN0h4cGZ2MWl3cDZZOXdZVWh1a2tzbUgzNEZvYVFYLUtaWmlhbGFIR3RfZ1ZPc2RBM1FnU29WbHFhM3kydTh2ZUhuMGFDcFFsNXU4UzhmQmRVUGluMGFVV0huQVBLTE0zV2c?oc=5",
+    "link": "https://tribuna.com/fr/news/2026-12-24-le-bayern-munich-devrait-realiser-au-moins-une-recrue-en-janvier-sky/",
+    "date": "2026-12-24T22:13:22Z"
    }
   ],
   "img": "https://www.livefoot.fr/images/Gianluigi-Donnarumma-ICONSPORT_262716_0042.jpg",
@@ -747,7 +674,7 @@
  {
   "id": "bayern-068a0c909a",
   "team": "bayern",
-  "title": "Dreesen rêve d'un stade de 100 000 places pour le Bayern, devant Dortmund",
+  "title": "Dreesen rêve de 100 000 places pour l'Allianz Arena, pour dépasser Dortmund",
   "source": "Abendzeitung München",
   "site": "abendzeitung-muenchen.de",
   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOc3pMbTRXV1BNaGRnQmpyVlc4YUlaVEtldkRSS0tyQ3lWaGNqRUd5UThzZVlXendyUnJZbXlaNlZwZDhJdGd3MTZlSV9mekw2TC1rQ0dVYjFXbmJYWnNOQjNXdmhPdHNDWHlXSG1HNEE1T2xrT25PbFp6eWhTdXY0MzlFNWgzR2liZkZ2LXVEUVhUSWZrSW9pS1pEcXZxOTN1SjRWXzBwbmJqT25mUmRZRGJYS3kyUGpOcDRJOW5OUUYzSDNfQ3c?oc=5",
@@ -762,16 +689,17 @@
   "imgtry": 1,
   "ai": "bb67e003724b",
   "aiv": 2,
-  "aib": 2,
+  "aib": 4,
   "link": "https://www.abendzeitung-muenchen.de/sport/fcbayern/bayern-boss-dreesen-ueber-arena-ausbau-100000-waeren-mein-traum-art-1181450",
   "img": "https://www.abendzeitung-muenchen.de/storage/image/9/6/6/1/1791669_fc-bayern-muenchen-sv-werder-bremen-fussball-herren-bundesliga-saison-2026_social_1Ha_QS_U9V2p8.jpg",
   "dchk": 1,
-  "summary": "Dossier Säbener : le manager du FC Bayern, Uli Hoeneß, s'engage depuis des décennies auprès des collaborateurs du club. Il a lui-même subi un coup dur du sort. Le Borussia Dortmund entame la trêve hivernale avant le FC Bayern. Je souhaite être toujours bien informé et recevoir les dernières nouvelles via des notifications push via le navigateur.",
-  "mix": 3,
+  "summary": "Le directeur général Jan-Christian Dreesen affirme à l'Abendzeitung que « 100 000 spectateurs seraient mon rêve » pour l'Allianz Arena, afin de dépasser le Signal Iduna Park de Dortmund, le plus grand stade d'Allemagne. Le Bayern souhaite depuis longtemps détenir la première capacité du pays, Karl-Heinz Rummenigge ayant déjà exprimé ce souhait par le passé. Dortmund étudie de son côté une augmentation de sa propre capacité.",
+  "mix": 4,
   "sumsrc": [
    "bayern-068a0c909a",
    "bayern-38aa46a32d",
-   "bayern-9ab94260ed"
+   "bayern-9ab94260ed",
+   "bayern-9ef7919d62"
   ],
   "sv": 4,
   "more": [
@@ -794,6 +722,15 @@
     "link": "https://fcbinside.de/2026/12/25/bvb-vor-bayern-was-hainer-dem-dortmunder-vorsprung-abgewinnt/",
     "date": "2026-12-25T07:00:00Z",
     "desc": "Borussia Dortmund geht vor dem FC Bayern in die Winterpause. Herbert Hainer erklärt, warum sich Bayern von mehr Druck in der Bundesliga etwas verspricht. Nach 14 Spieltagen liegt Borussia Dortmund einen Punkt vor dem FC Bayern. Herbert Hainer wurde im Interview mit SPORT1 gefragt, ob er einem starken BVB etwas abgewinnen könne. Der Bayern-Präsident antwortete: […] Der Beitrag BVB vor Bayern: Hainer freut sich über starke Dortmunder erschien zuerst auf FCBinside - Aktuelle FC Bayern News ."
+   },
+   {
+    "id": "bayern-9ef7919d62",
+    "title": "« C’est mon rêve » : le patron du Bayern Munich, Jan-Christian Dreesen, rêve d’une Allianz Arena de 100 000 places, mais juge le projet « irréaliste »",
+    "source": "Yahoo Actualités",
+    "site": "fr.news.yahoo.com",
+    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaDN3c296TFB4N2RTcXBtT3E3U2d3bjBnSUdZdktfbzRHa0NzdHhKMFM0QXYxdUJNdnp5Y0JObEE3WmgteVFBQjhxcE04NU5mU2pwYjQ1V19vaWRDbm1lNEZJN2Jhc1d3TDFtb25qejdldU1IZFhIZHFDTC1WZnFBb2g1elNMZw?oc=5",
+    "date": "2026-12-25T10:32:31Z",
+    "link": "https://fr.news.yahoo.com/sport/c-r%C3%AAve-patron-bayern-munich-103231214.html"
    }
   ]
  },
@@ -910,24 +847,23 @@
     "desc": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January."
    },
    {
-    "id": "spurs-d0a9aa3671",
-    "title": "Watkins n'a \"aucun intérêt\" pour un retour en Premier League",
-    "source": "BBC Sport",
-    "site": "bbc.co.uk",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-22T10:12:36Z",
-    "desc": "Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Manchester United and Tottenham."
+    "id": "spurs-f8d1864c88",
+    "title": "Fin du bras de fer: cette star des Spurs a trouvé un nouveau club",
+    "source": "Blick",
+    "site": "blick.ch",
+    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVTZsa2xwWklCM2xFSWw4dk5MSEI2Z1lqTzFIYnU0RHBBXzNGS2FlMkpVRUd2NTJWd2YyVV9HM3pBdTBqa3dWSUljNVg0WjdtYkpTWGk3dE9BNk4xbnN4c1oxYkUxVDNLRVhXQ1VzLW41M25tVmgwM1U0ekxWeVF1RVFCZUZNNnRyQzB1NzBrVHlsUWZuZlFfVHdYdEszeGREUHljOV9ScWF0dHZlX1pJTGJ1MW9HSF9Nb3kyRDN2ZXhqeWd0?oc=5",
+    "link": "https://www.blick.ch/fr/sport/football/premier-league/fin-du-bras-de-fer-cette-star-des-spurs-a-trouve-un-nouveau-club/lfwm15x",
+    "date": "2026-12-25T09:21:55Z"
    },
    {
-    "id": "spurs-ae48a6c3f0",
-    "title": "Les cinq prochains matches de Tottenham par rapport à Chelsea et Liverpool alors que l'impulsion festive se révèle",
-    "source": "Football London",
-    "site": "football.london",
-    "url": "https://www.football.london/tottenham-hotspur-fc/news/tottenhams-next-five-fixtures-compared-35087195",
-    "link": "https://www.football.london/tottenham-hotspur-fc/news/tottenhams-next-five-fixtures-compared-35087195",
-    "date": "2026-12-24T11:00:00Z",
-    "desc": "Tottenham are entering a busy period when it comes to the fixture schedule and Roberto De Zerbi will be hoping to make up some ground in the hunt for qualifying for European football"
+    "id": "spurs-cf1cfb76c0",
+    "title": "Tottenham : le message d’adieu de Richarlison",
+    "source": "Foot Mercato",
+    "site": "footmercato.net",
+    "url": "https://www.footmercato.net/a2525854329363818949-tottenham-le-message-dadieu-de-richarlison",
+    "link": "https://www.footmercato.net/a2525854329363818949-tottenham-le-message-dadieu-de-richarlison",
+    "date": "2026-12-25T08:51:56Z",
+    "desc": "Après quatre ans et demi passés sous les couleurs de Tottenham, Richarlison s’apprête à ouvrir un nouveau chapitre de sa carrière. Officiellement transféré à Trabzonspor contre 12 millions d’euros, (…)"
    }
   ],
   "ai": "b4fa5b69c9b9",
@@ -975,7 +911,16 @@
   "imgtry": 1,
   "ai": "dc050180dc76",
   "aiv": 2,
-  "aib": 1
+  "aib": 1,
+  "link": "https://www.noticiasaominuto.com/desporto/3104831/benfica-tem-nik-skafar-zucic-na-mira-mas-conta-com-concorrencia-de-peso",
+  "img": "https://media-manager.noticiasaominuto.com/1280/naom_6b2d2f962d424.webp?crop_params=eyJsYW5kc2NhcGUiOnsiY3JvcFdpZHRoIjoxMjI3LCJjcm9wSGVpZ2h0Ijo2OTAsImNyb3BYIjowLCJjcm9wWSI6MTA5fSwicG9ydHJhaXQiOnsiY3JvcFdpZHRoIjo5MTEsImNyb3BIZWlnaHQiOjE2MTksImNyb3BYIjoxODEsImNyb3BZIjowfX0=",
+  "dchk": 1,
+  "summary": "Nik Skafar Zucic est la nouvelle cible de Benfica pour le prochain marché des transferts, même si la concurrence est rude pour le joueur de 17 ans, qui brille déjà dans l'équipe principale du NK Istra 1961. Mais avant, il a joué pour d'autres équipes de sa formation, commençant même au NK Novigrad avant, en 2022/23, de rejoindre l'académie HNK Rijeka. Les dirigeants du club croate se sont vite rendu compte du prodige qu'ils avaient entre les mains, en misant à plein temps sur Nic Zuzic pour l'équipe première.",
+  "mix": 1,
+  "sumsrc": [
+   "benfica-b43ad5dd02"
+  ],
+  "sv": 4
  },
  {
   "id": "bayern-b5ef3a48c2",
@@ -1006,72 +951,6 @@
   "ai": "66ddf77b1cb1",
   "aiv": 2,
   "aib": 1
- },
- {
-  "id": "nl-afa7293bcc",
-  "team": "nl",
-  "title": "SCL Tigers : Langnau fait ses débuts au Spengler Cup, visant le titre à Davos",
-  "source": "SRF",
-  "site": "srf.ch",
-  "url": "https://www.srf.ch/sport/eishockey/spengler-cup/premiere-am-spengler-cup-scl-tigers-gehen-nach-davos-um-turnier-zu-gewinnen",
-  "date": "2026-12-24T14:31:55Z",
-  "added": 1798192220240,
-  "cat": "match",
-  "lang": "de",
-  "link": "https://www.srf.ch/sport/eishockey/spengler-cup/premiere-am-spengler-cup-scl-tigers-gehen-nach-davos-um-turnier-zu-gewinnen",
-  "desc": "In der Liga müssen sich die SCL Tigers in dieser Saison vor niemandem verstecken – und am Spengler Cup genauso wenig.",
-  "tr": 1,
-  "orig": "Premiere am Spengler Cup – SCL Tigers: «Gehen nach Davos, um Turnier zu gewinnen»",
-  "from": "de",
-  "cv": 2,
-  "more": [
-   {
-    "id": "nl-dee0261adb",
-    "title": "Double renfort pour la tempête HCD à la Coupe Spengler",
-    "source": "Blick",
-    "site": "blick.ch",
-    "url": "https://www.blick.ch/sport/eishockey/nl/spengler-cup-peter-bjaloncik-und-samuel-bucek-verstaerken-hcd/ngle03n",
-    "link": "https://www.blick.ch/sport/eishockey/nl/spengler-cup-peter-bjaloncik-und-samuel-bucek-verstaerken-hcd/ngle03n",
-    "date": "2026-12-23T11:02:52Z",
-    "desc": "Die beiden Stürmer Peter Bjaloncik und Samuel Bucek stossen für den Spengler Cup zum HC Davos."
-   },
-   {
-    "id": "nl-65b0d319cb",
-    "title": "6 défaites en 7 matchs – pourquoi les ZSC Lions restent toujours les premiers prétendants au titre",
-    "source": "Watson",
-    "site": "watson.ch",
-    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQjI1aWJmRjhxbUdoNFE0cGFidC1uNDRXbFFBNmUzTUdqRzZ5Z2pPdUxBSzVQQ2ZCSGo3MzBlb2xRb1J5WjJvckRvTkRYTl94SG1yZkw1amhFTDRLcUx6eTNMTHIwTmI4Y3ItdmhnQ1IwOFRjbGpva2FCS0M2TWN6VUpHWmE5ZGw4Y2NNMFpLV01RQnVZazV0YnNyR0twcVRpdVZuUVRJcGZSVzhHMnpjM2V4STZfUQ?oc=5",
-    "date": "2026-12-24T10:33:30Z"
-   },
-   {
-    "id": "nl-4cc79c70fa",
-    "title": "Hockey sur glace, HC Davos : Aeschlimann a été remplacé à Ambri-Piotta avant la mi-match",
-    "source": "sport.ch",
-    "site": "sport.ch",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNnNxUUJVUzBGUk8xR3VHV2pjUENqekJObEUwSlZTaE85REtKd0pFSFZ5OEpkeEgyQVl6ZVBCbDNudWZnamh0dF9aTkpNdnRPSFliZU5TV0dKVnJGc0dSaHhiRFJlN3VvLTFLcWtodjVZZk5NdnMwcU5DQTJfSG9HV0lPaWtETHF3Sk5Ka180bHNJMEgza2NEM1gwTVZuZ1RxN0ZpVw?oc=5",
-    "date": "2026-12-23T20:08:30Z"
-   },
-   {
-    "id": "nl-1211621097",
-    "title": "Hockey sur glace. Giancarlo Chanton renforce Davos",
-    "source": "La Liberté",
-    "site": "laliberte.ch",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTVgxdEhrY1BsT2pnenFIWmZxcVRDNS12bHczYXVyc2lnVnNHaFVIRDZIYWhVOEsyNTdTSjJWSXJvNlZBZlZKRzZQQk1EMWtsUVpKeC1VZl9pV200WnAxZWxDUXFDVllyNmh3RXhPeXVSUzhjTnpSOVRBbl9zS3pEV2lTdU1MUlY2Y0NTVHBwT1dXdmpCQzQxNW9rQWdfNHc?oc=5",
-    "date": "2026-12-24T10:43:20Z"
-   }
-  ],
-  "img": "https://www.srf.ch/static/cms/images/960w/90b4db.jpg",
-  "dchk": 1,
-  "summary": "Pour la première fois, les SCL Tigers participent au Spengler Cup, où ils se rendent à Davos avec l'ambition de remporter le tournoi. Le club occupe actuellement une place de playoff en National League, et le sportif Pascal Müller, directeur sportif depuis avril 2022, affirme que Langnau ne se fait pas plus petit qu'il ne l'est. Le club entend profiter de cette scène internationale pour grandir et représenter dignement sa région.",
-  "mix": 2,
-  "sumsrc": [
-   "nl-afa7293bcc",
-   "nl-dee0261adb"
-  ],
-  "sv": 4,
-  "ai": "fe0b3e4274df",
-  "aiv": 2,
-  "aib": 4
  },
  {
   "id": "nl-caf6e54e60",
@@ -1134,7 +1013,8 @@
     "source": "Sports.fr",
     "site": "sports.fr",
     "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSmd6OEhabWNNSGNUdm03bkNJcm9xTll1LU04ZTdoXzNiR0Z1NjRPX2hZUzZJZ0VJU2FtLTY0Q0RSOTZ3Y3NiYVRWaXhMeUIxa0ZUOVBKSG14d1Y4aWZxdWlRNm56ODlBckFfYnFFWC1TeE52UzhrWENRdmh4eVBHNFdWOS1OWnRuTEg2YXBQeWRGOURjdUhfSXNGdURGeGZDaFl4MVpFcVU3Y3o4ZDZWMXRLcw?oc=5",
-    "date": "2026-12-24T13:12:35Z"
+    "date": "2026-12-24T13:12:35Z",
+    "link": "https://www.sports.fr/football/angleterre/crystal-palace-mauvaise-nouvelle-pour-jean-philippe-mateta-1073784.html"
    },
    {
     "id": "palace-46c0ff35df",
@@ -1142,7 +1022,8 @@
     "source": "Football365",
     "site": "football365.com",
     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSlZybzZXUFVSX1lPUDlMNjh2VDlwRy1KWGswdUJXMmVlVEI5ZzFaX3VWQmh2c3Y0S2pwNEN3bVY1OVlvbVpSWjhuRU1sM1hSM2RiOHdNVF9kNHhOZUN3QVd0dlp2M1BXa2RZTWZlb1puLWZFUGhtNF9VMmdGSVFoMWNYSzhKN29xWE5fS2FKSjluSThBaUc3aWJRS2FXWnBFbUdKR1VTS3h0YmEtcHM3Tw?oc=5",
-    "date": "2026-12-24T19:37:44Z"
+    "date": "2026-12-24T19:37:44Z",
+    "link": "https://www.football365.com/news/man-utd-chances-signing-mateta-january-revealed-crystal-palace-continue-resist"
    },
    {
     "id": "palace-f5e1428eee",
@@ -1150,7 +1031,8 @@
     "source": "Dave.Sport",
     "site": "dave.sport",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBRT2t5WVR2LXZPWlcwbmYxMnFwOTk5OTJWd3ZoM2l1RWxyY0ZGMU5KZ0pydVdkc1ZlUTJaUlVMTEZPa1BRRmMzaVltREpTX3htcFlTU20xMTNTMkRDckF1SzF5c2tLRkIwRE5PcklmNA?oc=5",
-    "date": "2026-12-24T14:29:00Z"
+    "date": "2026-12-24T14:29:00Z",
+    "link": "https://dave.sport/news/crystal-palace-transfer-rumour-mateta/"
    },
    {
     "id": "palace-eef334237a",
@@ -1170,11 +1052,14 @@
    }
   ],
   "img": "https://images.teamtalk.com/content/uploads/2026/12/17124940/TT-Jean-Philippe-Mateta-with-Palace-Man-utd-badges-1-1.jpg",
-  "summary": "Manchester United aurait engagé des discussions avec les représentants de Jean-Philippe Mateta, qui se montrerait très ouvert à un transfert à Old Trafford lors du mercato d'hiver. Le club mancunien, avant-dernier de Premier League et en pleine crise, cherche aussi un défenseur central et un latéral gauche. Selon TEAMtalk, le clan du joueur continue de pousser pour un départ, mais Crystal Palace, qui considère l'attaquant français comme essentiel dans la lutte pour le maintien, souhaite le conserver pour la seconde moitié de saison et s'oppose à un départ en cours de saison. Le joueur, blessé aux ischio-jambiers, sera absent pendant quelques semaines.",
-  "mix": 2,
+  "summary": "Jean-Philippe Mateta reste très enthousiaste à l'idée d'un transfert à Manchester United en janvier, l'attaquant de Crystal Palace et ses représentants espérant qu'un transfert à Old Trafford pourra encore être finalisé cet hiver, selon TEAMtalk. Les Eagles se battent actuellement pour leur propre avenir en Premier League et considèrent Mateta comme un élément essentiel dans leur bataille pour éviter la chute. Les responsables du club ont clairement indiqué que leur préférence était de le conserver pour la seconde moitié de la saison, ce qui rend tout départ en cours de saison loin d'être simple.",
+  "mix": 5,
   "sumsrc": [
    "palace-1215910b0f",
-   "palace-7e49d0e9cf"
+   "palace-46c0ff35df",
+   "palace-7e49d0e9cf",
+   "palace-8ff0e43283",
+   "palace-f5e1428eee"
   ],
   "sv": 4,
   "ai": "500249f909ea",
@@ -1235,16 +1120,18 @@
     "source": "SIC Notícias",
     "site": "sicnoticias.pt",
     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQc0JEZldzZlpVWkhEVzluLVNzQnBfUGJPZ2d1RUstN3V3T29HNVNXc2lSaHlPV3RZUnBKRnF5dmI1ODhNUkdrLWR6cm1HdkY5TDh4MV9zU0JqQjgzMGdLOGJWWkdtb3lBc3dOckxJWmtIaThZdklOblYtNFE3MWFxamVJMklQb1JFTHpjX3ktalJWa3YxaG1fMlZWZWYtalYxaENnOFlab0F4YkRBOHlqM0ZiME5jREZPSndZYnlRSVpZYzRQZ0ZaNFQ2X0ZzWUZzYkRmMGQ3ZHctQVNxX2dlUTZSbVhsUQ?oc=5",
-    "date": "2026-12-24T18:59:24Z"
+    "date": "2026-12-24T18:59:24Z",
+    "link": "https://sicnoticias.pt/desporto/futebol-nacional/2026-12-24-video-jogadores-do-benfica-realizam-o-sonho--e-os-pedidos-de-natal--de-26-criancas-a1a70462"
    }
   ],
   "dchk": 1,
   "img": "https://cdn.record.pt/images/2026-12/img_1200x721uu2026-12-24-11-04-14-2483900-im-639337071274407091.jpg",
-  "summary": "Les joueurs de l'équipe première de Benfica, dont l'entraîneur Marco Silva, ont rencontré 26 enfants institutionnalisés de la Casa de Acolhimento do Relvado au Adidas Campus, au Seixal. Ils ont reçu des cadeaux comme des poupées et des drones. Tomás Araújo et João Palhinha ont participé aux jeux avec les enfants, dans une action de solidarité organisée par la Fundação Benfica.",
-  "mix": 3,
+  "summary": "Ce fut une journée spéciale pour 26 enfants institutionnalisés à la Casa de Acolhimento do Relvado. Les athlètes du Benfica ont distribué des cadeaux et parlé aux enfants, qui n'ont pas caché leur joie au contact de leurs idoles au centre d'entraînement des Aigles. L'entraîneur a écouté attentivement et reste désormais à savoir s'il a tenu le nom de cette jeune promesse. SIC Explain-me aide les jeunes à découvrir certaines des histoires et curiosités associées à cette époque, à travers des contenus que les parents peuvent montrer et explorer avec leurs enfants.",
+  "mix": 4,
   "sumsrc": [
    "benfica-778214ae4c",
    "benfica-8840314da3",
+   "benfica-94f760970b",
    "benfica-e0b55cf961"
   ],
   "sv": 4,
@@ -1298,13 +1185,15 @@
   "ai": "db8d4bac8a25",
   "aiv": 2,
   "aib": 2,
-  "summary": "Camille Rast adore les voitures, mais ne fait pas partie de la catégorie Or du partenaire Swiss-Ski, Audi. Camille Rast est le grand atout des skieuses suisses aux Championnats du monde à domicile. En slalom géant et en slalom, la Valaisanne de 27 ans a de grandes chances de décrocher une médaille. Depuis longtemps, Camille Rast réclame une équipe plus grande autour d'elle, car ses concurrentes travaillent chacune avec de nombreux entraîneurs.",
+  "summary": "Camille Rast adore les voitures, mais ne fait pas partie de la catégorie Or du partenaire Swiss-Ski, Audi. Le Valaisan Daniel Yule et l'Autrichienne Anna Veith ont lui et elle aussi connu des mésaventures automobiles. Le spécialiste du slalom a notamment vu sa situation évoluer cette année. Ce changement de statut a également eu des répercussions sur son quotidien.",
   "link": "https://www.20min.ch/fr/story/ski-alpin-peut-etre-que-je-viens-du-mauvais-cote-de-la-suisse-103691412",
   "img": "https://image.20min.ch/2026/12/24/7994e2ee-c357-4937-9781-5a5630c60f2e.jpg?auto=format%2Ccompress%2Cenhance&fit=max&w=1200&h=1200&rect=0%2C0%2C6000%2C4000&s=8c9b9b6bd6768e5ff23ac0e5d2e85ae3",
   "dchk": 1,
-  "mix": 1,
+  "mix": 3,
   "sumsrc": [
-   "ski-cad0ba52e8"
+   "ski-288bd92761",
+   "ski-cad0ba52e8",
+   "ski-ee7654f0ec"
   ],
   "sv": 4,
   "more": [
@@ -1314,7 +1203,8 @@
     "source": "Le Matin",
     "site": "lematin.ch",
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPT1JKQlE4WlUxQlkwSXRWYUlCMy1CWXp6a25JMU5pa2ttVDc2U3B2VHB5a0ItZ255aHBOX0RudWhDSDIwX2wtYktZZkl0R2FsNnhoT1Z3YUJMQ0kwME91enAyMXB5dkVwdHJpTXc1WHFaQ2pSX1JKU3ZWME9PSmFJYXF6RTd1c0pSWUZRenIydUJIY2VOSXhqNkdRWTJGdEZYdkh0a3RzLXNBZW5jZkxJcm1yTC1qWFdNOEpiWW1R?oc=5",
-    "date": "2026-12-24T15:20:16Z"
+    "date": "2026-12-24T15:20:16Z",
+    "link": "https://www.lematin.ch/story/polemiques-en-serie-nes-du-mauvais-cote-de-la-suisse-la-grogne-des-skieurs-romands-103691520"
    },
    {
     "id": "ski-ee7654f0ec",
@@ -1322,7 +1212,8 @@
     "source": "Blick",
     "site": "blick.ch",
     "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYlRIWWtRdVRmSldZZzZtUVdVeXJMZXUzZTFGSkpYbXI3UlpNYzBsV1ZVdHJqWDBadU5zc3ZNVHZIOWR5X1dKX2JLQXB2dDAwTjZQd2trdTVldFFFa2JSaTBKNERvUllSN3l1TGs2UzdhNVI0bXg2eDlfTmZUdjRrMnBqT0wyS3RHZ0tFZ0xwd25xQWZEamtYQVlRQmxZeHRhZmVUUjBkbDA1YzVac203SDJ5czZYM2RZNHhYRg?oc=5",
-    "date": "2026-12-24T19:21:27Z"
+    "date": "2026-12-24T19:21:27Z",
+    "link": "https://www.blick.ch/fr/sport/ski/comme-camille-rast-daniel-yule-aurait-souhaite-une-autre-reaction-de-swiss-ski/x5zsxs0"
    }
   ],
   "orig": "Camille Rast frustrée : Swiss-Ski et Audi limitent ses choix automobiles"
@@ -1456,6 +1347,25 @@
     "site": "goal.com",
     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMnRqNGFCNXBKdUNFRkc0d2VDdm9OYmk1ZWJoTWZDRGZBcHdZbEZvcEZXVFoycmtkc3lTNllhNmhHZEV6aHptRXRfRWZIUXZxMTdadzBfeVFuYmc1Ql9PTG1ncExwTVlnZVBLZ0JsVkVFY2V5Nk5VWWY2aHZ3czBUNXFKUUxnR3kzVEl3ZDl3ZlRnenpHN2E5Ni11OWNkNi1vWU1LQ2s1MV9IMnZDT2NoaTNFb3cwZVdwVnpZWE94c3ozVkhHRkxkeUxXTnI5Nl9ucGdOZ1FaaXNScE1TeEtaTGRDSDJRQQ?oc=5",
     "date": "2026-12-24T07:33:22Z"
+   },
+   {
+    "id": "bayern-642fb58230",
+    "title": "Musiala: Hainer confirme quelques départs de membres du FC Bayern après la polémique",
+    "source": "SPORT1",
+    "site": "sport1.de",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcUFEcWljeW9haHVXNFpsRGNFMHZXT2lEUDVvVTlCdXlfTkxSQnBscFFocGE1NkxHVGg4NUEwT3cwTkQ4UFptSTlSREFldFZBYWFrdnA2WGJOb1lkc044a1IyVmFad0JCNFNlWE9EeUtuaFRBU3RNeERHRVZTc0pzVzY5V1BYZDFSRkJCNkN1cW5YMUEtTDhqRU1HNzctVk9xRUNObElYS0t5bXJCLW5SYjV5R2o5d1RHNGJ3UQ?oc=5",
+    "link": "https://www.sport1.de/news/fussball/bundesliga/2026/12/musiala-debatte-hainer-bestaetigt-vereinsaustritte-beim-fc-bayern",
+    "date": "2026-12-23T09:07:00Z"
+   },
+   {
+    "id": "bayern-2ceb0774e9",
+    "title": "Critiques de Tah à l'égard de Musiala : les patrons du Bayern \"pourraient s'excuser\"",
+    "source": "Kicker",
+    "site": "kicker.de",
+    "url": "https://www.kicker.de/tahs-kritik-wegen-musiala-bayern-bosse-koennten-sich-entschuldigen-1283918/artikel#omrss",
+    "link": "https://www.kicker.de/tahs-kritik-wegen-musiala-bayern-bosse-koennten-sich-entschuldigen-1283918/artikel#omrss",
+    "date": "2026-12-23T15:57:16Z",
+    "desc": "Auch Jonathan Tah haben die Aussagen der Bayern-Verantwortlichen in der Causa Jamal Musiala irritiert. In einem Interview stellt sich der Ersatzkapitän hinter seinen Mitspieler."
    }
   ],
   "img": "https://i.guim.co.uk/img/media/c6d30aa32d42f4086bdbdebeede3eecac9c1bfd1/334_2275_4447_3558/master/4447.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=20596e89786e48b5b2ea8236088d9f77",
@@ -1567,38 +1477,60 @@
     "date": "2026-12-24T10:23:00Z"
    },
    {
-    "id": "bayern-0690594b6c",
-    "title": "Bayern : une retraite de Neuer sûre à 80%",
-    "source": "Maxifoot",
-    "site": "news.maxifoot.fr",
-    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQYXIzQllMcmpuZ0JLZkFYNDd3ZjNTSW5RY2xCTEFTcHRLVmdQTU9yR1Y5aHJoOFBXZFVRNUFMcWdUVS1sZ05BV3VwS0VjR0Flc1Vjc2JpMVJ6cXQ0V2NYWlAwOWpBekc5Wlk1SFF6Zl9ETFdQZnl3VjYycnVQSTBCX2V3VE85QQ?oc=5",
-    "link": "https://news.maxifoot.fr/bayern/une-retraite-de-neuer-sure-a-80-foot-470095.htm",
-    "date": "2026-12-22T14:53:00Z"
+    "id": "bayern-c27c0943f9",
+    "title": "Retour sur le terrain : le retour du gardien du Bayern Neuer se rapproche",
+    "source": "tz",
+    "site": "tz.de",
+    "url": "https://www.tz.de/sport/fc-bayern/manuel-neuer-trainiert-wieder-er-selbst-peilt-ein-comeback-im-januar-an-94651295.html",
+    "link": "https://www.tz.de/sport/fc-bayern/manuel-neuer-trainiert-wieder-er-selbst-peilt-ein-comeback-im-januar-an-94651295.html",
+    "date": "2026-12-22T15:06:55Z",
+    "desc": "Manuel Neuer hat sein erstes Training nach dem Sehnenteilriss absolviert. Der Bayern-Keeper hat das Comeback fest im Visier, nur der Zeitpunkt ist noch unklar."
    },
    {
-    "id": "bayern-24d6b044da",
-    "title": "« Presque surréaliste » : Laimer hallucine devant la situation du Bayern Munich",
-    "source": "Foot Mercato",
-    "site": "footmercato.net",
-    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeTZRRzFGYXdVRnY3RHlpa0lleG5xTDZOV0ZMODhadURldFh2alFITUtDYzhNaERZU3F0cHVkMWEtUVlDS2tUQnlHUndPUnM1RTFJZ3k4Y1Vvb04zT19zYjJ0SmE1RGMyOV8xUk5lZ3ZvR0ZXLVdyc2NmSkhYUC1POTFzQVhrSDE2SFd5d0FGOGlMVThzWGVGMEhCVkJOeU9rcUFCOHNUQVN6cHExT0dGQjBBNEJwTlRGTHVWY3ZFNA?oc=5",
-    "date": "2026-12-23T21:55:00Z"
+    "id": "bayern-f027e72f9a",
+    "title": "Malgré les démentis publics : le Bayern travaillerait apparemment sur les transferts hivernaux",
+    "source": "FCBinside",
+    "site": "fcbinside.de",
+    "url": "https://fcbinside.de/2026/12/24/trotz-oeffentlicher-dementis-bayern-arbeitet-offenbar-an-wintertransfers/",
+    "link": "https://fcbinside.de/2026/12/24/trotz-oeffentlicher-dementis-bayern-arbeitet-offenbar-an-wintertransfers/",
+    "date": "2026-12-24T18:00:09Z",
+    "desc": "Die Bayern-Bosse haben zuletzt mehrfach betont, dass Wintertransfers keineswegs beschlossene Sache sind. Hinter den Kulissen könnte die Situation allerdings ganz anders aussehen. Sky-Transferexperte Florian Plettenberg vermutet ein bewusstes taktisches Vorgehen der Münchner Verantwortlichen. Obwohl die personellen Engpässe beim deutschen Rekordmeister in den vergangenen Wochen deutliche Spuren hinterlassen haben, halten sich die Bayern-Verantwortlichen mit öffentlichen Ankündigungen […] Der Beitrag Trotz öffentlicher Dementis: Bayern arbeitet offenbar an Wintertransfers erschien zuerst auf FCBinside - Aktuelle FC Bayern News ."
    },
    {
-    "id": "bayern-a6c5448ed3",
-    "title": "Konrad Laimer sort du silence sur la crise « presque irréelle » du Bayern Munich, confronté à une vague de blessures",
-    "source": "Goal.com",
-    "site": "goal.com",
-    "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNUGZGbTBxZGlmTTE2UVJaUTZHdHJqWHlHY0Z1cGNDZlJPNW9JQ2ltWTZob0NLbzlldm5rcGZEcFBfbEdCamtHakJjYUIwTS05VUYzMGcxbll0b2tmTmYwbzRMdzFudWk3SXhFUE0wX28yNmEwbVV0amFLVjc2ODRVV0FtM1hUbmFlUnZpdzhTVlRIUTh1U1NlalNjRThCX2F1eElIUHllTHdockxDbkR3Ykk2d1I0ellIeE5VUjJhQzhmT0xrREhvVzh5X1lYR2NwV2h2ZFFvNGVQZ0N4MUFMaXBzQVRjVnc0OFVLSVpJT3Nhdw?oc=5",
-    "date": "2026-12-23T15:46:42Z",
-    "link": "https://www.goal.com/fr/news/konrad-laimer-sort-du-silence-sur-la-crise-presque-irreelle-du-bayern-munich-confronte-a-une-vague-de-blessures/blt05722f55f51c1770"
+    "id": "bayern-0062acf58e",
+    "title": "FC Bayern : Tah exige des excuses des patrons du Bayern auprès de Musiala",
+    "source": "Sport Bild",
+    "site": "sportbild.bild.de",
+    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZDVCaUlpM244M3BhTEh1NnJ5QkloXzBlSE5sRkJDZWRsQ290cW5ia1k0RFFFbndRcFFaU1FuRGRRMGpWb1RCMFlKMDBtNW56RlFhLTNOQjIzc3hoX0h4WE1hVmxCTWlIbVp2VGo5NDJxNnk5TXY0clRqR3FiNFloVTFsT2h0NGRmMkdheDFodVZ2Yk44cnBCdzM1ajB0X1g2Q2pDRUZjUjVSc2RmYXN0bEE2aTM0THMteFFEOXJrdm1lWDYxZEtSalk0bFZPNVRXU2JDeEFaZG9mUi1r?oc=5",
+    "link": "https://sportbild.bild.de/fussball/fc-bayern-muenchen/fc-bayern-tah-fordert-entschuldigung-der-bayern-bosse-bei-musiala-6b2bfd8e5a25007e0a36982d",
+    "date": "2026-12-23T17:15:37Z"
    },
    {
-    "id": "bayern-9020637631",
-    "title": "Bayern Munich News : Michael Olise est-il assis sur une offre du FC Bayern ?; La Juventus gardera Nick Woltemade ?; Le Bayern absent en tant…",
-    "source": "Yahoo Sports",
-    "site": "sports.yahoo.com",
-    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOUk9vaDRraHFhbm8zaWswc0VYRUh6WVFTUEFRUXJIZVRCWC1TeHpZU3k1U19Oc0VQTXgwX0hXaHFRckhsS2MyNHhZVWcxSXY5RDdYVm1aVU83LUcxb01qRmpfQklCTnVLVXZiQzFaZnZ1MzIzXy1NRjl6R1QwWHE4TXRsU0p2dHc2cVE5NUVZRUFLQQ?oc=5",
-    "date": "2026-12-24T05:00:00Z"
+    "id": "bayern-e621346059",
+    "title": "FC Bayern : la star demande des excuses aux patrons à Jamal Musiala : « C’était de la merde »",
+    "source": "BILD",
+    "site": "bild.de",
+    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQM01KQU5YQ1pnVWZUOFVPMVFFZXdIbXZVQ3RsMzZvQ1pqSXphMUVTeTdiREc0UWxNUE15NjBZU1JMeFZ0eW9NaGVXRUgta3hxTkNLajUyX2J5ZEhZM2FvRlFrdWJHc3lOOEgzTmRaTTh5RFBHY0JhSkFnazR4dlFtN0xGZ245cE5vdEtGaThtOVVyenBUN3ctTndoVVZqQlRsZFNWTURxNnhYdjNqNno2dkV1SlZqYzFCTXlXX3U2QTVnQ1hzMWRHTzVPVHN0eUp0NXE1dVI2RTh6QQ?oc=5",
+    "date": "2026-12-23T15:51:22Z",
+    "link": "https://www.bild.de/sport/fussball/fc-bayern-star-fordert-entschuldigung-der-bosse-bei-jamal-musiala-das-war-scheisse-6b2bb06ae9cfd9da2668ed2b"
+   },
+   {
+    "id": "bayern-23891a7f9c",
+    "title": "Jonathan Tah critique les patrons du Bayern pour leur traitement envers Jamal Musiala",
+    "source": "Sky.de",
+    "site": "sport.sky.de",
+    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcllnQVVETHBwX3IzVkVFd3cxUmNnMGp4MFFCVGVZSmNNWVoweE9DdlZqZFpIZTIydWxDclA5WlF3aldQOUdGLUNOSTJjdkFsMEozME91M0ZlbUxTblpmNzJ3QTZMSUtEck1vS1k5M3hDNW5tQ0dPWFNpVklNTHZ4LXdYT0VCY3dtXzE4bWx0OTB6YzJrODRMM0NjdE0xV3BRRS1SNkZmUGdDM1laeVowOGtCT01PUUw0dHdDcg?oc=5",
+    "date": "2026-12-23T14:06:00Z",
+    "link": "https://sport.sky.de/fussball/artikel/jonathan-tah-kritisiert-bayern-bosse-wegen-umgang-mit-jamal-musiala/13627084/34826"
+   },
+   {
+    "id": "bayern-34e1bedabb",
+    "title": "\"C'était de la merde\" : Jonathan Tah critique les patrons du Bayern à cause de Jamal Musiala",
+    "source": "SPOX",
+    "site": "spox.com",
+    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNMUhDd1BlWUl2cUt6aTByeWROdWNrUHlpNEZCelBpdERKa2k5cVhsbm50YzVNLUN3Tjhpc2tlZWdsektOZ19IdWgtTExoR3N3NHFzSHEyUDNITndCdFdUN1hrRVcycnlWOUhfU0R5MXB3VVJjWUpkSlFkR18yNzVmZ0JvNGFTSjFoUEVuMkJkWGxtbTRVVk8xQno3c0FfQ09TVXcxcmxCaGdZTV96U2JiaVM1emhJS2lSZElKWjRpNEkzRW52WTROUFVUNE14UQ?oc=5",
+    "date": "2026-12-23T12:16:53Z",
+    "link": "https://www.spox.com/fussball/news/war-scheisse-jonathan-tah-kritisiert-umgang-der-bayern-bosse-mit-jamal-musiala/blta52e54839ecd3126"
    }
   ],
   "summary": "Le capitaine du Bayern, Manuel Neuer, vise à revenir au but après une déchirure partielle d'un tendon. Le FC Bayern fait-il une nouvelle offre pour Manuel Neuer ? Le joueur de 40 ans souhaite rejouer pour le FCB en janvier. Une prolongation de contrat est considérée comme peu probable et Jonas Urbig (23 ans) devrait être le numéro 1 à l'avenir.",
@@ -1923,38 +1855,9 @@
   "aib": 4
  },
  {
-  "id": "nl-f724cd618c",
-  "team": "nl",
-  "title": "Le HCD entre sous les roues au Tessin",
-  "source": "Blick",
-  "site": "blick.ch",
-  "url": "https://www.blick.ch/sport/eishockey/nl/davos-unterliegt-ambri-klar-mit-15/rjbq49d",
-  "date": "2026-12-23T21:11:36Z",
-  "added": 1798065809116,
-  "cat": "club",
-  "lang": "de",
-  "link": "https://www.blick.ch/sport/eishockey/nl/davos-unterliegt-ambri-klar-mit-15/rjbq49d",
-  "desc": "HCD-Goalie Sandro Aeschlimann feierte seinen bisher einzigen Shutout dieser Saison in Ambri. Dieses Mal setzt es eine gewaltige Klatsche.",
-  "tr": 1,
-  "orig": "Der HCD kommt im Tessin unter die Räder",
-  "from": "de",
-  "cv": 2,
-  "img": "https://images.blick.ch/1/DPWk9l4aHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMtdHJhbnNmb3Jtcy8xL1FkeGt0a3VUVVJCWHk5bE9UZzROVFV6TUMwd01qRXhMVFF6TjJJdE9EQmhZaTAzTmpWaU4yUTVPVEU1TTJZdWFuQmxaNUdWQXp3c3pRVnV6UU1PkIGhMAc",
-  "dchk": 1,
-  "summary": "Le gardien du HCD Sandro Aeschlimann a célébré son seul blanchissage jusqu'à présent cette saison à Ambri. La dernière fois que l'équipe des Grisons a célébré trois victoires consécutives en Ligue nationale, c'était il y a presque trois mois. Dix minutes plus tard, le Canadien a marqué un doublé en avantage numérique et Nathan Schnarr a porté le score à 3-0 après cinq autres tours de pointeur. L'équipe grisonne a tenté de réagir et a parfois réussi à restreindre l'équipe tessinoise dans sa propre zone.",
-  "mix": 1,
-  "sumsrc": [
-   "nl-f724cd618c"
-  ],
-  "sv": 4,
-  "ai": "6f7dd2fa8b49",
-  "aiv": 2,
-  "aib": 1
- },
- {
   "id": "nl-43ab1d6607",
   "team": "nl",
-  "title": "Ajoie s'impose 5-0 à Lausanne, Tanus auteur d'un but décisif",
+  "title": "Ajoie s'impose 5-0 sur la glace de Lausanne",
   "source": "rts.ch",
   "site": "rts.ch",
   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeklZQWp5TzhpQ3pOZmlNRVJLTzdoNHhEVUFJUFBtRVU2bC15b2poOTA1Y2c4V0xrUWRmZXJMVVVYZXVBWXhpWXBHWWtiWmJvTUVYZzVrQ1o0YkxrTHY3QUlTZ19oR0VQb1ZNRHFaMU9lRzF2eFIwYUJVekw0SFZNYXRodHFGUXZ5eTBsMGd6Y0pQX2RUcmJIZEdsanc2d2tjTmtHQlNBbnlobnd1UUNCeHZadGRXZUZYa2c?oc=5",
@@ -1965,6 +1868,16 @@
   "tr": 1,
   "cv": 2,
   "more": [
+   {
+    "id": "nl-bcf6b7ce60",
+    "title": "L'anecdote touchante de Daniel Carr sur son arrivée à Ajoie",
+    "source": "Blick",
+    "site": "blick.ch",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTG9Nb3JKSXBTOGUzaHBLa0FIWDJYd1RuRnFyUFp3dHRXdjRBRzNiWWJhRkxqQ3F2MVRtay1fYVNMVkx6RWVyTXRSX1JsRG5YWkNmZnNMZ2g4X2lwZFNGclVZU0hxU0Q0YjIzT2FkZWdrUUVoVUp0R09oRzJkWHZNYlhzMEREZ2tZM0lmbVg2U2pJUk4zS0dZWnRIaHRZQ0wwOWE1cU1XTFZVOXZDbWdGRTJYcmdVcnBNdE9N?oc=5",
+    "link": "https://www.blick.ch/fr/sport/hockey/national-league/hc-ajoie-daniel-carr-raconte-pourquoi-il-a-prolonge-dun-an/myhqvsm",
+    "date": "2026-12-23T07:08:00Z",
+    "summary": "Alors le moment était plus spécial encore après sa prolongation de contrat d'un an, comme il l'a confié à Blick après la victoire face à Rapperswil. Daniel Carr n'était lié au HC Ajoie que jusqu'au printemps. Débarqué de Milwaukee (AHL) l'été dernier, l'homme de 35 ans présentait alors un bilan de 20 points, dont 10 buts, en 24 matches. Logan Brown et Kristian Tanus se sont chargés d'offrir le succès aux Jurassiens. Sa première saison à Porrentruy est aussi marquée par son coup de poing sur le Biennois Gaëtan Haas, le 16 octobre. Le Ministère public du Jura bernois-Seeland a en outre ouvert une procédure pénale pour tentative de lésions corporelles graves."
+   },
    {
     "id": "nl-2fbd84e958",
     "title": "L'Ajoie remporte le duel des conseillers fédéraux",
@@ -1990,7 +1903,8 @@
     "source": "bluewin.ch",
     "site": "bluewin.ch",
     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQa3RXWnJGMTBqb0M5b2RTcERBQk92aVZIcU9KSnRBeW5Dc3A1V25FLUJKaWdqQ0Fma3RYc0dTbzVmSVdhbVJCMi0xaS0tMWNRWXdhSlRHQjJDUUtEcXVlVzREOVpsenMtY1NMbWhpWWFfa1NTRnFVZTVXTFlMYXVBNTRSeE4xallfem43eXFFX25QcE9mVU5WcnE5M1ZQZG1QWnZUZ1M4WlFla0Vrc1E?oc=5",
-    "date": "2026-12-23T21:03:00Z"
+    "date": "2026-12-23T21:03:00Z",
+    "link": "https://www.bluewin.ch/fr/sport/hockey-sur-glace/national-league-ajoie-d-culotte-lausanne-chez-lui-li.3727045"
    },
    {
     "id": "nl-cae12ca3c6",
@@ -1998,14 +1912,67 @@
     "source": "Planète Hockey",
     "site": "planetehockey.com",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcVNoeG5FZHdaNzQ2Z2dLOTdkV3NabFNiek00M2hJbmxNdHRKVFZQZWZ4TnNLQi1MQlFYaGRaMzVHRi1ickdXS1lPYng5WkJQUFBZVDBRUDlSWWdWSXM3R1EweWNaTkpuczYwR2I4UXEtYVhhcUZGNmxSck9hMHBWT3F1MldBWkJ2NFM5SEVxUW5SYnVMQkdCaThJbEJxN1c1a3BZSWhabw?oc=5",
-    "date": "2026-12-22T21:24:00Z"
+    "date": "2026-12-22T21:24:00Z",
+    "link": "https://planetehockey.com/national-league-ajoie-vs-rapperswil-les-jurassiens-veulent-repartir-de-lavant/"
+   },
+   {
+    "id": "nl-42df25d248",
+    "title": "Le HC Ajoie fait un double cadeau de Noël à ses fans",
+    "source": "Blick",
+    "site": "blick.ch",
+    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQUttdVA3UlF0eFo5UFVob0ZvNHA5UlR1LXVNNGY5WGtGU2xwZ1FWVVlVNzV3cGNFTWdJR3FXa2Q0V0F6QlFKOEhqLVd0cEdFLVhDakxWcUFpUmNRYTBMXzNFRDRtaHAxcjF1NkZoNnV4X3dpa0hkM2JicWRPUnpvd0JsVTFIVFpSWHg0WlN6ODMtYS1hTUhFNXBTV3E0UWVNS2NqQnNSTU9uNzhndkN2OFFlWHc1Y3FDMzlPTTB4Mm4?oc=5",
+    "link": "https://www.blick.ch/fr/sport/hockey/national-league/le-hc-ajoie-fait-un-gros-et-un-petit-cadeau-de-noel-a-ses-fans/jxpsv96",
+    "date": "2026-12-22T18:36:00Z"
+   },
+   {
+    "id": "nl-aede062924",
+    "title": "Christof von Burg réussit le premier shutout de la saison pour le SC Bern, un superman à la clé",
+    "source": "Blick",
+    "site": "blick.ch",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQei03SktoQTRFdkZuR09oY05BZXFoQUhLTXA4aVhsblBUOU5udWRvLWpCZ2UzU18tRWx0M3BoaDBaWXg5STVoYzhyWkJDN0I2QlNUZ1FSZG1hLTFGcmp0X0ZadGExMFJuYzRRLV8yU0EyZDc4WUlHQ0V1WTliRjUtMThPOXA0enJpZUZRNmczTGlxSllZNWpuekYwZF9XSE8xUDJYWV9RVjY?oc=5",
+    "link": "https://www.blick.ch/sport/eishockey/nl/liga-inside-scb-superman-und-weihnachtspullis-der-trainer/45ws77s",
+    "date": "2026-12-24T19:00:29Z"
+   },
+   {
+    "id": "nl-e166c7f8a6",
+    "title": "Le SCB Superman, le problème ZSC et les pulls de Noël formateurs",
+    "orig": "Der SCB-Superman, das ZSC-Problem und Trainer-Weihnachtspullis",
+    "source": "Blick",
+    "site": "blick.ch",
+    "url": "https://www.blick.ch/sport/eishockey/nl/liga-inside-scb-superman-und-weihnachtspullis-der-trainer/45ws77s",
+    "link": "https://www.blick.ch/sport/eishockey/nl/liga-inside-scb-superman-und-weihnachtspullis-der-trainer/45ws77s",
+    "date": "2026-12-24T07:30:52Z",
+    "desc": "Ambri wird Opfer eines Cyberangriffes. Dominik Kubalik erzielt zwei Hattricks in einem Monat. Und welche zwei Bundesräte sind Hockey-Fans? Hier kommt das Liga-Inside."
+   },
+   {
+    "id": "nl-62e4c303e9",
+    "title": "C’est là que réside la résurrection du SCB",
+    "source": "Blick",
+    "site": "blick.ch",
+    "url": "https://www.blick.ch/sport/eishockey/nl/die-scb-sportchefs-haben-die-hausaufgaben-gemacht/lhd4331",
+    "link": "https://www.blick.ch/sport/eishockey/nl/die-scb-sportchefs-haben-die-hausaufgaben-gemacht/lhd4331",
+    "date": "2026-12-24T17:04:37Z",
+    "desc": "Der SC Bern geht als Dritter in die Weihnachtspause und hat unter dem neuen Trainer Serge Aubin wieder zu Mut und Heimstärke gefunden. Auch dank der Volltreffer von Martin Plüss und Pascal Signer."
+   },
+   {
+    "id": "nl-f724cd618c",
+    "title": "Le HCD entre sous les roues au Tessin",
+    "source": "Blick",
+    "site": "blick.ch",
+    "url": "https://www.blick.ch/sport/eishockey/nl/davos-unterliegt-ambri-klar-mit-15/rjbq49d",
+    "link": "https://www.blick.ch/sport/eishockey/nl/davos-unterliegt-ambri-klar-mit-15/rjbq49d",
+    "date": "2026-12-23T21:11:36Z",
+    "desc": "HCD-Goalie Sandro Aeschlimann feierte seinen bisher einzigen Shutout dieser Saison in Ambri. Dieses Mal setzt es eine gewaltige Klatsche."
    }
   ],
-  "summary": "Ajoie a battu Lausanne 5-0 sur la glace lausannoise, en présence de deux conseillers fédéraux, Guy Parmelin et Elisabeth Baume-Schneider. Le topscorer Tanus a inscrit le but du 2-0 après une passe de l'ancien Devos, ce qui a permis aux Jurassiens de prendre le large. La rencontre n'avait pas d'enjeu sportif majeur entre les deux équipes romandes.",
-  "mix": 2,
+  "summary": "Ajoie a remporté une très belle victoire 5-0 à Lausanne mercredi en National League. Il a annoncé, ce mardi soir, l’extension des contrats de Daniel Carr et Logan Brown, à quelques minutes du coup d’envoi de la rencontre face à Rapperswil. Côté jurassien, ce fut du 100% de réussite, grâce à Jason et Lucia, Gaël Christe et Kristian Tanus. A la 36e, Jason Fuchs a pu rentrer se doucher avant ses coéquipiers après une charge sur Devos à la bande.",
+  "mix": 6,
   "sumsrc": [
    "nl-23f52856c2",
-   "nl-2fbd84e958"
+   "nl-2fbd84e958",
+   "nl-43ab1d6607",
+   "nl-9790bb8726",
+   "nl-cae12ca3c6"
   ],
   "sv": 4,
   "img": "https://images.blick.ch/1/FV5k9l7aHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMtdHJhbnNmb3Jtcy8xL3lEX2t0a3VUVVJCWHk4NE9URXpZVFU0TkMwNU16QTVMVFE1TkRJdFlXUTFZUzAzWVRjeU9XTm1OVGt3WlRBdWFuQmxaNUdWQTgwQnN5N05BLW5OQWpNkIGhMAc",
@@ -2013,6 +1980,9 @@
   "ai": "5533b1a2282a",
   "aiv": 2,
   "aib": 4,
+  "link": "https://www.rts.ch/sport/hockey/2026/article/national-league-ajoie-s-impose-5-0-sur-la-glace-de-lausanne-29457965.html",
+  "dchk": 1,
+  "summary1": "L’ailier canadien patinera avec les Vouivres une saison supplémentaire alors que le centre américano-canadien poursuivra son aventure dans le Jura jusqu’au terme de l’hiver. Ajoie a remporté une très belle victoire 5-0 à Lausanne mercredi en National League. Il a annoncé, ce mardi soir, l’extension des contrats de Daniel Carr et Logan Brown, à quelques minutes du coup d’envoi de la rencontre face à Rapperswil. Côté jurassien, ce fut du 100% de réussite, grâce à Jason et Lucia, Gaël Christe et Kristian Tanus. Le dernier tiers et la prolongation n’ont pas permis de départager les deux formations. A la 36e, Jason Fuchs a pu rentrer se doucher avant ses coéquipiers après une charge sur Devos à la bande.",
   "orig": "Ajoie s'impose 5-0 sur la glace de Lausanne"
  },
  {
@@ -2131,23 +2101,6 @@
     "link": "https://maisfutebol.iol.pt/benfica/prestianni/ultima-hora-prestianni-renova-pelo-benfica",
     "date": "2026-12-23T19:07:00Z",
     "desc": "Argentino fica ligado aos encarnados até 2031 e cláusula sobe dos 100 para os 110 milhões de euros"
-   },
-   {
-    "id": "benfica-b054b1ee96",
-    "title": "Prestianni ravi du renouveau à Benfica: «Nous voulons gagner toutes les compétitions»",
-    "source": "Record",
-    "site": "record.pt",
-    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxORW5NTXhOSERQVWdPUjhlUndzaEFaUGlZa0RxWlZNZkktVHp0ZTY0THFzcnFYN1VHNWU1SEVUUUtlMkJLT2I5bE82aU1NQzFqdlV6U3dtOFlLYnRNR2tKSkRoNzBraktMaGFzbGpmTm1nLWxGNFc5dU9XeUVERHBNSVZaRG9JaE5xcTRLcFk5V2djVUIzUzFZLTNETGVWdm9VdkhTNW40SW8xWTdaNXFzek5KcjhyQkI5SGdpMlhhMWJFamNyRWRRRUprNlpUTk1ueThyNFA0S2VUZkllNkhPbjBULVNHemZhWGhqS1lR0gHuAUFVX3lxTE5Fbk1NeE5IRFBVZ09SOGVSd3NoQVpQaVlrRHFaVk1mSS1UenRlNjRMcXNycVg3VUc1ZTVIRVRRS2UyQktPYjlsTzZpTU1DMWp2VXpTd204WUtidE1Ha0pKRGg3MGtqS0xoYXNsamZObWctbEY0Vzl1T1d5RUREcE1JVlpEb0loTnFxNEtwWTlXZ2NVQjNTMVktM0RMZVZ2b1V2SFM1bjRJbzFZN1o1cXN6TkpyOHJCQjlIZ2kyWGExYkVqY3JFZFFFSms2WlROTW55OHI0UDRLZVRmSWU2SE9uMFQtU0d6ZmFYaGpLWVE?oc=5",
-    "date": "2026-12-23T21:10:25Z"
-   },
-   {
-    "id": "benfica-2139d70b49",
-    "title": "Renouvellement de Prestianni: «C'était une belle opération de marché pour Benfica»",
-    "source": "Now Canal",
-    "site": "nowcanal.pt",
-    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTHgtUndWMWw2QU5ZVlh5WU9nYkJ1Uy14emFfNkFzQVBPUWJCMktnVTR0SXVQUW1mSDNQWnVZZVh0NGlkVjBMNXBubVN0LWZsaDFfZzMyZGxtMVBqU1h5YXkxT2RvUkN3bzN5dTJjcWkxR2NOd3FzdWpHZWR3VFFsYndWRFdrOVlqOFF1SG8tTmRCSHo2SzMyaFY1aVZ5Y3g0QjJCUFl1eVdGaVRJNXc?oc=5",
-    "link": "https://www.nowcanal.pt/ultimas/detalhe/renovacao-de-prestianni-foi-uma-grande-operacao-de-mercado-do-benfica",
-    "date": "2026-12-24T18:57:00Z"
    }
   ],
   "imgtry": 1,
@@ -2185,6 +2138,45 @@
   "cv": 2,
   "imgtry": 1,
   "ai": "1f3722c57f72",
+  "aiv": 2,
+  "aib": 1,
+  "link": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/amp/central-do-gremio-que-ja-foi-elogiado-por-neymar-apontado-ao-benfica",
+  "img": "https://cdn.record.pt/images/2026-12/img_1200x721uu2026-12-23-17-37-13-2483787-im-639336447319160518.jpg",
+  "dchk": 1,
+  "summary": "Wallace est placé sur la route de Benfica. La presse brésilienne rapporte que le club de la Luz fait partie des nombreux acteurs du football européen qui s'intéressent à la situation de Wallace, le défenseur de Grémio. À tel point que même Neymar lui-même en a fait l'éloge : \"Ça va être génial\", a déclaré l'international brésilien, qui représente actuellement Santos. Comme déjà mentionné, Jonathan Jesus est un nom que Marco Silva aime beaucoup, mais Cruzeiro ne libérera pas le défenseur pour moins de 20 millions d'euros.",
+  "mix": 1,
+  "sumsrc": [
+   "benfica-bb915887e0"
+  ],
+  "sv": 4
+ },
+ {
+  "id": "stuttgart-a558d9bb82",
+  "team": "stuttgart",
+  "title": "Qui en Europe a le plus amélioré sa place au classement - et l'a détériorée",
+  "source": "Kicker",
+  "site": "kicker.de",
+  "url": "https://www.kicker.de/wer-in-europa-seinen-tabellenplatz-am-staerksten-verbesserte-und-verschlechterte-1283733/artikel#omrss",
+  "date": "2026-12-23T17:42:16Z",
+  "added": 1798195939415,
+  "cat": "club",
+  "lang": "de",
+  "link": "https://www.kicker.de/wer-in-europa-seinen-tabellenplatz-am-staerksten-verbesserte-und-verschlechterte-1283733/artikel#omrss",
+  "desc": "Welche Klubs in Europas Top-Ligen haben sich aktuell am weitesten von ihrer Platzierung aus der Vorsaison entfernt - nach oben oder unten? Die Ausreißer von Rom bis Manchester.",
+  "feed_all": 1,
+  "tr": 1,
+  "orig": "Wer in Europa seinen Tabellenplatz am stärksten verbesserte - und verschlechterte",
+  "from": "de",
+  "cv": 2,
+  "dchk": 1,
+  "summary": "Quels clubs des grands championnats européens sont actuellement les plus éloignés de leur classement de la saison précédente (en hausse ou en baisse) ?",
+  "mix": 1,
+  "sumsrc": [
+   "stuttgart-a558d9bb82"
+  ],
+  "sv": 4,
+  "imgtry": 1,
+  "ai": "c8587d3e5b46",
   "aiv": 2,
   "aib": 1
  },
@@ -2335,7 +2327,10 @@
   "imgtry": 1,
   "ai": "9b1d12b4dcfb",
   "aiv": 2,
-  "aib": 1
+  "aib": 1,
+  "link": "https://www.kicker.ch/shkelqim-demhasaj/spieler/nationalteams-freundschaftsspiele/2023-24/yverdon-sport-fc",
+  "dchk": 1,
+  "noread": 1
  },
  {
   "id": "palace-dc9c3532b9",
@@ -2426,23 +2421,6 @@
     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOU2JvTnpwTFBROGNYZ0VER29FNzdscjhydC1LdTB1TUdTeHpxaG9kR0dwLXNnX3hqSzg4M1QtRDh6dTNWWFFORGVjM2F0RzVUVlZaZVFfejg1ZEhmY0Z2N3REWUlCWjlPWFJHTUJkVkdkTGlkVllOaGJVNjl1Rmk2MGtDd1dZVDR2d2RMeC1QZlJrc1M3VFZZbVUwVFZjb3NXV3RqMVlnYUQ2UjlvTzIyeEdiOUdwaG5yVDNicjB4X1VpTWtUbVBxQS1DNW13eGJIcy1BbmNB?oc=5",
     "date": "2026-12-23T23:21:12Z",
     "link": "https://www.lequipe.fr/Football/Actualites/Jean-philippe-mateta-forfait-contre-arsenal-en-raison-d-une-blessure-aux-ischio-jambiers/1752997"
-   },
-   {
-    "id": "palace-c6e54fb23e",
-    "title": "Matchs du Boxing Day de Premier League : Hull contre Liverpool, Newcastle contre Man City, Man Utd contre Nottingham Forest et Crystal Palace…",
-    "source": "Sky Sports",
-    "site": "skysports.com",
-    "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNaElma0RpdEF0N0NXYnk3dEJ0TXZXWlRYSkRSdllWN2diN241aEhoZW1DNlhGbHk3ZEdaVVJGdVd1NWloaS01VXIydHJSTXBjVkVvQWRKcDBkTkIwZFpTVWhxMWVyQm1zb2tCR1BBTFRkUHllUEV3VEV3VnhIUkxZS0NZdXdSeDFpSUIxamR3QUZNZFVPc2tXOG9SQUtqMHYtdmpKeFBMTHBnOEc3b0J1VDhKcVVjaVJHbF9jVWtfMHJUeldRWGFKLU1xdnB2bzFoXzRnWncwQV9mVjNTQkRGeFI2ZmpyWklXcS1RRWlzc3VsTWFUOGUwSl9NcWhPSFFYdDZuQzQxa0FzUGw2NFA5dS1DdmF5d1NFWUFMS3NGSQ?oc=5",
-    "link": "https://www.skysports.com/football/news/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points",
-    "date": "2026-12-24T16:38:19Z"
-   },
-   {
-    "id": "palace-eae5aa7a9e",
-    "title": "Palais de Cristal / Bournemouth",
-    "source": "CANAL+",
-    "site": "canalplus.com",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUU8za3RzSmJfZ19MdUc0YmFQNWFCWEFyRG1KNU0wNjR3cVN0d1lWdFhhY3dXUTd5b29JQkh6bm1HX2d6LUVKc2RBVDQ3UXljWWtqdWQ1ZDBWZ0Fna3NjdFloZVZZczMxSi1fdUpZSEVINFNnWllBa0xZcTdIWlhOVA?oc=5",
-    "date": "2026-12-25T04:53:51Z"
    }
   ],
   "img": "https://cdn.beritajejaring.co.id/media/images/2026/12/pPphOHIzSf.jpeg?location=1&width=1200&height=674&quality=80&watermark=1",
@@ -2555,6 +2533,16 @@
     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVEt3SWVHWlBmWWhoa1l6M1NvUkNmc2FiRDBQOVlEeXdzc1JGcllpZl83eVU4Q0VnNnNyUldzN0VDWXdnQUtwYnVLc0NuekQ4WW5JdV8tVUVVS0o1SFdiam5XOGU4al9HTWtqLWN1aHZ6VzFlT29jQnFqY1NlblRJMVNnOGlFQUxlblVOeHJ2VHd2UW1hOTJLalBWLThOVzlHQmZ6RVA5MmdIblhSQVZodTU5UkUyQTJaRUNvRFN3?oc=5",
     "date": "2026-12-23T14:28:39Z",
     "link": "https://www.football365.com/news/tottenham-reach-decision-selling-gallagher-spurs-star-set-exit-brutal-garnacho-treatment"
+   },
+   {
+    "id": "spurs-2290733ad5",
+    "title": "Le joueur de Tottenham, Roberto De Zerbi, peut enfin se déchaîner alors que le coup de pouce est confirmé pour Bournemouth",
+    "source": "Football London",
+    "site": "football.london",
+    "url": "https://www.football.london/tottenham-hotspur-fc/news/one-tottenham-player-roberto-de-35087338",
+    "link": "https://www.football.london/tottenham-hotspur-fc/news/one-tottenham-player-roberto-de-35087338",
+    "date": "2026-12-24T14:00:00Z",
+    "desc": "Roberto De Zerbi will be able to call upon one Tottenham star who missed the defeat at Liverpool"
    }
   ],
   "mix": 4,
@@ -2678,49 +2666,43 @@
     "date": "2026-12-20T11:04:06Z"
    },
    {
-    "id": "spurs-d2313b36db",
-    "title": "Tottenham veut quatre nouvelles recrues mais le dilemme de janvier l'attend",
-    "source": "London Evening Standard",
-    "site": "standard.co.uk",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbklZZGpxb1FVMkVOY2dPX1M1Y3ZMekh1dlRsSlNiaTdSREgxX0picmd3Vm8zeEtBNEZKbGhFMnlwaDk3bEhrR0FqN21DYkNISDZUY2hGRDdXQ0xwUlU3SFpoQW5pT0h3aGRPS2FnU3NsZGdJWTBJZU5EQlpPenVuNHlfOEJOSmNVdG5sdlJ3QUo?oc=5",
-    "link": "https://www.standard.co.uk/sport/football/tottenham-transfer-news-january-b1309792.html",
-    "date": "2026-12-22T07:31:19Z"
-   },
-   {
-    "id": "spurs-d5babe14eb",
-    "title": "Tottenham : Roberto De Zerbi réclame quatre recrues",
-    "source": "Foot Mercato",
-    "site": "footmercato.net",
-    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNbnYyVVpLVEJDVTNOaDNxdmhwYlI3RFk3QkU1YmZKdV9jZHhQQXBhcjdDa3owNVctdnh3MEoyWWhlclZhTnB6LW5Vcm9QZjdqd3N3eDV4ZkItVEdHMHQ1TUdhNmh3SFFsd1NvNHJ6d1U4OTdrdHJRR1hXQVpjT05rOTBzZTRIbXRTUlJab3BhRG02SGRlWEdsSFR6NGhaVHM?oc=5",
-    "link": "https://www.footmercato.net/a8561053101604894796-tottenham-roberto-de-zerbi-reclame-quatre-recrues",
-    "date": "2026-12-22T10:37:06Z"
-   },
-   {
-    "id": "spurs-476611058d",
-    "title": "Roberto De Zerbi choisit le premier sacrifice de janvier dans la décision impitoyable de transfert de Tottenham",
+    "id": "spurs-90ed642011",
+    "title": "L'influence de James Maddison, le problème de transfert de 125 millions de livres sterling de Tottenham et l'impressionnant Jan Paul van Hecke",
     "source": "Football London",
     "site": "football.london",
-    "url": "https://www.football.london/tottenham-hotspur-fc/transfer-news/roberto-de-zerbi-richarlison-spurs-35085396",
-    "link": "https://www.football.london/tottenham-hotspur-fc/transfer-news/roberto-de-zerbi-richarlison-spurs-35085396",
-    "date": "2026-12-21T13:45:07Z",
-    "desc": "Roberto De Zerbi is already working on changes to his Tottenham team ahead of the January transfer window"
+    "url": "https://www.football.london/tottenham-hotspur-fc/news/james-maddison-influence-tottenhams-125m-35081889",
+    "link": "https://www.football.london/tottenham-hotspur-fc/news/james-maddison-influence-tottenhams-125m-35081889",
+    "date": "2026-12-21T10:00:00Z",
+    "desc": "A look at the keys statistics from Tottenham's defeat to Liverpool, including the best and worst performers and where the game was won and lost"
    },
    {
-    "id": "spurs-1148029957",
-    "title": "Tottenham / Brighton & Hove Albion",
-    "source": "CANAL+",
-    "site": "canalplus.com",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeTl1Z2lVYnF2YlZJZWpkcDdINnVvOGp5ZEtndHUxWUdabTRpVFV5cERBMXhpazhGSFpkNloxczQwR0FsUmIyLUpOZkpMM3BwSkoxaENMaG12RzJPdEd2NThRM1BpT2Q1TXhlMFhaLTQ2M1lCZ3ltUHBicW9yd1ZHNURlb3Fya2dFcVVvR0dIT0VURmpvODN0Wg?oc=5",
-    "link": "https://www.canalplus.com/bf/sport/tottenham-brighton-hove-albion/h/32398222_50001/streaming/",
-    "date": "2026-12-24T16:49:37Z"
+    "id": "spurs-f5deb09249",
+    "title": "Huit attaquants Roberto De Zerbi devraient figurer sur la liste des transferts de Tottenham après le dernier désastre",
+    "source": "Football London",
+    "site": "football.london",
+    "url": "https://www.football.london/tottenham-hotspur-fc/transfer-news/tottenham-transfer-news-strikers-solanke-35083725",
+    "link": "https://www.football.london/tottenham-hotspur-fc/transfer-news/tottenham-transfer-news-strikers-solanke-35083725",
+    "date": "2026-12-21T09:49:21Z",
+    "desc": "Tottenham are struggling for a consistent source of goals and Roberto De Zerbi could dip into the January transfer market to bolster his attack"
    },
    {
-    "id": "spurs-76d51b4956",
-    "title": "Brighton & Hove Albion vs Tottenham Hotspur Box Score - 29 décembre 2026",
-    "source": "The New York Times",
-    "site": "nytimes.com",
-    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLTBfS0E5UTRxNlJOQkxWMDBYY0N1d0V0aHdZdFVyQnJCSVhHUTJyOHRHd2kyWlJnR3ZVM2dUNlRUMHhtcm9TNy1EeUxvcUFkU0hiSVZNNmZkVUN1TGdfTGYzYXB4YjFmYkJMWG9oRno1bmt3OGZ5WUlhWlFXdXlEd2xXaVcyRFRuSWFlc1lKR0FTTkg3bkh1anhFNk02VzhieEx4Tk9ZQ0Y2dw?oc=5",
-    "date": "2026-12-24T01:54:04Z"
+    "id": "spurs-9ded075b61",
+    "title": "Antonin Kinsky lance le défi à Tottenham et explique sa mentalité pour surmonter l'erreur de Hull",
+    "source": "Football London",
+    "site": "football.london",
+    "url": "https://www.football.london/tottenham-hotspur-fc/news/tottenham-news-antonin-kinsky-interview-35091175",
+    "link": "https://www.football.london/tottenham-hotspur-fc/news/tottenham-news-antonin-kinsky-interview-35091175",
+    "date": "2026-12-24T06:00:00Z",
+    "desc": "INTERVIEW: Tottenham goalkeeper Antonin Kinsky has opened up Spurs' recent struggles, his mindset and ability to overcome setbacks and the importance of giving back to the local community ahead of Roberto De Zerbi's side's Boxing Day collision with Bournemouth"
+   },
+   {
+    "id": "spurs-6ca51404f1",
+    "title": "Points de discussion du Boxing Day : Gakpo clé pour Liverpool, est-ce le moment de Solanke ?",
+    "source": "Sky Sports",
+    "site": "skysports.com",
+    "url": "https://www.skysports.com/football/news/11675/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points",
+    "link": "https://www.skysports.com/football/news/11675/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points",
+    "date": "2026-12-24T10:30:00Z"
    }
   ],
   "ai": "24d437f93758",
@@ -2780,49 +2762,7 @@
   "sumsrc": [
    "lhc-5faf2accbc"
   ],
-  "sv": 4,
-  "orig": "Fin de saison pour Raphael Prassl après une opération du genou"
- },
- {
-  "id": "bayern-642fb58230",
-  "team": "bayern",
-  "title": "Musiala: Hainer confirme quelques départs de membres du FC Bayern après la polémique",
-  "source": "SPORT1",
-  "site": "sport1.de",
-  "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcUFEcWljeW9haHVXNFpsRGNFMHZXT2lEUDVvVTlCdXlfTkxSQnBscFFocGE1NkxHVGg4NUEwT3cwTkQ4UFptSTlSREFldFZBYWFrdnA2WGJOb1lkc044a1IyVmFad0JCNFNlWE9EeUtuaFRBU3RNeERHRVZTc0pzVzY5V1BYZDFSRkJCNkN1cW5YMUEtTDhqRU1HNzctVk9xRUNObElYS0t5bXJCLW5SYjV5R2o5d1RHNGJ3UQ?oc=5",
-  "date": "2026-12-23T09:07:00Z",
-  "added": 1798182318189,
-  "cat": "coulisses",
-  "lang": "de",
-  "tr": 1,
-  "orig": "Musiala-Debatte: Hainer bestätigt Vereinsaustritte beim FC Bayern",
-  "from": "de",
-  "cv": 2,
-  "more": [
-   {
-    "id": "bayern-2ceb0774e9",
-    "title": "Critiques de Tah à l'égard de Musiala : les patrons du Bayern \"pourraient s'excuser\"",
-    "source": "Kicker",
-    "site": "kicker.de",
-    "url": "https://www.kicker.de/tahs-kritik-wegen-musiala-bayern-bosse-koennten-sich-entschuldigen-1283918/artikel#omrss",
-    "link": "https://www.kicker.de/tahs-kritik-wegen-musiala-bayern-bosse-koennten-sich-entschuldigen-1283918/artikel#omrss",
-    "date": "2026-12-23T15:57:16Z",
-    "desc": "Auch Jonathan Tah haben die Aussagen der Bayern-Verantwortlichen in der Causa Jamal Musiala irritiert. In einem Interview stellt sich der Ersatzkapitän hinter seinen Mitspieler."
-   }
-  ],
-  "link": "https://www.sport1.de/news/fussball/bundesliga/2026/12/musiala-debatte-hainer-bestaetigt-vereinsaustritte-beim-fc-bayern",
-  "img": "https://reshape.sport1.de/c/t/1eebb454-0583-4b3d-b575-20a13a7f6e28/1290x726",
-  "dchk": 1,
-  "summary": "Le président Herbert Hainer confirme à SPORT1 quelques démissions de membres du FC Bayern après la polémique autour de Jamal Musiala, mais il les juge peu nombreuses. Il dit avoir écrit à tous les membres sortants et répondu à ceux qui l'avaient contacté, en privilégiant le dialogue. FCBinside rapporte par ailleurs que la direction et les conseillers du joueur s'étaient accordés, en novembre, pour observer une retenue publique sur le sujet.",
-  "mix": 3,
-  "sumsrc": [
-   "bayern-2ceb0774e9",
-   "bayern-642fb58230"
-  ],
-  "sv": 4,
-  "ai": "0041d6b6fbda",
-  "aiv": 2,
-  "aib": 4
+  "sv": 4
  },
  {
   "id": "zsc-a04f0114ff",
@@ -2951,38 +2891,13 @@
   "lang": "fr",
   "tr": 1,
   "cv": 2,
-  "imgtry": 1
- },
- {
-  "id": "nl-bcf6b7ce60",
-  "team": "nl",
-  "title": "L'anecdote touchante de Daniel Carr sur son arrivée à Ajoie",
-  "source": "Blick",
-  "site": "blick.ch",
-  "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPTG9Nb3JKSXBTOGUzaHBLa0FIWDJYd1RuRnFyUFp3dHRXdjRBRzNiWWJhRkxqQ3F2MVRtay1fYVNMVkx6RWVyTXRSX1JsRG5YWkNmZnNMZ2g4X2lwZFNGclVZU0hxU0Q0YjIzT2FkZWdrUUVoVUp0R09oRzJkWHZNYlhzMEREZ2tZM0lmbVg2U2pJUk4zS0dZWnRIaHRZQ0wwOWE1cU1XTFZVOXZDbWdGRTJYcmdVcnBNdE9N?oc=5",
-  "date": "2026-12-23T07:08:00Z",
-  "added": 1798186553041,
-  "cat": "club",
-  "lang": "fr",
-  "tr": 1,
-  "cv": 2,
-  "more": [
-   {
-    "id": "nl-42df25d248",
-    "title": "Le HC Ajoie fait un double cadeau de Noël à ses fans",
-    "source": "Blick",
-    "site": "blick.ch",
-    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPQUttdVA3UlF0eFo5UFVob0ZvNHA5UlR1LXVNNGY5WGtGU2xwZ1FWVVlVNzV3cGNFTWdJR3FXa2Q0V0F6QlFKOEhqLVd0cEdFLVhDakxWcUFpUmNRYTBMXzNFRDRtaHAxcjF1NkZoNnV4X3dpa0hkM2JicWRPUnpvd0JsVTFIVFpSWHg0WlN6ODMtYS1hTUhFNXBTV3E0UWVNS2NqQnNSTU9uNzhndkN2OFFlWHc1Y3FDMzlPTTB4Mm4?oc=5",
-    "link": "https://www.blick.ch/fr/sport/hockey/national-league/le-hc-ajoie-fait-un-gros-et-un-petit-cadeau-de-noel-a-ses-fans/jxpsv96",
-    "date": "2026-12-22T18:36:00Z"
-   }
-  ],
-  "summary": "Le HC Ajoie a réglé deux dossiers offensifs. Daniel Carr a prolongé son contrat d'une saison, tandis que l'option de Logan Brown a été activée jusqu'au terme de l'exercice. Fin novembre, il avait déjà signé un doublé contre Bienne, dont le but décisif en prolongation (4-3). L'ancien buteur de Lugano (155 points en 185 matches sur cinq saisons) connaît parfaitement le championnat.",
-  "img": "https://images.blick.ch/1/hoGk9mDaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMtdHJhbnNmb3Jtcy8xL01pWGt0a3VUVVJCWHk4NU5ESmpOR1V4WWkxa05XRTJMVFJpWkRndFlqazFZeTFqTmpJeE5XSmpOVEprT0dFdWFuQmxaNUtURE0wRUhzMEJ3WlVEQUFETkI0RE5CRGeQgaEwBw",
   "imgtry": 1,
+  "link": "https://rtsh.al/rti/fr/lara-colturi-triomphe-a-courchevel-en-france-lors-dune-epreuve-de-la-coupe-du-monde-de-ski-alpin/",
+  "dchk": 1,
+  "summary": "Lara Colturi, qui défend les couleurs rouge et noir, s’est imposée lors des deux manches du slalom comptant pour la Coupe du monde de ski en France, devenant ainsi la plus jeune athlète à remporter une victoire sur une piste française. Lors de la première manche, Lara Colturi a bouclé le parcours en 49,03 secondes, devançant sa rivale Camille Rast de 0,31 seconde, tandis que Katharina Truppe prenait la troisième place. Dans la seconde manche, Lara Colturi a livré une prestation encore plus remarquable, terminant en 46,83 secondes pour un temps total de 1 minute et 38,05 secondes.",
   "mix": 1,
   "sumsrc": [
-   "nl-42df25d248"
+   "ski-52a2bfa5d5"
   ],
   "sv": 4
  },
@@ -3248,6 +3163,15 @@
     "site": "sky-sport.ch",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5kOVlQR3BlSU5xTnJZZHZEYy1ULTFpLUZuSldRdUR4VTlzQ2FXUWhVWEpLVUdsMEVhcVFFMDFDUVhxOGxRR0sxelF6WXQxTEFXay1aMEhVaWZyV2lENWNjOWY2R2N4ZVV2ek1WdXl3dVd6LUw4?oc=5",
     "date": "2026-12-23T22:46:00Z"
+   },
+   {
+    "id": "stuttgart-be6230c8ec",
+    "title": "« Cent pour cent » – Wehrle pense qu’Undav est le bon choix en tant que capitaine du VfB",
+    "source": "Stuttgarter Zeitung",
+    "site": "stuttgarter-zeitung.de",
+    "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZDAydFJaUGJQSkd6Y0NlQ1Z1eE5qc2swMDBpcXhzMi15Qms5MWgwclo3VDdfY1YzTXA1andQdUFVVzBtRGsza3RIMDJoUk55Rm1SUkRaNjZmNTd2ZU9MZ0lZQjZSVEV0X0ZMOUVTWWpvUDlRWEJmamNlRElJdm9oY21lSi1QOC1aa3BWdnBVaDhKbzFaUi1vQ3VGSnYyT3pYWDBEUUlUaUsyS0FzRkRGREg1SlR0ZGRpYTg3S3JucEtRdi1KY241b2ExQm52MlR3UnF0RHpUYWlYZkNjY1VRem1mSmNHZk83UFlDNw?oc=5",
+    "link": "https://www.stuttgarter-zeitung.de/sport/sport-mix/vfb-stuttgart-zu-hundert-prozent-wehrle-haelt-undav-fuer-die-richtige-wahl-als-vfb-kapitaen-79886465.html",
+    "date": "2026-12-25T05:00:00Z"
    }
   ]
  },
@@ -3320,6 +3244,33 @@
   "summary": "Les ZSC Lions ont remporté leur huitième derby de suite en s'imposant à Kloten, comme ils l'avaient déjà fait à plusieurs reprises. Le Tages-Anzeiger souligne que l'équipe zurichoise a une nouvelle fois su se libérer dans cette rencontre face à son voisin.",
   "link": "https://www.tagesanzeiger.ch/national-league-live-ehc-kloten-zsc-lions-um-19-45-uhr-im-ticker-565676310184",
   "dchk": 1
+ },
+ {
+  "id": "stuttgart-c642f75b5c",
+  "team": "stuttgart",
+  "title": "Déluge d'adolescents au BVB, trio du VfB en déclin : 18 faits particuliers sur les clubs de Bundesliga",
+  "source": "Kicker",
+  "site": "kicker.de",
+  "url": "https://www.kicker.de/teenie-flut-beim-bvb-abfallendes-vfb-trio-18-besondere-fakten-zu-den-bundesligisten-1282685/artikel#omrss",
+  "date": "2026-12-22T14:04:19Z",
+  "added": 1798195939416,
+  "cat": "club",
+  "lang": "de",
+  "link": "https://www.kicker.de/teenie-flut-beim-bvb-abfallendes-vfb-trio-18-besondere-fakten-zu-den-bundesligisten-1282685/artikel#omrss",
+  "desc": "Der eine benötigte nur acht Sekunden, die anderen 569 Minuten. Wir präsentieren Rekorde, Besonderheiten und Tiefpunkte der bisherigen Saison.",
+  "feed_all": 1,
+  "tr": 1,
+  "orig": "Teenie-Flut beim BVB, abfallendes VfB-Trio: 18 besondere Fakten zu den Bundesligisten",
+  "from": "de",
+  "cv": 2,
+  "dchk": 1,
+  "summary": "L’un n’a pris que huit secondes, l’autre 569 minutes. Nous présentons les records, les particularités et les points faibles de la saison jusqu'à présent.",
+  "mix": 1,
+  "sumsrc": [
+   "stuttgart-c642f75b5c"
+  ],
+  "sv": 4,
+  "imgtry": 1
  },
  {
   "id": "spurs-cd44251a8c",
@@ -3402,7 +3353,8 @@
     "source": "Sarganserländer",
     "site": "sarganserlaender.ch",
     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOcE9qS3MwTWE0anpRWnkwQTRxak12aUdWYnV6UVRaeWpJRkxXRXhpek5MWXlVZG5EZnZkQXdFcVdyY2dlR0N1aWNYM2hrNlJNUFdFNkFFeUdHVGREREMwTEg1SVNrcXNGNW56eWE1bHJIdUVxbDZJVVFLT3B4REVSYUE3OFhLVUdueXBkblZEek16VU5RRllGb0IweEFnV3NUa3Nr?oc=5",
-    "date": "2026-12-22T19:30:19Z"
+    "date": "2026-12-22T19:30:19Z",
+    "link": "https://www.sarganserlaender.ch/artikel/nach-dem-hcd-rauswurf-brendan-lemieux-wechselt-zu-sparta-prag"
    },
    {
     "id": "nl-653caeb5ef",
@@ -3423,12 +3375,13 @@
   ],
   "img": "https://www.srf.ch/static/cms/images/960w/9535f8.jpg",
   "dchk": 1,
-  "summary": "Quelques jours après son expulsion du HC Davos, Brendan Lemieux retrouve un nouveau club. Brendan Lemieux (30 ans) est désormais à la recherche de buts en République tchèque : l'attaquant américain, qui possède également la nationalité canadienne, a signé un contrat de deux ans et demi avec le Sparta Prague, comme l'a annoncé mardi le club de la capitale tchèque. Désormais, c'est clair : le Finlandais est venu pour rester.",
-  "mix": 4,
+  "summary": "Quelques jours après son expulsion du HC Davos, Brendan Lemieux retrouve un nouveau club. Brendan Lemieux, qui n'est plus recherché au HC Davos, évolue désormais pour le Sparta Prague en République tchèque. Désormais, c'est clair : le Finlandais est venu pour rester. Ajoutez plus d'équipes ou utilisez également la fonction dans le football avec les équipes de la Super League, ainsi que de la Challenge League et des meilleures ligues internationales.",
+  "mix": 5,
   "sumsrc": [
    "nl-29528225b3",
    "nl-41ab9e3817",
    "nl-8abe874005",
+   "nl-d4db03bd69",
    "nl-f62743dbe9"
   ],
   "sv": 4
@@ -3474,20 +3427,31 @@
   ]
  },
  {
-  "id": "yverdon-f76b1a0813",
-  "team": "yverdon",
-  "title": "Yverdon Sport vs FC Lucerne en comparaison des données",
+  "id": "stuttgart-af05088102",
+  "team": "stuttgart",
+  "title": "Le VfB Stuttgart prolonge sa coopération à long terme avec Sportfive",
   "source": "Kicker",
   "site": "kicker.de",
-  "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc0JvSGlhcWdodm1fWnVhSDNaSnRadXE4SXB6ZENHMnhhcEFrZkt6cE10UDFTdWRLUGVQemhMS2phU1plc1AxaWUzNjhKenByN0VZX25kZnlHb0pNV1Q3UzZYN3ZQa1VhU29tamUxdkstWHF0Y2NvSTJMcVpXQ3JyZ2Fhc2hSV3AyMlRnWE9aZGM1bGZvV2RwQTN5M0J0ZDRYRXI3VVJ2OEc0cnJFN1FJUXh3?oc=5",
-  "date": "2026-12-22T09:39:20Z",
-  "added": 1798109701919,
-  "cat": "club",
+  "url": "https://www.kicker.de/vfb-stuttgart-verlaengert-zusammenarbeit-mit-sportfive-langfristig-1283567/artikel#omrss",
+  "date": "2026-12-22T10:38:50Z",
+  "added": 1798195939417,
+  "cat": "transfert",
   "lang": "de",
+  "link": "https://www.kicker.de/vfb-stuttgart-verlaengert-zusammenarbeit-mit-sportfive-langfristig-1283567/artikel#omrss",
+  "desc": "Sportfive bleibt Vermarktungspartner des VfB Stuttgart. Der Bundesligist hat die Zusammenarbeit mit der internationalen Sportbusiness- und Marketingagentur langfristig verlängert.",
+  "feed_all": 1,
   "tr": 1,
-  "orig": "Yverdon Sport gegen FC Luzern im Datenvergleich | 14. Spieltag",
+  "orig": "VfB Stuttgart verlängert Zusammenarbeit mit Sportfive langfristig",
   "from": "de",
+  "rumeur": true,
   "cv": 2,
+  "dchk": 1,
+  "summary": "Sportfive reste le partenaire marketing du VfB Stuttgart. Le club de Bundesliga a étendu sa coopération à long terme avec l'agence internationale d'affaires et de marketing sportif.",
+  "mix": 1,
+  "sumsrc": [
+   "stuttgart-af05088102"
+  ],
+  "sv": 4,
   "imgtry": 1
  },
  {
@@ -3590,18 +3554,31 @@
   "sv": 4
  },
  {
-  "id": "nl-043cb7360e",
-  "team": "nl",
-  "title": "23e journée: Davos - Ambri (5-3) - Hockey - National League",
-  "source": "rts.ch",
-  "site": "rts.ch",
-  "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaldDZTd6dFFIajZCTDI0TmdNNGozRGZ4OGxTTkJoVjZtSzNBR085SGIxQlQtVVBXc0NVdGU1cE0xUGc2N18zRnlWd1V5YWZnR2FobGlQckxNWlljdUdYVFBsRlhKYzVRRG5BWnBkYXJDbzNWanlaV0tFcXZZSmdveG12S094OXFOTlpCeDJhRWVUNncyUmkySjJTQVMzakVRR1E0T0hQSWxFWnYtWVpj?oc=5",
-  "date": "2026-12-22T01:56:08Z",
-  "added": 1798192222645,
-  "cat": "match",
-  "lang": "fr",
+  "id": "stuttgart-f4638bdd24",
+  "team": "stuttgart",
+  "title": "Le numéro 22 et le départ de rêve sous le maillot du HSV",
+  "source": "Kicker",
+  "site": "kicker.de",
+  "url": "https://www.kicker.de/die-nummer-22-und-der-traumstart-im-hsv-trikot-1281117/video#omrss",
+  "date": "2026-12-22T05:58:26Z",
+  "added": 1798195939418,
+  "cat": "transfert",
+  "lang": "de",
+  "link": "https://www.kicker.de/die-nummer-22-und-der-traumstart-im-hsv-trikot-1281117/video#omrss",
+  "desc": "Als Weltstar kam Ruud van Nistelrooy zum HSV und in seinem zweiten Einsatz schien er alle Versprechen einzuhalten. Innerhalb weniger Minuten schnürte Hamburgs 22 seinen ersten Doppelpack.",
+  "feed_all": 1,
   "tr": 1,
+  "orig": "Die Nummer 22 und der Traumstart im HSV-Trikot",
+  "from": "de",
+  "rumeur": true,
   "cv": 2,
+  "dchk": 1,
+  "summary": "Ruud van Nistelrooy est arrivé au HSV en tant que star mondiale et, lors de sa deuxième apparition, il a semblé tenir toutes ses promesses. En quelques minutes, le 22 de Hambourg marquait son premier doublé.",
+  "mix": 1,
+  "sumsrc": [
+   "stuttgart-f4638bdd24"
+  ],
+  "sv": 4,
   "imgtry": 1
  },
  {
@@ -3617,7 +3594,14 @@
   "lang": "fr",
   "tr": 1,
   "cv": 2,
-  "imgtry": 1
+  "imgtry": 1,
+  "link": "https://onefootball.com/fr/match/2744081",
+  "img": "https://photobooth-api.onefootball.com/api/screenshot/%2Fv2%2Fphotobooth%2Fv2%2Ffr%2Fmatch%2F2744081%2F207%3Fvariable=0&utcOffset=-0500",
+  "dchk": 1,
+  "sumsrc": [
+   "yverdon-2c7d2a0268"
+  ],
+  "sv": 4
  },
  {
   "id": "palace-a41af2d874",
@@ -3722,6 +3706,34 @@
   ],
   "sv": 4,
   "img": "https://dailybeirut.com/wp-content/uploads/2026/06/Fabrizio-Romano-1781896427934-eb2g6q.jpg"
+ },
+ {
+  "id": "spurs-b709a138c6",
+  "team": "spurs",
+  "title": "Ollie Watkins brise le silence sur le transfert de janvier au milieu des liens avec Arsenal et Tottenham",
+  "source": "Football London",
+  "site": "football.london",
+  "url": "https://www.football.london/arsenal-fc/news/ollie-watkins-breaks-silence-january-35087633",
+  "date": "2026-12-21T18:25:25Z",
+  "added": 1798195570919,
+  "cat": "transfert",
+  "lang": "en",
+  "rumeur": true,
+  "link": "https://www.football.london/arsenal-fc/news/ollie-watkins-breaks-silence-january-35087633",
+  "desc": "The former Aston Villa striker is high on the wishlist of several English clubs looking to strengthen their attack this January",
+  "feed_all": 1,
+  "tr": 1,
+  "orig": "Ollie Watkins breaks silence on January transfer move amid Arsenal and Tottenham links",
+  "from": "en",
+  "cv": 2,
+  "img": "https://i2-prod.football.london/article34530358.ece/ALTERNATES/s1200d/0_GettyImages-2286254089.jpg",
+  "dchk": 1,
+  "summary": "Ollie Watkins a exclu un retour en Premier League, snobant l'intérêt d'Arsenal et de Tottenham. L'ancien attaquant d'Aston Villa figure en bonne place sur la liste de souhaits de plusieurs clubs anglais cherchant à renforcer leur attaque en janvier. Il a dit que les équipes s'intéressaient à moi, et elles le sont, mais je suis heureux ici à Al-Hilal. L'international anglais a marqué 15 buts en 17 apparitions, ce qui en fait le troisième meilleur buteur de l'élite saoudienne, seuls Yosueff En-Nesyri, Cristiano Ronaldo et Ivan Toney le surpassant.",
+  "mix": 1,
+  "sumsrc": [
+   "spurs-b709a138c6"
+  ],
+  "sv": 4
  },
  {
   "id": "bayern-8794b7a491",
@@ -3979,7 +3991,8 @@
     "source": "rts.ch",
     "site": "rts.ch",
     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRjRGTjRXeEpBM29hRkpUZXBMXy1xSmdfV3hFWVpzRGRfY2t3S3FEMWhqb0dzTUJXYlBKMzczV2NQRnQzUUR6LWpQbHlpRzdSVnBHTzdWaDh1cGpiRHNGWVVHVzJxQWlMNUo1cGZRYlYxOXZvNHp4MC1taEpOLXZHTUJhdXc4N3ZBQWZlUXZuQnA4ZVBjQnhCNzI4OTVubXBEMGZsakZVc3U5cVF6a0NmN1B3Sm1FUQ?oc=5",
-    "date": "2026-12-21T20:56:17Z"
+    "date": "2026-12-21T20:56:17Z",
+    "link": "https://www.rts.ch/sport/ski/2026/article/alta-badia-loic-meillard-signe-sa-1re-victoire-de-la-saison-29456201.html"
    },
    {
     "id": "ski-555d0241ed",
@@ -3987,7 +4000,8 @@
     "source": "Sports.fr",
     "site": "sports.fr",
     "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONUJyblllVlJMb3lFbTlCc2lnZ0JpMXVwTnFvbHZHU0tfZ3ZFNFp1VU9QRkJaaF9zUUN0SVlRR1pVY25EeDdPNjcyYXZWREJTX2R4aUFocGFIekRncVZCaFM1VFo4VW8waTlKcGtJQndoQ2h5NElHTlBzQ04tN3RwQks2bWhEcTFtXzZQeHh0U2V1Y0VjOXhJMQ?oc=5",
-    "date": "2026-12-21T19:03:54Z"
+    "date": "2026-12-21T19:03:54Z",
+    "link": "https://www.sports.fr/ski/ski-alpin-ski/alta-badia-meillard-brille-sous-la-neige-1073195.html"
    },
    {
     "id": "ski-e0db1dde2a",
@@ -4023,13 +4037,18 @@
    }
   ],
   "img": "https://www.ski-nordique.net/app/uploads/2026/12/podium-slalom-alta-badia-meillard-noel-hallberg.jpg",
-  "summary": "Loïc Meillard remporte le slalom nocturne d'Alta Badia devant Clément Noël et Eduard Hallberg. Il y a à peine huit jours, Daniel Yule était le meilleur Suisse à la douzième place du slalom de Val d'Isère. Ensuite, l'homme du début de saison, le leader de la Coupe du monde Lucas Pinheiro Braathen, semblait parti pour une énorme démonstration. La dernière fois que Zenhäuser s'est retrouvé dans le top 8 d'une course de Coupe du monde, c'était en mars 2023, lorsqu'il s'était imposé à Soldeu.",
-  "mix": 2,
+  "summary": "Le Suisse Loïc Meillard a remporté la première manche du slalom d'Alta Badia sous une neige très abondante. Le premier Français, Clément Noël, a pris la 5e place, à 56 centièmes du vainqueur. Ce succès permet à Meillard d'enfin venir à bout de Pinheiro Braathen cette saison. Seule une victoire manque encore à son bilan.",
+  "mix": 5,
   "sumsrc": [
+   "ski-555d0241ed",
    "ski-5924982900",
-   "ski-c8abeb66b8"
+   "ski-95a22b25a2",
+   "ski-c8abeb66b8",
+   "ski-da045910c8"
   ],
-  "sv": 4
+  "sv": 4,
+  "link": "https://www.blick.ch/fr/sport/ski/ski-loic-meillard-enchaine-les-podiums-malgre-un-virus/g0gprzh",
+  "dchk": 1
  },
  {
   "id": "ski-7906e9bdfb",
@@ -4044,7 +4063,10 @@
   "lang": "fr",
   "tr": 1,
   "cv": 2,
-  "imgtry": 1
+  "imgtry": 1,
+  "link": "https://www.ski-nordique.net/henrik-kristoffersen-en-pleine-crise-depuis-son-passage-chez-head-cest-tellement-instable.6758823-87570.html",
+  "dchk": 1,
+  "noread": 1
  },
  {
   "id": "benfica-2f939478d6",
@@ -4150,23 +4172,6 @@
     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNajh5WVgydEJrc29UaEdEVV9ncmJ5Z3JBTVFzbWRna05DaE5KeTJDbWpTaWthNFkzcG5kQm9IbDRycTJ4VnBYeWEyUWxJbk11UllZX1BTbm9NWlNDRWttOTFETElSNFcxN3VYbE1KcnpoX2IyS2dxX2xpbUtjY2czQmEta3BHcm96OHdDZm5BalhXbzlHM24ta0V3?oc=5",
     "link": "https://www.dnoticias.pt/app/2026/12/21/517091-benfica-vence-em-vila-do-conde-com-goleada-5-2/",
     "date": "2026-12-21T20:42:00Z"
-   },
-   {
-    "id": "benfica-cb907d83b6",
-    "title": "Tobías Andrada s'intéresse à Benfica et la \"formule Enzo\" pourrait être une solution",
-    "source": "Notícias ao Minuto",
-    "site": "noticiasaominuto.com",
-    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZnFkY0NQSFpHNzgxeUhCajZJQVFoRk9FaU1JM2ZLeFp4RUtvaVZTVkJqVkFfVXdYeU5LNjFXYm9MTzRKQ1JNRWxhamlfbDBlenhjdWF6OTgwSjRHLXZ6RWFqS0NhaHNNMFBQT24wbjlTQjFIcHN0MmtyeTBiaHl2b3V1MjBnZFlxSnhMMlMyUHRmMXFPRG16REJqX2xjbnNGZXVEa21fc08yN3k5dDJ5VlcxZVVxbDFE?oc=5",
-    "link": "https://www.noticiasaominuto.com/desporto/3104629/tobias-andrada-interessa-ao-benfica-e-formula-enzo-pode-ser-solucao",
-    "date": "2026-12-23T23:18:57Z"
-   },
-   {
-    "id": "benfica-d9bd3d32af",
-    "title": "Benfica veut des renforts en janvier et cible Tobías Andrada",
-    "source": "Glorioso 1904",
-    "site": "glorioso1904.pt",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQemJld09EdU43anVXNmREMjhGODRONlRTTWNmbHNZOENZWmNESlg0ejNWTFFMaWppS3EybTJENnBIUVcydWYxWl92ejdNeF9qVk9wOFNoNEFiZTJCZ3ZmQ0hkZ2FLZ1dBNmZJMGxhM2lRQmt3ZG9lN1N2a29XSEdNT0d1Q2JUbHpvUXo5Q0hsUUp5aG81?oc=5",
-    "date": "2026-12-24T09:07:00Z"
    }
   ]
  },
@@ -4305,22 +4310,14 @@
     "date": "2026-12-21T10:31:31Z"
    },
    {
-    "id": "spurs-6742246e83",
-    "title": "58 M€ hier, 10 M£ aujourd’hui : Tottenham brade son attaquant",
-    "source": "Sport.fr",
-    "site": "sport.fr",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNejBSSUEtaktrdU1SU2Rqb2FFRjZJOGxhWmNVMnNvTzYySWFtbWxIOW5MUVl5dTF1VDRrdk9Dd1M2ODZudVlORmFNbWNJZkd1cXIyTGxrYUxKT19fa2ZIcDk2T1p5VlZZTzZ4bUdNS2tSd3JPOExSc0YzVDBHMU1FNXYycnMzeWJVTVB1MjRGR3NZNnpYWkVRQnFOMUtPMVhu?oc=5",
-    "link": "https://www.sport.fr/football/58-me-hier-10-m-aujourdhui-tottenham-brade-son-attaquant-1513634.shtm",
-    "date": "2026-12-25T08:35:06Z"
-   },
-   {
-    "id": "spurs-fdd961f9a3",
-    "title": "PSG : Lucas Chevalier prêt à partir, Tottenham principal candidat",
-    "source": "Sport.fr",
-    "site": "sport.fr",
-    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbDNRVUtha0ZZdEtaUUZqSmxadWNOU0NIVDZGZGpLNldoOGp5Z2lTY0R0Y20yTzh4MmE4U2VidHU5WFg2WjJKNUItWWJRVFl2S1Zlajc1S21yTXZvaXZwZ3pFYWxWc1BaU0dSMW9MQnJLZXNEa3NpQ1Z6MU9qQ0dHeDJYc0IwNGZINDhpNXJGS1dkalpDQ1pRbnJuaVFVVDd2Z3YwbTJvTGc?oc=5",
-    "link": "https://www.sport.fr/football/psg-lucas-chevalier-pret-a-partir-tottenham-principal-candidat-1510709.shtm",
-    "date": "2026-12-23T08:35:31Z"
+    "id": "spurs-fa670a8c1b",
+    "title": "Tottenham a reçu quatre feux verts de transfert d'une valeur de 152 millions de livres sterling",
+    "source": "Football London",
+    "site": "football.london",
+    "url": "https://www.football.london/tottenham-hotspur-fc/transfer-news/tottenham-hotspur-transfer-news-january-35086317",
+    "link": "https://www.football.london/tottenham-hotspur-fc/transfer-news/tottenham-hotspur-transfer-news-january-35086317",
+    "date": "2026-12-22T06:30:00Z",
+    "desc": "Roberto De Zerbi enjoyed a full squad overhaul of Tottenham Hotspur this summer, but further work could be needed when the transfer window reopens next month"
    }
   ],
   "summary": "Tottenham Hotspur aurait accepté la vente de Richarlison à Trabzonspor pour 10 millions de livres sterling. La seule apparition du joueur de 29 ans dans l'élite cette saison a eu lieu lors d'une défaite contre Brentford en août avant que les Spurs ne le laissent de côté lorsqu'ils ont présenté leur équipe de Premier League. Dans le cas de Richarlison, tout indique un joueur dont l'avenir est en suspens depuis des mois et un club qui a déjà commencé à avancer sans lui. La partie turque paiera 8,4 millions de livres sterling d’avance, avec 1,6 million de livres sterling supplémentaires inclus dans l’accord.",
@@ -4491,7 +4488,10 @@
   "orig": "Yverdon Sport FC gegen Etoile Carouge FC im Datenvergleich | 22. Spieltag",
   "from": "de",
   "cv": 2,
-  "imgtry": 1
+  "imgtry": 1,
+  "link": "https://www.kicker.ch/yverdon-gegen-carouge-2027-challenge-league-5280380/spieldaten-visualisierung",
+  "dchk": 1,
+  "noread": 1
  },
  {
   "id": "yverdon-051587aa75",
@@ -5132,6 +5132,41 @@
   "link": "https://www.kicker.ch/challenge-league/yverdon-sport-fc/torhueter/2026-27/21",
   "dchk": 1,
   "noread": 1
+ },
+ {
+  "id": "palace-37d1d86181",
+  "team": "palace",
+  "title": "10 choses à surveiller ce week-end",
+  "source": "The Guardian",
+  "site": "theguardian.com",
+  "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend",
+  "date": "2026-12-18T00:01:51Z",
+  "added": 1798195945026,
+  "cat": "match",
+  "lang": "en",
+  "link": "https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend",
+  "desc": "Buoyant Hull head for City, Sunderland’s Malick Fofana needs time, and Chelsea will have a dead-ball plan for Villa It might be instructive to hear the views of away fans on Newcastle’s proposal to leave St James’ Park . Brentford left Griffin Park in 2020 and have rarely looked back, even if fans may hark back to the old place, with its pubs on all four corners. Although these clubs have a different outlook, Newcastle’s the haughtier legacy, the west London side are five places above their visitors from a one-club city. The gap is only three points, as, barring the now habitual flop in the Tyne-Wear derby , Newcastle have been on a decent run, starting with a draw at Arsenal, followed by victories against Brighton and Manchester United, and last week’s 3-0 sweep of Ipswich. At Portman Road, Newcastle made a fast start , scoring all their goals within the first 10 minutes. In winning 2-0",
+  "feed_all": 1,
+  "tr": 1,
+  "orig": "10 things to look out for this weekend",
+  "from": "en",
+  "cv": 2,
+  "more": [],
+  "game": {
+   "opp": "Sunderland",
+   "score": "1-0",
+   "result": "V",
+   "home": true,
+   "comp": "Coupe de la Ligue"
+  },
+  "img": "https://i.guim.co.uk/img/media/8e40a1c998c8d2a23ca9091384adc1a31a9b7fd5/0_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0049c7a4994910157a4c27236a3b74eb",
+  "dchk": 1,
+  "summary": "Brentford a quitté Griffin Park en 2020 et a rarement regardé en arrière, même si les fans peuvent se souvenir de l'ancien lieu, avec ses pubs aux quatre coins. Bien que ces clubs aient des perspectives différentes, Newcastle étant l’héritage le plus hautain, l’ouest de Londres est cinq places au-dessus de ses visiteurs venus d’une ville à club unique.",
+  "mix": 1,
+  "sumsrc": [
+   "palace-37d1d86181"
+  ],
+  "sv": 4
  },
  {
   "id": "lhc-391dc3297c",
