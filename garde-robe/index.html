@@ -423,7 +423,9 @@ function sortEvent(k,e,d,late){const t=e.summary||'',w=whose(t);if(e.status=='ca
  if(k=='match'){const home=/vaudoise/i.test(e.location||'')||/^\s*lausanne hc\s+-/i.test(t),own=!/\s-\s|play|finale|\bvs\b/i.test(t);return home||own?{m:'match',club:1}:null}
  if(k=='perso'){const m=/no[eë]l/i.test(t)?'noel':/mariage|bapt[eê]me/i.test(t)?'habille':/nouvel an|réveillon/i.test(t)?'fete':/spengler/i.test(t)?'match':/^anniv/i.test(t)?'anniv':'';return m?{m}:null}
  if(k=='maison')return/hep/i.test(t)?{m:'maison'}:null;
- if(k=='examen'||k=='stage'){const m=k=='stage'?'travail':'examen';if(w=='O')return{m};const q=calq.find(x=>x.id==evKey(d,t));return q?(q.mine?{m}:null):{ask:m,t}}
+ // ses examens ont le fauteuil roulant devant ; sans lui, c'est l'autre personne, sauf réponse déjà donnée
+ if(k=='examen')return /[\u{1F9BD}\u{1F9BC}]/u.test(t)||w=='O'||calq.find(x=>x.id==evKey(d,t))?.mine?{m:'examen'}:null;
+ if(k=='stage')return{m:'travail'};
  return{m:k}}
 const tidy=t=>String(t||'').replace(/(->|→)\s*[LO]\b/gi,'').replace(/[\p{Extended_Pictographic}\u200d\ufe0f\u{1f3fb}-\u{1f3ff}♂♀]/gu,'').replace(/\s+/g,' ').trim().slice(0,70);
 // L : [{k, t, a (jour), z (dernier jour), h ('19:45' ou '')}], de day() à end
