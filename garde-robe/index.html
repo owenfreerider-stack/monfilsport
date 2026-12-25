@@ -292,7 +292,14 @@ function best(k,A,w,o,kept,force){const R=k?ST[k][1]:{},ok1=(c,i)=>{const t=R[c]
   if(R.club&&!L.some(i=>club(i)&&['haut','pull','veste'].includes(i.cat)&&!(i.cat=='haut'&&L.some(x=>x.cat=='pull')&&!isCol(i))))continue;
   const s=judge(L,w,o)+novel(L)+Math.random()*1.2;if(s>bs)bs=s,b=L}
  return b&&{L:b,s:bs,k}}
-function pick(w,o,kept=[]){const A={};for(const c in CAT){const k=kept.filter(i=>i.cat==c);const all=items.filter(i=>i.cat==c&&(i.when||[]).includes(w)&&occOk(i,o)),ok=all.filter(isOk),alt=ok.length?ok:items.filter(i=>i.cat==c&&all.length&&(i.when||[]).includes(w)&&(i.occ||[]).length&&isOk(i));A[c]=k.length?k:alt.length?alt:all}
+// Une tenue a toujours un haut sous le pull, un bas et des chaussures. S'il manque un haut, on met un T-shirt uni.
+function complete(L,w,o){L=[...L];if(!L.length||L.some(i=>i.cat=='robe'))return L;
+ const top=(C,f)=>{const a=C.filter(isOk),P=(a.length?a:C).map(i=>({i,s:judge([...L,i],w,o)+novel([...L,i])-novel(L)+f(i)+Math.random()}));return P.sort((a,b)=>b.s-a.s)[0]?.i};
+ if(!L.some(i=>i.cat=='haut')){const T=items.filter(i=>['tshirt','manches'].includes(i.type)&&(i.occ||[]).length&&tr(i).m<2&&!club(i)),U=T.filter(i=>tr(i).m==0),t=top(U.length?U:T,i=>['blanc','noir','gris','ecru'].includes(tr(i).k)?1.5:0);if(t)L.unshift(t)}
+ if(!L.some(i=>i.cat=='chaussures')){const C=items.filter(i=>i.cat=='chaussures'&&(i.when||[]).includes(w)),D=C.filter(i=>occOk(i,o)),t=top(D.length?D:C,()=>0);if(t)L.push(t)}
+ return L}
+function pick(w,o,kept){const r=pick0(w,o,kept);if(r)r.L=complete(r.L,w,o);return r}
+function pick0(w,o,kept=[]){const A={};for(const c in CAT){const k=kept.filter(i=>i.cat==c);const all=items.filter(i=>i.cat==c&&(i.when||[]).includes(w)&&occOk(i,o)),ok=all.filter(isOk),alt=ok.length?ok:items.filter(i=>i.cat==c&&all.length&&(i.when||[]).includes(w)&&(i.occ||[]).length&&isOk(i));A[c]=k.length?k:alt.length?alt:all}
  if(o=='match'&&w!='chaud'&&!sty&&!kept.some(i=>i.cat=='veste')){const r=matchPick(A,w,o,kept);if(r){r.k='match';return r}}
  if(sty){const r=best(sty,A,w,o,kept);if(r&&r.s>-12)return r}
  const C=Object.keys(ST).map(k=>best(k,A,w,o,kept)).filter(r=>r&&r.s>-3),P=PR[o]||{};
@@ -305,7 +312,7 @@ function matchPick(A,w,o,kept){const cb=dayDoc(jd)?.club||1,K=c=>kept.some(i=>i.
 function compose(){const w=val('w')[0],o=val('o')[0];
  const kept=look.filter(i=>keep.has(i.id)&&items.some(x=>x.id==i.id)).map(i=>items.find(x=>x.id==i.id));cur=null;
  const Z=sty||o=='match'?[]:sets.filter(z=>(z.modes||[]).includes(o)&&setL(z).length>1&&fits(z,w)&&kept.every(k=>z.items.includes(k.id))&&!seen.has(sig(setL(z)))&&setL(z).every(i=>isOk(i)&&(i.cat=='bas'||!LIM[i.cat]||last(i.id)>=14)));
- if(Z.length&&Math.random()<.2){cur=Z[Math.random()*Z.length|0];look=setL(cur);look1=''}
+ if(Z.length&&Math.random()<.2){cur=Z[Math.random()*Z.length|0];look=complete(setL(cur),w,o);look1=''}
  else{const r=pick(w,o,kept);look=r?.L||[];look1=r?.k||'';if(look1)lastSty=[look1,...lastSty].slice(0,3)}
  if(!kept.length)say(sty&&look1!=sty?`« ${ST[sty][0]} » n'est pas possible pour cette météo et ce mode. Voici autre chose.`:'');
  seen.add(sig(look));see(look);draw()}
@@ -438,7 +445,7 @@ $('nT').onclick=()=>go('T');$('nA').onclick=()=>go('A');$('nS').onclick=()=>go('
 // Ensembles
 $('cM').onchange=()=>{mf=val('mf')[0];drawSets();$('mf-'+(mf||'all'))?.focus()};
 $('sets').onclick=e=>{const w=e.target.dataset.sw,m=e.target.dataset.se,z=sets.find(x=>x.id==(w||m));if(!z)return;if(m){openSet(z);return}
- cur=z;look=setL(z);look1='';keep.clear();const o=(z.modes||[]).includes(val('o')[0])?null:(z.modes||[]).find(k=>O[k]),t=fits(z,val('w')[0])?null:Object.keys(W).find(k=>fits(z,k));if(o)$('o-'+o).checked=true;if(t)$('w-'+t).checked=true;draw();go('T');scrollTo(0,0)};
+ cur=z;look=complete(setL(z),val('w')[0],val('o')[0]);look1='';keep.clear();const o=(z.modes||[]).includes(val('o')[0])?null:(z.modes||[]).find(k=>O[k]),t=fits(z,val('w')[0])?null:Object.keys(W).find(k=>fits(z,k));if(o)$('o-'+o).checked=true;if(t)$('w-'+t).checked=true;draw();go('T');scrollTo(0,0)};
 function pickers(){$('sp').innerHTML=Object.entries(CAT).map(([c,n])=>{const L=items.filter(i=>i.cat==c);return L.length?`<b>${n}</b><div class="pk">${L.map(i=>`<button type="button" data-p="${E(i.id)}" aria-pressed="${sel.has(i.id)}">${pic(i)}${E(i.name)}</button>`).join('')}</div>`:''}).join('')}
 function openSet(z,ids,mine0){own=!!mine0;$('sN').hidden=$('sF').hidden=own;$('sm').required=!own;es=z;sel=new Set(ids||z?.items||[]);$('st').textContent=own?(slot?'Ma tenue du soir':'Ma tenue du jour'):z?"Modifier l'ensemble":'Créer un ensemble';$('sm').value=z?.name||'';chips($('sO'),O,'so','checkbox',z?.modes||(ids?[val('o')[0]]:mf?[mf]:[]));$('ss').textContent='';$('sl').hidden=!z;$('sl').textContent='Supprimer';$('sv2').disabled=false;pickers();$('sd').showModal();$('sd').scrollTop=0}
 $('sp').onclick=e=>{const b=e.target.closest('[data-p]');if(b){const k=b.dataset.p;sel.has(k)?sel.delete(k):sel.add(k);b.setAttribute('aria-pressed',sel.has(k))}};
@@ -619,7 +626,7 @@ draw();
  const[d,u]=await Promise.all([use('db'),use('user')]);uid=u?await u.id().catch(()=>null):null;
  if(!d||!uid){say("Ce navigateur ne permet pas de garder tes données. Ouvre l'appli dans Safari ou Chrome, hors navigation privée.");return}
  const all=async p=>{const s=await d.collection(p).limit(1000).get();return s.docs.map(x=>({id:x.id,...x.data()}))};
- try{[items,wears,sets,days,nons,buys,ideas,calq]=await Promise.all([all('data/users/'+uid+'/lists/items'),all('data/users/'+uid+'/lists/wears'),all('data/users/'+uid+'/lists/sets').catch(()=>[]),all('data/users/'+uid+'/lists/days').catch(()=>[]),all('data/users/'+uid+'/lists/nons').catch(()=>[]),all('data/users/'+uid+'/lists/buys').catch(()=>[]),all('data/users/'+uid+'/lists/ideas').catch(()=>[]),all('data/users/'+uid+'/lists/cal').catch(()=>[])]);db=d;say('');try{setWX(JSON.parse(localStorage.wx))}catch{}goDay(jd);meteo().then(()=>{if(WX[jd]&&!busy){const w=wears.some(x=>x.id==wid());$('wx').textContent=wxT(jd);if(!w&&val('w')[0]!=wOf(jd))goDay(jd)}});let D='';try{D=localStorage.gcal||''}catch{}if(D&&D!=day()){mcp=mcp||await use('mcp');if(mcp)syncCal(true)}}
+ try{[items,wears,sets,days,nons,buys,ideas,calq]=await Promise.all([all('data/users/'+uid+'/lists/items'),all('data/users/'+uid+'/lists/wears'),all('data/users/'+uid+'/lists/sets').catch(()=>[]),all('data/users/'+uid+'/lists/days').catch(()=>[]),all('data/users/'+uid+'/lists/nons').catch(()=>[]),all('data/users/'+uid+'/lists/buys').catch(()=>[]),all('data/users/'+uid+'/lists/ideas').catch(()=>[]),all('data/users/'+uid+'/lists/cal').catch(()=>[])]);db=d;say('');try{setWX(JSON.parse(localStorage.wx))}catch{}for(const x of wears.filter(x=>x.auto&&x.date>=day())){const L=x.items.map(k=>items.find(i=>i.id==k)).filter(Boolean);jd=x.date;slot=x.id.endsWith('-s')?'-s':'';const N=complete(L,x.w||'froid',modeOf(jd)||'casual');if(N.length>L.length)await put('w',{...x,items:N.map(i=>i.id)}).catch(()=>{})}jd=day();slot='';goDay(jd);meteo().then(()=>{if(WX[jd]&&!busy){const w=wears.some(x=>x.id==wid());$('wx').textContent=wxT(jd);if(!w&&val('w')[0]!=wOf(jd))goDay(jd)}});let D='';try{D=localStorage.gcal||''}catch{}if(D&&D!=day()){mcp=mcp||await use('mcp');if(mcp)syncCal(true)}}
  catch{say("Tes habits n'ont pas pu être chargés. Recharge la page avant d'en ajouter.");$('add').disabled=true}
 })();
 }</script>
