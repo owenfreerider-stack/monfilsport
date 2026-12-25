@@ -249,7 +249,7 @@ function judge(L,w,o){const{H,P,V,B,S}=parts(L),col=isCol(H),sous=P&&H&&!col,vis
  if(['fete','habille','noel','anniv'].includes(o))s+=hi>=3?.8:hi<1.6?-1.5:0;
  if(o=='habille'&&hi<2.4)s-=2;
  if(w=='froid'&&!P)s-=.4;
- if(o=='volley'&&L.some(i=>/volley/i.test(i.brand)))s+=1.2;if(['maison','volley'].includes(o)){f(w!='chaud'&&B&&!tn);s-=col?2:0;s-=m2*.3}
+ if(o=='volley'&&L.some(i=>/volley/i.test(i.brand)))s+=1.2;if(tn&&sty!='detente'&&!keep.has(B.id)&&!['volley','sport'].includes(o)){if(o=='maison')s-=2.5;else F++}if(['maison','volley'].includes(o)){f(o=='volley'&&w!='chaud'&&B&&!tn);s-=col?2:0;s-=m2*.3}
  // examen : à l'aise, rien qui serre ni qui attire l'oeil
  if(o=='examen'){s-=m2*1.5+m1*.3;if(c(P)=='cap'||c(P)=='zip'||c(P)=='rond')s+=.8;s-=Math.max(0,hi-2.2)*2}
  for(const x of nons)if(x.items.every(k=>L.some(i=>i.id==k)))F++;
@@ -265,7 +265,10 @@ const worn=(id,f=()=>true)=>{const M=new Map;for(const w of wears)if(w.items.inc
 // propre ce jour-là, sans voler un habit déjà prévu un autre jour
 const isOk=i=>{const m=limOf(i);if(!m)return true;const D=worn(i.id,(d,w)=>w.id!=wid());return wash([...D,[jd,hot(jd,val('w')[0])?1:null]].sort((a,b)=>a[0]<b[0]?-1:1),m).bad<=wash(D,m).bad};
 // La pile : ce qui vient d'être mis passe tout en bas. Les bas reviennent plus vite, mais pas deux jours de suite.
-const novel=L=>{let s=0;for(const i of L){if(i.cat=='chaussures'&&WX[jd]?.r)s+=/gore|imperm/i.test(i.name)?3:/daim|gazelle|lacoste storm|jordan 1/i.test(i.name)?-2:0;const n=last(i.id),v=shown.get(i.id)||0;s+=LB[i.love]||0;if(i.cat=='bas'){s+=Math.min(n,8)/8*1.2-v*.9;if(n<2&&i.type!='training')s-=5;if(i.type=='training'&&val('o')[0]=='maison'&&wears.some(w=>w.id!=wid()&&w.items.includes(i.id)&&wkOf(w.date)==wkOf(jd)))s+=14}else if(LIM[i.cat]){s+=Math.min(n,60)/60*3-v*1.5;if(n<14)s-=(14-n)/14*(i.cat=='haut'?6:5)}else s+=Math.min(n,4)/4*.8-v*.6}return s-(seen.has(sig(L))?8:0)};
+const novel=L=>{let s=0;for(const i of L){if(i.cat=='chaussures'&&WX[jd]?.r)s+=/gore|imperm/i.test(i.name)?3:/daim|gazelle|lacoste storm|jordan 1/i.test(i.name)?-2:0;const n=last(i.id),v=shown.get(i.id)||0;s+=LB[i.love]||0;if(i.cat=='bas'){s+=Math.min(n,8)/8*1.2-v*.9;if(n<2&&i.type!='training')s-=5;if(i.type=='training'&&val('o')[0]=='maison'&&wears.some(w=>w.id!=wid()&&w.items.includes(i.id)&&wkOf(w.date)==wkOf(jd)))s+=4}else if(LIM[i.cat]){s+=Math.min(n,60)/60*3-v*1.5;if(n<14)s-=(14-n)/14*(i.cat=='haut'?6:5)}else s+=Math.min(n,4)/4*.8-v*.6}const T=L.filter(i=>LIM[i.cat]),B=L.find(i=>i.cat=='bas'),U=L.find(i=>i.cat=='pull'||i.cat=='veste')||L.find(i=>i.cat=='haut');
+ for(const w of wears){if(w.id==wid())continue;const g=Math.abs(gapD(jd,w.date));if(g>42)continue;const n=T.filter(i=>w.items.includes(i.id)).length;if(B&&U&&w.items.includes(B.id)&&w.items.includes(U.id))s-=7;else if(n>1)s-=4;
+  if(g<3&&U){const v=w.items.map(k=>items.find(i=>i.id==k)).filter(Boolean),x=v.find(i=>i.cat=='pull'||i.cat=='veste')||v.find(i=>i.cat=='haut'),y=v.find(i=>i.cat=='bas');if(x&&tr(x).k==tr(U).k)s-=1.6;if(y&&B&&y.id!=B.id&&tr(y).k==tr(B).k)s-=.8}}
+ return s-(seen.has(sig(L))?8:0)};
 // Les styles : quelles pièces ils utilisent. non = pas de pièce, sinon une condition.
 const NO='non',uni=i=>!isCol(i)&&tr(i).m==0,ST={
 polo:['Polo sous le pull',{haut:i=>i.type=='polo'&&tr(i).m<2,pull:i=>tr(i).c=='rond'}],
@@ -277,9 +280,9 @@ simple:['T-shirt simple',{haut:uni,pull:NO,veste:NO}],
 club:['Club en ville',{club:1,bas:i=>i.type!='training'}],
 fort:['T-shirt qui parle',{haut:i=>!isCol(i)&&!club(i)&&tr(i).m>0,pull:NO}],
 cosy:['Hoodie tranquille',{haut:uni,pull:i=>tr(i).c=='cap'}],
-detente:['Training propre',{haut:i=>!isCol(i),bas:i=>i.type=='training'}]};
+detente:['Training',{haut:i=>!isCol(i),bas:i=>i.type=='training'}]};
 // ce qui passe en premier selon la journée
-const PR={travail:{polo:4,chemise:1.5,maille:3,veste:2.5,polos:2,simple:1.5},etudiant:{simple:1.5,polo:2,maille:1.5,veste:2,cosy:2,club:2,fort:2,chemise:1,polos:1.5},habille:{chemise:5,maille:1},fete:{chemise:4,maille:2,veste:1,polo:1},noel:{chemise:3,maille:3,polo:2,veste:1},anniv:{chemise:3,polo:2.5,maille:2,polos:2,fort:1},maison:{detente:5,cosy:4,simple:2,fort:1.5},examen:{cosy:4,maille:3,veste:3,detente:1,polo:1.5,club:1},match:{club:5,cosy:3,detente:1},volley:{detente:6,cosy:2}};
+const PR={travail:{polo:4,chemise:1.5,maille:3,veste:2.5,polos:2,simple:1.5},etudiant:{simple:1.5,polo:2,maille:1.5,veste:2,cosy:2,club:2,fort:2,chemise:1,polos:1.5},habille:{chemise:5,maille:1},fete:{chemise:4,maille:2,veste:1,polo:1},noel:{chemise:3,maille:3,polo:2,veste:1},anniv:{chemise:3,polo:2.5,maille:2,polos:2,fort:1},maison:{detente:.5,cosy:4,simple:2.5,fort:2,club:3,veste:2},examen:{cosy:4,maille:3,veste:3,polo:1.5,club:1},match:{club:5,cosy:3,detente:1},volley:{detente:6,cosy:2}};
 
 // jamais deux clubs différents dans la même tenue
 const CL=[/lausanne|lhc|lion/i,/bayern|fcbm|südkurve/i,/stuttgart/i,/ajax/i,/benfica/i,/tottenham/i,/centurions/i,/yverdon/i,/red bull/i,/xv de france/i,/norvège/i,/barça/i,/allemagne/i],club=i=>CL.findIndex(r=>r.test(i.name+' '+i.brand))+1;
@@ -648,7 +651,7 @@ draw();
  const[d,u]=await Promise.all([use('db'),use('user')]);uid=u?await u.id().catch(()=>null):null;
  if(!d||!uid){say("Ce navigateur ne permet pas de garder tes données. Ouvre l'appli dans Safari ou Chrome, hors navigation privée.");return}
  const all=async p=>{const s=await d.collection(p).limit(1000).get();return s.docs.map(x=>({id:x.id,...x.data()}))};
- try{[items,wears,sets,days,nons,buys,ideas,calq]=await Promise.all([all('data/users/'+uid+'/lists/items'),all('data/users/'+uid+'/lists/wears'),all('data/users/'+uid+'/lists/sets').catch(()=>[]),all('data/users/'+uid+'/lists/days').catch(()=>[]),all('data/users/'+uid+'/lists/nons').catch(()=>[]),all('data/users/'+uid+'/lists/buys').catch(()=>[]),all('data/users/'+uid+'/lists/ideas').catch(()=>[]),all('data/users/'+uid+'/lists/cal').catch(()=>[])]);db=d;say('');try{setWX(JSON.parse(localStorage.wx))}catch{}for(const x of wears.filter(x=>x.auto&&x.date>=day())){const L=x.items.map(k=>items.find(i=>i.id==k)).filter(Boolean);jd=x.date;slot=x.id.endsWith('-s')?'-s':'';const N=complete(L,x.w||'froid',modeOf(jd)||'casual');if(N.length>L.length)await put('w',{...x,items:N.map(i=>i.id)}).catch(()=>{})}jd=day();slot='';goDay(jd);meteo().then(()=>{if(WX[jd]&&!busy){const w=wears.some(x=>x.id==wid());$('wx').textContent=wxT(jd);if(!w&&val('w')[0]!=wOf(jd))goDay(jd)}});let D='';try{D=localStorage.gcal||''}catch{}if(D&&D!=day()){mcp=mcp||await use('mcp');if(mcp)syncCal(true)}}
+ try{[items,wears,sets,days,nons,buys,ideas,calq]=await Promise.all([all('data/users/'+uid+'/lists/items'),all('data/users/'+uid+'/lists/wears'),all('data/users/'+uid+'/lists/sets').catch(()=>[]),all('data/users/'+uid+'/lists/days').catch(()=>[]),all('data/users/'+uid+'/lists/nons').catch(()=>[]),all('data/users/'+uid+'/lists/buys').catch(()=>[]),all('data/users/'+uid+'/lists/ideas').catch(()=>[]),all('data/users/'+uid+'/lists/cal').catch(()=>[])]);db=d;say('');try{setWX(JSON.parse(localStorage.wx))}catch{}for(const x of wears.filter(x=>x.auto&&x.date>=day())){const L=x.items.map(k=>items.find(i=>i.id==k)).filter(Boolean);jd=x.date;slot=x.id.endsWith('-s')?'-s':'';const M0=modeOf(jd)||'casual';let N=complete(L,x.w||'froid',M0),nw=N.length>L.length;if(!['volley','sport'].includes(M0)&&L.some(i=>i.type=='training')){$('o-'+M0).checked=$('w-'+(x.w||'froid')).checked=true;const r=pick(x.w||'froid',M0);if(r){N=r.L;nw=true;see(N)}}if(nw)await put('w',{...x,items:N.map(i=>i.id)}).catch(()=>{})}jd=day();slot='';goDay(jd);meteo().then(()=>{if(WX[jd]&&!busy){const w=wears.some(x=>x.id==wid());$('wx').textContent=wxT(jd);if(!w&&val('w')[0]!=wOf(jd))goDay(jd)}});let D='';try{D=localStorage.gcal||''}catch{}if(D&&D!=day()){mcp=mcp||await use('mcp');if(mcp)syncCal(true)}}
  catch{say("Tes habits n'ont pas pu être chargés. Recharge la page avant d'en ajouter.");$('add').disabled=true}
 })();
 }</script>
