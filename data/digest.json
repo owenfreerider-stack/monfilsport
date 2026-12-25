@@ -1,55 +1,54 @@
 {
  "bayern": {
-  "text": "Le Bayern cible six attaquants de Bundesliga pour l'été 2027, dont Brajan Gruda (RB Leipzig), après les absences ayant révélé des faiblesses offensives. Rio Ngumoha (Liverpool) suscite son intérêt, mais Michael Owen et Steve Nicol lui conseillent de rester à Liverpool. Dreesen rêve de 100 000 spectateurs à l'Allianz Arena.",
-  "at": "2026-12-25T11:49:42Z",
-  "key": "e40b91e12a",
+  "text": "Michael Owen conseille à Rio Ngumoha de rester à Liverpool plutôt que de rejoindre le Bayern, alors que les Munichois le courtisent selon Sport1. Le Bayern cible six attaquants de Bundesliga pour l'été 2027, dont Brajan Gruda de RB Leipzig. Dreesen rêve de 100 000 spectateurs à l'Allianz Arena.",
+  "at": "2026-12-25T13:59:07Z",
+  "key": "8a0155ec5c",
   "n": 7,
   "ids": [
+   "bayern-e0ce887a8e",
+   "bayern-39ddfa2240",
+   "bayern-98fa914b2f",
    "bayern-8a49731ad5",
    "bayern-db363d5516",
-   "bayern-466eee4ab2",
    "bayern-79f15d7d8a",
-   "bayern-068a0c909a",
-   "bayern-6439144d26",
-   "bayern-b5ef3a48c2"
+   "bayern-068a0c909a"
   ]
  },
  "spurs": {
-  "text": "Richarlison quitte Tottenham pour Trabzonspor dans un transfert de 10 millions de livres, effectif le 1er janvier. Tottenham pourrait recruter Gustavo Varela pour 35 M€ selon le Corriere dello Sport. Crystal Palace affronte Tottenham en Premier League le samedi 23 janvier 2027 à 16:00.",
-  "at": "2026-12-25T11:49:42Z",
-  "key": "c9e9a78206",
+  "text": "Richarlison quitte Tottenham pour Trabzonspor, transfert officiel de 10 millions de livres (8,4 M£ plus 1,6 M£ de bonus), effectif au 1er janvier 2027. Crystal Palace - Tottenham se jouera le 23 janvier 2027 à 16h. Rumeur : Tottenham viserait Gustavo Varela, valorisé 35 M€.",
+  "at": "2026-12-25T13:59:07Z",
+  "key": "8090d7f49d",
   "n": 5,
   "ids": [
+   "spurs-9d742c3896",
    "spurs-57f8fa4a45",
    "spurs-0a069d7a03",
    "spurs-9b4293d75f",
-   "spurs-eeef6ddeb8",
-   "spurs-089bc45895"
+   "spurs-eeef6ddeb8"
   ]
  },
  "nl": {
-  "text": "Julian Fehl a expliqué que son centre n'a plus été aligné en power play depuis fin novembre, faute de rappel avant le match contre l'Ajoie. Antoine Keller a été infranchissable pour le LHC, et les SCL Tigers disputeront pour la première fois le Spengler Cup à Davos.",
-  "at": "2026-12-25T11:49:42Z",
-  "key": "25b4335c91",
-  "n": 6,
+  "text": "Luis Janett, ancien gardien de Bienne, réussit des débuts remarqués en Deutsche Eishockey Liga (DEL) après avoir tenté sa chance en Allemagne. Antoine Keller se montre infranchissable pour le LHC selon La Liberté. Les SCL Tigers disputent pour la première fois le Spengler Cup à Davos, visant le titre.",
+  "at": "2026-12-25T13:59:07Z",
+  "key": "5c45d68c94",
+  "n": 5,
   "ids": [
+   "nl-a783b71d98",
    "nl-7a25f1261e",
    "nl-84f77fff47",
    "nl-c0d616779e",
-   "nl-52fc55c263",
-   "nl-afa7293bcc",
-   "nl-caf6e54e60"
+   "nl-afa7293bcc"
   ]
  },
  "palace": {
-  "text": "Mateta, blessé aux ischio-jambiers, manquera Arsenal dimanche, où Palace sera privé de sept joueurs. Il veut rejoindre Manchester United en janvier, selon TEAMtalk. Thomas Frank confirme qu'Ismaïla Sarr reste au club pendant le mercato hivernal.",
-  "at": "2026-12-25T07:11:10Z",
-  "key": "0fffb1dbaf",
+  "text": "Crystal Palace s'intéresse à Baris Alper Yilmaz, auteur de 11 buts cette saison à Galatasaray, et aurait envoyé des négociateurs à Istanbul avant janvier. Thomas Frank confirme qu'Ismaïla Sarr restera au club pendant le mercato hivernal.",
+  "at": "2026-12-25T13:59:07Z",
+  "key": "6156ce3d4b",
   "n": 3,
   "ids": [
-   "palace-c786e46b50",
-   "palace-7e49d0e9cf",
-   "palace-aed122b8c4"
+   "palace-539aa11d53",
+   "palace-0a069d7a03",
+   "palace-c786e46b50"
   ]
  },
  "stuttgart": {
@@ -61,6 +60,16 @@
    "stuttgart-52b4fe2a21",
    "stuttgart-b0055c0951",
    "stuttgart-edda35c5fb"
+  ]
+ },
+ "benfica": {
+  "text": "Tiago Silva estime que le penalty sifflé contre Benfica a été mal attribué, selon le Correio da Manhã. Benfica reçoit le Sporting avec sept points d'avance en tête de la I League, la 15e journée étant décalée entre samedi et mardi.",
+  "at": "2026-12-25T13:59:07Z",
+  "key": "4303782faf",
+  "n": 2,
+  "ids": [
+   "benfica-235ee9d799",
+   "benfica-a15a3e4509"
   ]
  }
 }
