@@ -1,38 +1,40 @@
 {
  "bayern": {
-  "text": "Le Bayern devrait réaliser au moins une recrue lors du mercato de janvier, selon Sky, sans détails confirmés. Donnarumma pourrait quitter Manchester City cet hiver, le Bayern lui préférant Urbig. Dreesen rêve d'un stade de 100 000 places pour l'Allianz Arena.",
-  "at": "2026-12-25T07:11:10Z",
-  "key": "c3c8287413",
+  "text": "Donnarumma pourrait quitter Manchester City cet hiver, le Bayern lui préférerait Urbig. Le Bayern devrait réaliser au moins une recrue en janvier selon Sky. Rio Ngumoha pourrait rejoindre le Bayern, mais Michael Owen lui déconseille de quitter Liverpool.",
+  "at": "2026-12-25T09:54:10Z",
+  "key": "80bd9c2576",
   "n": 7,
   "ids": [
+   "bayern-466eee4ab2",
+   "bayern-79f15d7d8a",
    "bayern-859b619528",
    "bayern-8248933fed",
    "bayern-068a0c909a",
    "bayern-6439144d26",
-   "bayern-b5ef3a48c2",
-   "bayern-d862ce056a",
-   "bayern-c11a4e31bd"
+   "bayern-b5ef3a48c2"
   ]
  },
  "benfica": {
-  "text": "Benfica reçoit le Sporting avec sept points d'avance en championnat, lors de la 15e journée de la I League. Le club présente aussi ses adversaires de Trepça en FIBA Europe Cup, et ses joueurs ont offert des cadeaux à 26 enfants de la Casa de Acolhimento do Relvado au Seixal.",
-  "at": "2026-12-25T07:11:10Z",
-  "key": "cb7ef6f3ce",
+  "text": "Benfica reçoit le Sporting avec sept points d'avance en championnat, lors de la 15e journée de la I League. Le club cible Nik Skafar Zucic mais fait face à une forte concurrence. Les joueurs, dont l'entraîneur Marco Silva, ont offert des cadeaux à 26 enfants de la Casa de Acolhimento do Relvado au Seixal.",
+  "at": "2026-12-25T09:54:10Z",
+  "key": "9ce91f2dca",
   "n": 3,
   "ids": [
    "benfica-a15a3e4509",
-   "benfica-37edcdd647",
+   "benfica-b43ad5dd02",
    "benfica-e0b55cf961"
   ]
  },
  "spurs": {
-  "text": "Richarlison quitte Tottenham pour Trabzonspor dans un accord de 10 millions de livres, effectif le 1er janvier. Tottenham chercherait un nouveau numéro 9 : Gustavo Varela (35 M€, selon le Corriere dello Sport) et un buteur de Bundesliga à 45 M€ sont évoqués.",
-  "at": "2026-12-25T07:11:10Z",
-  "key": "4b035d25f9",
-  "n": 3,
+  "text": "Richarlison quitte Tottenham pour Trabzonspor contre 10 millions de livres, transfert effectif au 1er janvier. Selon le Corriere dello Sport, les Spurs pourraient recruter Gustavo Varela (Monza) pour 35 M€ dès cet hiver. Crystal Palace affronte Tottenham en Premier League.",
+  "at": "2026-12-25T09:54:10Z",
+  "key": "e1a91558f1",
+  "n": 5,
   "ids": [
+   "spurs-f8d1864c88",
+   "spurs-57f8fa4a45",
+   "spurs-0a069d7a03",
    "spurs-eeef6ddeb8",
-   "spurs-7231c95b9f",
    "spurs-089bc45895"
   ]
  },
@@ -58,16 +60,6 @@
    "nl-caf6e54e60"
   ]
  },
- "lhc": {
-  "text": "Antoine Keller a critiqué le LHC : «On a surtout pris ce qu'ils nous ont donné». Peter Andersson, 61 ans, refuse la retraite et dit avoir décliné une offre de SHL pour revenir au Lausanne HC comme entraîneur assistant.",
-  "at": "2026-12-24T21:45:05Z",
-  "key": "72a6b2419f",
-  "n": 2,
-  "ids": [
-   "lhc-b6b68e55a9",
-   "lhc-b1da0fa34b"
-  ]
- },
  "palace": {
   "text": "Mateta, blessé aux ischio-jambiers, manquera Arsenal dimanche, où Palace sera privé de sept joueurs. Il veut rejoindre Manchester United en janvier, selon TEAMtalk. Thomas Frank confirme qu'Ismaïla Sarr reste au club pendant le mercato hivernal.",
   "at": "2026-12-25T07:11:10Z",
@@ -80,13 +72,13 @@
   ]
  },
  "stuttgart": {
-  "text": "Wehrle juge toujours juste le choix d'Undav comme capitaine du VfB, malgré une condition physique actuellement en baisse. À Stuttgart, un réveillon de Noël festif a débuté dès le matin dans les bars, avec musique et alcool de café.",
-  "at": "2026-12-25T07:11:10Z",
-  "key": "1951160fe5",
+  "text": "Wehrle juge toujours juste le choix d'Undav comme capitaine du VfB, « cent pour cent », malgré sa condition physique actuelle. Le président estime que Hoeneß a bien fait de le nommer en début de saison.",
+  "at": "2026-12-25T09:54:10Z",
+  "key": "23ae1a3522",
   "n": 2,
   "ids": [
    "stuttgart-be6230c8ec",
-   "stuttgart-91c8649a43"
+   "stuttgart-edda35c5fb"
   ]
  }
 }
