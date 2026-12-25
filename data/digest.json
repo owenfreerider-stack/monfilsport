@@ -1,44 +1,36 @@
 {
  "bayern": {
-  "text": "Michael Olise est sous la menace du Real Madrid, le Bayern voulant le prolonger jusqu'en 2032 selon Florian Plettenberg. Rio Ngumoha reste courtisé par le Bayern, Michael Owen lui conseillant de rester à Liverpool. Lennart Karl traverse une difficile deuxième année, un développement jugé normal.",
-  "at": "2026-12-25T15:54:27Z",
-  "key": "38df94288c",
-  "n": 8,
+  "text": "Le Bayern s'intéresse à l'attaquant brésilien Kaio Jorge (24 ans, Cruzeiro), dont le transfert pourrait coûter jusqu'à 45 millions d'euros. Lennart Karl traverse une difficile deuxième année, ce qui relève d'une progression normale. Thomas Müller, Bastian Schweinsteiger et Philipp Lahm sont les anciens héros du triplé 2013.",
+  "at": "2026-12-25T17:45:33Z",
+  "key": "7fed5e2302",
+  "n": 6,
   "ids": [
+   "bayern-590ed1c52e",
    "bayern-cfd00212e6",
-   "bayern-18efe123ae",
    "bayern-eb255096f2",
    "bayern-3849cbceba",
-   "bayern-e0ce887a8e",
-   "bayern-39ddfa2240",
    "bayern-98fa914b2f",
    "bayern-79f15d7d8a"
   ]
  },
  "spurs": {
-  "text": "Richarlison quitte Tottenham pour Trabzonspor, transfert officiel de 10 millions de livres (8,4 M£ plus 1,6 M£ de bonus), effectif au 1er janvier 2027. Crystal Palace - Tottenham se jouera le 23 janvier 2027 à 16h. Rumeur : Tottenham viserait Gustavo Varela, valorisé 35 M€.",
-  "at": "2026-12-25T13:59:07Z",
-  "key": "8090d7f49d",
-  "n": 5,
+  "text": "Richarlison va quitter Tottenham pour Trabzonspor dans le cadre d'un accord pouvant atteindre 10 millions de livres, à l'ouverture du mercato de janvier. Tottenham est premier de Premier League à mi-saison, avec six points d'avance, mais les débats portent sur Arteta et la défense.",
+  "at": "2026-12-25T17:45:33Z",
+  "key": "07c52b635b",
+  "n": 2,
   "ids": [
    "spurs-9d742c3896",
-   "spurs-57f8fa4a45",
-   "spurs-0a069d7a03",
-   "spurs-9b4293d75f",
-   "spurs-eeef6ddeb8"
+   "spurs-0a069d7a03"
   ]
  },
  "nl": {
-  "text": "Luis Janett, ancien gardien de Bienne, réussit des débuts remarqués en Deutsche Eishockey Liga (DEL) après avoir tenté sa chance en Allemagne. Antoine Keller se montre infranchissable pour le LHC selon La Liberté. Les SCL Tigers disputent pour la première fois le Spengler Cup à Davos, visant le titre.",
-  "at": "2026-12-25T13:59:07Z",
-  "key": "5c45d68c94",
-  "n": 5,
+  "text": "Luis Janett, ancien gardien de Bienne, réalise des débuts remarqués en Deutsche Eishockey Liga (DEL) après avoir choisi l'Allemagne plutôt que la Swiss League. Chez les Tigres, Julian Fehl a retiré le centre de la première ligne de surplus après une baisse de jeu, sa solution : « Faites encore plus de travail ».",
+  "at": "2026-12-25T17:45:33Z",
+  "key": "a179744e3e",
+  "n": 2,
   "ids": [
    "nl-a783b71d98",
-   "nl-7a25f1261e",
-   "nl-84f77fff47",
-   "nl-c0d616779e",
-   "nl-afa7293bcc"
+   "nl-7a25f1261e"
   ]
  },
  "palace": {
@@ -61,6 +53,18 @@
    "stuttgart-52b4fe2a21",
    "stuttgart-b0055c0951",
    "stuttgart-edda35c5fb"
+  ]
+ },
+ "benfica": {
+  "text": "Benfica et le FC Porto suivent le défenseur mauritanien Mohamed Ali Diadié (Torreense), également convoité par Marseille, Toulouse et d'autres clubs. Benfica est aussi cité dans la course pour Gustavo Varela, qui pourrait quitter Monza en janvier. Vítor Pinto affirme que Rafa ne veut pas quitter Benfica.",
+  "at": "2026-12-25T17:45:33Z",
+  "key": "acffc6895a",
+  "n": 4,
+  "ids": [
+   "benfica-ac1f737e58",
+   "benfica-a124ad08a4",
+   "benfica-303b7fe14c",
+   "benfica-a15a3e4509"
   ]
  }
 }
