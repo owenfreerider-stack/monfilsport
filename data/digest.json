@@ -1,61 +1,42 @@
 {
  "bayern": {
-  "text": "Donnarumma pourrait quitter Manchester City cet hiver, le Bayern lui préférerait Urbig. Le Bayern devrait réaliser au moins une recrue en janvier selon Sky. Rio Ngumoha pourrait rejoindre le Bayern, mais Michael Owen lui déconseille de quitter Liverpool.",
-  "at": "2026-12-25T09:54:10Z",
-  "key": "80bd9c2576",
+  "text": "Le Bayern cible six attaquants de Bundesliga pour l'été 2027, dont Brajan Gruda (RB Leipzig), après les absences ayant révélé des faiblesses offensives. Rio Ngumoha (Liverpool) suscite son intérêt, mais Michael Owen et Steve Nicol lui conseillent de rester à Liverpool. Dreesen rêve de 100 000 spectateurs à l'Allianz Arena.",
+  "at": "2026-12-25T11:49:42Z",
+  "key": "e40b91e12a",
   "n": 7,
   "ids": [
+   "bayern-8a49731ad5",
+   "bayern-db363d5516",
    "bayern-466eee4ab2",
    "bayern-79f15d7d8a",
-   "bayern-859b619528",
-   "bayern-8248933fed",
    "bayern-068a0c909a",
    "bayern-6439144d26",
    "bayern-b5ef3a48c2"
   ]
  },
- "benfica": {
-  "text": "Benfica reçoit le Sporting avec sept points d'avance en championnat, lors de la 15e journée de la I League. Le club cible Nik Skafar Zucic mais fait face à une forte concurrence. Les joueurs, dont l'entraîneur Marco Silva, ont offert des cadeaux à 26 enfants de la Casa de Acolhimento do Relvado au Seixal.",
-  "at": "2026-12-25T09:54:10Z",
-  "key": "9ce91f2dca",
-  "n": 3,
-  "ids": [
-   "benfica-a15a3e4509",
-   "benfica-b43ad5dd02",
-   "benfica-e0b55cf961"
-  ]
- },
  "spurs": {
-  "text": "Richarlison quitte Tottenham pour Trabzonspor contre 10 millions de livres, transfert effectif au 1er janvier. Selon le Corriere dello Sport, les Spurs pourraient recruter Gustavo Varela (Monza) pour 35 M€ dès cet hiver. Crystal Palace affronte Tottenham en Premier League.",
-  "at": "2026-12-25T09:54:10Z",
-  "key": "e1a91558f1",
+  "text": "Richarlison quitte Tottenham pour Trabzonspor dans un transfert de 10 millions de livres, effectif le 1er janvier. Tottenham pourrait recruter Gustavo Varela pour 35 M€ selon le Corriere dello Sport. Crystal Palace affronte Tottenham en Premier League le samedi 23 janvier 2027 à 16:00.",
+  "at": "2026-12-25T11:49:42Z",
+  "key": "c9e9a78206",
   "n": 5,
   "ids": [
-   "spurs-f8d1864c88",
    "spurs-57f8fa4a45",
    "spurs-0a069d7a03",
+   "spurs-9b4293d75f",
    "spurs-eeef6ddeb8",
    "spurs-089bc45895"
   ]
  },
- "ski": {
-  "text": "Une deuxième descente masculine est programmée samedi à 12h à Val Gardena après l'annulation du super-G, avec Marco Odermatt en vue, qui a perdu du terrain sur Lucas Pinheiro Braathen au classement. Camille Rast est frustrée : Swiss-Ski et Audi limitent ses choix automobiles, elle qui n'est pas dans la catégorie Or.",
-  "at": "2026-12-25T07:11:10Z",
-  "key": "8cbfdfd329",
-  "n": 2,
-  "ids": [
-   "ski-aed63db4bf",
-   "ski-cad0ba52e8"
-  ]
- },
  "nl": {
-  "text": "Christof von Burg (SC Bern) réalise le premier shutout de la saison en Ligue nationale, victoire 2-0 contre Fribourg, club où il a joué chez les juniors. Les SCL Tigers disputent pour la première fois le Spengler Cup à Davos, visant le titre.",
-  "at": "2026-12-25T07:11:10Z",
-  "key": "0a5f54c2b7",
-  "n": 4,
+  "text": "Julian Fehl a expliqué que son centre n'a plus été aligné en power play depuis fin novembre, faute de rappel avant le match contre l'Ajoie. Antoine Keller a été infranchissable pour le LHC, et les SCL Tigers disputeront pour la première fois le Spengler Cup à Davos.",
+  "at": "2026-12-25T11:49:42Z",
+  "key": "25b4335c91",
+  "n": 6,
   "ids": [
-   "nl-aede062924",
+   "nl-7a25f1261e",
    "nl-84f77fff47",
+   "nl-c0d616779e",
+   "nl-52fc55c263",
    "nl-afa7293bcc",
    "nl-caf6e54e60"
   ]
@@ -72,12 +53,13 @@
   ]
  },
  "stuttgart": {
-  "text": "Wehrle juge toujours juste le choix d'Undav comme capitaine du VfB, « cent pour cent », malgré sa condition physique actuelle. Le président estime que Hoeneß a bien fait de le nommer en début de saison.",
-  "at": "2026-12-25T09:54:10Z",
-  "key": "23ae1a3522",
-  "n": 2,
+  "text": "VfB Stuttgart affronte le Bayern Munich en Bundesliga. Les autres actualités de la ville concernent les maisons de Stuttgart en 2026 et les expositions d'art prévues en 2027.",
+  "at": "2026-12-25T11:49:42Z",
+  "key": "9dad83aa43",
+  "n": 3,
   "ids": [
-   "stuttgart-be6230c8ec",
+   "stuttgart-52b4fe2a21",
+   "stuttgart-b0055c0951",
    "stuttgart-edda35c5fb"
   ]
  }
