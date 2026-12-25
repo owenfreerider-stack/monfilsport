@@ -12,7 +12,7 @@ const DB=(async()=>{const q=indexedDB.open('garde-robe',1);q.onupgradeneeded=()=
  // Habits livrés avec l'appli. Ce que tu as changé ou supprimé n'est jamais remis.
  try{const r=await fetch('data.json',{cache:'no-cache'});if(r.ok){const J=await r.json(),t=d.transaction('docs','readwrite'),o=t.objectStore('docs'),seen=await P(o.get('_seen'))||{};
   for(const c of C)for(const[id,v]of Object.entries(J[c]||{})){const k=c+'/'+id,rev=v.rev||1,old=seen[k];if(old>=rev)continue;const cur=await P(o.get(k));if(old&&!cur)continue;
-   const w={...v};delete w.rev;if(cur&&!old){seen[k]=rev;continue}if(cur)for(const f of['love','like','when','occ'])if(cur[f]!=null)w[f]=cur[f];o.put(w,k);seen[k]=rev}
+   const w={...v};delete w.rev;if(cur&&!old){seen[k]=rev;continue}if(cur)for(const f of['love','like','when','occ','rg'])if(cur[f]!=null)w[f]=cur[f];o.put(w,k);seen[k]=rev}
   o.put(seen,'_seen');await done(t)}}catch(e){console.warn(e)}
  for(const[k,b]of await all('files'))S.set(k,URL.createObjectURL(new Blob([b.b],{type:b.t})));
  navigator.storage?.persist?.().catch(()=>{});return{all,put,d}})();
@@ -98,6 +98,9 @@ summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:
 .pk button{display:block;padding:6px;border:2px solid transparent;border-radius:12px;background:#f1eeee;color:#23070f;font-size:13px;line-height:1.2;font-weight:500}
 .pk button[aria-pressed=true]{border-color:#5b1228;background:#f3d5dc}.pk img{display:block;width:100%;height:84px;object-fit:contain;margin-bottom:4px}.pk .none{height:84px}
 .wx{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-top:8px}.wx button{padding:0;font-size:13px;border-color:var(--line);color:var(--ink);border-radius:12px}.wx button[aria-pressed=true]{background:var(--act);color:var(--on);border-color:var(--act)}
+/* tri */
+.flt{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;max-width:900px}.flt label{font-weight:600;font-size:15px}.flt select,.flt input{padding:8px 10px}#f5[aria-pressed=true]{background:var(--act);color:var(--on)}.grid h3{grid-column:1/-1;margin:14px 0 -4px;font-size:22px;font-weight:800;line-height:1.1}
+@media(max-width:700px){.flt{grid-template-columns:repeat(2,minmax(0,1fr))}}
 /* j'aime */
 .cd,.pc{position:relative}.hrt{position:absolute;z-index:1;top:2px;right:2px;width:44px;min-height:44px;padding:9px!important;border:0;background:none;color:#5b1228}.hrt svg{display:block;width:26px!important;height:26px!important;fill:#ffffffd9;stroke:currentColor;stroke-width:2}.hrt[aria-pressed=true],.pc .hrt[aria-pressed=true]{background:none;color:#c2203f}.hrt[aria-pressed=true] svg{fill:currentColor}
 /* agenda */
@@ -145,7 +148,7 @@ textarea{display:block;width:100%;font:inherit;font-size:16px;padding:10px 12px;
 <h2>Ce que je vais mettre</h2><ul class="ag" id="ag"></ul></section>
 <section id="vS" hidden><div class="row" style="margin-bottom:14px"><h2 id="sc" style="margin:0 auto 0 0">Ensembles</h2><button id="sn">Créer un ensemble</button></div>
 <div class="chips" id="cM"></div><div class="sets" id="sets"></div></section>
-<section id="vA" hidden><div class="row" style="margin-bottom:14px"><h2 id="cnt" style="margin:0 auto 0 0">Mes habits</h2></div><p id="ms" role="status" hidden></p><div id="todo" class="step" style="display:none!important"><p id="tt" role="status"></p><button class="p" id="batch">Chercher les photos de boutique</button></div><p class="step" id="lin" hidden></p><p class="note">Touche le cœur des habits que tu préfères, ou règle avec le curseur. Plus tu aimes un habit, plus il est proposé, sans revenir trop vite.</p><div class="chips" id="cF"></div><div class="grid" id="grid"></div></section>
+<section id="vA" hidden><div class="row" style="margin-bottom:14px"><h2 id="cnt" style="margin:0 auto 0 0">Mes habits</h2></div><p id="ms" role="status" hidden></p><div id="todo" class="step" style="display:none!important"><p id="tt" role="status"></p><button class="p" id="batch">Chercher les photos de boutique</button></div><p class="step" id="lin" hidden></p><p class="note">Touche le cœur des habits que tu préfères, ou règle avec le curseur. Plus tu aimes un habit, plus il est proposé, sans revenir trop vite.</p><div id="cF"><div class="flt"><label>Type<select id="f1"></select></label><label>Couleur<select id="f2"></select></label><label>Style<select id="f3"></select></label><label>Chercher<input type="text" id="f4" placeholder="Billabong, vert…" autocomplete="off"></label></div><div class="row" style="margin-top:10px"><button id="f5" aria-pressed="false">Mes préférés</button><button id="f6" hidden>Tout remontrer</button><span class="note" id="f7"></span></div></div><div class="grid" id="grid"></div></section>
 <section id="vY" hidden><h2>Mon style</h2><div id="yt"></div>
 <h2>Mes couleurs</h2><ul class="sw" id="yc"></ul>
 <h2>Mes marques</h2><ul class="bars" id="yb"></ul>
@@ -172,7 +175,7 @@ textarea{display:block;width:100%;font:inherit;font-size:16px;padding:10px 12px;
 <div class="row"><a class="btn" id="gi" target="_blank" rel="noopener">Chercher sur Google Images</a><a class="btn" id="shp" target="_blank" rel="noopener" hidden>Page de l'habit</a></div>
 <div class="chips" style="margin-top:10px"><label><input type="checkbox" id="cut" checked>Enlever le fond</label></div><div hidden><button type="button" id="find"></button><div id="links"></div></div></div><div class="f"><label>Nom<input type="text" id="nm" required placeholder="Chemise en lin bleue"></label>
 <label>Marque<input type="text" id="br"></label><label>Référence<input type="text" id="rf"></label>
-<label>Type<select id="ct"></select></label></div>
+<label>Type<select id="ct"></select></label><label>Rangé dans<select id="rg"><option value="">Automatique</option><option value="sport">Sport</option><option value="classe">Classe</option><option value="autre">Tous les jours</option></select></label></div>
 <div class="f"><label>Couleur principale<input type="color" id="co" value="#2f4a6d"></label></div>
 <fieldset><legend>À porter quand il fait</legend><div class="chips" id="iW"></div></fieldset>
 <fieldset><legend>Pour</legend><div class="chips" id="iO"></div></fieldset>
@@ -188,7 +191,7 @@ const TY={tshirt:['T-shirt','haut',T3,CT],manches:['T-shirt manches longues','ha
 tshirt_sport:['T-shirt de sport','haut',T3,SP],pull_sport:['Pull de sport','pull',FD,SP],training:['Training','bas',FD,SP],short_sport:['Short de sport','bas',DC,SP],chaussures:['Chaussures','chaussures',T3,CT],accessoire:['Accessoire','accessoire',T3,CT]};
 const ty=i=>TY[i.type]?i.type:Object.keys(TY).find(k=>TY[k][1]==i.cat)||'tshirt';
 const W={froid:'Froid',doux:'Doux',chaud:'Chaud'},O={casual:'Tous les jours',etudiant:'Étudiant',travail:'Prof',examen:'Examen',maison:'Maison',anniv:'Anniversaire',noel:'Noël',fete:'Fêtes, Nouvel An',habille:'Habillé',match:'Match',volley:'Volley',sport:'Sport'};
-let WX={},extra={},calq=[],slot='',mon=false,mo=0,own=false,buys=[],ideas=[],days=[],nons=[],jd,wo=0,sty,lastSty=[],items=[],wears=[],sets=[],cur=null,mf='',es,sel=new Set,db,assets,sample,lim={},uid,look=[],keep=new Set,busy=false,mcp,ownF,labF,qs=[],run=0,seen=new Set,edit,blob,srcFile,filt='';
+let WX={},extra={},calq=[],slot='',mon=false,mo=0,own=false,buys=[],ideas=[],days=[],nons=[],jd,wo=0,sty,lastSty=[],items=[],wears=[],sets=[],cur=null,mf='',es,sel=new Set,db,assets,sample,lim={},uid,look=[],keep=new Set,busy=false,mcp,ownF,labF,qs=[],run=0,seen=new Set,edit,blob,srcFile;
 const local=new Map,mine=new Map,mineF=new Map;let desc='';
 const day=(d=new Date)=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
 const gapD=(a,b)=>Math.round((new Date(a+'T12:00')-new Date(b+'T12:00'))/864e5),ago=s=>gapD(day(),s);jd=day();const plus=(s,n)=>{const d=new Date(s+'T12:00');d.setDate(d.getDate()+n);return day(d)};
@@ -343,6 +346,14 @@ function reason(L){const{H,P,V,B,S}=parts(L),col=isCol(H),c=i=>FAM[tr(i).k],R=[]
  if(S){const t=tr(S),x=vis.find(i=>tr(i).k==t.e)||(t.k!='blanc'&&vis.find(i=>tr(i).k==t.k));if(x)R.push(`Les chaussures rappellent ${de(c(x))}.`)}
  return R.join(' ')}
 
+// Clair ou foncé d'après la couleur ; sport = clubs et trainings, classe = polos, chemises, pulls fins, beaux pantalons. Un polo de club est dans les deux.
+const clair=i=>{const h=/^#[0-9a-f]{6}$/i.test(i.color)?i.color:'#777777',[a,b,c]=[1,3,5].map(k=>parseInt(h.slice(k,k+2),16)/255);return .3*a+.59*b+.11*c},isCl=i=>clair(i)>.46;
+const rang=i=>{if(i.rg)return[i.rg];const R=[];if(club(i)||/sport$/.test(i.type)||i.type=='training'||/volley|rugby|sport/i.test(i.brand+' '+i.name))R.push('sport');if(tr(i).n>=2)R.push('classe');return R.length?R:['autre']};
+const RG={sport:'Sport et clubs',classe:'Classe',autre:'Tous les jours'},FT={t:'',c:'',s:'',q:'',l:false},nrm=x=>String(x||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+const fit=(i,no)=>(no=='t'||!FT.t||ty(i)==FT.t)&&(no=='c'||!FT.c||(FT.c=='clair')==isCl(i))&&(no=='s'||!FT.s||rang(i).includes(FT.s))&&(!FT.l||lkOf(i)>2)&&nrm(FT.q).split(/\s+/).every(w=>nrm(`${i.name} ${i.brand} ${TY[ty(i)][0]} ${FAM[tr(i).k]}`).includes(w));
+function sorted(){const op=(id,all,O,v,f,k)=>{const L=items.filter(i=>fit(i,k));$(id).innerHTML=`<option value="">${all} (${L.length})</option>`+Object.entries(O).map(([x,n])=>[x,n,L.filter(i=>f(i,x)).length]).filter(x=>x[2]||x[0]==v).map(([x,n,c])=>`<option value="${x}" ${x==v?'selected':''}>${n} (${c})</option>`).join('')};
+ op('f1','Tous',Object.fromEntries(Object.entries(TY).map(([k,v])=>[k,v[0]])),FT.t,(i,x)=>ty(i)==x,'t');op('f2','Toutes',{clair:'Clairs',fonce:'Foncés'},FT.c,(i,x)=>(x=='clair')==isCl(i),'c');op('f3','Tous',RG,FT.s,(i,x)=>rang(i).includes(x),'s');
+ $('cF').hidden=!items.length;$('f5').setAttribute('aria-pressed',FT.l);$('f6').hidden=!(FT.t||FT.c||FT.s||FT.q||FT.l);const K=Object.keys(TY),S=items.filter(i=>fit(i)).sort((a,b)=>isCl(b)-isCl(a)||K.indexOf(ty(a))-K.indexOf(ty(b))||clair(b)-clair(a));$('f7').textContent=$('f6').hidden?'':`${S.length} habit${S.length>1?'s':''}`;return S}
 function draw(){
  const demo=!items.length,L=look;
  const W1=wears.find(x=>x.id==wid()),same=W1&&sig(L)==[...W1.items].sort().join(),dn=new Date(jd+'T12:00').toLocaleDateString('fr-CH',{weekday:'long',day:'numeric',month:'long'});
@@ -358,9 +369,8 @@ function draw(){
  const WP=wears.filter(w=>w.date<=day());$('hist').hidden=!WP.length;
  $('log').innerHTML=WP.sort((a,b)=>b.date<a.date?-1:1).slice(0,10).map(w=>`<li><span><b>${new Date(w.date+'T12:00').toLocaleDateString('fr-CH',{weekday:'long',day:'numeric',month:'long'})}${w.id.endsWith('-s')?', le soir':''}</b><br>${w.items.map(x=>E(items.find(i=>i.id==x)?.name||'habit supprimé')).join(', ')}</span><button data-u="${E(w.id)}">Annuler</button></li>`).join('');
  const nb=items.filter(i=>!hasPic(i)&&!i.tried).length;$('todo').hidden=!nb;if(!busy)$('tt').textContent=`${nb} habit${nb>1?'s':''} sans photo de boutique. La recherche se fait dans l'app Claude sur ordinateur.`;
- const F={'':'Tout'},nl=items.filter(i=>lkOf(i)>2).length;if(nl)F._l=`Mes préférés (${nl})`;for(const k in TY){const n=items.filter(i=>ty(i)==k).length;if(n)F[k]=`${TY[k][0]} (${n})`}if(!F[filt])filt='';chips($('cF'),F,'cf','radio',[filt]);$('cF').hidden=!items.length;
- const S=items.filter(i=>!filt||(filt=='_l'?lkOf(i)>2:ty(i)==filt));$('cnt').textContent=items.length?`${items.length} habit${items.length>1?'s':''}`:'Aucun habit pour le moment';
- $('grid').innerHTML=S.map(i=>{const c=count(i.id),n=c?Math.min(...past(i.id).map(w=>ago(w.date))):0;return`<div class="cd">${heart(i)}<button class="it" data-e="${E(i.id)}"><span class="ph">${pic(i)}</span><b>${E(i.name)}</b><span class="note">${E([i.brand,i.ref].filter(Boolean).join(' '))}</span><span class="note">${c?`Porté ${c} fois, ${n<1?"aujourd'hui":n==1?'hier':`il y a ${n} jours`}`:'Jamais porté ici'}${dirty(i)?`<br><b style="display:inline;margin:0">Au sale, propre ${dirty(i)}</b>`:''}</span></button>${sale(i)}<div class="wx">${Object.entries(W).map(([k,v])=>`<button data-w="${k}" data-i="${E(i.id)}" aria-pressed="${(i.when||[]).includes(k)}">${v}</button>`).join('')}</div><label class="lv"><span>${lvT(i)}</span><input type="range" min="0" max="4" step="1" id="lv-${E(i.id)}" data-l="${E(i.id)}" value="${lkOf(i)}" aria-label="J'aime : ${E(i.name)}" aria-valuetext="${lvT(i)}"></label></div>`}).join('')||(items.length?'<p>Rien dans cette catégorie.</p>':'');
+ const S=sorted();$('cnt').textContent=items.length?`${items.length} habit${items.length>1?'s':''}`:'Aucun habit pour le moment';
+ let hd='';$('grid').innerHTML=S.map(i=>{const g=isCl(i)?'Clairs':'Foncés',H=g==hd?'':`<h3>${hd=g} (${S.filter(x=>isCl(x)==isCl(i)).length})</h3>`,c=count(i.id),n=c?Math.min(...past(i.id).map(w=>ago(w.date))):0;return`${H}<div class="cd">${heart(i)}<button class="it" data-e="${E(i.id)}"><span class="ph">${pic(i)}</span><b>${E(i.name)}</b><span class="note">${E([i.brand,i.ref].filter(Boolean).join(' '))}</span><span class="note">${c?`Porté ${c} fois, ${n<1?"aujourd'hui":n==1?'hier':`il y a ${n} jours`}`:'Jamais porté ici'}${dirty(i)?`<br><b style="display:inline;margin:0">Au sale, propre ${dirty(i)}</b>`:''}</span></button>${sale(i)}<div class="wx">${Object.entries(W).map(([k,v])=>`<button data-w="${k}" data-i="${E(i.id)}" aria-pressed="${(i.when||[]).includes(k)}">${v}</button>`).join('')}</div><label class="lv"><span>${lvT(i)}</span><input type="range" min="0" max="4" step="1" id="lv-${E(i.id)}" data-l="${E(i.id)}" value="${lkOf(i)}" aria-label="J'aime : ${E(i.name)}" aria-valuetext="${lvT(i)}"></label></div>`}).join('')||(items.length?'<p style="grid-column:1/-1">Aucun habit ne correspond. Touche « Tout remontrer ».</p>':'');
  const sun=plus(day(),(7-new Date(day()+'T12:00').getDay())%7),W2=items.filter(i=>LIM[i.cat]&&worn(i.id,d=>d<=day()&&d>plus(sun,-7)).length&&wash(worn(i.id,d=>d<=day()),limOf(i)).free>day());$('lin').hidden=!W2.length;$('lin').textContent=`${sun==day()?"À laver aujourd'hui":'À laver dimanche'} : ${W2.map(i=>i.name).join(', ')}.`;
  drawSets();
 }
@@ -467,7 +477,7 @@ $('log').onclick=async e=>{const u=e.target.dataset.u;if(u){try{await del('w',u)
 $('cO').addEventListener('change',()=>{const m=val('o')[0];stale(jd,slot?'soir':'mode').then(()=>setMode(jd,m)).then(drawWeek).catch(()=>say('Mode du jour pas enregistré.'))});
 chips($('cY'),Object.fromEntries([['','Surprise'],...Object.keys(ST).map(k=>[k,ST[k][0]])]),'y','radio',['']);$('cY').onchange=()=>{sty=val('y')[0];keep.clear();if(!items.length)return;compose()};
 for(const n of['cW','cO'])$(n).onchange=()=>{try{localStorage.gr=JSON.stringify({w:val('w')[0],o:val('o')[0]})}catch{}if(items.length)compose()};
-$('cF').onchange=()=>{filt=val('cf')[0];draw();$('cf-'+(filt||'all'))?.focus()};
+for(const[id,k]of[['f1','t'],['f2','c'],['f3','s']])$(id).onchange=e=>{FT[k]=e.target.value;draw()};$('f4').oninput=e=>{FT.q=e.target.value.trim();draw()};$('f5').onclick=()=>{FT.l=!FT.l;draw()};$('f6').onclick=()=>{Object.assign(FT,{t:'',c:'',s:'',q:'',l:false});$('f4').value='';draw();$('f1').focus()};
 const defs=()=>{const t=TY[$('ct').value];chips($('iW'),W,'iw','checkbox',t[2]);chips($('iO'),O,'io','checkbox',t[3])};$('ct').onchange=defs;
 const go=a=>{const v=a===true?'A':a||'T';$('save').hidden=v!='Y';if(v=='G')drawAg();for(const k of'TGSAY'){$('v'+k).hidden=k!=v;$('n'+k).setAttribute('aria-current',k==v)}};
 $('nT').onclick=()=>go('T');$('nG').onclick=()=>go('G');$('dp').onclick=()=>goDay(plus(jd,-1));$('dn').onclick=()=>goDay(plus(jd,1));$('nA').onclick=()=>go('A');$('nS').onclick=()=>go('S');$('nY').onclick=()=>{drawStyle();go('Y')};
@@ -491,7 +501,7 @@ $('grid').oninput=e=>{if(e.target.dataset.l)lvS(e.target,LV[+e.target.value])};
 $('grid').onchange=async e=>{const r=e.target,i=items.find(x=>x.id==r.dataset.l);if(!i)return;try{await put('i',{...i,like:+r.value});say('');const h=$('grid').querySelector(`[data-h="${i.id}"]`);h?.setAttribute('aria-pressed',+r.value>2)}catch{r.value=lkOf(i);lvS(r,lvT(i));say('Pas enregistré. Réessaie dans un instant.')}};
 $('add').onclick=()=>open();$('cl').onclick=()=>$('dlg').close();$('dlg').onclose=()=>run++;
 const preview=h=>$('drop').innerHTML=h||'<span>Choisir une image</span>';
-function open(i){edit=i;extra={};blob=srcFile=ownF=labF=null;qs=i?.qs||[];desc=i?.desc||'';run++;$('cand').innerHTML='';box('d1',null,"Face avant");if(i&&(mine.has(i.id)||ok(i.own)))$('d1').innerHTML=`<img alt="Ta photo de l'habit" src="${mine.get(i.id)||GR_SRC(i.own)}">`;box('d2',null,"Dos ou étiquette");$('auto').disabled=!i;$('ans').value=$('cs').textContent='';$('shp').hidden=true;$('sv').disabled=false;$('fm').reset();for(const x of['ls','fs','es'])$(x).textContent='';$('links').innerHTML='';
+function open(i){edit=i;extra={};blob=srcFile=ownF=labF=null;qs=i?.qs||[];desc=i?.desc||'';run++;$('cand').innerHTML='';box('d1',null,"Face avant");if(i&&(mine.has(i.id)||ok(i.own)))$('d1').innerHTML=`<img alt="Ta photo de l'habit" src="${mine.get(i.id)||GR_SRC(i.own)}">`;box('d2',null,"Dos ou étiquette");$('auto').disabled=!i;$('ans').value=$('cs').textContent='';$('shp').hidden=true;$('sv').disabled=false;$('fm').reset();$('rg').value=i?.rg||'';for(const x of['ls','fs','es'])$(x).textContent='';$('links').innerHTML='';
  $('dt').textContent=i?"Modifier l'habit":'Ajouter un habit';$('dl').hidden=!i;$('dl').textContent='Supprimer';
  chips($('iW'),W,'iw','checkbox',i?.when||['froid','doux']);chips($('iO'),O,'io','checkbox',i?.occ||['casual','etudiant']);
  if(!i)defs();if(i){$('nm').value=i.name;$('br').value=i.brand||'';$('rf').value=i.ref||'';$('ct').value=ty(i);$('co').value=i.color}
@@ -625,7 +635,7 @@ $('fm').onsubmit=async e=>{e.preventDefault();const when=val('iw'),occ=val('io')
  try{const id=edit?.id||crypto.randomUUID(),old=edit?.img;let img=old||'';
  if(blob){if(assets){img=(await assets.upload(blob)).id}else if(db)throw{noimg:1};local.set(id,URL.createObjectURL(blob))}
  let own=edit?.own||'';if(ownF){mine.set(id,URL.createObjectURL(ownF));mineF.set(id,await jpg(ownF,900))}if(ownF&&assets)try{own=(await assets.upload(await jpg(ownF,900))).id}catch{}
- await put('i',{id,name:$('nm').value.trim(),brand:$('br').value.trim(),ref:$('rf').value.trim(),type:$('ct').value,cat:TY[$('ct').value][1],color:$('co').value,when,occ,img,own,qs,desc,...(Number.isInteger(edit?.like)?{like:edit.like}:{}),...(edit&&edit.type==$('ct').value?Object.fromEntries(['n','m','c','e'].filter(k=>edit[k]!=null).map(k=>[k,edit[k]])):{}),...extra,...(edit&&edit.color!=$('co').value?{k:famOf($('co').value)}:edit?.k?{k:edit.k}:{}),at:edit?.at||Date.now()});
+ await put('i',{id,name:$('nm').value.trim(),brand:$('br').value.trim(),ref:$('rf').value.trim(),type:$('ct').value,cat:TY[$('ct').value][1],color:$('co').value,when,occ,img,own,qs,desc,...(Number.isInteger(edit?.like)?{like:edit.like}:{}),...(edit&&edit.type==$('ct').value?Object.fromEntries(['n','m','c','e'].filter(k=>edit[k]!=null).map(k=>[k,edit[k]])):{}),rg:$('rg').value,...extra,...(edit&&edit.color!=$('co').value?{k:famOf($('co').value)}:edit?.k?{k:edit.k}:{}),at:edit?.at||Date.now()});
  for(const[a,b]of[[old,img],[edit?.own,own]])if(a&&a!=b)assets?.delete(a).catch(()=>{});
  $('dlg').close();say(edit?'Habit modifié.':'Habit ajouté.');compose()}catch(x){$('es').textContent=x?.noimg?"Les photos ne peuvent être ajoutées que par le propriétaire de la page.":"Pas enregistré. Réessaie, ta fiche est toujours là."}$('sv').disabled=false};
 $('dl').onclick=async()=>{if($('dl').textContent=='Supprimer'){$('dl').textContent='Confirmer la suppression';return}
