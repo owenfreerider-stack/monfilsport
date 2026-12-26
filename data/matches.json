@@ -569,11 +569,11 @@
  },
  "spurs": {
   "last": {
-   "date": "2026-12-19",
-   "opp": "Liverpool",
-   "home": false,
-   "score": "1-2",
-   "result": "D",
+   "date": "2026-12-26",
+   "opp": "Bournemouth",
+   "home": true,
+   "score": "1-0",
+   "result": "V",
    "comp": "Premier League"
   },
   "next": {
@@ -1295,15 +1295,6 @@
    "id": "2654658",
    "tv": "blue Sport"
   },
-  "fixtures": [
-   {
-    "date": "2027-01-22T19:15:00Z",
-    "opp": "Aarau",
-    "home": true,
-    "comp": "Challenge League",
-    "tv": "blue Sport"
-   }
-  ],
   "results": [
    {
     "date": "2026-12-18",
