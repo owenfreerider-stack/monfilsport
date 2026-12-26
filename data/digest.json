@@ -1,10 +1,12 @@
 {
  "bayern": {
-  "text": "Le Bayern a remporté la Bundesliga avec un record de 122 buts et la Coupe DFB pour la première fois depuis 2020, selon un vote BILD sur le plus gros moment de la saison. Rapport : le Bayern ne sait pas quoi faire de Bara Sapoko Ndiaye. Les chorégraphies de supporters 2026 sont aussi mises en avant.",
-  "at": "2026-12-25T21:43:33Z",
-  "key": "03e46209a8",
-  "n": 4,
+  "text": "Le FC Bayern a remporté le titre de Bundesliga avec un record de 122 buts et gagné la Coupe DFB pour la première fois depuis 2020. Jamal Musiala revient avec le sourire après des mois difficiles, tandis que le club ne sait pas quoi faire de Bara Sapoko Ndiaye.",
+  "at": "2026-12-26T05:48:34Z",
+  "key": "a5f1d5bddb",
+  "n": 6,
   "ids": [
+   "bayern-1cb88e4e85",
+   "bayern-2614edbddc",
    "bayern-c75470487b",
    "bayern-3849cbceba",
    "bayern-2e289c8263",
@@ -12,12 +14,13 @@
   ]
  },
  "spurs": {
-  "text": "Richarlison quitte Tottenham pour Trabzonspor contre 10 millions de livres. Défaite à Anfield, mais prestation respectable selon l'article. Roberto De Zerbi souhaite renforcer l'effectif au mercato d'hiver, avec Roberto Fernández (Espanyol) suivi par Tottenham.",
-  "at": "2026-12-25T23:47:31Z",
-  "key": "52d4ba44d5",
-  "n": 6,
+  "text": "Richarlison quitte Tottenham pour Trabzonspor contre 10 millions de livres, selon un accord conclu entre les clubs. Roberto De Zerbi souhaite renforcer l'effectif lors du mercato d'hiver, et Tottenham est en concurrence avec Aston Villa pour un même joueur. Manchester United et Tottenham ont entamé des discussions préliminaires pour Ardon Jashari, estimé à 40 millions d'euros.",
+  "at": "2026-12-26T05:48:34Z",
+  "key": "02e38c21f3",
+  "n": 7,
   "ids": [
    "spurs-9ab3fdbbc9",
+   "spurs-c866e5c162",
    "spurs-78bbde4e65",
    "spurs-9d742c3896",
    "spurs-5def3e74c0",
@@ -26,37 +29,36 @@
   ]
  },
  "nl": {
-  "text": "Le HC Bienne recrute le Finlandais Otto Koivula, 195 cm et 100 kg, dont l'adaptation à la National League reste à prouver. Le gardien suisse Luis Janett, ancien de Bienne, réalise des débuts remarqués en Deutsche Eishockey Liga (DEL) allemande.",
-  "at": "2026-12-25T21:43:33Z",
-  "key": "885db10e66",
+  "text": "Le HC Bienne a recruté Otto Koivula, un défenseur finlandais de 195 cm et 100 kilos, mais son adaptation à la National League reste incertaine. Les Lions du ZSC sont les meilleurs buteurs de la Ligue nationale.",
+  "at": "2026-12-26T05:48:34Z",
+  "key": "33ea5fe3b6",
   "n": 2,
   "ids": [
    "nl-e126b55719",
-   "nl-a783b71d98"
+   "nl-bbc7e866d2"
   ]
  },
  "palace": {
-  "text": "Les jumeaux Timber se chamaillent avant le choc Arsenal - Crystal Palace. Les fans de Premier League saluent la saison de Crystal Palace, qui a pris six points d'avance en tête, grâce à une défense solide. Prochain match : Palais de Cristal contre Newcastle.",
-  "at": "2026-12-25T23:47:31Z",
-  "key": "6b295b17a0",
+  "text": "Crystal Palace veut recruter un défenseur central et un joueur rapide au mercato d'hiver, selon le New York Times, sans noms ni montants précisés. Selon Sky Sports, Man Utd voudrait réunir Pochettino et Balogun, et Jean-Philippe Mateta serait ouvert à un départ, ce ne sont que des rumeurs.",
+  "at": "2026-12-26T05:48:34Z",
+  "key": "a739a153e0",
   "n": 3,
   "ids": [
-   "palace-8492b50c39",
-   "palace-0a069d7a03",
-   "palace-77408f3ffa"
+   "palace-3bf20e2b22",
+   "palace-007e9f37ea",
+   "palace-0a069d7a03"
   ]
  },
  "stuttgart": {
-  "text": "VfB Stuttgart affronte le Bayern Munich en Bundesliga le samedi 23 janvier 2027 à 15h30. Lors de leur dernière confrontation, le Bayern s'était imposé 5-1. Par ailleurs, les fans ont dévoilé leurs chorégraphies 2026, une sélection des plus impressionnantes.",
-  "at": "2026-12-25T19:49:05Z",
-  "key": "401e6c5cf8",
-  "n": 5,
+  "text": "Le VfB Stuttgart affronte le Bayern Munich en Bundesliga le samedi 23 janvier 2027 à 15h30. Lors de la dernière confrontation, le Bayern s'était imposé 5-1. Les fans ont dévoilé des chorégraphies particulièrement élaborées en 2026.",
+  "at": "2026-12-26T05:48:34Z",
+  "key": "fa22a46a3f",
+  "n": 4,
   "ids": [
    "stuttgart-3849cbceba",
    "stuttgart-86222887e1",
    "stuttgart-52b4fe2a21",
-   "stuttgart-b0055c0951",
-   "stuttgart-edda35c5fb"
+   "stuttgart-b0055c0951"
   ]
  },
  "benfica": {
@@ -71,6 +73,16 @@
    "benfica-b778b67cc1",
    "benfica-a124ad08a4",
    "benfica-a3a8baea87"
+  ]
+ },
+ "ski": {
+  "text": "Val Gardena : après l'annulation du super-G de vendredi, une deuxième descente masculine est programmée samedi à 12h, sous une météo incertaine. Odermatt, qui a perdu du terrain sur Lucas Pinheiro Braathen au classement, y est attendu. Franjo von Allmen pointe à la 6e place des Athlètes de l'année 2026.",
+  "at": "2026-12-26T05:48:34Z",
+  "key": "ba4fa5bece",
+  "n": 2,
+  "ids": [
+   "ski-d154918473",
+   "ski-48ee59a323"
   ]
  }
 }
