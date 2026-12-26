@@ -49,12 +49,14 @@
   "ai": "5140b11f616f",
   "aiv": 2,
   "aib": 2,
-  "summary": "Selon Dave.Sport, citant Spurs Web, Piero Ausilio, ancien directeur sportif de l'Inter, pourrait jouer un rôle clé dans la piste menant à l'attaquant de Monza Gustavo Varela, considéré comme l'un des buteurs les plus prolifiques de Serie A. Des discussions sur un transfert en janvier avec les propriétaires du club sont évoquées, mais la course est déjà menée par l'Inter et Naples, pour un montant d'environ 25 millions de livres. Il s'agit pour l'heure d'une rumeur, Ausilio étant lui-même proche de rejoindre Tottenham selon plusieurs journalistes.",
+  "summary": "Rumeur de transfert de Tottenham : Piero Ausilio pourrait aider Tottenham à poursuivre l'attaquant de Monza Gustavo Varela, l'Inter et Naples étant en tête de la course. Suivez vos clubs, vos compétitions et vos joueurs et obtenez un flux construit autour de vous, avec des scores en direct et un centre de match pour chaque match. La dernière rumeur de transfert de Tottenham concerne l'attaquant du Club de Bruges Nicolo Tresoldi, Tottenham se rendant compte qu'il devra peut-être agir rapidement pour sécuriser le joueur de 22 ans.",
   "link": "https://dave.sport/news/tottenham-transfer-rumour-gustavo-varela-ausilio/",
   "img": "https://dave.sport/wp-content/uploads/2026/12/tottenham-transfer-rumour-gustavo-varela-ausilio-dave-sport-social.jpg",
   "dchk": 1,
   "mix": 3,
   "sumsrc": [
+   "spurs-2314a5b7de",
+   "spurs-601811e445",
    "spurs-f9eff2231e"
   ],
   "sv": 4,
@@ -67,8 +69,7 @@
     "site": "vitalfootball.co.uk",
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSVZIWWdtUGloTnhuT1Z1cy1xMjFmcHNLZkRsZlFIN1RxNGJiY05TSk5EbmpvVHhuSXZpX3VMTm9JeFZYaDRtU3Q0SHdINGo5SFNXSHFJakc1SkJISTJzanlnOWEzbnE4bVkwcXZSX1RoSGNTQmFDMTNvUG5sZWdtN2NqUnp2Q0xaWUNhdE1URUtKSTJDemxPWlM1dzY5TE10M2wwaTM3YmZTWWJxdmZwemtULWI?oc=5",
     "link": "https://vitalfootball.co.uk/chelsea-tottenham-and-man-city-watched-a-33-5m-striker-but-one-giant-could-move-first/",
-    "date": "2026-12-26T07:46:43Z",
-    "summary": "Nouvelles du transfert de Chelsea : les éclaireurs des Blues ont vu un attaquant de 22 ans marquer, mais le Bayern Munich pourrait agir en premier. Suivez vos clubs, vos compétitions et vos joueurs et obtenez un flux construit autour de vous, avec des scores en direct et un centre de match pour chaque match. TEAMtalk rapporte que Tottenham et Manchester City ont également envoyé des représentants, et qu'il faudrait plus de 33,5 millions de livres sterling (40 millions d'euros) pour l'enlever. TEAMtalk a confirmé que Tresoldi est sur le radar des Spurs et que Tottenham n'est pas le seul club de Premier League intéressé. Sport Bild affirme que les négociations pourraient s'ouvrir à 38 millions de livres sterling (45 millions d'euros), tandis que Sky Sport Italia fixe le minimum à 51 millions de livres sterling (60 millions d'euros), bonus compris. Il a marqué un égaliseur tardif dans un match nul 2-2, rencontrant un centre avec une tête à bout portant."
+    "date": "2026-12-26T07:46:43Z"
    },
    {
     "id": "spurs-601811e445",
@@ -79,8 +80,35 @@
     "date": "2026-12-25T18:14:52Z",
     "link": "https://dave.sport/news/tottenham-transfer-rumour-nicolo-tresoldi-bayern/"
    }
+  ]
+ },
+ {
+  "id": "bayern-535746de4e",
+  "team": "bayern",
+  "title": "FC Bayern : Dante soudain sans sa crinière emblématique",
+  "source": "BILD",
+  "site": "bild.de",
+  "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMTdTZi1ESUg1S2locjRLT2lHN25vcDF0ekJ1OTIxV0pHS3MxeUp3UFZuOGpXVklUdzc1RGVyRU5mdHMzS3U0d1NGYzNaQ0Z5elEzMTRYLWdvMG1DVlFrODRIVjV2UHJHcVVfNF9iMFNPSGRncmFoMU5FdGQ5UWQxd0dTTHA1d2tueHJ4ZXhDcFZmS1ZGaVQ5ejJRcGlSU2xwS2F6Q2dwSWpremkxX1E?oc=5",
+  "date": "2026-12-26T13:58:22Z",
+  "added": 1798303129143,
+  "cat": "club",
+  "lang": "de",
+  "tr": 1,
+  "orig": "FC Bayern: Dante plötzlich ohne seine Kult-Mähne",
+  "from": "de",
+  "cv": 2,
+  "link": "https://www.bild.de/sport/fussball/fc-bayern-dante-ploetzlich-ohne-seine-kult-maehne-6b2f860fa11b8fcd31849556",
+  "img": "https://images.bild.de/6b2f860fa11b8fcd31849556/d787b2edf23d074e22931dbf56869442,38a635b?w=1280",
+  "dchk": 1,
+  "summary": "L'entraîneur du Bayern II, Dante, a l'air différent maintenant ! Il a également posé dans une chemise rose à côté d'un sapin de Noël avec ses enfants Laura (10 ans) et Diogo (16 ans). Depuis quelques jours, l’ancien défenseur du Bayern apparaît soudain complètement changé. Au lieu de sa crinière, le triple vainqueur de 2013 (133 matchs de compétition pour les champions du record) porte désormais des tresses étroitement tressées sur le côté de son cuir chevelu et un petit chignon sur la nuque.",
+  "mix": 1,
+  "sumsrc": [
+   "bayern-535746de4e"
   ],
-  "summary1": "Rumeur de transfert de Tottenham : Piero Ausilio pourrait aider Tottenham à poursuivre l'attaquant de Monza Gustavo Varela, l'Inter et Naples étant en tête de la course. Suivez vos clubs, vos compétitions et vos joueurs et obtenez un flux construit autour de vous, avec des scores en direct et un centre de match pour chaque match. Les dernières nouvelles des Spurs désignent Varela comme l'un des joueurs qui devraient participer à ces pourparlers. Johan Lange a été l'unique directeur sportif de Tottenham au cours de l'été, lorsque le club a remanié l'équipe première suite à la nomination de Roberto De Zerbi. Cela a été soutenu par la dernière mise à jour de Fabrizio Romano, l'ancien chef de l'Inter semblant se rapprocher de travailler aux côtés de De Zerbi. Ausilio a été nommé meilleur directeur sportif de Serie A plus tôt cette année après avoir aidé l'Inter à remporter un doublé en championnat et en Coppa Italia."
+  "sv": 4,
+  "ai": "d6d81d7311a2",
+  "aiv": 2,
+  "aib": 1
  },
  {
   "id": "nl-41eb28e7a0",
@@ -153,11 +181,12 @@
   "cv": 2,
   "img": "https://fcbinside.de/wp-content/uploads/2026/09/imago1083198999h.jpg",
   "dchk": 1,
-  "summary": "À Munich, Bara Sapoko Ndiaye découvre l’autre visage du très haut niveau : celui des entraînements exigeants, de la concurrence féroce et des longues attentes sur le banc. Le FC Bayern compte un jeune joueur prometteur dans l’équipe, mais quel est exactement son rôle dans l’équipe ? Bara Sapoko Ndiaye intéresse le LOSC et le Racing Santander, qui visent un prêt en janvier. L'avenir de Bara Sapoko Ndiaye au FC Bayern continue de susciter des spéculations.",
-  "mix": 4,
+  "summary": "Le FC Bayern compte un jeune joueur prometteur dans l’équipe, mais quel est exactement son rôle dans l’équipe ? Nous sommes intéressés par le LOSC et le Racing Santander, qui viennent ici en janvier. Le FC Bayern réfléchit apparemment plus intensément à une éventuelle signature de Ruben van Bommel. L'équipe munichoise pourrait avoir un atout particulier en courtisant le fils de l'icône du club.",
+  "mix": 5,
   "sumsrc": [
    "bayern-497d63bac1",
    "bayern-5c2ea5ed69",
+   "bayern-72ca4c9f39",
    "bayern-c75470487b",
    "bayern-e08e9f1443"
   ],
@@ -666,33 +695,6 @@
   "orig": "Ski alpin - Coupe du monde"
  },
  {
-  "id": "bayern-aec5b9cddd",
-  "team": "bayern",
-  "title": "Klopp estime que le Bayern peut renverser la situation malgré sa mauvaise fin d'année",
-  "source": "Vietnam.vn",
-  "site": "vietnam.vn",
-  "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQnJlQmhrMHpvTmJ3RmdyVkk0emQ1NjFtMnJkeVJjbjEyMjBUamxRbGZTUWVNUHgwUFI3QWdhRUNCd25nM2s3RFVBNVJDN3FYNG9zbG9pWENWRE1ad1NtUXJneXZJZThtZ1dKYW1LbS1wREZfVUE1a2VHSEM0eW5EVA?oc=5",
-  "date": "2026-12-26T03:33:52Z",
-  "added": 1798299406009,
-  "cat": "match",
-  "lang": "fr",
-  "tr": 1,
-  "cv": 2,
-  "link": "https://www.vietnam.vn/fr/hlv-klopp-tin-bayern-se-xoay-chuyen-duoc-tinh-the",
-  "img": "https://vstatic.vietnam.vn/vietnam/resource/IMAGE/2026/12/26/1798254783535_20260903565f60e17cbb478fa17e1900236b9acc-202609037ca1263b30f445259b0a4324235b9028-1136-jpg.webp",
-  "dchk": 1,
-  "summary": "Jürgen Klopp, sélectionneur de l'équipe nationale allemande, suit désormais de près la Bundesliga, qu'il ne regardait pas régulièrement entre 2015 et 2024 lorsqu'il entraînait Liverpool. Il s'y dit impressionné par le niveau des matchs et par l'équilibre du championnat. Il relève surtout la fin d'année difficile du Bayern Munich, champion en titre, tout en estimant que le club peut encore renverser la situation.",
-  "mix": 1,
-  "sumsrc": [
-   "bayern-aec5b9cddd"
-  ],
-  "sv": 4,
-  "orig": "L'entraîneur Klopp pense que le Bayern peut renverser la situation.",
-  "ai": "f90524a35de3",
-  "aiv": 2,
-  "aib": 1
- },
- {
   "id": "bayern-1cb88e4e85",
   "team": "bayern",
   "title": "Photo de Noël en famille : Jamal Musiala peut retrouver le sourire après un an d'épidémie",
@@ -745,8 +747,7 @@
     "url": "https://www.football.london/tottenham-hotspur-fc/transfer-news/tottenham-news-richarlison-transfer-trabzonspor-35103766",
     "link": "https://www.football.london/tottenham-hotspur-fc/transfer-news/tottenham-news-richarlison-transfer-trabzonspor-35103766",
     "date": "2026-12-24T16:21:48Z",
-    "desc": "Tottenham star Richarlison will leave the club after four years to join Trabzonspor when the January transfer window opens and he has sent a message to Spurs and the club's fans",
-    "summary": "Richarlison a exprimé ses remerciements à Tottenham après avoir finalisé son transfert à Trabzonspor. L'attaquant brésilien avait été exclu de l'équipe des Spurs en Premier League cette saison après avoir voulu quitter le club cet été. Le Brésilien devrait rejoindre l'équipe turque de Trabzonspor le 1er janvier dans le cadre d'un accord d'une valeur pouvant atteindre 10 millions de livres sterling et, avec la confirmation de la nouvelle, a fait ses adieux alors qu'il met fin à un séjour de quatre ans dans le nord de Londres. Cela a toutefois inclus une fouille contre ceux « qui l’ont laissé tomber ». \"Aux fans, mon amour et mon affection infinis. L’un des meilleurs sentiments au monde a été (contre l’avis des services de sécurité) de pouvoir célébrer le titre dans les tribunes avec vous… après avoir laissé tout ce que j’avais sur le terrain, comme je l’ai fait à chaque seconde où je portais ce maillot."
+    "desc": "Tottenham star Richarlison will leave the club after four years to join Trabzonspor when the January transfer window opens and he has sent a message to Spurs and the club's fans"
    },
    {
     "id": "spurs-eb11658a61",
@@ -757,8 +758,7 @@
     "url": "https://www.football.london/tottenham-hotspur-fc/transfer-news/richarlison-spurs-transfer-exit-trabzonspor-35102100",
     "link": "https://www.football.london/tottenham-hotspur-fc/transfer-news/richarlison-spurs-transfer-exit-trabzonspor-35102100",
     "date": "2026-12-24T12:21:52Z",
-    "desc": "Richarlison is leaving Tottenham Hotspur on January 1",
-    "summary": "Richarlison quittera finalement Tottenham Hotspur pour rejoindre Trabzonspor dans le cadre d'un accord de 10 millions de livres sterling le 1er janvier. L'attaquant brésilien a été exclu de l'équipe de Premier League des Spurs cette saison après une apparente dispute avec le manager Roberto De Zerbi et les patrons du club. Il a vu un retour à Everton échouer à la fin de la fenêtre de transfert estivale, tandis que les transferts vers des clubs en Turquie et en Arabie Saoudite ne se sont pas non plus concrétisés. Cela a maintenant été confirmé, les Spurs annonçant qu'un accord avait été conclu avec la partie turque. Assurez-vous de ne jamais manquer les dernières nouvelles et opinions de Tottenham en faisant de football.london l'une de vos sources Google préférées. Vainqueur de la Copa America en 2021 et médaillé d'or aux Jeux Olympiques de 2020, il compte à ce jour 54 sélections et 20 buts à son actif pour le Brésil."
+    "desc": "Richarlison is leaving Tottenham Hotspur on January 1"
    },
    {
     "id": "spurs-3294007cfe",
@@ -817,8 +817,8 @@
     "link": "https://www.elbotola.com/fr/article/2026-12-25-18-50-796.html"
    }
   ],
-  "summary": "Ecarté par Tottenham, l’attaquant brésilien Richarlison rejoindra Trabzonspor le 1er janvier. L'équipe turque de Super Lig paiera 10 millions d'euros (8,4 millions de livres sterling) pour l'attaquant brésilien, avec 2 millions d'euros supplémentaires (1,6 million de livres sterling) en compléments. Chez les Spurs, Richarlison avait été mis en retrait de l'effectif l'été dernier après avoir émis le souhait de quitter le club. \"Je n'oublierai jamais les soirs de match et ce titre à Bilbao, qui a apporté un peu de joie après si longtemps\", a-t-il ajouté.",
-  "mix": 6,
+  "summary": "Richarlison a exprimé ses remerciements à Tottenham après avoir finalisé son transfert à Trabzonspor. L'attaquant brésilien remercie les supporters et évoque le sacre de Bilbao avant de rallier Trabzonspor le 1er janvier. L'attaquant brésilien avait été exclu de l'équipe des Spurs en Premier League cette saison après avoir voulu quitter le club cet été. Comme l'ont annoncé les deux clubs jeudi, le buteur de 29 ans rejoint le troisième de Süper Lig pour un montant de huit millions d'euros.",
+  "mix": 4,
   "img": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/b6da/live/4520d770-fd2a-11f1-92be-130b135e015a.jpg",
   "imgtry": 1,
   "ai": "0d43bf2df113",
@@ -827,13 +827,12 @@
   "link": "https://tribuna.com/fr/blogs/richarlison-lance-un-dernier-tacle-a-tottenham-apres-avoir-f/",
   "dchk": 1,
   "sumsrc": [
+   "spurs-089bc45895",
    "spurs-3294007cfe",
-   "spurs-6feb5cd933",
    "spurs-771cbd7b6b",
-   "spurs-b332e1e7b3"
+   "spurs-eb11658a61"
   ],
   "sv": 4,
-  "summary1": "Ecarté par Tottenham, l’attaquant brésilien Richarlison rejoindra Trabzonspor le 1er janvier. L'équipe turque de Super Lig paiera 10 millions d'euros (8,4 millions de livres sterling) pour l'attaquant brésilien, avec 2 millions d'euros supplémentaires (1,6 million de livres sterling) en compléments. Chez les Spurs, Richarlison avait été mis en retrait de l'effectif l'été dernier après avoir émis le souhait de quitter le club. \"Je n'oublierai jamais les soirs de match et ce titre à Bilbao, qui a apporté un peu de joie après si longtemps\", a-t-il ajouté.",
   "orig": "Richarlison lance un dernier tacle à Tottenham après avoir finalisé son transfert à Trabzonspor: «Ceux qui m’ont déçu»"
  },
  {
@@ -1351,6 +1350,16 @@
     "desc": "‘Arsenal, Liverpool won and they spent money’ Backs Dominic Solanke to find goalscoring form Roberto De Zerbi says Tottenham must look to spend in the January transfer market to keep their project on track. The manager oversaw a net outlay of £156m in the summer to overhaul the squad after the brush with relegation and he is keen to maintain the momentum. Spurs have lined up Piero Ausilio to become their new sporting director although the 54-year-old Italian, who held the same position at Inter from 2010 until his departure in September, will not join until after the mid-season window. Continue reading..."
    },
    {
+    "id": "spurs-594acd2fc2",
+    "title": "« Il n’est pas assez bon » : Roberto De Zerbi écarte Omar Marmoush de Tottenham !",
+    "source": "Foot Mercato",
+    "site": "footmercato.net",
+    "url": "https://www.footmercato.net/a4867270218492332357-il-nest-pas-assez-bon-roberto-de-zerbi-ecarte-omar-marmoush-de-tottenham",
+    "link": "https://www.footmercato.net/a4867270218492332357-il-nest-pas-assez-bon-roberto-de-zerbi-ecarte-omar-marmoush-de-tottenham",
+    "date": "2026-12-26T16:23:16Z",
+    "desc": "Arrivé en prêt de Manchester City, Omar Marmoush ne parvient pas à s’imposer à Tottenham. Roberto De Zerbi a décidé de le mettre à l’écart ce samedi, à l’occasion de la rencontre contre Bournemouth, (…)"
+   },
+   {
     "id": "spurs-bbedaa94a3",
     "title": "Tottenham Hotspur contre Bournemouth Premier League Aperçu",
     "source": "Cartilage Free Captain",
@@ -1373,14 +1382,6 @@
     "site": "befoot.net",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBBWHotVmRDY21TVkpGS284ckZzdXVPdmRWQ29OVV9uaXlaYkh0eGFKMFVBNzN1TnhBU3M1SExaVEFQcWVWVDBYZ2RtLTNtVzl4eEN1TFk0NDYwWEVvTHBCMFk5MW5KRjBaNWc?oc=5",
     "date": "2026-12-26T11:55:43Z"
-   },
-   {
-    "id": "spurs-693ed39174",
-    "title": "Tottenham : De Zerbi évoque de nouveaux transferts en janvier",
-    "source": "KarloBag.eu",
-    "site": "karlobag.eu",
-    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdFBkR2VGNzg0SzQ1TEE4V21WZzVKYWI3R0hYZjRFZ2JsWEptOHE0ZHFtd2VLTGlVamRzZmJOZGYxcEFfWnBYSzQ0Ynd0SUJ5QXBmeEtEU1IzNEFFbFdlSFVUSGVDeVJPS3IxaDF0RE1zQk5aNW9tMWFaWjc0eVNOT2hvcE5PWUJheWNCcUVwY0tURWZnS2YyMmVLOEFqMElOeGdUdThqS0htYXV4SUFqdFk2b0MzUVk?oc=5",
-    "date": "2026-12-26T10:38:09Z"
    }
   ],
   "game": {
@@ -2182,35 +2183,14 @@
     "date": "2026-12-24T17:25:15Z"
    },
    {
-    "id": "bayern-160184d18d",
-    "title": "La star du Bayern Olise découverte en faisant ses achats de Noël dans sa destination de vacances préférée",
-    "source": "tz",
-    "site": "tz.de",
-    "url": "https://www.tz.de/sport/fc-bayern/fc-bayern-michael-olise-beim-shopping-in-new-york-entdeckt-94654489.html",
-    "link": "https://www.tz.de/sport/fc-bayern/fc-bayern-michael-olise-beim-shopping-in-new-york-entdeckt-94654489.html",
-    "date": "2026-12-26T09:20:02Z",
-    "desc": "Bayern-Star Michael Olise nutzt die freie Zeit der Winterpause für einen Trip in die USA. In New York wurde der Offensiv-Künstler beim Weihnachts-Shopping gesichtet."
-   },
-   {
-    "id": "bayern-3b8349b140",
-    "title": "FC Bayern : Olise et un ami éminent se présentent à New York",
-    "orig": "FC Bayern: Olise und ein prominenter Kumpel tauchen in New York auf",
-    "source": "SPORT1",
-    "site": "sport1.de",
-    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYnFFTnFDczJvOXRxNFBwWDY2UWllZ1NOamtSemFaRXJXSDdKTEVkMlZSLTJ3Q3ViV0lQcXFJQVpPeDlnb01oUFBiNEFON1RETXhJYzNDTnp2c0NWeXJxTVZyVFR2dmdGeHdRXzQzZ2ZrWTIxYUFKMlFvS0Z6Ujh3bmlrajVEbG5fSDllM0lLdVlBN3RYR3NPM2pmRlNwZDFjZEFqa0EtbTF6Q1hIZHBILWJ2TFQtS1BIVjIyMGRhMjJNb00?oc=5",
-    "link": "https://www.sport1.de/news/fussball/bundesliga/2026/12/michael-olise-an-weihnachten-mit-real-kumpel-bei-nba-spiel-aufgetaucht",
-    "date": "2026-12-26T07:05:00Z",
-    "summary": "Michael Olise débarque à New York pendant les vacances d'hiver. La superstar du FC Bayern voyage avec un joueur du Real Madrid. Non seulement Camavinga a publié des photos du voyage de Noël sur les réseaux sociaux, mais la star des Spurs français Victor Wembanyama a également été photographiée avec Olise. Alors que San Antonio a décroché une importante victoire de prestige (93:91) grâce à Wembanyama, Olise a actuellement le temps de reprendre son souffle. Les choses ne continueront pour son équipe munichoise que le 5. Le premier match compétitif de la nouvelle année aura lieu le 9."
-   },
-   {
-    "id": "bayern-7cf2a8938e",
-    "title": "Vacances de Noël épicées : Olise apparaît avec Real-Star à New York",
+    "id": "bayern-df22aaa80b",
+    "title": "Déménager au FC Bayern ? L'entraîneur d'Arsenal réagit aux rumeurs de Havertz",
     "source": "FCBinside",
     "site": "fcbinside.de",
-    "url": "https://fcbinside.de/2026/12/26/pikanter-weihnachtsurlaub-olise-zeigt-sich-mit-real-star-in-new-york/",
-    "link": "https://fcbinside.de/2026/12/26/pikanter-weihnachtsurlaub-olise-zeigt-sich-mit-real-star-in-new-york/",
-    "date": "2026-12-26T09:00:54Z",
-    "desc": "Während die Spekulationen über einen möglichen Wechsel von Michael Olise zu Real Madrid immer wieder für Schlagzeilen sorgen, verbringt der Bayern-Star seinen Weihnachtsurlaub in den USA. Ausgerechnet ein Profi der Königlichen leistete dem Franzosen dabei Gesellschaft. Michael Olise nutzt die Winterpause, um fernab des Fußballgeschäfts abzuschalten. Am ersten Weihnachtsfeiertag besuchte der 25-Jährige das NBA-Duell zwischen […] Der Beitrag Pikanter Weihnachtsurlaub: Olise zeigt sich mit Real-Star in New York erschien zuerst auf FCBinside - Aktuelle FC Bayern News ."
+    "url": "https://fcbinside.de/2026/12/26/wechsel-zum-fc-bayern-arsenal-trainer-arteta-spricht-ueber-havertz-zukunft/",
+    "link": "https://fcbinside.de/2026/12/26/wechsel-zum-fc-bayern-arsenal-trainer-arteta-spricht-ueber-havertz-zukunft/",
+    "date": "2026-12-26T07:00:00Z",
+    "desc": "Kai Havertz wird seit geraumer Zeit mit einem Wechsel zum FC Bayern in Verbindung gebracht. Vor allem im kommenden Sommer könnte ein Transfer des deutschen Nationalspielers nach München an Fahrt aufnehmen. Arsenal-Trainer Mikel Arteta hat sich nun zur ungewissen Vertragssituation des Offensivspielers geäußert. Auf der Suche nach namhaften Verstärkungen für die Offensive beschäftigen sich die […] Der Beitrag Wechsel zum FC Bayern? Arsenal-Coach reagiert auf Havertz-Gerüchte erschien zuerst auf FCBinside - Aktuelle FC Bayern News ."
    }
   ],
   "img": "https://i.guim.co.uk/img/media/c6d30aa32d42f4086bdbdebeede3eecac9c1bfd1/334_2275_4447_3558/master/4447.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=20596e89786e48b5b2ea8236088d9f77",
@@ -2320,6 +2300,24 @@
     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNNzB5b0lidmNXQzRNTHlCWVBBaTVKVDQxZk56cmlxNU05R2pOeGdwVEo5UUxsbHZ4US1URzVuSkpkMmFLYWEtWG9zN2tFZEJ0dHNOOC1JeF80b0ttVmh0cWJ6bTlUbVBRUWhyN1FUOG5nazBpSG9RSmRKVExXQTRhUkJ1RHZsVUFpdWtHSlVPOHRsU2xNNm9adUd3OVFDSWJ1NHdmTW01c3RLeDVIdnp3TnFQS2pqQ1VhMG5MaTJfM21oYW9qWXVNVnBWZnZSbXZNWjBkd1pya0lSTmVzTXVfRnZsODVsVm80QTFxQTMxVTdqclZsTWRJZFhLN20xU3ZKZ3d3V0Jn?oc=5",
     "link": "https://www.lequipe.fr/Football/Article/Jamal-musiala-une-polemique-qui-enfle-pour-le-milieu-du-bayern-entre-maladie-neurologique-et-blessures-musculaires-a-repetition/1753032",
     "date": "2026-12-24T10:23:00Z"
+   },
+   {
+    "id": "bayern-c1c848ad92",
+    "title": "Jamal Musiala : \"Presque surréaliste\": la star du Bayern revient sur une nouveauté",
+    "source": "SPOX",
+    "site": "spox.com",
+    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNUk5ubUoycUdHSnNQM25sdVpwQVRVRWd1RDF4YThmSzVkdmYzM2k4LWt2V0J5MC1Eb2JDNFcwV0FoUlNPeHQydUh2S19DLVBRNlhTUGp3VENudzc0VjJ4bEcxRXBDYmVRSU93Zjh2T2xNc0FNQnBvMmNMT3p5VmEwVkFmcU80Y09BQnAydkJLSzVkUG1UcUMwTkZidUoyWXI0V2RkNjRDUjVZdlU1SXRHMHM0Um1RaG5venJSR3dXTHl1NVVKWGFtZEcySGJCQ1Z2RGN0STZpYzc?oc=5",
+    "link": "https://www.spox.com/fussball/news/fast-schon-surreal-bayern-star-blickt-auf-ein-novum-zurueck-news-und-geruechte-zum-fcb/blt835b24e9370de65b",
+    "date": "2026-12-24T07:33:22Z"
+   },
+   {
+    "id": "bayern-9146413361",
+    "title": "« Presque surréaliste » : un joueur du Bayern revient sur une situation inédite, infos et rumeurs sur le club",
+    "source": "Goal.com",
+    "site": "goal.com",
+    "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMnRqNGFCNXBKdUNFRkc0d2VDdm9OYmk1ZWJoTWZDRGZBcHdZbEZvcEZXVFoycmtkc3lTNllhNmhHZEV6aHptRXRfRWZIUXZxMTdadzBfeVFuYmc1Ql9PTG1ncExwTVlnZVBLZ0JsVkVFY2V5Nk5VWWY2aHZ3czBUNXFKUUxnR3kzVEl3ZDl3ZlRnenpHN2E5Ni11OWNkNi1vWU1LQ2s1MV9IMnZDT2NoaTNFb3cwZVdwVnpZWE94c3ozVkhHRkxkeUxXTnI5Nl9ucGdOZ1FaaXNScE1TeEtaTGRDSDJRQQ?oc=5",
+    "date": "2026-12-24T07:33:22Z",
+    "link": "https://www.goal.com/fr/news/presque-surrealiste-un-joueur-du-bayern-revient-sur-une-situation-inedite-infos-et-rumeurs-sur-le-club/blt835b24e9370de65b"
    }
   ],
   "summary": "Le capitaine du Bayern, Manuel Neuer, vise à revenir au but après une déchirure partielle d'un tendon. Le FC Bayern fait-il une nouvelle offre pour Manuel Neuer ? Le joueur de 40 ans souhaite rejouer pour le FCB en janvier. Une prolongation de contrat est considérée comme peu probable et Jonas Urbig (23 ans) devrait être le numéro 1 à l'avenir.",
@@ -2538,16 +2536,6 @@
     "link": "https://www.blick.ch/sport/eishockey/nl/die-scb-sportchefs-haben-die-hausaufgaben-gemacht/lhd4331",
     "date": "2026-12-24T17:04:37Z",
     "desc": "Der SC Bern geht als Dritter in die Weihnachtspause und hat unter dem neuen Trainer Serge Aubin wieder zu Mut und Heimstärke gefunden. Auch dank der Volltreffer von Martin Plüss und Pascal Signer."
-   },
-   {
-    "id": "nl-a5d4131446",
-    "title": "Ambri a fait mentir les lois du hockey ce week-end",
-    "source": "watson",
-    "site": "watson.ch",
-    "url": "https://www.watson.ch/fr/sport/hockey-sur-glace/743048919-ambri-a-fait-mentir-les-lois-du-hockey-ce-week-end",
-    "link": "https://www.watson.ch/fr/sport/hockey-sur-glace/743048919-ambri-a-fait-mentir-les-lois-du-hockey-ce-week-end",
-    "date": "2026-12-21T10:51:28Z",
-    "desc": "Mené 5-2 samedi face aux Zurich Lions, Ambri a inscrit trois buts en deux minutes sans gardien, avant de s’imposer en prolongation. Un exploit rare qui porte la signature du coach léventin. Remonter un retard de trois buts en fin de match? Cela arrive de temps à autre. Inscrire trois buts en l’espace de deux minutes? C’est beaucoup plus rare. Marquer trois fois de suite à six joueurs de champ, sans gardien? Mission pratiquement impossible. Car, tôt ou tard, le puck finit par être perdu et glisse dans la cage désertée. Et pourtant, ce qui relève de l’exceptionnel et paraît presque impossible est devenu réalité. Voici le scénario de cette folle soirée: Deux éléments rendent cette fin de match complètement folle si particulière. Premièrement, au cœur d’un bouillonnement d’émotions et sous une pression maximale, les joueurs et les entraîneurs d’Ambri ont conservé un sang-froid absolu. Durant"
    }
   ],
   "summary": "Devant son public, Lausanne n'a pas eu son mot à dire face à Ajoie. Après chaque match ou presque, Daniel Carr est ovationné par les fans du HC Ajoie. L’ailier canadien patinera avec les Vouivres une saison supplémentaire alors que le centre américano-canadien poursuivra son aventure dans le Jura jusqu’au terme de l’hiver. Les Jurassiens ont fini l'année par une victoire 5-0.",
@@ -2677,33 +2665,6 @@
   "sv": 4
  },
  {
-  "id": "stuttgart-a558d9bb82",
-  "team": "stuttgart",
-  "title": "Qui en Europe a le plus amélioré sa place au classement - et l'a détériorée",
-  "source": "Kicker",
-  "site": "kicker.de",
-  "url": "https://www.kicker.de/wer-in-europa-seinen-tabellenplatz-am-staerksten-verbesserte-und-verschlechterte-1283733/artikel#omrss",
-  "date": "2026-12-23T17:42:16Z",
-  "added": 1798299462374,
-  "cat": "club",
-  "lang": "de",
-  "link": "https://www.kicker.de/wer-in-europa-seinen-tabellenplatz-am-staerksten-verbesserte-und-verschlechterte-1283733/artikel#omrss",
-  "desc": "Welche Klubs in Europas Top-Ligen haben sich aktuell am weitesten von ihrer Platzierung aus der Vorsaison entfernt - nach oben oder unten? Die Ausreißer von Rom bis Manchester.",
-  "feed_all": 1,
-  "tr": 1,
-  "orig": "Wer in Europa seinen Tabellenplatz am stärksten verbesserte - und verschlechterte",
-  "from": "de",
-  "cv": 2,
-  "dchk": 1,
-  "summary": "Quels clubs des grands championnats européens sont actuellement les plus éloignés de leur classement de la saison précédente (en hausse ou en baisse) ?",
-  "mix": 1,
-  "sumsrc": [
-   "stuttgart-a558d9bb82"
-  ],
-  "sv": 4,
-  "imgtry": 1
- },
- {
   "id": "bayern-36c68ec3dc",
   "team": "bayern",
   "title": "Le Bayern prépare une tournée estivale inédite au Mexique en juillet 2027",
@@ -2809,33 +2770,6 @@
     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeVU3QndRMDY5dlFkSGpVSF84MzZNQVpVLTE1d2NUV1I3c1lvRnRZY3dZNW5sVWxjbWFaMi1jRk1yOFV4c3ludnUya3h0MlJxb0lfSnhOZlEyYXpGVlV5dUl3TXFIX2phTHBGQVhHT0Vua2dqZWk4Vi1JZUV4LXcyYVpTY0ZzRHhBeThpeVRubVEyUmJRX3phVjB2MGlJVWhHanRFbg?oc=5",
     "date": "2026-12-22T16:58:12Z",
     "link": "https://www.footmercato.net/videos/9043832883372985669-jt-foot-mercato-le-bayern-fonce-sur-rio-ngumoha"
-   },
-   {
-    "id": "bayern-18efe123ae",
-    "title": "Bayern Munich : Le départ de Michael Olise ne serait qu'une question de temps d'après la presse allemande",
-    "source": "Footeo News",
-    "site": "news.footeo.com",
-    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxONTc0QTVZLURURDIyNWNtTHVEMTJsMjRKNEJCbHFKeVlVSklhV29wcDlXZ05wZ1JCT1lycmZGNGR5QWpsV09wU1hrbm1abnEyUFpZWm4xcWx2X2I1eHFaQkFsS0VkNEZuU1lPaTJYWEkzZ0s5UUo2cTdQQTBmWDhGa1NCUHd2WE4xWVRyNzNpWmpZLThHRTMwU1RBSldySEQtTWlzY2ZzOFBEM2NzelFsNmZDdDA3ckdOVFQ2SFBRNlVzeUg4ZV9IazJpNmdBbkJCN09vUk42SmN6UQ?oc=5",
-    "link": "https://news.footeo.com/2026/12/25/bayern-munich-le-depart-de-michael-olise-ne-serait-quune-question-de-temps-dapres-la-presse-allemande-21003",
-    "date": "2026-12-25T14:51:00Z"
-   },
-   {
-    "id": "bayern-0e2c341da0",
-    "title": "Bayern Munich. Olise mis à l’honneur sur le nouveau bus du club",
-    "source": "Sportune",
-    "site": "sportune.20minutes.fr",
-    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOQW5lZXRhT3hFZkFKMFVDR3FIdFk2dzVDZ0RQOFpsMXlTLXZENmVuSjIyOFN3aUFBdjZ5ZGI5d3JsZHVHODlmY3JtS0Q5dkh5Tm1Xck5KQXB6ek15MTFRT2szenV2aHlxUWx2ZkNycWRIb2N6WGdxTEtWWjE3U2xJU0ZuSTRUUEx3dlFaZUo0RXZVUGUxMzlZUlNFNlo1clpQYUpfeGl1cjZBYXlMcDNxSHZORlRSakhxb0M4?oc=5",
-    "date": "2026-12-25T14:00:33Z",
-    "link": "https://sportune.20minutes.fr/marketing/sponsoring/bayern-munich-olise-mis-a-lhonneur-sur-le-nouveau-bus-du-club-419984"
-   },
-   {
-    "id": "bayern-f9320b3ad4",
-    "title": "Bayern Munich News : Michael Olise est-il proposé par le FC Bayern ?",
-    "source": "Bavarian Football Works",
-    "site": "bavarianfootballworks.com",
-    "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPWVdBLThEQ3pqTGE0SWpFUlFNTC1jcFBHeC00Rnh1M1ZQNktlVjJGeWtSOWRTTnlMWERwLUs0VWp3OVUtUkVOVEVjQnhtYmFjQkJoMUVXdmlWZGdDYUFUZ3dKZFd5TVFUeDlRSGRlTk55bHpWTVZRRFVfU1FFMW1KU1NCT1lKazBiM3lscV9xTWszc013ZW5QR0tnNU1tVjlfWTlTclNVek45NzJwMlQzUDg5STJFXzdYWVh5b3doSEthS2M3QWhxeVFhTTRiU25sb1h0NXVkRVVyWFpjM3dXeWVwbU5RcWVldkhrTkprV0xBaDJXekZ5T18yT3prRS1SNlBjNUI0bnh0RG8?oc=5",
-    "date": "2026-12-26T00:45:00Z",
-    "link": "https://www.bavarianfootballworks.com/transfer-rumors/295957/bayern-munich-olise-real-madrid-psg-juventus-liverpool-chelsea-woltemade-manchester-city-united-haaland-cubarsi-chiesa"
    }
   ]
  },
@@ -3204,57 +3138,6 @@
     "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPeEZXQXo1bGk4cGdwVERINEVUakdtdVRSN2FKY3pVb19mZF9hcTg1NEVxdUJmUkF6ZjdTR2FhWWR5RjdlQkZ5RlBkZUxKVWFubnRTUDBybHB5Znhkd2xVS2lNN2JqLVhpZnlzSmwzYk5HWkc3ajM2cDJvZlpLVmpPamJWbzBaaDYtYzNmR1NTd0lCVFE1aE1GNWwtNjJOQWtwZDZmQUJoR3Z2VWhQRXM5WnVhN01xOGtjTzZ0TllzR29nNFlKSGRMa9IBzgFBVV95cUxQT1ZnZmVUZ1NMTUlpZ1FHVHh3dzFFTllhRnBwb1Q3aFFfeGRmMjRKM3JEcjgwZFdVbGs5eHp6bGJtS0ItbEFIeEpnaEw5WUZud2JLd1RGSEQ5TnZNdUpfMXhIWi1Dc3BJQ1AtRU5mOTdleV96Zi11SC1OcWk0cUFvY0RBN1hxN09HNFlCVVE1WFFONTZkM3VRWWVvTXRuekkydkhEUVZBM00xdFliajBORW8zQjdPb3JubnZ3QllINHN4bEw4SHI1NWhxSmJGQQ?oc=5",
     "link": "https://tribuna.com/fr/news/2026-12-20-jai-vu-le-ralenti-tout-de-suite-andoni-iraola-livre-son-verdict-sur-la-polemique-du-penal/",
     "date": "2026-12-20T11:04:06Z"
-   },
-   {
-    "id": "spurs-9ded075b61",
-    "title": "Antonin Kinsky lance le défi à Tottenham et explique sa mentalité pour surmonter l'erreur de Hull",
-    "source": "Football London",
-    "site": "football.london",
-    "url": "https://www.football.london/tottenham-hotspur-fc/news/tottenham-news-antonin-kinsky-interview-35091175",
-    "link": "https://www.football.london/tottenham-hotspur-fc/news/tottenham-news-antonin-kinsky-interview-35091175",
-    "date": "2026-12-24T06:00:00Z",
-    "desc": "INTERVIEW: Tottenham goalkeeper Antonin Kinsky has opened up Spurs' recent struggles, his mindset and ability to overcome setbacks and the importance of giving back to the local community ahead of Roberto De Zerbi's side's Boxing Day collision with Bournemouth"
-   },
-   {
-    "id": "spurs-6ca51404f1",
-    "title": "Points de discussion du Boxing Day : Gakpo clé pour Liverpool, est-ce le moment de Solanke ?",
-    "source": "Sky Sports",
-    "site": "skysports.com",
-    "url": "https://www.skysports.com/football/news/11675/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points",
-    "link": "https://www.skysports.com/football/news/11675/13626705/premier-league-boxing-day-games-hull-vs-liverpool-newcastle-vs-man-city-man-utd-vs-nottingham-forest-and-crystal-palace-vs-arsenal-talking-points",
-    "date": "2026-12-24T10:30:00Z"
-   },
-   {
-    "id": "spurs-d0a9aa3671",
-    "title": "Watkins n'a \"aucun intérêt\" pour un retour en Premier League",
-    "source": "BBC Sport",
-    "site": "bbc.co.uk",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss",
-    "date": "2026-12-22T10:12:36Z",
-    "desc": "Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Manchester United and Tottenham."
-   },
-   {
-    "id": "spurs-b709a138c6",
-    "title": "Ollie Watkins brise le silence sur le transfert de janvier au milieu des liens avec Arsenal et Tottenham",
-    "orig": "Ollie Watkins breaks silence on January transfer move amid Arsenal and Tottenham links",
-    "source": "Football London",
-    "site": "football.london",
-    "url": "https://www.football.london/arsenal-fc/news/ollie-watkins-breaks-silence-january-35087633",
-    "link": "https://www.football.london/arsenal-fc/news/ollie-watkins-breaks-silence-january-35087633",
-    "date": "2026-12-21T18:25:25Z",
-    "desc": "The former Aston Villa striker is high on the wishlist of several English clubs looking to strengthen their attack this January",
-    "summary": "Ollie Watkins a exclu un retour en Premier League, snobant l'intérêt d'Arsenal et de Tottenham. L'ancien attaquant d'Aston Villa figure en bonne place sur la liste de souhaits de plusieurs clubs anglais cherchant à renforcer leur attaque en janvier. Il a dit que les équipes s'intéressaient à moi, et elles le sont, mais je suis heureux ici à Al-Hilal. L'international anglais a marqué 15 buts en 17 apparitions, ce qui en fait le troisième meilleur buteur de l'élite saoudienne, seuls Yosueff En-Nesyri, Cristiano Ronaldo et Ivan Toney le surpassant. L'épouse de Watkins, Ellie, et les deux enfants du couple sont rentrés au Royaume-Uni en novembre en raison de problèmes de sécurité dans le pays, une décision qui, selon beaucoup, convaincra également l'attaquant de rentrer chez lui. Il avait déclaré à l'époque : « J'ai tout de suite su [rejoindre Al-Hilal lorsque l'offre est arrivée]."
-   },
-   {
-    "id": "spurs-ae48a6c3f0",
-    "title": "Les cinq prochains matches de Tottenham par rapport à Chelsea et Liverpool alors que l'impulsion festive se révèle",
-    "source": "Football London",
-    "site": "football.london",
-    "url": "https://www.football.london/tottenham-hotspur-fc/news/tottenhams-next-five-fixtures-compared-35087195",
-    "link": "https://www.football.london/tottenham-hotspur-fc/news/tottenhams-next-five-fixtures-compared-35087195",
-    "date": "2026-12-24T11:00:00Z",
-    "desc": "Tottenham are entering a busy period when it comes to the fixture schedule and Roberto De Zerbi will be hoping to make up some ground in the hunt for qualifying for European football"
    }
   ],
   "ai": "24d437f93758",
@@ -4320,6 +4203,30 @@
   "noread": 1
  },
  {
+  "id": "spurs-363c40cb9d",
+  "team": "spurs",
+  "title": "#AskKaveh : réponses à vos questions sur Man Utd, Man City, Arsenal et plus encore !",
+  "source": "Sky Sports",
+  "site": "skysports.com",
+  "url": "https://www.skysports.com/football/live-blog/11675/13615719/premier-league-qa-sky-sports-news-kaveh-solhekol-answers-your-questions-on-man-utd-liverpool-arsenal-and-more",
+  "date": "2026-12-21T11:48:00Z",
+  "added": 1798303133578,
+  "cat": "club",
+  "lang": "en",
+  "link": "https://www.skysports.com/football/live-blog/11675/13615719/premier-league-qa-sky-sports-news-kaveh-solhekol-answers-your-questions-on-man-utd-liverpool-arsenal-and-more",
+  "feed_all": 1,
+  "tr": 1,
+  "orig": "#AskKaveh: Your questions answered on Man Utd, Man City, Arsenal and more!",
+  "from": "en",
+  "cv": 2,
+  "img": "https://e0.365dm.com/26/11/1600x900/skysports-kaveh-solhekol-ask-kaveh_7414639.jpg?20261123170845&outputformat=webp",
+  "dchk": 1,
+  "sumsrc": [
+   "spurs-363c40cb9d"
+  ],
+  "sv": 4
+ },
+ {
   "id": "yverdon-a9edeaa777",
   "team": "yverdon",
   "title": "Yverdon Sport FC : le point sur ses buteurs après la 24e journée",
@@ -4452,16 +4359,6 @@
     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ2EybWVpclJUb2I1YjVVeWVQTURoUHhZNGhCNC1FZVZVUkdINXUxNU4xajZfYVFtRTJNbEZYeFhHQS14MGoxNEVRUHBIOXlqZGNqMV9MR0tnZW9sMXc3eG13YWVPQzBoYUtRakdtUEZ3VXhYTk1KMVRxSFRmTUZ4MUhoR3FtTGFyTF9DNkI0ZUc2WWtTcFhwbEh5d2ZtU003djNrbXhXQXViQU1falNOTkdzWDk?oc=5",
     "link": "https://centredevils.co.uk/transfer-news/tottenham-hotspur-agree-richarlison-sale-amid-manchester-united-interest/",
     "date": "2026-12-21T10:31:31Z"
-   },
-   {
-    "id": "spurs-fa670a8c1b",
-    "title": "Tottenham a reçu quatre feux verts de transfert d'une valeur de 152 millions de livres sterling",
-    "source": "Football London",
-    "site": "football.london",
-    "url": "https://www.football.london/tottenham-hotspur-fc/transfer-news/tottenham-hotspur-transfer-news-january-35086317",
-    "link": "https://www.football.london/tottenham-hotspur-fc/transfer-news/tottenham-hotspur-transfer-news-january-35086317",
-    "date": "2026-12-22T06:30:00Z",
-    "desc": "Roberto De Zerbi enjoyed a full squad overhaul of Tottenham Hotspur this summer, but further work could be needed when the transfer window reopens next month"
    }
   ],
   "summary": "Tottenham Hotspur aurait accepté la vente de Richarlison à Trabzonspor pour 10 millions de livres sterling. La seule apparition du joueur de 29 ans dans l'élite cette saison a eu lieu lors d'une défaite contre Brentford en août avant que les Spurs ne le laissent de côté lorsqu'ils ont présenté leur équipe de Premier League. Dans le cas de Richarlison, tout indique un joueur dont l'avenir est en suspens depuis des mois et un club qui a déjà commencé à avancer sans lui. La partie turque paiera 8,4 millions de livres sterling d’avance, avec 1,6 million de livres sterling supplémentaires inclus dans l’accord.",
@@ -4509,6 +4406,33 @@
   "ai": "08bddf98adf0",
   "aiv": 2,
   "aib": 1
+ },
+ {
+  "id": "spurs-e54a4738bc",
+  "team": "spurs",
+  "title": "10 points de discussion de l’action du week-end",
+  "source": "The Guardian",
+  "site": "theguardian.com",
+  "url": "https://www.theguardian.com/football/2026/dec/21/premier-league-10-talking-points-from-the-weekend-action",
+  "date": "2026-12-21T06:00:30Z",
+  "added": 1798303137160,
+  "cat": "club",
+  "lang": "en",
+  "link": "https://www.theguardian.com/football/2026/dec/21/premier-league-10-talking-points-from-the-weekend-action",
+  "desc": "Manchester United make life difficult for Arsenal, Gianluigi Donnarumma has a mare and Brighton eye title tilt Latest table | Top scorers | Follow us over on TikTok Manchester United will be bottom of the table on Christmas Day after another defeat, their ninth in the league, but the last 30 minutes at the Emirates Stadium suggested Mauricio Pochettino’s side may not be there for long. Yes, they needed a couple of gifts to get back into the game, first from the referee Jarred Gillett in awarding a soft penalty and then from Ezri Konsa’s misplaced pass that led to the second goal, but they should have taken a point with Bryan Mbeumo and Marcus Rashford missing good chances to equalise. Pochettino switched to three centre-backs at half-time and it would be a surprise if he does not retain that for the visit of Nottingham Forest on Sunday. Ruben Amorim was undone at Old Trafford with his in",
+  "feed_all": 1,
+  "tr": 1,
+  "orig": "10 talking points from the weekend’s action",
+  "from": "en",
+  "cv": 2,
+  "img": "https://i.guim.co.uk/img/media/a31c15ee796309acba583f4394236a2240823e70/0_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=d49fef01c46b25fe19614820a05d10d2",
+  "dchk": 1,
+  "summary": "Manchester United sera en bas du classement le jour de Noël après une nouvelle défaite, sa neuvième en championnat, mais les 30 dernières minutes à l'Emirates Stadium suggèrent que l'équipe de Mauricio Pochettino pourrait ne pas être là pour longtemps. Pochettino est passé à trois défenseurs centraux à la mi-temps et ce serait une surprise s'il ne les conservait pas pour la visite de Nottingham Forest dimanche.",
+  "mix": 1,
+  "sumsrc": [
+   "spurs-e54a4738bc"
+  ],
+  "sv": 4
  },
  {
   "id": "palace-e54a4738bc",
@@ -4841,6 +4765,83 @@
   "sv": 4
  },
  {
+  "id": "spurs-7426e9420d",
+  "team": "spurs",
+  "title": "Gakpo montre pourquoi les Spurs le voulaient ; Donnarumma s'avère un problème pour Man City",
+  "source": "Sky Sports",
+  "site": "skysports.com",
+  "url": "https://www.skysports.com/football/news/11675/13625687/xxxx-premier-league-hits-and-misses",
+  "date": "2026-12-19T20:20:00Z",
+  "added": 1798303133579,
+  "cat": "club",
+  "lang": "en",
+  "link": "https://www.skysports.com/football/news/11675/13625687/xxxx-premier-league-hits-and-misses",
+  "feed_all": 1,
+  "tr": 1,
+  "orig": "Gakpo shows why Spurs wanted him; Donnarumma proves a problem for Man City",
+  "from": "en",
+  "cv": 2,
+  "img": "https://e0.365dm.com/26/12/1600x900/skysports-cody-gakpo-liverpool_7437909.jpg?20261219201829&outputformat=webp",
+  "dchk": 1,
+  "summary": "Sa passe bizarre directement à Ilyas Ansah de Hull a donné lieu à une finale inutilement nerveuse au stade Etihad dans laquelle Manchester City conservait la tête. Seul le gardien de Sabah, Stas Pokatilov, a fait plus. En lui parlant lors de la conférence de presse, c'était l'occasion de lui demander ce qu'il pouvait faire pour aider Donnarumma. \"Gigio fait des erreurs en ce moment, mais je pense que Gigio, moi, vous, nous tous, si vous faites une erreur, alors les gens doivent vous aider.",
+  "mix": 1,
+  "sumsrc": [
+   "spurs-7426e9420d"
+  ],
+  "sv": 4
+ },
+ {
+  "id": "spurs-a81c1c9269",
+  "team": "spurs",
+  "title": "De Zerbi : \"Nous attendrons une excuse\" après le refus des Spurs de sanctionner",
+  "source": "Sky Sports",
+  "site": "skysports.com",
+  "url": "https://www.skysports.com/football/news/11675/13625933/roberto-de-zerbi-demands-answers-over-spurs-penalty-decision-we-will-wait-for-the-excuse",
+  "date": "2026-12-19T20:09:00Z",
+  "added": 1798303133580,
+  "cat": "coulisses",
+  "lang": "en",
+  "link": "https://www.skysports.com/football/news/11675/13625933/roberto-de-zerbi-demands-answers-over-spurs-penalty-decision-we-will-wait-for-the-excuse",
+  "desc": "James Maddison and Roberto De Zerbi were left frustrated by the decision not to award Tottenham a penalty moments before Liverpool scored their late winner in a 2-1 victory at Anfield.",
+  "feed_all": 1,
+  "tr": 1,
+  "orig": "De Zerbi: 'We will wait for the excuse' after Spurs denied penalty",
+  "from": "en",
+  "cv": 2,
+  "more": [
+   {
+    "id": "spurs-aad9a7fd53",
+    "title": "Les Spurs réclament un buteur – et un penalty",
+    "source": "BBC Sport",
+    "site": "bbc.co.uk",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c98r7r2m84n4o?at_medium=RSS&at_campaign=rss",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c98r7r2m84n4o?at_medium=RSS&at_campaign=rss",
+    "date": "2026-12-19T23:57:30Z",
+    "desc": "Tottenham Hotspur desperately need a goalscorer, with Dominic Solanke missing a sitter in the defeat at Liverpool and penalties proving elusive."
+   },
+   {
+    "id": "spurs-b01de9da40",
+    "title": "Gakpo punit Tottenham deux fois alors que Liverpool reste en contact au sommet",
+    "source": "The Guardian",
+    "site": "theguardian.com",
+    "url": "https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-report",
+    "link": "https://www.theguardian.com/football/2026/dec/19/liverpool-tottenham-premier-league-match-report",
+    "date": "2026-12-19T19:46:49Z",
+    "desc": "Tottenham wanted Cody Gakpo in the summer but the Netherlands international did not want them. It was the same story at Anfield, where Gakpo spurned Spurs’ advances once again. Liverpool continue to reap the benefits of the 27-year-old staying put, having had opportunities to join Spurs and Manchester City during the last transfer window, as his two goals delivered an important win for Andoni Iraola’s team and lifted them to third in the table. Gakpo also scored in the Carabao Cup victory over Roberto De Zerbi’s side in September. Spurs might have improved considerably since then but their latest punishment at Anfield was all too familiar. Continue reading..."
+   }
+  ],
+  "img": "https://e0.365dm.com/26/12/1600x900/skysports-de-zerbi-spurs_7437919.jpg?20261219203032&outputformat=webp",
+  "dchk": 1,
+  "summary": "James Maddison et Roberto De Zerbi ont été frustrés par la décision de ne pas accorder de penalty à Tottenham quelques instants avant que Liverpool ne marque son but vainqueur lors d'une victoire 2-1 à Anfield. Tottenham Hotspur a désespérément besoin d'un buteur, Dominic Solanke manquant un gardien lors de la défaite à Liverpool et les pénalités se révélant insaisissables. Tottenham voulait Cody Gakpo cet été, mais l'international néerlandais n'en voulait pas.",
+  "mix": 3,
+  "sumsrc": [
+   "spurs-a81c1c9269",
+   "spurs-aad9a7fd53",
+   "spurs-b01de9da40"
+  ],
+  "sv": 4
+ },
+ {
   "id": "nl-3e55d31bec",
   "team": "nl",
   "title": "Ça chauffe sérieusement au sein de l'équipe de Suisse de ski",
@@ -5000,7 +5001,7 @@
   "cv": 2,
   "img": "https://www.watson.ch/fr/imgdb2/4e24/1200x675/filters:focal(1802x1163:2198x1559)/921134372434400",
   "dchk": 1,
-  "summary": "Tous ces clubs ont un point commun: un nouvel entraîneur. Bien entendu, les transferts jouent aussi un rôle important, notamment à Berne, Ambri, Zoug et Ajoie. Ajoie dispose même du meilleur contingent d’étrangers de son histoire. Il est le meilleur buteur du championnat parmi les joueurs au bénéfice d’une licence suisse.",
+  "summary": "Bien entendu, les transferts jouent aussi un rôle important, notamment à Berne, Ambri, Zoug et Ajoie. Ajoie dispose même du meilleur contingent d’étrangers de son histoire. Il est le meilleur buteur du championnat parmi les joueurs au bénéfice d’une licence suisse.",
   "mix": 1,
   "sumsrc": [
    "nl-763756dbe3"
@@ -5162,6 +5163,33 @@
   "noread": 1
  },
  {
+  "id": "spurs-37d1d86181",
+  "team": "spurs",
+  "title": "10 choses à surveiller ce week-end",
+  "source": "The Guardian",
+  "site": "theguardian.com",
+  "url": "https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend",
+  "date": "2026-12-18T00:01:51Z",
+  "added": 1798303137162,
+  "cat": "club",
+  "lang": "en",
+  "link": "https://www.theguardian.com/football/2026/dec/18/premier-league-10-things-to-look-out-for-this-weekend",
+  "desc": "Buoyant Hull head for City, Sunderland’s Malick Fofana needs time, and Chelsea will have a dead-ball plan for Villa It might be instructive to hear the views of away fans on Newcastle’s proposal to leave St James’ Park . Brentford left Griffin Park in 2020 and have rarely looked back, even if fans may hark back to the old place, with its pubs on all four corners. Although these clubs have a different outlook, Newcastle’s the haughtier legacy, the west London side are five places above their visitors from a one-club city. The gap is only three points, as, barring the now habitual flop in the Tyne-Wear derby , Newcastle have been on a decent run, starting with a draw at Arsenal, followed by victories against Brighton and Manchester United, and last week’s 3-0 sweep of Ipswich. At Portman Road, Newcastle made a fast start , scoring all their goals within the first 10 minutes. In winning 2-0",
+  "feed_all": 1,
+  "tr": 1,
+  "orig": "10 things to look out for this weekend",
+  "from": "en",
+  "cv": 2,
+  "img": "https://i.guim.co.uk/img/media/8e40a1c998c8d2a23ca9091384adc1a31a9b7fd5/0_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0049c7a4994910157a4c27236a3b74eb",
+  "dchk": 1,
+  "summary": "Brentford a quitté Griffin Park en 2020 et a rarement regardé en arrière, même si les fans peuvent se souvenir de l'ancien lieu, avec ses pubs aux quatre coins. Bien que ces clubs aient des perspectives différentes, Newcastle étant l’héritage le plus hautain, l’ouest de Londres est cinq places au-dessus de ses visiteurs venus d’une ville à club unique.",
+  "mix": 1,
+  "sumsrc": [
+   "spurs-37d1d86181"
+  ],
+  "sv": 4
+ },
+ {
   "id": "palace-37d1d86181",
   "team": "palace",
   "title": "10 choses à surveiller ce week-end",
@@ -5221,6 +5249,46 @@
   "mix": 1,
   "sumsrc": [
    "palace-d6367a4308"
+  ],
+  "sv": 4
+ },
+ {
+  "id": "spurs-6c6819a9ce",
+  "team": "spurs",
+  "title": "Deux hommes inculpés alors qu'Udogie des Spurs aurait été menacé avec une arme à feu",
+  "source": "BBC Sport",
+  "site": "bbc.co.uk",
+  "url": "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo?at_medium=RSS&at_campaign=rss",
+  "date": "2026-12-17T19:24:16Z",
+  "added": 1798303135943,
+  "cat": "club",
+  "lang": "en",
+  "link": "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo?at_medium=RSS&at_campaign=rss",
+  "desc": "A football agent is one of two men to be charged by police after Tottenham defender Destiny Udogie is allegedly threatened with an imitation gun.",
+  "feed_all": 1,
+  "tr": 1,
+  "orig": "Two men charged as Spurs' Udogie allegedly threatened with gun",
+  "from": "en",
+  "cv": 2,
+  "more": [
+   {
+    "id": "spurs-4da42660e9",
+    "title": "Deux personnes inculpées après qu'Udogie des Spurs ait été \"menacé avec une arme à feu par un agent de football\"",
+    "source": "Sky Sports",
+    "site": "skysports.com",
+    "url": "https://www.skysports.com/football/news/11675/13625004/destiny-udogie-two-men-charged-after-tottenham-and-italy-star-threatened-with-gun-by-football-agent",
+    "link": "https://www.skysports.com/football/news/11675/13625004/destiny-udogie-two-men-charged-after-tottenham-and-italy-star-threatened-with-gun-by-football-agent",
+    "date": "2026-12-17T17:12:00Z",
+    "desc": "Two men have been charged after Tottenham Hotspur defender Destiny Udogie was allegedly threatened with a gun by a football agent."
+   }
+  ],
+  "img": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/b055/live/14b52e40-fa4d-11f1-9e1b-4d8e13ed65dd.jpg",
+  "dchk": 1,
+  "summary": "Deux hommes ont été inculpés après que le défenseur de Tottenham Hotspur, Destiny Udogie, aurait été menacé avec une arme à feu par un agent de football. La police métropolitaine a déclaré qu'une enquête avait été ouverte le 6 septembre 2025, après que la police ait été appelée au défilé Cockfosters à Barnet, au nord de Londres. Il a été allégué qu'Udogie avait fait l'objet d'un chantage, tandis qu'un deuxième homme - connu de l'arrière gauche italien - avait également été menacé.",
+  "mix": 2,
+  "sumsrc": [
+   "spurs-4da42660e9",
+   "spurs-6c6819a9ce"
   ],
   "sv": 4
  },
