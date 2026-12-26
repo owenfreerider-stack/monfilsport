@@ -140,7 +140,7 @@ summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:
 @media(max-width:480px){.f{grid-template-columns:minmax(0,1fr)}.board{padding:12px;gap:8px}.grid{grid-template-columns:1fr 1fr;gap:14px}}
 
 textarea{display:block;width:100%;font:inherit;font-size:16px;padding:10px 12px;margin:10px 0;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}.log span,.it b,.set h3{overflow-wrap:anywhere}</style>
-</head><body><header class="band"><div class="in"><h1>Ma garde-robe</h1><button id="ver" aria-label="Voir la version">Version 33</button>
+</head><body><header class="band"><div class="in"><h1>Ma garde-robe</h1><button id="ver" aria-label="Voir la version">Version 34</button>
 <nav><button id="nT" aria-current="true">Tenue</button><button id="nG">Agenda</button><button id="nA">Habits</button><button id="nY">Idées</button></nav></div></header>
 <main class="band"><div class="in">
 <div id="maj" class="step" role="status" hidden></div>
@@ -207,7 +207,7 @@ textarea{display:block;width:100%;font:inherit;font-size:16px;padding:10px 12px;
 <div class="row"><button class="p" id="sv">Enregistrer</button><button type="button" id="dl" hidden>Supprimer</button></div>
 </form></dialog>
 <script>{
-const VER={"n": 33, "d": "2026-12-26T10:00", "t": ["Si tu changes un habit, le reste s'adapte pour que ça aille ensemble.", "Le linge repart de zéro : tout est propre. Dans Habits, touche « Dire ce qui est au sale ».", "Anniversaires et fêtes : tenue élégante d'office. Tu peux noter un anniversaire dans l'agenda."]};const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const VER={"n": 34, "d": "2026-12-26T10:10", "t": ["Élégant : seulement des polos, des hauts unis et des pulls fins. Plus aucun habit de foot ni dessin.", "Un maillot avec un training, c'est seulement à la maison. À la HEP ou ailleurs, le maillot va avec un vrai pantalon.", "Idées : les vraies photos des habits à acheter."]};const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
 const CAT={haut:'Haut',pull:'Pull, sweat',veste:'Pull zippé',bas:'Bas',robe:'Robe, combinaison',chaussures:'Chaussures',accessoire:'Accessoire'};
 // type : [libellé, place dans la tenue, météo de départ, occasions de départ]
 const FD=['froid','doux'],DC=['doux','chaud'],T3=['froid','doux','chaud'],CT=['casual','etudiant','travail'],SP=['sport'];
@@ -255,6 +255,7 @@ const parts=L=>{const g=c=>L.find(i=>i.cat==c);return{H:g('haut'),P:g('pull'),V:
 // Une seule couche : un pull ou un pull zippé, jamais les deux. La chemise Celio se porte seule, avec son pantalon.
 const DUO={v_celio:'p_celio'};
 // Note une tenue. Chaque faute de style enlève 20 : elle ne passe que s'il n'y a vraiment rien d'autre.
+const dehors=()=>!['maison','volley','sport','ski','match'].includes(val('o')[0]);
 function judge(L,w,o){const{H,P,V,B,S}=parts(L),col=isCol(H),sous=P&&H&&!col,vis=L.filter(i=>!(sous&&i==H)&&!['chaussures','accessoire'].includes(i.cat));let s=0,F=0;const f=x=>{if(x)F++};
  const n=vis.map(i=>tr(i).n),hi=Math.max(...n),lo=Math.min(...n),c=x=>x&&tr(x).c,tn=B&&B.type=='training',sh=B&&/short/.test(B.type);
  f(hi-lo>1.5);f(S&&hi>=3&&tr(S).n<2);f(S&&tn&&tr(S).n>=2);
@@ -281,6 +282,9 @@ function judge(L,w,o){const{H,P,V,B,S}=parts(L),col=isCol(H),sous=P&&H&&!col,vis
  if(o=='volley'&&L.some(i=>/volley/i.test(i.brand)))s+=1.2;if(tn&&sty!='detente'&&!keep.has(B.id)&&!['volley','sport'].includes(o)){if(o=='maison')s-=2.5;else F++}if(['maison','volley'].includes(o)){f(o=='volley'&&w!='chaud'&&B&&!tn);s-=col?2:0;s-=m2*.3}
  // examen : à l'aise, rien qui serre ni qui attire l'oeil
  if(o=='examen'){s-=m2*1.5+m1*.3;if(c(P)=='cap'||c(P)=='zip'||c(P)=='rond')s+=.8;s-=Math.max(0,hi-2.2)*2}
+ // un maillot ou un T-shirt de club avec un training, c'est pour la maison ; dehors il faut un vrai pantalon
+ if(tn&&val('o')[0]=='maison'&&H&&club(H))s+=1.7;
+ if(tn&&dehors()){f(H&&(club(H)||/maillot/i.test(H.name)));if([P,V].some(i=>i&&(club(i)||i.type=='pull_sport')))s-=2.5}
  for(const x of nons)if(x.items.every(k=>L.some(i=>i.id==k)))F++;
  if(new Set(L.map(club).filter(Boolean)).size>1)F++;
  return s-F*20}
@@ -339,7 +343,7 @@ function best(k,A,w,o,kept,force){const R=k?ST[k][1]:{},ok1=(c,i)=>{const t=R[c]
   const s=judge(L,w,o)+novel(L)+Math.random()*1.2;if(s>bs)bs=s,b=L}
  return b&&{L:b,s:bs,k}}
 // La totale : un haut, un pull quand il fait froid, un bas et des chaussures. det = toujours le même résultat, pour l'affichage.
-function complete(L,w,o,det){L=[...L];if(!L.length||L.some(i=>i.cat=='robe'))return L;const sh=L.some(i=>/short/.test(i.type));
+function complete(L,w,o,det){const mf0=det?'':mood||(sty=='soigne'?'chic':''),items=mf0?ALL().filter(i=>MF[mf0](i,w)):ALL();L=[...L];if(!L.length||L.some(i=>i.cat=='robe'))return L;const sh=L.some(i=>/short/.test(i.type));
  const top=(C,f)=>{const a=det?C:C.filter(isOk),P=(a.length?a:C).map(i=>({i,s:judge([...L,i],w,o)+(det?0:novel([...L,i])-novel(L)+Math.random())+f(i)}));return P.sort((a,b)=>b.s-a.s||(a.i.id<b.i.id?-1:1))[0]},cal=i=>['blanc','noir','gris','ecru'].includes(tr(i).k)?1.5:0;
  const tees=()=>{const T=items.filter(i=>['tshirt','manches'].includes(i.type)&&(i.occ||[]).length&&tr(i).m<2&&!club(i)),U=T.filter(i=>tr(i).m==0);return U.length?U:T};
  if(!L.some(i=>i.cat=='haut')){const C=tees();let t;if(det){const P=C.filter(cal).map(i=>[i,judge([...L,i],w,o)]).sort((a,b)=>b[1]-a[1]||(a[0].id<b[0].id?-1:1)),Q=P.filter(x=>x[1]>P[0][1]-2.5);t=Q.length?{i:Q[[...String(det)].reduce((h,c)=>(h*31+c.charCodeAt())%9973,7)%Q.length][0]}:null}else t=top(C,cal);if(t)L.unshift(t.i)}
@@ -352,14 +356,14 @@ const ALL=()=>items;
 function pick(w,o,kept){const r=pick0(w,o,kept);if(r)r.L=complete(r.L,w,o);return r}
 // L'humeur du matin : ce qu'on a le droit de prendre
 // Chaque humeur, journée ou style garde sa tenue du jour : on retrouve la même en revenant
-let mood='',und=null,memo={};try{memo=JSON.parse(localStorage.memo)||{};for(const k in memo)if(k.slice(0,10)<day())delete memo[k]}catch{memo={}}
+let mood='',und=null,memo={};try{memo=localStorage.memoV=='34'&&JSON.parse(localStorage.memo)||{};localStorage.memoV='34';for(const k in memo)if(k.slice(0,10)<day())delete memo[k]}catch{memo={}}
 const keyL=()=>[mood,val('o')[0],sty||'',val('w')[0]].join('|'),noteL=()=>{if(look.length<2||!jd)return;(memo[wid()]??={})[keyL()]=look.map(i=>i.id);try{localStorage.memo=JSON.stringify(memo)}catch{}},recall=()=>{const L=(memo[wid()]?.[keyL()]||[]).map(k=>items.find(i=>i.id==k)).filter(Boolean);if(L.length<2)return false;look=L;look1='';cur=null;return true};const MF={
 chill:(i,w)=>i.cat=='bas'?i.type=='training'||(w=='chaud'&&i.type=='short'):i.cat=='haut'?['tshirt','manches'].includes(i.type):i.cat=='pull'?tr(i).c=='cap'||/sweat|polaire/i.test(i.name):i.cat=='chaussures'?/asics|new balance|stadium/i.test(i.name):i.cat!='accessoire',
-chic:(i,w)=>club(i)?false:i.cat=='bas'?!['training'].includes(i.type)&&!/jean|jogging/i.test(i.name)&&(w=='chaud'||i.type=='pantalon'):i.cat=='haut'?(i.type=='polo'&&!/norv/i.test(i.name))||(i.type!='chemise'&&uni(i)):['pull','veste'].includes(i.cat)?tr(i).c!='cap'&&!/sweat|polaire|traits|sport/i.test(i.name):i.cat=='chaussures'?/lacoste|480|air force/i.test(i.name):true};
+chic:(i,w)=>club(i)?false:i.cat=='bas'?!['training'].includes(i.type)&&!/jean|jogging/i.test(i.name)&&(w=='chaud'||i.type=='pantalon'):i.cat=='haut'?(i.type=='polo'&&tr(i).m==0)||(i.type=='chemise'?w=='chaud'&&tr(i).m==0&&!DUO[i.id]:['tshirt','manches'].includes(i.type)&&uni(i)&&(/ton sur ton/i.test(i.desc||'')||!/dos\b|dessin|«|avion|grand/i.test(i.desc||''))):['pull','veste'].includes(i.cat)?tr(i).c!='cap'&&tr(i).m==0&&!/sweat|polaire|traits|sport/i.test(i.name):i.cat=='chaussures'?/lacoste|480|air force/i.test(i.name):true};
 const autoM=m=>['anniv','fete','habille'].includes(m)?'chic':'',moodO=()=>{const m0=val('o')[0];return mood=='chill'?'maison':['habille','fete','noel','anniv'].includes(m0)?m0:'travail'};
 function pickMood(first){const w=val('w')[0],S=sty,o=moodO();let R=null;
  try{sty=mood=='chill'?'detente':'soigne';for(let n=0;n<(first&&mood=='chic'?8:1);n++){const x=pick(w,o);if(x&&(!R||x.L.some(i=>i.type=='polo')))R=x;if(R?.L.some(i=>i.type=='polo'))break}}finally{sty=S}return R}
-function pick0(w,o,kept=[]){const A={},items=mood?ALL().filter(i=>MF[mood](i,w)):ALL();for(const c in CAT){const k=kept.filter(i=>i.cat==c);const all=items.filter(i=>i.cat==c&&(i.when||[]).includes(w)&&occOk(i,o)),ok=all.filter(isOk),alt=ok.length?ok:items.filter(i=>i.cat==c&&all.length&&(i.when||[]).includes(w)&&(i.occ||[]).length&&isOk(i));A[c]=k.length?k:alt.length?alt:all}
+function pick0(w,o,kept=[]){const A={},mf0=mood||(sty=='soigne'?'chic':''),items=mf0?ALL().filter(i=>MF[mf0](i,w)):ALL();for(const c in CAT){const k=kept.filter(i=>i.cat==c);const all=items.filter(i=>i.cat==c&&(i.when||[]).includes(w)&&occOk(i,o)),ok=all.filter(isOk),alt=ok.length?ok:items.filter(i=>i.cat==c&&all.length&&(i.when||[]).includes(w)&&(i.occ||[]).length&&isOk(i));A[c]=k.length?k:alt.length?alt:all}
  if(o=='match'&&!mood&&w!='chaud'&&!sty&&!kept.some(i=>i.cat=='veste')){const r=matchPick(A,w,o,kept);if(r){r.k='match';return r}}
  if(sty){const R=GS[sty][1].map(k=>best(k,A,w,o,kept)).filter(r=>r&&r.s>-12);if(R.length){const m=Math.max(...R.map(r=>r.s)),Q=R.filter(r=>r.s>m-5);return Q[Math.random()*Q.length|0]}}
  const C=Object.keys(ST).map(k=>best(k,A,w,o,kept)).filter(r=>r&&r.s>-3),P=PR[o]||{};
@@ -563,17 +567,18 @@ function chg(id,k){openSet(null,look.map(i=>i.id),true);quick=id||'+';stp=k??STE
 async function chgTo(n){const p=wears.find(w=>w.id==wid());if(quick!='+')sel.delete(quick);if(n)sel.add(n);const O1=look.map(i=>i.id==quick?n:i.id).filter(Boolean);look=[...new Set([...O1,...(n?[n]:[])])].map(k=>items.find(i=>i.id==k)).filter(Boolean);look1='';const lk=[...new Set([...(p?.lk||[]),n])].filter(k=>k&&look.some(i=>i.id==k)),M=n?harm(lk):'',x={...keepM(),lk};$('sd').close();await save1(x,M)}
 // L'habit choisi à la main reste. Les autres changent seulement s'ils ne vont vraiment pas avec.
 function harm(lk){const w=val('w')[0],o=mood?moodO():val('o')[0],S=sty,ch=[],g=c=>c=='veste'?'pull':c,N={haut:'le haut',pull:'le pull',bas:'le pantalon',chaussures:'les chaussures'};
- try{sty=mood=='chill'?'detente':'';for(const k of lk)keep.add(k);const pool=items.filter(i=>N[g(i.cat)]&&(i.occ||[]).length&&(i.when||[]).includes(w)&&isOk(i)&&occOk(i,o)&&(!mood||MF[mood](i,w))&&(i.type!='training'||mood=='chill')&&!DUO[i.id]);
+ try{sty=mood=='chill'?'detente':'';for(const k of lk)keep.add(k);const pool=items.filter(i=>N[g(i.cat)]&&(i.occ||[]).length&&(i.when||[]).includes(w)&&isOk(i)&&occOk(i,o)&&(!mood||MF[mood](i,w)||(mood=='chill'&&i.type=='pantalon'))&&(i.type!='training'||mood=='chill')&&!DUO[i.id]);
   const pl=look.some(i=>['pull','veste'].includes(i.cat)),dx=look.find(i=>DUO[i.id]);if(dx&&pl&&!lk.includes(dx.id)&&look.some(i=>i.cat=='haut'&&i!=dx)){look=look.filter(i=>i!=dx);ch.push('haut')}const duo=look.some(i=>DUO[i.id]);
-  for(let n=0;n<3;n++){const s0=judge(look,w,o);let b=null;for(const x of look){if(lk.includes(x.id)||duo&&x.cat=='haut'||!N[g(x.cat)]||ch.includes(g(x.cat)))continue;for(const j of pool){if(g(j.cat)!=g(x.cat)||look.includes(j))continue;const L=look.map(i=>i==x?j:i),d=judge(L,w,o)-s0;if(d<1.5)continue;const v=d+novel(L)*.25;if(!b||v>b.v)b={v,L,c:g(x.cat)}}}if(!b)break;look=b.L;ch.push(b.c)}}finally{sty=S}
+  for(let n=0;n<3;n++){const s0=judge(look,w,o);let b=null;for(const x of look){if(lk.includes(x.id)||duo&&x.cat=='haut'||!N[g(x.cat)]||ch.includes(g(x.cat)))continue;for(const j of pool){if(g(j.cat)!=g(x.cat)||look.includes(j))continue;const L=look.map(i=>i==x?j:i),d=judge(L,w,o)-s0;if(d<1.5||(mood=='chill'&&j.type=='pantalon'&&d<10))continue;const v=d+novel(L)*.25;if(!b||v>b.v)b={v,L,c:g(x.cat)}}}if(!b)break;look=b.L;ch.push(b.c)}}finally{sty=S}
  return ch.length?`J'ai aussi changé ${ch.map(c=>N[c]).join(' et ')} pour que ça aille ensemble.`:''}
 // Les tenues des prochains jours, faites toutes seules
 let nb=14;try{nb=+localStorage.nb==7?7:14}catch{}
 chips($('cN'),{7:'1 semaine',14:'2 semaines'},'nb','radio',[String(nb)]);$('cN').onchange=()=>{nb=+val('nb')[0];try{localStorage.nb=nb}catch{}plan();drawNx()};
 const inDay=(d,z,f)=>{const S=[jd,slot,mood,sty,val('w')[0],val('o')[0],look1];jd=d;slot=z;mood='';sty='';const w=wOf(d),m=modeOf(d,z)||'casual';$('w-'+w).checked=$('o-'+m).checked=true;try{return f(w,m)}finally{[jd,slot,mood,sty]=S;look1=S[6];$('w-'+S[4]).checked=$('o-'+S[5]).checked=true}};
 async function mk(d,z){const x=inDay(d,z,(w,m)=>{mood=autoM(m);const r=mood&&pickMood(true)||(mood='',pick(w,m));if(!r)return null;see(r.L);lastSty=[r.k,...lastSty].slice(0,3);return{id:d+z,date:d,w,items:r.L.map(i=>i.id),auto:true,...(mood?{md:mood}:{})}});if(x)await put('w',x)}
+const bad=(w,d,z)=>inDay(d,z,()=>{const L=w.items.map(q=>items.find(i=>i.id==q)).filter(Boolean),H=L.find(i=>i.cat=='haut');return w.md=='chic'?L.some(i=>!MF.chic(i,w.w)):L.some(i=>i.type=='training')&&H&&!!club(H)&&dehors()});
 let job=Promise.resolve();
-const plan=()=>job=job.then(async()=>{if(!items.length)return;let n=0;for(let k=0;k<nb;k++){const d=plus(day(),k);for(const z of['','-s']){if(z&&!modeOf(d,z))continue;const w=wears.find(x=>x.id==d+z);if(w&&!(w.auto&&k&&WX[d]&&WX[d].w!=w.w))continue;
+const plan=()=>job=job.then(async()=>{if(!items.length)return;let n=0;for(let k=0;k<nb;k++){const d=plus(day(),k);for(const z of['','-s']){if(z&&!modeOf(d,z))continue;const w=wears.find(x=>x.id==d+z);if(w&&!(w.auto&&(k&&WX[d]&&WX[d].w!=w.w||bad(w,d,z))))continue;if(w&&bad(w,d,z)&&d+z==wid())look=[];
  if(!w&&d+z==wid()&&look.length>1)await put('w',{id:wid(),date:jd,w:val('w')[0],items:look.map(i=>i.id),...(mood?{md:mood}:{auto:true})});else await mk(d,z);n++;drawNx();await new Promise(r=>setTimeout(r))}}if(n)goDay(jd)}).catch(()=>{});
 // Un habit pris ce matin manque peut-être plus tard : on refait seulement ces jours-là
 async function redo(L){for(const w of wears.filter(w=>w.auto&&w.date>day()&&w.id!=wid()&&w.items.some(k=>L.includes(k)))){const z=w.id.slice(10);if(inDay(w.date,z,()=>w.items.some(k=>L.includes(k)&&!isOk(items.find(i=>i.id==k)||{}))))await mk(w.date,z)}}
