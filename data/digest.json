@@ -1,41 +1,43 @@
 {
  "bayern": {
-  "text": "Le Bayern a subi un revers lors du match de Noël, Leon Goretzka étant absent du groupe pour blessure. Le club refuse une vente de Bara Sapoko Ndiaye, convoité par Lille et Santander. Le Bayern suit aussi de près l'attaquant norvégien Amin Chiakha, 20 ans, de Rosenborg.",
-  "at": "2026-12-26T15:41:39Z",
-  "key": "498bddf113",
+  "text": "Leon Goretzka est absent du groupe du Bayern en raison d'une blessure. Bara Sapoko Ndiaye attire Lille et Racing Santander, mais le Bayern refuse une vente. Philipp Lahm et Dante partagent des photos de Noël en famille.",
+  "at": "2026-12-26T17:42:39Z",
+  "key": "deeae4561e",
   "n": 8,
   "ids": [
+   "bayern-7251c80c7d",
+   "bayern-0cbbafca8d",
    "bayern-2ef0b201b7",
+   "bayern-535746de4e",
    "bayern-5c2ea5ed69",
    "bayern-bb13e0f451",
-   "bayern-d00fa90a26",
    "bayern-04eab0d4b5",
-   "bayern-c5d0be7e34",
-   "bayern-aec5b9cddd",
-   "bayern-1cb88e4e85"
+   "bayern-c5d0be7e34"
   ]
  },
  "spurs": {
-  "text": "Tottenham et Aston Villa seraient tous deux intéressés par un même joueur, dont l'identité et les conditions financières restent inconnues. Lors de la 17e journée, Tottenham s'est incliné à Anfield, où l'équipe de Roberto De Zerbi a livré une prestation respectable malgré la malchance.",
-  "at": "2026-12-26T11:41:05Z",
-  "key": "338ff9a937",
-  "n": 2,
+  "text": "Tottenham a battu Bournemouth d'une courte tête sans Omar Marmoush, écarté par Roberto De Zerbi. Richarlison a finalisé son transfert à Trabzonspor et lancé un dernier tacle aux Spurs. Une piste mène vers Gustavo Varela, avec Piero Ausilio comme conseiller.",
+  "at": "2026-12-26T17:42:39Z",
+  "key": "193e70c636",
+  "n": 6,
   "ids": [
-   "spurs-c866e5c162",
-   "spurs-5def3e74c0"
+   "spurs-b81ae36878",
+   "spurs-33a178ffbe",
+   "spurs-0b0190f620",
+   "spurs-f9eff2231e",
+   "spurs-ea07ef56c9",
+   "spurs-c866e5c162"
   ]
  },
  "nl": {
-  "text": "Le SCL Tigers affronte Mannheim ce samedi, après une entrée en matière prometteuse où Lugano a égalisé à la 59e minute. Le HC Bienne a recruté le Finlandais Otto Koivula (195 cm, 100 kg), dont l'adaptation à la National League reste à confirmer. Harri Pesonen, légende finlandaise des Tigres SCL, a fait ses adieux en mars avant de rejoindre le JYP Jyväskylä.",
-  "at": "2026-12-26T13:50:11Z",
-  "key": "9830f2157e",
-  "n": 5,
+  "text": "Langnau bat Mannheim 4-2 pour ses débuts à la Coupe Spengler malgré une nette domination allemande aux tirs. Brendan Perlini a quitté la glace après un contact genou contre genou avec Julian Schmutz. Le HC Bienne recrute le Finlandais Otto Koivula, 195 cm et 100 kg, mais doit encore prouver qu'il suivra le rythme de la National League.",
+  "at": "2026-12-26T17:42:39Z",
+  "key": "4c679be9d1",
+  "n": 3,
   "ids": [
-   "nl-41eb28e7a0",
-   "nl-7d744a9314",
+   "nl-978d439899",
    "nl-733cc1f153",
-   "nl-e126b55719",
-   "nl-bbc7e866d2"
+   "nl-e126b55719"
   ]
  },
  "benfica": {
@@ -65,13 +67,25 @@
   ]
  },
  "stuttgart": {
-  "text": "Le VfB Stuttgart prépare l'an prochain l'arrivée de nouvelles personnalités au conseil de surveillance, avec davantage de compétences sportives. Le Présidium définit actuellement des profils d'exigences avant de discuter des noms. Les supporters ont aussi brillé avec des chorégraphies créatives et impressionnantes en 2026.",
-  "at": "2026-12-26T13:50:11Z",
-  "key": "eaabef5401",
-  "n": 2,
+  "text": "Komm.One construit un nouveau centre de données à Renningen pour remplacer son site de Stuttgart. Le VfB prépare de nouvelles nominations au conseil de surveillance l'année prochaine, avec un profil recherché de compétences sportives. Le Présidium définit encore les critères avant que les noms ne soient discutés.",
+  "at": "2026-12-26T17:42:39Z",
+  "key": "645f3b5d31",
+  "n": 3,
   "ids": [
+   "stuttgart-7b3eaa80f0",
    "stuttgart-51578573f4",
-   "stuttgart-3849cbceba"
+   "stuttgart-2abbdd811b"
+  ]
+ },
+ "palace": {
+  "text": "Crystal Palace envoie des négociateurs à Istanbul pour l'ailier turc Baris Alper Yilmaz (Galatasaray, 11 buts cette saison), avec un possible transfert dès janvier selon Fanatik. Le club s'intéresse aussi à Michael Keane pour sa défense, information non confirmée. Le New York Times indique que Crystal Palace veut recruter un défenseur central et un joueur rapide en janvier.",
+  "at": "2026-12-26T17:42:39Z",
+  "key": "7232af173a",
+  "n": 3,
+  "ids": [
+   "palace-938c7b1e5d",
+   "palace-46adc44976",
+   "palace-3bf20e2b22"
   ]
  }
 }
