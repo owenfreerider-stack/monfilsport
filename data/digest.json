@@ -1,18 +1,19 @@
 {
  "bayern": {
-  "text": "Kompany reçoit le soutien émotionnel de Maier, qui rappelle que certaines victoires n'apportent aucun trophée. Trent Alexander-Arnold est pressenti par le Bayern, mais il ne s'agit que d'une rumeur. Le club suit aussi Amin Chiakha et Kai Havertz, dont le contrat avec Arsenal court jusqu'en 2028.",
-  "at": "2026-12-26T11:41:05Z",
-  "key": "ef690a9836",
-  "n": 8,
+  "text": "Bara Sapoko Ndiaye (18 ans) attire Lille et Santander pour un prêt cet hiver, mais le Bayern refuse de vendre. Le Bayern suit aussi Ruben van Bommel (PSV) et Amin Chiakha (Rosenborg), et Trent Alexander-Arnold est pressenti, selon les rumeurs.",
+  "at": "2026-12-26T13:50:11Z",
+  "key": "5c647c2e78",
+  "n": 9,
   "ids": [
-   "bayern-8ba021a713",
+   "bayern-5c2ea5ed69",
+   "bayern-bb13e0f451",
+   "bayern-72ca4c9f39",
    "bayern-e552936321",
    "bayern-7158e2cb7e",
    "bayern-d00fa90a26",
-   "bayern-df22aaa80b",
+   "bayern-c5d0be7e34",
    "bayern-aec5b9cddd",
-   "bayern-1cb88e4e85",
-   "bayern-2614edbddc"
+   "bayern-1cb88e4e85"
   ]
  },
  "spurs": {
@@ -26,40 +27,55 @@
   ]
  },
  "nl": {
-  "text": "Le HC Bienne a recruté Otto Koivula, un défenseur finlandais de 195 cm et 100 kilos, mais son adaptation à la National League reste incertaine. Les Lions du ZSC sont les meilleurs buteurs de la Ligue nationale.",
-  "at": "2026-12-26T05:48:34Z",
-  "key": "33ea5fe3b6",
-  "n": 2,
+  "text": "Le SCL Tigers affronte Mannheim ce samedi, après une entrée en matière prometteuse où Lugano a égalisé à la 59e minute. Le HC Bienne a recruté le Finlandais Otto Koivula (195 cm, 100 kg), dont l'adaptation à la National League reste à confirmer. Harri Pesonen, légende finlandaise des Tigres SCL, a fait ses adieux en mars avant de rejoindre le JYP Jyväskylä.",
+  "at": "2026-12-26T13:50:11Z",
+  "key": "9830f2157e",
+  "n": 5,
   "ids": [
+   "nl-41eb28e7a0",
+   "nl-7d744a9314",
+   "nl-733cc1f153",
    "nl-e126b55719",
    "nl-bbc7e866d2"
   ]
  },
  "benfica": {
-  "text": "Pavlidis égale Raphinha avec 29 buts pour Benfica, une première saison sans titre pour le club est évoquée. Tottenham cherche un joueur de Benfica, Tobías Andrada (River Plate) est dans les radars pour janvier, et Mohamed Ali Diadié (Torreense) intéresse aussi Benfica et le FC Porto.",
-  "at": "2026-12-26T11:41:05Z",
-  "key": "86835c2970",
-  "n": 9,
+  "text": "Pavlidis atteint 29 buts en 27 matchs avec Benfica, à égalité avec Raphinha en tête des buteurs européens, après deux penalties contre Rio Ave. Le club s'intéresse à Tobías Andrada (River Plate) et Mohamed Ali Diadié (Torreense), tandis que Rui Malheiro conseille de suivre Gilberto Mora (Club Tijuana).",
+  "at": "2026-12-26T13:50:11Z",
+  "key": "3819d782db",
+  "n": 10,
   "ids": [
-   "benfica-75ed9ad8a8",
+   "benfica-846b679d9b",
    "benfica-a41aa3feac",
    "benfica-41082c21ee",
-   "benfica-747550eab4",
+   "benfica-8dedce5926",
+   "benfica-7894106bf3",
    "benfica-3689ab2f29",
    "benfica-ac1f737e58",
    "benfica-a124ad08a4",
    "benfica-a3a8baea87",
-   "benfica-8e0cee1db1"
+   "benfica-3281c007ac"
   ]
  },
  "ski": {
-  "text": "Val Gardena : après l'annulation du super-G de vendredi, une deuxième descente masculine est programmée samedi à 12h, sous une météo incertaine. Odermatt, qui a perdu du terrain sur Lucas Pinheiro Braathen au classement, y est attendu. Franjo von Allmen pointe à la 6e place des Athlètes de l'année 2026.",
-  "at": "2026-12-26T05:48:34Z",
-  "key": "ba4fa5bece",
-  "n": 2,
+  "text": "Hugo Desgrippes souffre d'une rupture du ligament croisé, selon Le Dauphiné Libéré, et sa saison de Coupe du monde est terminée. À Val Gardena, le super-G de vendredi a été annulé ; une descente masculine est prévue samedi à 12h, avec Marco Odermatt et Lucas Pinheiro Braathen au cœur du classement.",
+  "at": "2026-12-26T13:50:11Z",
+  "key": "094a42ffad",
+  "n": 3,
   "ids": [
+   "ski-c50b312230",
    "ski-d154918473",
    "ski-48ee59a323"
+  ]
+ },
+ "stuttgart": {
+  "text": "Le VfB Stuttgart prépare l'an prochain l'arrivée de nouvelles personnalités au conseil de surveillance, avec davantage de compétences sportives. Le Présidium définit actuellement des profils d'exigences avant de discuter des noms. Les supporters ont aussi brillé avec des chorégraphies créatives et impressionnantes en 2026.",
+  "at": "2026-12-26T13:50:11Z",
+  "key": "eaabef5401",
+  "n": 2,
+  "ids": [
+   "stuttgart-51578573f4",
+   "stuttgart-3849cbceba"
   ]
  }
 }
