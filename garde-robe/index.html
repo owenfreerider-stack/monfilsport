@@ -105,7 +105,7 @@ summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:
 /* le jour */
 .day{display:grid;grid-template-columns:minmax(0,1fr) 48px 48px;gap:0 8px;align-items:center;margin-bottom:14px}.day h2{margin:0;font-size:36px;line-height:1.05}.day button{width:48px;height:48px;padding:0 0 4px;font-size:28px;line-height:1;border-radius:50%}.day p{grid-column:1/-1;margin:4px 0 0;font-weight:600;color:var(--soft)}
 .mood{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;background:var(--card);border-radius:28px;padding:4px;margin-bottom:10px}.mood button{border:0;min-height:52px;padding:4px;border-radius:24px;color:var(--ink)}.mood button[aria-pressed=true]{background:var(--act);color:var(--on)}
-.act{display:flex;gap:8px;margin-bottom:12px}.act button{flex:1;min-height:52px;border-radius:26px}
+.act{display:flex;gap:8px;margin-bottom:12px}.act button{flex:1 1 0;min-height:52px;border-radius:26px;padding:8px 6px}#wear{flex-basis:100%}.act{flex-wrap:wrap}
 .ch{display:block;width:100%;padding:0;border:0;border-radius:14px;min-height:0;color:#23070f;font-weight:600;font-size:14px;line-height:1.25;text-align:center}.pc .ch{padding:0;color:#23070f;text-decoration:none}.add0{border:2px dashed #b795a0!important;min-height:110px;color:#5b1228!important}
 .nx{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:6px}.nx button{flex:0 0 132px;scroll-snap-align:start;display:block;padding:8px;border-radius:18px;border:2.5px solid transparent;background:#f1eeee;color:#23070f;text-align:left;line-height:1.25}.nx button[aria-pressed=true]{border-color:#b0305a}.nx small{display:block;min-height:1.25em;font-size:13px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.nx span{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-top:6px;grid-auto-rows:62px}.nx img{width:100%;height:62px;object-fit:contain}.nx .none{height:62px;font-size:10px}
 #opt summary,#srt summary{color:var(--act)}#sd.q>form>.row:first-child{flex-wrap:nowrap}#sd.q #st{font-size:21px}#sd.q .stp,#sd.q #cpl,#sd.q #sv2{display:none}
@@ -142,7 +142,7 @@ summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:
 @media(max-width:480px){.f{grid-template-columns:minmax(0,1fr)}.board{padding:12px;gap:8px}.grid{grid-template-columns:1fr 1fr;gap:14px}}
 
 textarea{display:block;width:100%;font:inherit;font-size:16px;padding:10px 12px;margin:10px 0;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}.log span,.it b,.set h3{overflow-wrap:anywhere}</style>
-</head><body><header class="band"><div class="in"><h1>Ma garde-robe</h1><button id="ver" aria-label="Voir la version">Version 36</button>
+</head><body><header class="band"><div class="in"><h1>Ma garde-robe</h1><button id="ver" aria-label="Voir la version">Version 37</button>
 <nav><button id="nT" aria-current="true">Tenue</button><button id="nG">Agenda</button><button id="nA">Habits</button><button id="nY">Idées</button></nav></div></header>
 <main class="band"><div class="in">
 <div id="maj" class="step" role="status" hidden></div>
@@ -152,7 +152,7 @@ textarea{display:block;width:100%;font:inherit;font-size:16px;padding:10px 12px;
  <fieldset id="mo0" hidden><legend id="sl0">Moment</legend><div class="chips" id="cS"></div></fieldset>
  <div class="look"><div><div class="board" id="board"></div></div>
  <div><div class="mood" id="mood" role="group" aria-label="Mon humeur"><button data-m="chill">Chill</button><button data-m="">Normal</button><button data-m="chic">Élégant</button></div>
-  <div class="act"><button class="p" id="wear">Je mets ça</button><button id="gen">Autre tenue</button><button id="un" hidden>Annuler</button></div><button class="p" id="val">Je porte ça</button>
+  <div class="act"><button class="p" id="wear">Je mets ça</button><button id="gen">Autre tenue</button><button id="hi" hidden>Comme hier</button><button id="un" hidden>Annuler</button></div><button class="p" id="val">Je porte ça</button>
   <p id="why" class="note"></p>
   <details id="opt"><summary>Plus de choix</summary><p style="margin:0 0 12px"><b id="lt">Ta tenue</b></p>
   <fieldset><legend>C'est pour</legend><div class="chips" id="cO"></div></fieldset>
@@ -210,7 +210,7 @@ textarea{display:block;width:100%;font:inherit;font-size:16px;padding:10px 12px;
 <div class="row"><button class="p" id="sv">Enregistrer</button><button type="button" id="dl" hidden>Supprimer</button></div>
 </form></dialog>
 <script>{
-const VER={"n": 36, "d": "2026-12-26T10:40", "t": ["L'appli réagit beaucoup plus vite quand tu changes d'humeur ou d'habit.", "Un bouton « Je porte ça aujourd'hui » pour valider ta tenue. Si tu oublies, l'appli te demande le lendemain.", "En Élégant, plus de maillots ni de T-shirts à dessin dans la liste."]};const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const VER={"n": 37, "d": "2026-12-26T11:05", "t": ["Un bouton « Comme hier » pour remettre les mêmes habits. Sur un autre jour, c'est « Comme la veille »."]};const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
 const CAT={haut:'Haut',pull:'Pull, sweat',veste:'Pull zippé',bas:'Bas',robe:'Robe, combinaison',chaussures:'Chaussures',accessoire:'Accessoire'};
 // type : [libellé, place dans la tenue, météo de départ, occasions de départ]
 const FD=['froid','doux'],DC=['doux','chaud'],T3=['froid','doux','chaud'],CT=['casual','etudiant','travail'],SP=['sport'];
@@ -258,7 +258,7 @@ const parts=L=>{const g=c=>L.find(i=>i.cat==c);return{H:g('haut'),P:g('pull'),V:
 // Une seule couche : un pull ou un pull zippé, jamais les deux. La chemise Celio se porte seule, avec son pantalon.
 const DUO={v_celio:'p_celio'};
 // Note une tenue. Chaque faute de style enlève 20 : elle ne passe que s'il n'y a vraiment rien d'autre.
-const dehors=()=>!['maison','volley','sport','ski','match'].includes(val('o')[0]);
+const dehors=()=>!['maison','volley','sport','ski'].includes(val('o')[0]);
 function judge(L,w,o){const{H,P,V,B,S}=parts(L),col=isCol(H),sous=P&&H&&!col,vis=L.filter(i=>!(sous&&i==H)&&!['chaussures','accessoire'].includes(i.cat));let s=0,F=0;const f=x=>{if(x)F++};
  const n=vis.map(i=>tr(i).n),hi=Math.max(...n),lo=Math.min(...n),c=x=>x&&tr(x).c,tn=B&&B.type=='training',sh=B&&/short/.test(B.type);
  f(hi-lo>1.5);f(S&&hi>=3&&tr(S).n<2);f(S&&tn&&tr(S).n>=2);
@@ -367,6 +367,8 @@ const autoM=m=>['anniv','fete','habille'].includes(m)?'chic':'',moodO=()=>{const
 function pickMood(first){const w=val('w')[0],S=sty,o=moodO();let R=null;
  try{sty=mood=='chill'?'detente':'soigne';if(first&&mood=='chic'&&items.some(i=>i.type=='polo'&&MF.chic(i,w)&&(i.when||[]).includes(w)&&isOk(i))){polo1=true;R=pick(w,o)}polo1=false;if(!R)R=pick(w,o)}finally{sty=S;polo1=false}return R}
 function pick0(w,o,kept=[]){const A={},mf0=mood||(sty=='soigne'?'chic':''),items=mf0?ALL().filter(i=>MF[mf0](i,w)&&(!polo1||i.cat!='haut'||i.type=='polo')):ALL();for(const c in CAT){const k=kept.filter(i=>i.cat==c);const all=items.filter(i=>i.cat==c&&(i.when||[]).includes(w)&&occOk(i,o)),ok=all.filter(isOk),alt=ok.length?ok:items.filter(i=>i.cat==c&&all.length&&(i.when||[]).includes(w)&&(i.occ||[]).length&&isOk(i));A[c]=k.length?k:alt.length?alt:all}
+ // dehors, un training seulement si on le demande, même quand les autres pantalons sont pris
+ if(dehors()&&mood!='chill'&&sty!='detente'&&!kept.some(i=>i.cat=='bas')&&A.bas.some(i=>i.type=='training')){const nt=A.bas.filter(i=>i.type!='training'),al=items.filter(i=>i.cat=='bas'&&i.type!='training'&&(i.occ||[]).length&&(i.when||[]).includes(w)),k=al.filter(isOk);A.bas=nt.length?nt:k.length?k:al.length?al:A.bas}
  if(o=='match'&&!mood&&w!='chaud'&&!sty&&!kept.some(i=>i.cat=='veste')){const r=matchPick(A,w,o,kept);if(r){r.k='match';return r}}
  if(sty){const R=GS[sty][1].map(k=>best(k,A,w,o,kept)).filter(r=>r&&r.s>-12);if(R.length){const m=Math.max(...R.map(r=>r.s)),Q=R.filter(r=>r.s>m-5);return Q[Math.random()*Q.length|0]}}
  const C=Object.keys(ST).map(k=>best(k,A,w,o,kept)).filter(r=>r&&r.s>-3),P=PR[o]||{};
@@ -416,7 +418,7 @@ function draw(){
  let t;if(demo)t='Il faut au moins un haut et un bas pour composer une tenue.';
  else{const rep=same?[]:look.filter(i=>!isOk(i)),miss=look.some(i=>i.cat=='robe')?[]:['haut','bas'].filter(c=>!look.some(i=>i.cat==c||(c=='haut'&&i.cat=='pull')));
   t=miss.length?`Il manque ${miss.map(c=>c=='haut'?'un haut (t-shirt, polo, chemise…)':'un bas (pantalon, short, training…)').join(' et ')} pour cette météo et ce mode.`:rep.length?`Attention, au sale ce jour-là : ${rep.map(i=>i.name).join(', ')}.`:cur?`Un de tes ensembles. ${reason(L)}`:reason(L)}
- $('why').textContent=t;if(!demo)noteL();$('mood').hidden=$('nxt').hidden=demo;for(const b of $('mood').children)b.setAttribute('aria-pressed',b.dataset.m==mood);$('un').hidden=und?.id!=wid();drawNx();
+ if(same&&W1.same)t=jd==day()?'Les mêmes habits que hier.':'Les mêmes habits que la veille.';$('why').textContent=t;if(!demo)noteL();$('mood').hidden=$('nxt').hidden=demo;for(const b of $('mood').children)b.setAttribute('aria-pressed',b.dataset.m==mood);$('un').hidden=und?.id!=wid();drawHi();drawNx();
  const WP=wears.filter(w=>w.ok&&w.date<=day());drawVal(same);$('hist').hidden=!WP.length;
  {const M=WP.filter(w=>ago(w.date)<31),c={};for(const w of M)c[styT(w)]=(c[styT(w)]||0)+1;$('hs').textContent=M.length?`Ces 30 derniers jours : ${Object.entries(c).sort((a,b)=>b[1]-a[1]).map(([k,n])=>`${n} fois ${k}`).join(', ')}.`:''}
  $('log').innerHTML=WP.sort((a,b)=>b.date<a.date?-1:1).slice(0,14).map(w=>`<li><span><b>${new Date(w.date+'T12:00').toLocaleDateString('fr-CH',{weekday:'long',day:'numeric',month:'long'})}${w.id.endsWith('-s')?', le soir':''}<em>${styT(w)}</em></b><br>${w.items.map(x=>E(items.find(i=>i.id==x)?.name||'habit supprimé')).join(', ')}</span><button data-u="${E(w.id)}">Annuler</button></li>`).join('');
@@ -556,7 +558,7 @@ async function put(kind,o){const{id,...d}=o;if(db)await db.collection(base()+'/l
 async function del(kind,id){if(db)await db.collection(base()+'/lists/'+COL[kind]).doc(id).delete();if(kind=='s')sets=sets.filter(x=>x.id!=id);else if(kind=='w')wears=wears.filter(x=>x.id!=id);else items=items.filter(x=>x.id!=id)}
 $('board').onclick=e=>{if(e.target.closest('[data-new]')){open();return}const c=e.target.closest('[data-ch]'),a=e.target.closest('[data-ad]');if(c)chg(c.dataset.ch);else if(a)chg('',+a.dataset.ad)};
 // Tout ce qui change la tenue du jour est gardé tout de suite, avec un retour possible
-async function save1(x={},msg){const id=wid(),p=wears.find(w=>w.id==id)||null,L=look.map(i=>i.id);if(!L.length)return;try{await put('w',{id,date:jd,w:val('w')[0],items:L,...x});und={id,p};keep.clear();cur=null;draw();if(msg!=null)say(msg);later(L)}catch{say('Pas enregistré. Réessaie dans un instant.')}}
+async function save1(x={},msg){const id=wid(),p=wears.find(w=>w.id==id)||null,L=look.map(i=>i.id);if(!L.length)return;try{await put('w',{id,date:jd,w:val('w')[0],items:L,...x});und={id,p};keep.clear();cur=null;if(!slot)await suite(jd);draw();if(msg!=null)say(msg);later(L)}catch{say('Pas enregistré. Réessaie dans un instant.')}}
 const keepM=()=>{const p=wears.find(w=>w.id==wid());return mood?{md:mood,b:p?.md?p.b||null:p?.items||null}:{}};
 $('mood').onclick=async e=>{const b=e.target.closest('[data-m]');if(!b||!items.length)return;const m=b.dataset.m,p=wears.find(w=>w.id==wid());if(m==mood)return;
  if(!m){mood='';const L=(p?.b||[]).map(k=>items.find(i=>i.id==k)).filter(Boolean);if(!recall()){if(L.length>1){look=L;look1=''}else compose()}await save1({},'');return}
@@ -572,7 +574,13 @@ function drawVal(same){const w=wears.find(w=>w.id==wid()),v=$('val'),on=!!(same&
  const h=late[0];$('hier').hidden=!h||jd!=day();if(h){const L=h.items.map(k=>items.find(i=>i.id==k)).filter(Boolean),n=ago(h.date),d=n==1?'hier':new Date(h.date+'T12:00').toLocaleDateString('fr-CH',{weekday:'long'});$('hier').innerHTML=`<h3>Tu as porté ça ${d}${h.id.endsWith('-s')?' soir':''} ?</h3><div class="hp">${L.map(pic).join('')}</div><div class="row"><button class="p" data-hy="1">Oui</button><button data-hy="">Non</button></div>`}}
 $('hier').onclick=async e=>{const b=e.target.closest('[data-hy]'),h=late[0];if(!b||!h)return;b.disabled=true;try{const{auto,...o}=h;if(b.dataset.hy)await put('w',{...o,ok:true});else await db?.collection(base()+'/lists/wears').doc(h.id).delete();late.shift();if(b.dataset.hy)later(h.items);goDay(jd);say(b.dataset.hy?"C'est noté.":'')}catch{say('Pas enregistré. Réessaie dans un instant.');b.disabled=false}};
 $('val').onclick=async()=>{const p=wears.find(w=>w.id==wid()),L=look.map(i=>i.id);if(L.length<2)return;$('val').disabled=true;try{if(p?.ok&&sig(look)==[...p.items].sort().join()){const{ok,...o}=p;await put('w',o);say("Ce n'est plus validé.")}else{const{auto,...o}=p&&sig(look)==[...p.items].sort().join()?p:{id:wid(),date:jd,w:val('w')[0],items:L,...keepM()};await put('w',{...o,ok:true});later(L);say(`Validé en ${styT(o)}. Ces habits comptent comme portés.`)}und=null}catch{say('Pas enregistré. Réessaie dans un instant.')}$('val').disabled=false;draw()};
-$('un').onclick=async()=>{if(!und)return;try{und.p?await put('w',und.p):await del('w',und.id);und=null;goDay(jd);say('')}catch{say('Pas enregistré. Réessaie dans un instant.')}};
+// Remettre les habits de la veille, par exemple quand on dort ailleurs
+const veille=d=>{const p=plus(d,-1);return wears.find(w=>w.id==p)||late.find(w=>w.id==p)};
+function drawHi(){const v=veille(jd),b=$('hi');b.hidden=!v||!!slot||sig(look)==[...v.items].sort().join();b.textContent=jd==day()?'Comme hier':'Comme la veille'}
+$('hi').onclick=async()=>{const v=veille(jd);if(!v)return;const L=v.items.map(k=>items.find(i=>i.id==k)).filter(Boolean);if(L.length<2)return;$('hi').disabled=true;try{if(late.includes(v)){const{auto,...o}=v;await put('w',{...o,ok:true});late=late.filter(x=>x!=v)}look=L;look1='';mood=v.md||'';await save1({same:true,...(v.md?{md:v.md}:{})},jd==day()?'Les mêmes habits que hier.':'Les mêmes habits que la veille.')}catch{say('Pas enregistré. Réessaie dans un instant.')}$('hi').disabled=false};
+// Si la tenue change, les jours « comme la veille » qui suivent changent aussi
+async function suite(d){for(;;){const v=wears.find(w=>w.id==d),n=wears.find(w=>w.id==plus(d,1));if(!v||!n?.same||n.ok)return;const{md,...o}=n;await put('w',{...o,items:v.items,...(v.md?{md:v.md}:{})});d=n.id}}
+$('un').onclick=async()=>{if(!und)return;try{und.p?await put('w',und.p):await del('w',und.id);und=null;if(!slot)await suite(jd);goDay(jd);say('')}catch{say('Pas enregistré. Réessaie dans un instant.')}};
 // Changer un seul habit
 let quick='';
 function chg(id,k){openSet(null,look.map(i=>i.id),true);quick=id||'+';allP=false;stp=k??STEP.findIndex(x=>x[2].includes(items.find(i=>i.id==id)?.cat));$('sd').classList.add('q');$('st').textContent=(id?'Changer : ':'Ajouter : ')+STEP[stp][1].toLowerCase();$('sl').hidden=!id;$('sl').textContent='Enlever cet habit';pickers();$('ss').textContent=(mood=='chic'?'Seulement tes habits élégants. ':mood?'Seulement ce qui va en Chill. ':'')+'Le reste s\'adapte.'}
