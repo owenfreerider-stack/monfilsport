@@ -2,7 +2,7 @@
  "bundesliga": {
   "name": "Bundesliga",
   "sport": "foot",
-  "updated": "2026-12-26T13:49:56Z",
+  "updated": "2026-12-26T14:42:20Z",
   "rows": [
    {
     "rank": 1,
@@ -243,7 +243,7 @@
  "premier": {
   "name": "Premier League",
   "sport": "foot",
-  "updated": "2026-12-26T13:49:56Z",
+  "updated": "2026-12-26T14:42:20Z",
   "rows": [
    {
     "rank": 1,
@@ -299,19 +299,32 @@
    },
    {
     "rank": 5,
+    "team": "Aston Villa",
+    "short": "AVL",
+    "gp": 17,
+    "w": 7,
+    "d": 7,
+    "l": 3,
+    "gd": 8,
+    "pts": 28,
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+    "club": ""
+   },
+   {
+    "rank": 6,
     "team": "Leeds United",
     "short": "LEE",
-    "gp": 16,
+    "gp": 17,
     "w": 7,
     "d": 6,
-    "l": 3,
-    "gd": 10,
+    "l": 4,
+    "gd": 8,
     "pts": 27,
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "club": ""
    },
    {
-    "rank": 6,
+    "rank": 7,
     "team": "Brentford",
     "short": "BRE",
     "gp": 16,
@@ -321,19 +334,6 @@
     "gd": 12,
     "pts": 25,
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
-    "club": ""
-   },
-   {
-    "rank": 7,
-    "team": "Aston Villa",
-    "short": "AVL",
-    "gp": 16,
-    "w": 6,
-    "d": 7,
-    "l": 3,
-    "gd": 6,
-    "pts": 25,
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
     "club": ""
    },
    {
@@ -510,7 +510,7 @@
  "liga_pt": {
   "name": "Liga Portugal",
   "sport": "foot",
-  "updated": "2026-12-26T13:49:56Z",
+  "updated": "2026-12-26T14:42:20Z",
   "rows": [
    {
     "rank": 1,
@@ -751,7 +751,7 @@
  "nl": {
   "name": "National League",
   "sport": "hockey",
-  "updated": "2026-12-26T13:49:56Z",
+  "updated": "2026-12-26T14:42:20Z",
   "rows": [
    {
     "rank": 1,
@@ -996,7 +996,7 @@
  "challenge": {
   "name": "Challenge League",
   "sport": "foot",
-  "updated": "2026-12-26T13:49:56Z",
+  "updated": "2026-12-26T14:42:20Z",
   "rows": [
    {
     "team": "Lausanne Ouchy",
@@ -1596,7 +1596,7 @@
   "info": "Après 13 courses sur 40 (dernière le 23.12.)",
   "name": "Coupe du monde · Hommes",
   "sport": "ski",
-  "updated": "2026-12-26T13:49:56Z"
+  "updated": "2026-12-26T14:42:20Z"
  },
  "ski_W": {
   "disc": {
@@ -2064,12 +2064,12 @@
   "info": "Après 10 courses sur 37 (dernière le 22.12.)",
   "name": "Coupe du monde · Femmes",
   "sport": "ski",
-  "updated": "2026-12-26T13:49:56Z"
+  "updated": "2026-12-26T14:42:20Z"
  },
  "ucl": {
   "name": "Ligue des champions",
   "sport": "foot",
-  "updated": "2026-12-26T13:49:56Z",
+  "updated": "2026-12-26T14:42:20Z",
   "rows": [
    {
     "rank": 1,
@@ -2544,7 +2544,7 @@
  "uel": {
   "name": "Ligue Europa",
   "sport": "foot",
-  "updated": "2026-12-26T13:49:56Z",
+  "updated": "2026-12-26T14:42:20Z",
   "rows": [
    {
     "rank": 1,
