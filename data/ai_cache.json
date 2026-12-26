@@ -13379,9 +13379,8 @@
  },
  "5b0482e2da2e": {
   "at": "2026-12-26",
-  "b": 2,
-  "t": "Crystal Palace : huit joueurs absents face à Arsenal, Bukayo Saka en point d'interrogation",
-  "s": "Huit joueurs de Crystal Palace seraient indisponibles pour le match contre Arsenal, selon Football London. Une mise à jour concernant Bukayo Saka a également été publiée, sans que l'extrait ne précise son statut exact."
+  "b": 4,
+  "drop": 1
  },
  "a3df9ee8073f": {
   "at": "2026-12-25",
@@ -13699,15 +13698,13 @@
  },
  "ac4583f3b9ac": {
   "at": "2026-12-26",
-  "b": 2,
-  "t": "Crystal Palace : huit joueurs absents face à Arsenal, Bukayo Saka en point d'interrogation",
-  "s": "Huit joueurs de Crystal Palace seraient indisponibles pour le match contre Arsenal, selon Football London. Une mise à jour concernant Bukayo Saka a également été publiée, sans que l'extrait ne précise son statut exact."
+  "b": 4,
+  "drop": 1
  },
  "577a6d769d98": {
   "at": "2026-12-26",
-  "b": 2,
-  "t": "Crystal Palace : huit joueurs absents face à Arsenal, Bukayo Saka en point d'interrogation",
-  "s": "Huit joueurs de Crystal Palace seraient indisponibles pour le match contre Arsenal, selon Football London. Une mise à jour concernant Bukayo Saka a également été publiée, sans que l'extrait ne précise son statut exact."
+  "b": 4,
+  "drop": 1
  },
  "9bf98b319c66": {
   "at": "2026-12-26",
@@ -13716,8 +13713,8 @@
  },
  "c727df1753d0": {
   "at": "2026-12-26",
-  "b": 1,
-  "light": 1
+  "b": 2,
+  "drop": 1
  },
  "6e0d23b0f11a": {
   "at": "2026-12-26",
@@ -13756,5 +13753,53 @@
   "t": "Mohamed Ali Diadié, défenseur de Torreense, est suivi par Benfica et le FC Porto",
   "s": "Le défenseur central de 22 ans de Torreense, Mohamed Ali Diadié, intéresse Benfica et le FC Porto, selon Foot Mercato qui cite le journaliste Santi Aouna. Marseille, Toulouse, Reims, Saint-Étienne, Anderlecht et le Club Bruges le suivent également. Lié à Torreense jusqu'en juin 2029, il n'a encore reçu aucune offre concrète, et ces informations restent des rumeurs.",
   "m": 2
+ },
+ "7a77204198b9": {
+  "at": "2026-12-26",
+  "b": 1,
+  "t": "Maier évoque l'émotion de Kompany et rappelle que certaines victoires n'ont pas de trophée",
+  "s": "L'ancienne légende du Bayern Maier a réagi avec émotion auprès de Kompany, en affirmant que certaines victoires dans une vie n'apportent aucun trophée. Le propos a été relayé par l'Abendzeitung München, seul journal dont l'extrait est disponible."
+ },
+ "b995b1a514a5": {
+  "at": "2026-12-26",
+  "b": 2,
+  "drop": 1
+ },
+ "e458a8ba3ea6": {
+  "at": "2026-12-26",
+  "b": 4,
+  "drop": 1
+ },
+ "cfbf734fa519": {
+  "at": "2026-12-26",
+  "b": 1,
+  "drop": 1
+ },
+ "ca2e0c9e8b7c": {
+  "at": "2026-12-26",
+  "b": 1,
+  "light": 1
+ },
+ "5f402602a42f": {
+  "at": "2026-12-26",
+  "b": 1,
+  "light": 1
+ },
+ "8caf17580c7c": {
+  "at": "2026-12-26",
+  "b": 1,
+  "light": 1
+ },
+ "019ff6a54028": {
+  "at": "2026-12-26",
+  "b": 1,
+  "light": 1,
+  "drop": 1
+ },
+ "9e08bf3b50fc": {
+  "at": "2026-12-26",
+  "b": 1,
+  "light": 1,
+  "drop": 1
  }
 }
