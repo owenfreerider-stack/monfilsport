@@ -576,6 +576,14 @@
    "result": "V",
    "comp": "Premier League"
   },
+  "next": {
+   "date": "2026-12-29T19:30:00Z",
+   "opp": "Brighton & Hove Albion",
+   "home": true,
+   "comp": "Premier League",
+   "tv": "Canal+",
+   "id": "2494174"
+  },
   "form": [
    "N",
    "N",
@@ -738,14 +746,7 @@
     "comp": "Premier League",
     "tv": "Canal+"
    }
-  ],
-  "next": {
-   "date": "2026-12-29T19:30:00Z",
-   "opp": "Brighton & Hove Albion",
-   "home": true,
-   "comp": "Premier League",
-   "tv": "Canal+"
-  }
+  ]
  },
  "benfica": {
   "last": {
