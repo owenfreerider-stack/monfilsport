@@ -388,29 +388,36 @@
  },
  "palace": {
   "last": {
-   "date": "2026-12-20",
-   "opp": "Sunderland",
-   "home": false,
-   "score": "2-2",
+   "date": "2026-12-27",
+   "opp": "Arsenal",
+   "home": true,
+   "score": "1-1",
    "result": "N",
    "comp": "Premier League"
   },
   "next": {
-   "date": "2026-12-27T19:00:00Z",
-   "opp": "Arsenal",
+   "date": "2026-12-30T19:30:00Z",
+   "opp": "AFC Bournemouth",
    "home": true,
    "comp": "Premier League",
-   "tv": "Canal+",
-   "id": "2494165"
+   "tv": "Canal+"
   },
   "form": [
    "N",
+   "V",
+   "V",
    "N",
-   "V",
-   "V",
    "N"
   ],
   "results": [
+   {
+    "date": "2026-12-27T19:00:00Z",
+    "opp": "Arsenal",
+    "home": true,
+    "comp": "Premier League",
+    "score": "1-1",
+    "result": "N"
+   },
    {
     "date": "2026-12-20T14:00:00Z",
     "opp": "Sunderland",
@@ -498,24 +505,9 @@
     "comp": "Ligue Europa",
     "score": "1-1",
     "result": "N"
-   },
-   {
-    "date": "2026-10-31T17:30:00Z",
-    "opp": "Tottenham Hotspur",
-    "home": false,
-    "comp": "Premier League",
-    "score": "0-2",
-    "result": "D"
    }
   ],
   "fixtures": [
-   {
-    "date": "2026-12-27T19:00:00Z",
-    "opp": "Arsenal",
-    "home": true,
-    "comp": "Premier League",
-    "tv": "Canal+"
-   },
    {
     "date": "2026-12-30T19:30:00Z",
     "opp": "AFC Bournemouth",
@@ -563,6 +555,13 @@
     "opp": "Sparta Prague",
     "home": true,
     "comp": "Ligue Europa",
+    "tv": "Canal+"
+   },
+   {
+    "date": "2027-01-24T14:00:00Z",
+    "opp": "Tottenham Hotspur",
+    "home": true,
+    "comp": "Premier League",
     "tv": "Canal+"
    }
   ]
