@@ -1,45 +1,49 @@
 {
  "bayern": {
-  "text": "Konrad Laimer, blessé à la cheville depuis fin novembre, devrait manquer trois à quatre mois. Le Bayern serait en contact avec Marcus Rashford pour un prêt en janvier, selon des informations non confirmées. Le club aurait aussi manifesté un intérêt pour Rio Ngumoha de Liverpool.",
-  "at": "2026-12-27T11:47:16Z",
-  "key": "317113537f",
+  "text": "Le Bayern pourrait prêter Bara Sapoko Ndiaye cet hiver, sans vente définitive, Lille et Racing Santander étant intéressés. Konrad Laimer, blessé au pied, est absent depuis fin novembre et son retour semble compromis. Le Bayern aurait aussi contacté Marcus Rashford pour un prêt en janvier, après la blessure de Harry Kane.",
+  "at": "2026-12-27T13:54:05Z",
+  "key": "29e0e21874",
   "n": 10,
   "ids": [
+   "bayern-1a79c7f1f6",
+   "bayern-52ebcd50be",
    "bayern-67887f33b2",
    "bayern-be2d76ac49",
    "bayern-729f03ec5e",
    "bayern-2ef0b201b7",
    "bayern-4b31e1d611",
    "bayern-f2bb03d109",
-   "bayern-017d1c8b0c",
    "bayern-f187766e78",
-   "bayern-d80612b450",
-   "bayern-976fb427dc"
+   "bayern-706d0644af"
   ]
  },
  "spurs": {
-  "text": "Tottenham s'impose 1-0 face à Bournemouth au Tottenham Hotspur Stadium, grâce à un but de James Maddison à la 12e minute. Les Spurs prolongent leur invincibilité à domicile. Une rumeur évoque un intérêt pour Gustavo Varela, avec Piero Ausilio possiblement impliqué dans le dossier.",
-  "at": "2026-12-27T09:46:23Z",
-  "key": "b7b2485d9c",
-  "n": 3,
+  "text": "Tottenham a battu Bournemouth 1-0 le lendemain de Noël grâce à James Maddison, mettant fin à une série de quatre matchs sans victoire. Le club serait intéressé par Cody Gakpo dès janvier, mais son contrat avec Liverpool jusqu'en 2030 complique le dossier.",
+  "at": "2026-12-27T13:54:05Z",
+  "key": "c6dbfdbfb8",
+  "n": 6,
   "ids": [
+   "spurs-f9288db11c",
+   "spurs-0fc2b6be23",
+   "spurs-8ca21cb2e3",
    "spurs-a0dc535d78",
-   "spurs-b81ae36878",
+   "spurs-33a178ffbe",
    "spurs-f9eff2231e"
   ]
  },
  "benfica": {
-  "text": "Álvaro Magalhães juge la défense de Benfica vulnérable avant le derby face au Sporting du 29 décembre, Tomás Araújo étant en deçà de son niveau. River Plate envisagerait de recruter Enzo Barrenechea en janvier, selon El Crack Deportivo. Benfica prêt à payer pour Wallace, Grêmio exige 20 millions d'euros.",
-  "at": "2026-12-27T11:47:16Z",
-  "key": "2ec0ec561d",
-  "n": 6,
+  "text": "Benfica prépare le derby du 29 décembre face au Sporting, Álvaro Magalhães jugeant la défense vulnérable (un seul but en sept duels contre le Sporting). Le club se dit prêt à payer pour Wallace, Grêmio exigeant 20 millions d'euros. Gianluca Prestianni suscite l'intérêt de grands clubs européens.",
+  "at": "2026-12-27T13:54:05Z",
+  "key": "0bf7469de1",
+  "n": 7,
   "ids": [
+   "benfica-4ce212d480",
    "benfica-51c8e226f7",
-   "benfica-40038b133f",
-   "benfica-f0323a7815",
+   "benfica-7603cc21b8",
    "benfica-ca1ed5c800",
+   "benfica-7e4da3d93d",
    "benfica-c7ecae3d73",
-   "benfica-bc39aa363d"
+   "benfica-8788ad94b8"
   ]
  },
  "stuttgart": {
@@ -54,14 +58,25 @@
   ]
  },
  "palace": {
-  "text": "Sunderland aurait contacté l'entourage d'Evann Guessand, dont l'agent chercherait une sortie, selon Dave.Sport (information non confirmée). Crystal Palace cible Michael Keane (Everton) et des renforts au milieu pour janvier, avec Baris Alper Yilmaz (Galatasaray) également évoqué.",
-  "at": "2026-12-27T09:46:23Z",
-  "key": "af93ef69b7",
+  "text": "Mercato d'hiver : Crystal Palace cherche un défenseur central, Michael Keane (Everton, Burnley) étant ciblé par Thomas Frank. Sunderland aurait contacté l'entourage d'Evann Guessand, qui chercherait une sortie en janvier. Palace veut aussi recruter l'ailier de Galatasaray Baris Alper Yilmaz.",
+  "at": "2026-12-27T13:54:05Z",
+  "key": "2dbf9fcea8",
   "n": 3,
   "ids": [
+   "palace-a4e0f2f0aa",
    "palace-2a2f28c1bf",
-   "palace-99f49caab6",
    "palace-938c7b1e5d"
+  ]
+ },
+ "nl": {
+  "text": "Langnau bat Mannheim 4-2 pour son entrée à la Coupe Spengler, grâce à un réalisme remarquable malgré la domination allemande aux tirs. Julian Schmutz (SCL Tigers) est blessé au genou, absent six à huit semaines. Le HC Bienne engage Petr Mrazek jusqu'à la fin de saison, Harri Säteri étant blessé.",
+  "at": "2026-12-27T13:54:05Z",
+  "key": "b3750da5e0",
+  "n": 3,
+  "ids": [
+   "nl-e030ce6003",
+   "nl-552c39fa11",
+   "nl-89dd6420ae"
   ]
  }
 }
