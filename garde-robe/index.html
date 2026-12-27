@@ -213,7 +213,7 @@ summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:
 @media(max-width:480px){.f{grid-template-columns:minmax(0,1fr)}.board{padding:12px;gap:8px}.grid{grid-template-columns:1fr 1fr;gap:14px}}
 
 #syK{display:block;width:100%;height:48px;font:inherit;font-size:16px;padding:8px 12px;margin:12px 0;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}.ty{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.ty button{padding:8px 4px;min-height:52px;font-size:14px;line-height:1.2;border-radius:14px}.ty button[aria-pressed=true]{background:var(--act);color:var(--on)}#syT:empty,#bs:empty{display:none}textarea{display:block;width:100%;font:inherit;font-size:16px;padding:10px 12px;margin:10px 0;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink)}.log span,.it b,.set h3{overflow-wrap:anywhere}</style>
-</head><body><header class="band"><div class="in"><h1>Ma garde-robe</h1><button id="ver" aria-label="Voir la version">Version 43</button>
+</head><body><header class="band"><div class="in"><h1>Ma garde-robe</h1><button id="ver" aria-label="Voir la version">Version 44</button>
 <nav><button id="nT" aria-current="true">Tenue</button><button id="nG">Agenda</button><button id="nA">Habits</button><button id="nY">Idées</button></nav></div></header>
 <main class="band"><div class="in">
 <div id="cpA" class="step" hidden><h3>Ici, c'est une copie à part</h3><p class="note">Cette page dans Claude ne suit pas ton téléphone. Pour voir la même chose partout, ouvre toujours ton appli.</p><a class="btn" target="_blank" rel="noopener" href="https://owenfreerider-stack.github.io/monfilsport/garde-robe/">Ouvrir mon appli</a></div><div id="maj" class="step" role="status" hidden></div>
@@ -289,7 +289,7 @@ summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:
 <div class="row"><button class="p" id="sv">Enregistrer</button><button type="button" id="dl" hidden>Supprimer</button></div>
 </form></dialog>
 <script>{
-const VER={"n": 43, "d": "2026-12-27T10:45", "t": ["« Noter des tenues » : réponds J'aime, Bof ou Non, et l'appli apprend tes goûts.", "Quand tu composes une tenue, l'appli te dit si les couleurs vont ensemble et propose mieux si besoin.", "Tes tenues notées sont dans Idées, « Mon style »."]};const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const VER={"n": 44, "d": "2026-12-27T11:40", "t": ["Tes trois vestes sont là : la parka The North Face, la doudoune Uniqlo et la veste de pluie Quest.", "L'appli choisit la veste selon le froid, la pluie ou la neige."]};const $=i=>document.getElementById(i),E=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
 const CAT={haut:'Haut',pull:'Pull, sweat',veste:'Pull zippé',bas:'Bas',robe:'Robe, combinaison',chaussures:'Chaussures',accessoire:'Accessoire'};
 // type : [libellé, place dans la tenue, météo de départ, occasions de départ]
 const FD=['froid','doux'],DC=['doux','chaud'],T3=['froid','doux','chaud'],CT=['casual','etudiant','travail'],SP=['sport'];
@@ -691,7 +691,7 @@ $('val').onclick=async()=>{const p=wears.find(w=>w.id==wid()),L=look.map(i=>i.id
 const veille=d=>{const p=plus(d,-1);return wears.find(w=>w.id==p)||late.find(w=>w.id==p)};
 // La veste qui va le mieux : le froid, la pluie, puis la journée et la couleur
 function mans(d,L,md){const w=wOf(d),x=WX[d],m=val('o')[0],id=x?(x.b<4?3:x.b<11?2:1):w=='froid'?2:1,top=L.find(i=>i.cat=='pull'||i.cat=='veste')||L.find(i=>i.cat=='haut');
- return items.filter(i=>i.cat=='manteau'&&(i.occ||[]).length&&(i.when||[]).includes(w)).map(i=>{const o=i.occ;let s=-Math.abs((i.chd||2)-id)*1.6+(o.includes(m)?1.2:0)+(lkOf(i)-2)*.5;if(x?.r)s+=i.pl?4:-3;if(o.length==1&&o[0]=='ski')s+=m=='ski'?8:-20;if(md=='chic')s+=o.includes('habille')?2.5:o.includes('match')?-1:0;if(top)s+=har(tr(i).k,tr(top).k)*.8;return[i,s]}).sort((a,b)=>b[1]-a[1]||(a[0].id<b[0].id?-1:1)).map(x=>x[0])}
+ return items.filter(i=>i.cat=='manteau'&&(i.occ||[]).length&&(i.when||[]).includes(w)).map(i=>{const o=i.occ;let s=-Math.abs((i.chd||2)-id)*1.6+(o.includes(m)?1.2:0)+(lkOf(i)-2)*.5;if(x?.r)s+=x.s?(i.pl?.6:0):i.pl?4:-3;else if(i.pl&&(i.chd||2)<2)s-=2;if(o.length==1&&o[0]=='ski')s+=m=='ski'?8:-20;if(md=='chic')s+=o.includes('habille')?2.5:o.includes('match')?-1:0;if(top)s+=har(tr(i).k,tr(top).k)*.8;return[i,s]}).sort((a,b)=>b[1]-a[1]||(a[0].id<b[0].id?-1:1)).map(x=>x[0])}
 function drawMan(){const el=$('man'),w=wears.find(w=>w.id==wid()),L=look,x=WX[jd];if(L.length<2||wOf(jd)=='chaud'){el.innerHTML=$('manH').innerHTML='';return}
  const M=mans(jd,L,mood);if(!M.length){let no='';try{no=localStorage.noMan}catch{}el.innerHTML='';$('manH').innerHTML=items.some(i=>i.cat=='manteau')||no||!cold()?'':`<div class="step" style="margin:28px 0 0"><h3>Il manque tes vestes d'hiver</h3><p class="note">Ajoute-les, et l'appli choisira selon le froid, la pluie ou la neige.</p><div class="row"><button data-am="1">Ajouter une veste</button><button data-am="">Plus tard</button></div></div>`;return}
  $('manH').innerHTML='';const c=M.find(i=>i.id==w?.co)||M[0],why=[x?.r?(x.s?'il neige':'il pleut'):'',c.pl?'imperméable':'',['','légère','chaude','très chaude'][c.chd||2]].filter(Boolean).join(', ');
