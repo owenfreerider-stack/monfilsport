@@ -169,7 +169,7 @@
   ]
  },
  "62946": {
-  "at": 1798437952.7894332,
+  "at": 1798467160.730792,
   "races": [
    {
     "date": "2027-01-15T11:30:00Z",
@@ -195,7 +195,7 @@
   ]
  },
  "62889": {
-  "at": 1798437956.7144594,
+  "at": 1798467164.5551097,
   "races": [
    {
     "date": "2027-01-15T10:00:00Z",
@@ -241,27 +241,27 @@
  },
  "_podium": {
   "Hommes": {
-   "rid": "131715",
-   "date": "2026-12-23T16:45:00Z",
-   "label": "Slalom · Madonna di Campiglio",
+   "rid": "131838",
+   "date": "2026-12-28T10:30:00Z",
+   "label": "Descente · Bormio",
    "podium": [
     {
      "rank": 1,
-     "name": "Paco Rassat",
-     "nat": "FRA",
-     "time": "1:40.47"
+     "name": "Marco Odermatt",
+     "nat": "SUI",
+     "time": "1:53.24"
     },
     {
      "rank": 2,
-     "name": "Lucas Pinheiro Braathen",
-     "nat": "BRA",
-     "time": "+0.43"
+     "name": "Cameron Alexander",
+     "nat": "CAN",
+     "time": "+0.33"
     },
     {
      "rank": 3,
-     "name": "Tanguy Nef",
+     "name": "Alexis Monney",
      "nat": "SUI",
-     "time": "+1.05"
+     "time": "+0.50"
     }
    ]
   },
