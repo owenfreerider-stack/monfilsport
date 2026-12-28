@@ -1,33 +1,29 @@
 {
  "bayern": {
-  "text": "Le Bayern étudie un prêt hivernal de Marcus Rashford, dont Lothar Matthäus soutient le transfert ; Manchester United ferme toutefois la porte à un départ. Les vacances au Japon d'Alphonso Davies et Hiroki Ito les préparent à la seconde partie de saison. Le Bayern serait prêt à investir 120 M€ pour Rio Ngumoha si Liverpool ne le prolonge pas.",
-  "at": "2026-12-28T19:56:37Z",
-  "key": "df43f6e4ab",
-  "n": 9,
+  "text": "Marcus Rashford, très en vue face à Nottingham (2-0) et buteur pour la première fois depuis la Coupe du monde, fait l'objet de rumeurs le liant au Bayern, que Matthäus soutient. Sacha Boey pourrait quitter le Bayern pour Galatasaray contre environ 5 millions d'euros. Le Bayern serait prêt à investir 120 millions d'euros pour Rio Ngumoha si Liverpool ne le prolonge pas.",
+  "at": "2026-12-28T21:49:47Z",
+  "key": "da71785662",
+  "n": 8,
   "ids": [
+   "bayern-9f10972d35",
    "bayern-e16d767d6a",
    "bayern-8975d7e257",
    "bayern-a4b829ac63",
-   "bayern-da710ea62b",
-   "bayern-df8786b6e0",
-   "bayern-9efdf3d8c3",
+   "bayern-f5d00c49db",
    "bayern-812e85deeb",
    "bayern-209dc03951",
    "bayern-8192c1b1d6"
   ]
  },
  "spurs": {
-  "text": "De Zerbi affirme avoir confiance dans le maintien de Gallagher et Bergvall malgré leur faible temps de jeu. Tottenham accélère pour Samu Omorodion, sa cible numéro un en attaque, et relance son intérêt pour Cody Gakpo avant le mercato d'hiver.",
-  "at": "2026-12-28T19:56:37Z",
-  "key": "2fe8828341",
-  "n": 7,
+  "text": "De Zerbi juge Marmoush en-deçà de ses qualités et veut garder Gallagher et Bergvall malgré leur peu de temps de jeu. Pochettino voudrait attirer Conor Gallagher à Manchester United en janvier, Tottenham réclamant 35 millions. Tottenham affronte Brighton mardi 29 décembre à 19h30.",
+  "at": "2026-12-28T21:49:47Z",
+  "key": "fee3d4ef0d",
+  "n": 4,
   "ids": [
    "spurs-1e7ad46876",
-   "spurs-7a96def2c6",
-   "spurs-2857f0179b",
-   "spurs-82ea78ce0d",
    "spurs-a0da79897c",
-   "spurs-75a92234f4",
+   "spurs-a944a5172d",
    "spurs-552f4ee917"
   ]
  },
@@ -42,13 +38,13 @@
   ]
  },
  "palace": {
-  "text": "Le rédacteur de BBC Sport Phil McNulty livre son bilan à mi-saison de la Premier League, Arsenal, champion en titre, dominant le classement devant Manchester City. Côté Crystal Palace, l'ancien défenseur Jamie Carragher a été interrogé à la cantine du centre d'entraînement de Dowman, dans le Hertfordshire, et ses propos sur les problèmes d'Arteta sont jugés crédibles.",
-  "at": "2026-12-28T17:00:37Z",
-  "key": "33bf25264f",
+  "text": "Crystal Palace prépare le mercato hivernal de janvier 2027 et doit identifier ses priorités, notamment en défense. Le rapport semestriel de Phil McNulty (BBC Sport) fait le point sur chaque équipe de Premier League, Arsenal, champion en titre, étant en tête devant Manchester City.",
+  "at": "2026-12-28T21:49:47Z",
+  "key": "25ee08409a",
   "n": 2,
   "ids": [
-   "palace-a0da79897c",
-   "palace-e8d14b4ac7"
+   "palace-b86f62bb92",
+   "palace-a0da79897c"
   ]
  },
  "nl": {
@@ -59,6 +55,30 @@
   "ids": [
    "nl-e97bfe5168",
    "nl-b4e63dd372"
+  ]
+ },
+ "ski": {
+  "text": "Loïc Meillard, champion olympique et triple médaillé en 2026, affirme qu'il n'y a rien de plus beau que de passer du temps en famille. Emy Charbonnier, originaire des Hautes-Alpes, figure sur la liste des départs du dernier slalom géant de l'année en Coupe du monde.",
+  "at": "2026-12-28T21:49:47Z",
+  "key": "a539f7a13c",
+  "n": 2,
+  "ids": [
+   "ski-55bbf8782f",
+   "ski-53071af152"
+  ]
+ },
+ "stuttgart": {
+  "text": "Stiller prend une décision après la séparation de son conseiller. Florian Hellstern obtient un nouvel entraîneur. Le reste des actualités concerne Stuttgart en général : terrains de jeux, courses automobiles, points de collecte pour sapins de Noël et un concert de Philipp Poisel à l'opéra.",
+  "at": "2026-12-28T21:49:47Z",
+  "key": "78deb382bb",
+  "n": 6,
+  "ids": [
+   "stuttgart-6d978b9814",
+   "stuttgart-75bab554b9",
+   "stuttgart-41f3cd3f85",
+   "stuttgart-cf66895cc9",
+   "stuttgart-a962259b71",
+   "stuttgart-653fc8ae1a"
   ]
  }
 }
