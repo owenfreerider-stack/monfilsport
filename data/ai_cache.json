@@ -10316,7 +10316,7 @@
   "drop": 1
  },
  "f21971c5ce36": {
-  "at": "2026-12-23",
+  "at": "2026-12-28",
   "b": 2,
   "drop": 1
  },
@@ -14677,9 +14677,8 @@
   "drop": 1
  },
  "bcb324b11768": {
-  "at": "2026-12-26",
-  "b": 1,
-  "light": 1,
+  "at": "2026-12-28",
+  "b": 2,
   "drop": 1
  },
  "01f9c2c6fb2c": {
@@ -15657,10 +15656,10 @@
   "drop": 1
  },
  "79f19011dba4": {
-  "at": "2026-12-27",
-  "b": 1,
-  "t": "Bayern 2026 : entre titres et dramatiques revers, une saison en montagnes russes",
-  "s": "Le Kicker dresse le bilan d'une année 2026 mouvementée pour le Bayern, marquée par de grands titres mais aussi par plusieurs drames. Le journaliste Mario Krischel retrace ces douze mois qu'il décrit comme une véritable succession de hauts et de bas. Le club s'est ainsi illustré tout en connaissant des déceptions notables."
+  "at": "2026-12-28",
+  "b": 2,
+  "t": "Titres, drames et une saison en montagnes russes pour le Bayern en 2026",
+  "s": "Selon le kicker, l'année 2026 du Bayern n'a rien eu d'ordinaire : de grands titres se sont mêlés à de gros moments de doute. Le reporter Mario Krischel revient sur ces douze mois, décrits comme une véritable course d'accélérations et de chutes. L'article n'apporte toutefois pas de détails chiffrés sur les trophées remportés."
  },
  "576d8787f170": {
   "at": "2026-12-27",
@@ -16297,7 +16296,8 @@
  "52a29a6c850c": {
   "at": "2026-12-28",
   "b": 2,
-  "drop": 1
+  "t": "Titres, drames et une saison en montagnes russes pour le Bayern en 2026",
+  "s": "Selon le kicker, l'année 2026 du Bayern n'a rien eu d'ordinaire : de grands titres se sont mêlés à de gros moments de doute. Le reporter Mario Krischel revient sur ces douze mois, décrits comme une véritable course d'accélérations et de chutes. L'article n'apporte toutefois pas de détails chiffrés sur les trophées remportés."
  },
  "d7d9e2631d33": {
   "at": "2026-12-28",
@@ -16642,9 +16642,10 @@
  },
  "1d461fd87c45": {
   "at": "2026-12-28",
-  "b": 1,
-  "t": "Marco Silva prêt à affronter le Sporting, quel que soit son système",
-  "s": "L'entraîneur de Benfica, Marco Silva, affirme que son équipe est prête pour le derby de Lisbonne contre le Sporting, qu'il aligne trois défenseurs centraux ou une défense à quatre. Il souligne la puissance physique et la qualité technique des milieux adverses, et s'attend à une rencontre partagée où les duels individuels seront décisifs. Le match se joue à la Luz le lundi 28 décembre, veille du derby présenté comme le plus grand du football portugais."
+  "b": 2,
+  "t": "Marco Silva assure que Benfica est prêt pour le derby face au Sporting",
+  "s": "Marco Silva affirme que Benfica est prêt à affronter le Sporting, quel que soit le système choisi par son voisin, à trois défenseurs centraux ou à quatre. L'entraîneur attend un derby de Lisbonne où les duels individuels seront déterminants, au stade de la Luz, et il évoque la puissance physique des milieux adverses.",
+  "m": 3
  },
  "e5ffb66b387f": {
   "at": "2026-12-28",
@@ -16713,5 +16714,75 @@
   "t": "Les joueurs du Bayern poussent la chansonnette pour Noël, Kimmich et Kane en tête",
   "s": "Pour les fêtes de fin d'année, les joueurs du FC Bayern ont surpris lors d'un shooting photo de Noël en entonnant « Jingle Bells », avec notamment Joshua Kimmich et Harry Kane. Le journal Tz rappelle que l'équipe des années 1960 et 1970, emmenée par Franz Beckenbauer, avait déjà enregistré des disques, dont le titre « Gute Freunde kann niemand trennen » qui s'était classé 31e des charts allemands. L'information concerne l'équipe première masculine actuelle.",
   "m": 2
+ },
+ "2b7a4e3cb105": {
+  "at": "2026-12-28",
+  "b": 2,
+  "t": "Le Bayern Munich fête la première année d'Ismaël Saibari au club",
+  "s": "Le Bayern Munich a marqué le premier anniversaire de l'arrivée d'Ismaël Saibari, accompagné d'une photo du milieu offensif marocain. Le club exprime son souhait de vivre de nouveaux moments avec le joueur en 2027, alors qu'il entame sa deuxième saison sous les couleurs bavaroises.",
+  "m": 2
+ },
+ "1ebb74703d57": {
+  "at": "2026-12-28",
+  "b": 2,
+  "t": "Le Bayern Munich fête la première année d'Ismaël Saibari au club",
+  "s": "Le Bayern Munich a marqué le premier anniversaire de l'arrivée d'Ismaël Saibari, accompagné d'une photo du milieu offensif marocain. Le club exprime son souhait de vivre de nouveaux moments avec le joueur en 2027, alors qu'il entame sa deuxième saison sous les couleurs bavaroises.",
+  "m": 2
+ },
+ "733a24629ac9": {
+  "at": "2026-12-28",
+  "b": 2,
+  "drop": 1
+ },
+ "0f2c8e1a72eb": {
+  "at": "2026-12-28",
+  "b": 2,
+  "drop": 1
+ },
+ "28d6eacf927f": {
+  "at": "2026-12-28",
+  "b": 2,
+  "drop": 1
+ },
+ "dbe7790a6874": {
+  "at": "2026-12-28",
+  "b": 2,
+  "t": "Marco Silva assure que Benfica est prêt pour le derby face au Sporting",
+  "s": "Marco Silva affirme que Benfica est prêt à affronter le Sporting, quel que soit le système choisi par son voisin, à trois défenseurs centraux ou à quatre. L'entraîneur attend un derby de Lisbonne où les duels individuels seront déterminants, au stade de la Luz, et il évoque la puissance physique des milieux adverses.",
+  "m": 3
+ },
+ "c8c72dbf1229": {
+  "at": "2026-12-28",
+  "b": 2,
+  "t": "Marco Silva assure que Benfica est prêt pour le derby face au Sporting",
+  "s": "Marco Silva affirme que Benfica est prêt à affronter le Sporting, quel que soit le système choisi par son voisin, à trois défenseurs centraux ou à quatre. L'entraîneur attend un derby de Lisbonne où les duels individuels seront déterminants, au stade de la Luz, et il évoque la puissance physique des milieux adverses.",
+  "m": 3
+ },
+ "8db7b0bcbdb5": {
+  "at": "2026-12-28",
+  "b": 2,
+  "drop": 1
+ },
+ "57d0b895f7a1": {
+  "at": "2026-12-28",
+  "b": 2,
+  "drop": 1
+ },
+ "baf39c214c82": {
+  "at": "2026-12-28",
+  "b": 1,
+  "t": "Marcus Rashford serait prêt à rejoindre le Bayern Munich cet hiver",
+  "s": "Le Bayern Munich s'intéresse à l'attaquant de Manchester United Marcus Rashford, 29 ans, qui n'a disputé que 8 matchs de Premier League cette saison. Selon le journaliste Fabrizio Romano, l'international anglais se montre ouvert à l'idée de rejoindre le champion d'Allemagne en titre lors du mercato d'hiver. Il s'agit pour l'instant d'une information de presse, sans accord confirmé entre les clubs."
+ },
+ "d218704c6843": {
+  "at": "2026-12-28",
+  "b": 1,
+  "light": 1
+ },
+ "6c1f429c50d5": {
+  "at": "2026-12-28",
+  "b": 1,
+  "light": 1,
+  "drop": 1
  }
 }
