@@ -17,39 +17,41 @@
   ]
  },
  "spurs": {
-  "text": "Tonali et Kudus sont absents face à Brighton, Maddison étant remplaçant. Côté mercato, Tottenham relance son intérêt pour Cody Gakpo et fait d'Samu Aghehowa sa priorité offensive, malgré un prix proche de 100 M€. Alfie Dorrington pourrait quitter le club en janvier.",
-  "at": "2026-12-29T19:57:57Z",
-  "key": "0f48f45c23",
-  "n": 6,
+  "text": "Tonali et Kudus absents face à Brighton, Maddison sur le banc. Tottenham viserait Aghehowa (environ 100 M€) et pourrait activer la clause de 35 M€ de Roberto Fernández en janvier. Dorrington pourrait quitter le club, Hibernian et Sheffield Wednesday étant intéressés.",
+  "at": "2026-12-29T21:49:03Z",
+  "key": "b4ac40fe9d",
+  "n": 5,
   "ids": [
    "spurs-11e040495d",
    "spurs-1a39c21d10",
    "spurs-0803591708",
    "spurs-4838d88c29",
-   "spurs-a5a431b965",
-   "spurs-ed83574b8a"
+   "spurs-a5a431b965"
   ]
  },
  "benfica": {
-  "text": "Porto a écoulé tous ses billets pour le classique contre Benfica en Allianz Cup, prévu le 5 janvier à 20h15. Monza a ouvert des discussions avec Benfica pour le défenseur João Fonseca, sans accord annoncé. NEC Nijmegen a recruté Christian Titz, qui affrontera Benfica le 21 janvier.",
-  "at": "2026-12-29T19:57:57Z",
-  "key": "4ba9442d35",
-  "n": 4,
+  "text": "Avant le derby contre le Sporting, la PSP a interpellé deux supporters de Benfica pour résistance et coaction, et un policier a été blessé. Monza discute avec Benfica pour João Fonseca, et Dodi Lukebakio figure parmi les candidats à un transfert. NEC Nijmegen a recruté Christian Titz, qui affrontera Benfica le 21 janvier.",
+  "at": "2026-12-29T21:49:03Z",
+  "key": "817efb1692",
+  "n": 7,
   "ids": [
-   "benfica-1be01799b0",
+   "benfica-433708b3ac",
+   "benfica-9e138102aa",
    "benfica-06c452c885",
+   "benfica-eec9343fc3",
+   "benfica-556cc981a6",
    "benfica-ab7ee3de34",
    "benfica-fc0265c7c7"
   ]
  },
  "ski": {
-  "text": "Marco Odermatt a remporté la descente de Bormio, une revanche après ses déceptions aux JO 2026. Franjo von Allmen, toujours sans podium cet hiver, a rasé sa moustache avant le super-G. Chez les dames à Gosau, Wendy Holdener a de nouveau été éliminée en slalom.",
-  "at": "2026-12-29T19:57:57Z",
-  "key": "141a958707",
+  "text": "Marco Odermatt remporte la descente de Bormio, sa revanche après une saison décevante aux JO 2026. Wendy Holdener éliminée à nouveau en slalom à Gosau. Franjo von Allmen, toujours sans podium cet hiver, s'est rasé la moustache avant le super-G de Bormio.",
+  "at": "2026-12-29T21:49:03Z",
+  "key": "2fdd627719",
   "n": 4,
   "ids": [
+   "ski-6c63aff4fe",
    "ski-73e37c98dc",
-   "ski-0be644c765",
    "ski-69c5d54e73",
    "ski-85bd5fc0aa"
   ]
@@ -78,13 +80,23 @@
   ]
  },
  "palace": {
-  "text": "Jean-Philippe Mateta manque toujours à l'appel pour Crystal Palace, Thomas Frank préparant le déplacement à Bournemouth prévu le 30 décembre. Selon PenseBet, Crystal Palace suit de près l'attaquant turc Baris Alper Yilmaz, mais il ne s'agit que d'une rumeur.",
-  "at": "2026-12-29T19:57:57Z",
-  "key": "acbf4ce841",
+  "text": "Arsenal obtient un nouveau verdict dans la controverse sur les buts de Crystal Palace, qualifiée de « scandaleuse ». Selon PenseBet, Palace suivrait de près l'attaquant turc Baris Alper Yilmaz, mais il ne s'agit que d'une rumeur sans montant ni durée de contrat précisés.",
+  "at": "2026-12-29T21:49:03Z",
+  "key": "f9d62a20d7",
   "n": 2,
   "ids": [
-   "palace-38ea806e98",
-   "palace-635b4dd1fd"
+   "palace-b6f4ac66a6",
+   "palace-38ea806e98"
+  ]
+ },
+ "nl": {
+  "text": "Le HCD est éliminé en play-off après une troisième défaite, une première dans le championnat. Le procès du HCD entre dans son 3e jour : acquittement, mais le chaos revient.",
+  "at": "2026-12-29T21:49:03Z",
+  "key": "8a16cf706b",
+  "n": 2,
+  "ids": [
+   "nl-840ecdec81",
+   "nl-097295fe06"
   ]
  }
 }

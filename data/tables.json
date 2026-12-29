@@ -2,7 +2,7 @@
  "bundesliga": {
   "name": "Bundesliga",
   "sport": "foot",
-  "updated": "2026-12-29T20:52:31Z",
+  "updated": "2026-12-29T21:48:51Z",
   "rows": [
    {
     "rank": 1,
@@ -243,7 +243,7 @@
  "premier": {
   "name": "Premier League",
   "sport": "foot",
-  "updated": "2026-12-29T20:52:31Z",
+  "updated": "2026-12-29T21:48:51Z",
   "rows": [
    {
     "rank": 1,
@@ -260,6 +260,19 @@
    },
    {
     "rank": 2,
+    "team": "Brighton & Hove Albion",
+    "short": "BHA",
+    "gp": 18,
+    "w": 10,
+    "d": 4,
+    "l": 4,
+    "gd": 25,
+    "pts": 34,
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+    "club": ""
+   },
+   {
+    "rank": 3,
     "team": "Manchester City",
     "short": "MNC",
     "gp": 17,
@@ -272,20 +285,20 @@
     "club": ""
    },
    {
-    "rank": 3,
-    "team": "Brighton & Hove Albion",
-    "short": "BHA",
-    "gp": 17,
-    "w": 10,
-    "d": 3,
+    "rank": 4,
+    "team": "Leeds United",
+    "short": "LEE",
+    "gp": 18,
+    "w": 8,
+    "d": 6,
     "l": 4,
-    "gd": 25,
-    "pts": 33,
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+    "gd": 13,
+    "pts": 30,
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "club": ""
    },
    {
-    "rank": 4,
+    "rank": 5,
     "team": "Liverpool",
     "short": "LIV",
     "gp": 17,
@@ -298,7 +311,7 @@
     "club": ""
    },
    {
-    "rank": 5,
+    "rank": 6,
     "team": "Aston Villa",
     "short": "AVL",
     "gp": 17,
@@ -308,19 +321,6 @@
     "gd": 8,
     "pts": 28,
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
-    "club": ""
-   },
-   {
-    "rank": 6,
-    "team": "Leeds United",
-    "short": "LEE",
-    "gp": 17,
-    "w": 7,
-    "d": 6,
-    "l": 4,
-    "gd": 8,
-    "pts": 27,
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "club": ""
    },
    {
@@ -351,19 +351,6 @@
    },
    {
     "rank": 9,
-    "team": "Hull City",
-    "short": "HUL",
-    "gp": 17,
-    "w": 6,
-    "d": 7,
-    "l": 4,
-    "gd": 6,
-    "pts": 25,
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
-    "club": ""
-   },
-   {
-    "rank": 10,
     "team": "Newcastle United",
     "short": "NEW",
     "gp": 17,
@@ -376,15 +363,28 @@
     "club": ""
    },
    {
+    "rank": 10,
+    "team": "Hull City",
+    "short": "HUL",
+    "gp": 18,
+    "w": 6,
+    "d": 7,
+    "l": 5,
+    "gd": 1,
+    "pts": 25,
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+    "club": ""
+   },
+   {
     "rank": 11,
     "team": "Tottenham Hotspur",
     "short": "TOT",
-    "gp": 17,
+    "gp": 18,
     "w": 6,
-    "d": 5,
+    "d": 6,
     "l": 6,
     "gd": 1,
-    "pts": 23,
+    "pts": 24,
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
     "club": "spurs"
    },
@@ -510,7 +510,7 @@
  "liga_pt": {
   "name": "Liga Portugal",
   "sport": "foot",
-  "updated": "2026-12-29T20:52:31Z",
+  "updated": "2026-12-29T21:48:51Z",
   "rows": [
    {
     "rank": 1,
@@ -751,7 +751,7 @@
  "nl": {
   "name": "National League",
   "sport": "hockey",
-  "updated": "2026-12-29T20:52:31Z",
+  "updated": "2026-12-29T21:48:51Z",
   "rows": [
    {
     "rank": 1,
@@ -996,7 +996,7 @@
  "challenge": {
   "name": "Challenge League",
   "sport": "foot",
-  "updated": "2026-12-29T20:52:31Z",
+  "updated": "2026-12-29T21:48:51Z",
   "rows": [
    {
     "team": "Lausanne Ouchy",
@@ -1596,7 +1596,7 @@
   "info": "Après 15 courses sur 42 (dernière le 29.12.)",
   "name": "Coupe du monde · Hommes",
   "sport": "ski",
-  "updated": "2026-12-29T20:52:31Z"
+  "updated": "2026-12-29T21:48:51Z"
  },
  "ski_W": {
   "disc": {
@@ -2064,12 +2064,12 @@
   "info": "Après 12 courses sur 37 (dernière le 29.12.)",
   "name": "Coupe du monde · Femmes",
   "sport": "ski",
-  "updated": "2026-12-29T20:52:31Z"
+  "updated": "2026-12-29T21:48:51Z"
  },
  "ucl": {
   "name": "Ligue des champions",
   "sport": "foot",
-  "updated": "2026-12-29T20:52:31Z",
+  "updated": "2026-12-29T21:48:51Z",
   "rows": [
    {
     "rank": 1,
@@ -2544,7 +2544,7 @@
  "uel": {
   "name": "Ligue Europa",
   "sport": "foot",
-  "updated": "2026-12-29T20:52:31Z",
+  "updated": "2026-12-29T21:48:51Z",
   "rows": [
    {
     "rank": 1,

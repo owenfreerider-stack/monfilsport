@@ -570,28 +570,28 @@
  "spurs": {
   "last": {
    "date": "2026-12-29",
-   "opp": "Brighton and Hove Albion",
+   "opp": "Brighton & Hove Albion",
    "home": true,
    "score": "1-1",
    "result": "N",
    "comp": "Premier League"
   },
-  "next": {
-   "date": "2026-12-29T19:30:00Z",
-   "opp": "Brighton & Hove Albion",
-   "home": true,
-   "comp": "Premier League",
-   "tv": "Canal+",
-   "id": "2494174"
-  },
   "form": [
    "N",
-   "N",
    "D",
    "D",
-   "V"
+   "V",
+   "N"
   ],
   "results": [
+   {
+    "date": "2026-12-29T19:30:00Z",
+    "opp": "Brighton & Hove Albion",
+    "home": true,
+    "comp": "Premier League",
+    "score": "1-1",
+    "result": "N"
+   },
    {
     "date": "2026-12-26T15:00:00Z",
     "opp": "AFC Bournemouth",
@@ -679,24 +679,9 @@
     "comp": "Premier League",
     "score": "3-1",
     "result": "V"
-   },
-   {
-    "date": "2026-10-10T16:30:00Z",
-    "opp": "Manchester United",
-    "home": false,
-    "comp": "Premier League",
-    "score": "1-1",
-    "result": "N"
    }
   ],
   "fixtures": [
-   {
-    "date": "2026-12-29T19:30:00Z",
-    "opp": "Brighton & Hove Albion",
-    "home": true,
-    "comp": "Premier League",
-    "tv": "Canal+"
-   },
    {
     "date": "2027-01-03T16:30:00Z",
     "opp": "Manchester City",
@@ -745,15 +730,29 @@
     "home": false,
     "comp": "Premier League",
     "tv": "Canal+"
+   },
+   {
+    "date": "2027-02-10T20:15:00Z",
+    "opp": "Manchester City",
+    "home": true,
+    "comp": "Premier League",
+    "tv": "Canal+"
    }
-  ]
+  ],
+  "next": {
+   "date": "2027-01-03T16:30:00Z",
+   "opp": "Manchester City",
+   "home": false,
+   "comp": "Premier League",
+   "tv": "Canal+"
+  }
  },
  "benfica": {
   "last": {
-   "date": "2026-12-21",
-   "opp": "Rio Ave",
-   "home": false,
-   "score": "5-2",
+   "date": "2026-12-29",
+   "opp": "Sporting CP",
+   "home": true,
+   "score": "2-1",
    "result": "V",
    "comp": "Liga Portugal"
   },
@@ -1295,15 +1294,6 @@
    "id": "2654658",
    "tv": "blue Sport"
   },
-  "fixtures": [
-   {
-    "date": "2027-01-22T19:15:00Z",
-    "opp": "Aarau",
-    "home": true,
-    "comp": "Challenge League",
-    "tv": "blue Sport"
-   }
-  ],
   "results": [
    {
     "date": "2026-12-18",
