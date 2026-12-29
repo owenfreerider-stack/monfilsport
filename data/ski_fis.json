@@ -254,27 +254,27 @@
    ]
   },
   "Femmes": {
-   "rid": "131608",
-   "date": "2026-12-28T09:00:00Z",
-   "label": "Géant · Gosau",
+   "rid": "131609",
+   "date": "2026-12-29T09:00:00Z",
+   "label": "Slalom · Gosau",
    "podium": [
     {
      "rank": 1,
-     "name": "Zrinka Ljutic",
-     "nat": "CRO",
-     "time": "2:14.31"
+     "name": "Mikaela Shiffrin",
+     "nat": "USA",
+     "time": "1:50.69"
     },
     {
      "rank": 2,
-     "name": "Alice Robinson",
-     "nat": "NZL",
-     "time": "+0.23"
+     "name": "Paula Moltzan",
+     "nat": "USA",
+     "time": "+0.66"
     },
     {
      "rank": 3,
-     "name": "Vanessa Kasper",
-     "nat": "SUI",
-     "time": "+0.43"
+     "name": "Zrinka Ljutic",
+     "nat": "CRO",
+     "time": "+0.73"
     }
    ]
   }

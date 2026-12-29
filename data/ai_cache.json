@@ -12045,8 +12045,8 @@
   "drop": 1
  },
  "3868408d506d": {
-  "at": "2026-12-27",
-  "b": 4,
+  "at": "2026-12-29",
+  "b": 2,
   "drop": 1
  },
  "a1036fa5b129": {
@@ -12467,7 +12467,7 @@
   "drop": 1
  },
  "c5e3adfa52eb": {
-  "at": "2026-12-27",
+  "at": "2026-12-29",
   "b": 4,
   "drop": 1
  },
@@ -13148,9 +13148,10 @@
   "drop": 1
  },
  "51d93e96d1a0": {
-  "at": "2026-12-28",
-  "b": 4,
-  "drop": 1
+  "at": "2026-12-29",
+  "b": 2,
+  "t": "Franjo von Allmen rase sa moustache, lassé de ne pas monter sur le podium cet hiver",
+  "s": "Franjo von Allmen, toujours sans podium cet hiver, en a assez et a décidé de raser sa moustache. Un extrait de 24 Heures évoque les rituels précompétition et les petites habitudes des skieurs, sans lien direct avec cette décision. L'information reste limitée à ce seul élément."
  },
  "bdcf5199b732": {
   "at": "2026-12-28",
@@ -14479,9 +14480,9 @@
  },
  "84e864a9aa2c": {
   "at": "2026-12-29",
-  "b": 1,
-  "t": "Franjo von Allmen, toujours sans podium cet hiver, rase sa moustache",
-  "s": "Franjo von Allmen n'est toujours pas monté sur le podium cet hiver et en a assez. Le skieur suisse a décidé de raser sa moustache, selon le titre de Blick. Les extraits ne donnent pas davantage de détails."
+  "b": 2,
+  "t": "Franjo von Allmen rase sa moustache, lassé de ne pas monter sur le podium cet hiver",
+  "s": "Franjo von Allmen, toujours sans podium cet hiver, en a assez et a décidé de raser sa moustache. Un extrait de 24 Heures évoque les rituels précompétition et les petites habitudes des skieurs, sans lien direct avec cette décision. L'information reste limitée à ce seul élément."
  },
  "49532a1ba2b4": {
   "at": "2026-12-29",
@@ -14508,8 +14509,7 @@
  },
  "de758458be9b": {
   "at": "2026-12-29",
-  "b": 1,
-  "light": 1,
+  "b": 4,
   "drop": 1
  },
  "aec942a0da08": {
@@ -14525,11 +14525,83 @@
  },
  "cbd0b50f0c9a": {
   "at": "2026-12-29",
+  "b": 2,
+  "drop": 1
+ },
+ "1b91e10a7c51": {
+  "at": "2026-12-29",
   "b": 1,
   "light": 1,
   "drop": 1
  },
- "1b91e10a7c51": {
+ "39a4370a29e9": {
+  "at": "2026-12-29",
+  "b": 2,
+  "t": "Le Bayern Munich en tête du classement annuel de la Bundesliga 2026, Fribourg devant Stuttgart",
+  "s": "Le FC Bayern termine l'année 2026 en tête du classement de la Bundesliga, selon la table annuelle publiée par Kicker. Vingt et une équipes ont disputé le championnat cette année, et le SV Elversberg a dépassé plusieurs clubs ayant joué davantage de matches. Fribourg se classe juste devant le VfB Stuttgart."
+ },
+ "672e15fae9e2": {
+  "at": "2026-12-29",
+  "b": 2,
+  "t": "Le Bayern Munich en tête du classement annuel de la Bundesliga 2026, Fribourg devant Stuttgart",
+  "s": "Le FC Bayern termine l'année 2026 en tête du classement de la Bundesliga, selon la table annuelle publiée par Kicker. Vingt et une équipes ont disputé le championnat cette année, et le SV Elversberg a dépassé plusieurs clubs ayant joué davantage de matches. Fribourg se classe juste devant le VfB Stuttgart."
+ },
+ "d32ad03379a7": {
+  "at": "2026-12-29",
+  "b": 1,
+  "t": "Tottenham pourrait mettre fin au contrat de Mykhailo Mudryk, selon un expert des transferts",
+  "s": "Un expert des transferts a donné son avis sur une éventuelle résiliation du contrat de Mykhailo Mudryk par Tottenham. Selon l'extrait disponible, il s'agit d'une information rapportée par Football Insider, sans montant ni durée de contrat précisés."
+ },
+ "4b369650f627": {
+  "at": "2026-12-29",
+  "b": 1,
+  "drop": 1
+ },
+ "a3a9af44b8d8": {
+  "at": "2026-12-29",
+  "b": 4,
+  "drop": 1
+ },
+ "dba8bb00ab17": {
+  "at": "2026-12-29",
+  "b": 4,
+  "drop": 1
+ },
+ "0ec96592f759": {
+  "at": "2026-12-29",
+  "b": 4,
+  "drop": 1
+ },
+ "1753004e6e7b": {
+  "at": "2026-12-29",
+  "b": 2,
+  "t": "Franjo von Allmen rase sa moustache, lassé de ne pas monter sur le podium cet hiver",
+  "s": "Franjo von Allmen, toujours sans podium cet hiver, en a assez et a décidé de raser sa moustache. Un extrait de 24 Heures évoque les rituels précompétition et les petites habitudes des skieurs, sans lien direct avec cette décision. L'information reste limitée à ce seul élément."
+ },
+ "4b8d19c9b80f": {
+  "at": "2026-12-29",
+  "b": 2,
+  "drop": 1
+ },
+ "e71d1384f6c4": {
+  "at": "2026-12-29",
+  "b": 1,
+  "light": 1,
+  "drop": 1
+ },
+ "b6db6269965d": {
+  "at": "2026-12-29",
+  "b": 1,
+  "light": 1,
+  "drop": 1
+ },
+ "e583d08488d4": {
+  "at": "2026-12-29",
+  "b": 1,
+  "light": 1,
+  "drop": 1
+ },
+ "ce0daaf747e9": {
   "at": "2026-12-29",
   "b": 1,
   "light": 1,
