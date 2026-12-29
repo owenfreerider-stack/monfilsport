@@ -1113,13 +1113,6 @@
  "ski": {
   "races": [
    {
-    "date": "2026-12-28T10:30:00Z",
-    "label": "Descente · Bormio",
-    "who": "Hommes",
-    "tv": "RTS 2",
-    "rid": "131838"
-   },
-   {
     "date": "2026-12-29T10:30:00Z",
     "label": "Super-G · Bormio",
     "who": "Hommes",
@@ -1169,11 +1162,11 @@
     "rid": "131724"
    },
    {
-    "date": "2026-12-28T09:00:00Z",
-    "label": "Géant · Gosau",
-    "who": "Femmes",
+    "date": "2027-01-17T09:00:00Z",
+    "label": "Slalom · Wengen",
+    "who": "Hommes",
     "tv": "RTS 2",
-    "rid": "131608"
+    "rid": "131725"
    },
    {
     "date": "2026-12-29T09:00:00Z",
@@ -1223,6 +1216,13 @@
     "who": "Femmes",
     "tv": "RTS 2",
     "rid": "131665"
+   },
+   {
+    "date": "2027-01-17T10:15:00Z",
+    "label": "Super-G · Cortina",
+    "who": "Femmes",
+    "tv": "RTS 2",
+    "rid": "131666"
    }
   ],
   "podium": {
