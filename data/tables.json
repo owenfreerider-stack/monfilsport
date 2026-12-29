@@ -2,7 +2,7 @@
  "bundesliga": {
   "name": "Bundesliga",
   "sport": "foot",
-  "updated": "2026-12-29T19:57:44Z",
+  "updated": "2026-12-29T20:52:31Z",
   "rows": [
    {
     "rank": 1,
@@ -243,7 +243,7 @@
  "premier": {
   "name": "Premier League",
   "sport": "foot",
-  "updated": "2026-12-29T19:57:44Z",
+  "updated": "2026-12-29T20:52:31Z",
   "rows": [
    {
     "rank": 1,
@@ -510,7 +510,7 @@
  "liga_pt": {
   "name": "Liga Portugal",
   "sport": "foot",
-  "updated": "2026-12-29T19:57:44Z",
+  "updated": "2026-12-29T20:52:31Z",
   "rows": [
    {
     "rank": 1,
@@ -633,12 +633,12 @@
     "rank": 10,
     "team": "FC Famalicao",
     "short": "FCF",
-    "gp": 15,
+    "gp": 16,
     "w": 4,
-    "d": 5,
+    "d": 6,
     "l": 6,
     "gd": -2,
-    "pts": 17,
+    "pts": 18,
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/12698.png",
     "club": ""
    },
@@ -696,6 +696,19 @@
    },
    {
     "rank": 15,
+    "team": "Casa Pia",
+    "short": "CPAC",
+    "gp": 16,
+    "w": 2,
+    "d": 6,
+    "l": 8,
+    "gd": -15,
+    "pts": 12,
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21581.png",
+    "club": ""
+   },
+   {
+    "rank": 16,
     "team": "Rio Ave",
     "short": "RAFC",
     "gp": 15,
@@ -705,19 +718,6 @@
     "gd": -17,
     "pts": 12,
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3822.png",
-    "club": ""
-   },
-   {
-    "rank": 16,
-    "team": "Casa Pia",
-    "short": "CPAC",
-    "gp": 15,
-    "w": 2,
-    "d": 5,
-    "l": 8,
-    "gd": -15,
-    "pts": 11,
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/21581.png",
     "club": ""
    },
    {
@@ -751,7 +751,7 @@
  "nl": {
   "name": "National League",
   "sport": "hockey",
-  "updated": "2026-12-29T19:57:44Z",
+  "updated": "2026-12-29T20:52:31Z",
   "rows": [
    {
     "rank": 1,
@@ -996,7 +996,7 @@
  "challenge": {
   "name": "Challenge League",
   "sport": "foot",
-  "updated": "2026-12-29T19:57:44Z",
+  "updated": "2026-12-29T20:52:31Z",
   "rows": [
    {
     "team": "Lausanne Ouchy",
@@ -1596,7 +1596,7 @@
   "info": "Après 15 courses sur 42 (dernière le 29.12.)",
   "name": "Coupe du monde · Hommes",
   "sport": "ski",
-  "updated": "2026-12-29T19:57:44Z"
+  "updated": "2026-12-29T20:52:31Z"
  },
  "ski_W": {
   "disc": {
@@ -2064,12 +2064,12 @@
   "info": "Après 12 courses sur 37 (dernière le 29.12.)",
   "name": "Coupe du monde · Femmes",
   "sport": "ski",
-  "updated": "2026-12-29T19:57:44Z"
+  "updated": "2026-12-29T20:52:31Z"
  },
  "ucl": {
   "name": "Ligue des champions",
   "sport": "foot",
-  "updated": "2026-12-29T19:57:44Z",
+  "updated": "2026-12-29T20:52:31Z",
   "rows": [
    {
     "rank": 1,
@@ -2544,7 +2544,7 @@
  "uel": {
   "name": "Ligue Europa",
   "sport": "foot",
-  "updated": "2026-12-29T19:57:44Z",
+  "updated": "2026-12-29T20:52:31Z",
   "rows": [
    {
     "rank": 1,
