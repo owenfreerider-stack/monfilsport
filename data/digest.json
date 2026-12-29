@@ -1,14 +1,14 @@
 {
  "bayern": {
-  "text": "Leonard Prescott, gardien du Bayern, doit subir une nouvelle opération du ménisque après de nouveaux problèmes au genou. Le Real Madrid pourrait s'intéresser à Michael Olise, selon les rumeurs, tandis que le Bayern surveille Wael Mohya, le joyau de Gladbach.",
-  "at": "2026-12-29T17:52:56Z",
-  "key": "ae28c64102",
+  "text": "Mauvaise nouvelle pour le Bayern : le gardien Leonard Prescott doit subir une nouvelle opération du ménisque. Le club suit de près le milieu Wael Mohya, convoité par Leverkusen, et Tom Bischof reste très suivi. Rumeurs autour d'Olise vers le Real et de Rashford en prêt pour remplacer Kane.",
+  "at": "2026-12-29T19:57:57Z",
+  "key": "6b386fa140",
   "n": 9,
   "ids": [
    "bayern-44d2418c84",
    "bayern-8aaa99b45c",
    "bayern-05046511c0",
-   "bayern-293c626cf2",
+   "bayern-2d63c0c5c0",
    "bayern-51503cc12f",
    "bayern-0e8b130549",
    "bayern-52ebcd50be",
@@ -17,49 +17,39 @@
   ]
  },
  "spurs": {
-  "text": "Tottenham fait de Samu Aghehowa sa priorité offensive, malgré un prix avoisinant les 100 M€ (info non confirmée officiellement). Alfie Dorrington pourrait quitter le club en janvier, Hibernian et Sheffield Wednesday étant intéressés. Le club pourrait aussi activer la clause de 35 M€ de Roberto Fernández.",
-  "at": "2026-12-29T15:57:23Z",
-  "key": "61fbe967c6",
+  "text": "Tonali et Kudus sont absents face à Brighton, Maddison étant remplaçant. Côté mercato, Tottenham relance son intérêt pour Cody Gakpo et fait d'Samu Aghehowa sa priorité offensive, malgré un prix proche de 100 M€. Alfie Dorrington pourrait quitter le club en janvier.",
+  "at": "2026-12-29T19:57:57Z",
+  "key": "0f48f45c23",
   "n": 6,
   "ids": [
+   "spurs-11e040495d",
+   "spurs-1a39c21d10",
    "spurs-0803591708",
    "spurs-4838d88c29",
    "spurs-a5a431b965",
-   "spurs-ed83574b8a",
-   "spurs-b39ecb6056",
-   "spurs-1e7ad46876"
+   "spurs-ed83574b8a"
   ]
  },
  "benfica": {
-  "text": "Christian Titz est nommé entraîneur de NEC Nijmegen, adversaire de Benfica le 21 janvier, le club touchant 2,5 millions d'euros. Esteve est visé par Benfica selon dominiodebola, sans conditions ni date d'annonce. Dodi Lukebakio, Benfica et Monza discutent pour João Fonseca, sans accord confirmé.",
-  "at": "2026-12-29T17:52:56Z",
-  "key": "60ae7cc3ed",
-  "n": 5,
+  "text": "Porto a écoulé tous ses billets pour le classique contre Benfica en Allianz Cup, prévu le 5 janvier à 20h15. Monza a ouvert des discussions avec Benfica pour le défenseur João Fonseca, sans accord annoncé. NEC Nijmegen a recruté Christian Titz, qui affrontera Benfica le 21 janvier.",
+  "at": "2026-12-29T19:57:57Z",
+  "key": "4ba9442d35",
+  "n": 4,
   "ids": [
+   "benfica-1be01799b0",
    "benfica-06c452c885",
-   "benfica-2c7c299690",
-   "benfica-4392b46f9e",
    "benfica-ab7ee3de34",
    "benfica-fc0265c7c7"
   ]
  },
- "nl": {
-  "text": "Adrian Kempe est la première étoile de la semaine en Ligue nationale. Davos, tenant du titre, pourrait disputer cinq matches en cinq jours à la Coupe Spengler, avec un déplacement à Porrentruy chez Ajoie samedi à 19h45. Les SCL Tigers visent une place directe en demi-finale de la Coupe Spengler.",
-  "at": "2026-12-29T15:57:23Z",
-  "key": "f0bdc31630",
-  "n": 3,
-  "ids": [
-   "nl-e60e589592",
-   "nl-4a1a39682e",
-   "nl-3d13d948af"
-  ]
- },
  "ski": {
-  "text": "Marco Odermatt remporte la descente de Bormio devant Cameron Alexander et Alexis Monney, sa première victoire sur cette piste. Franjo von Allmen, toujours sans podium cet hiver, a rasé sa moustache, selon Blick.",
-  "at": "2026-12-29T11:54:17Z",
-  "key": "1afd35a60e",
-  "n": 2,
+  "text": "Marco Odermatt a remporté la descente de Bormio, une revanche après ses déceptions aux JO 2026. Franjo von Allmen, toujours sans podium cet hiver, a rasé sa moustache avant le super-G. Chez les dames à Gosau, Wendy Holdener a de nouveau été éliminée en slalom.",
+  "at": "2026-12-29T19:57:57Z",
+  "key": "141a958707",
+  "n": 4,
   "ids": [
+   "ski-73e37c98dc",
+   "ski-0be644c765",
    "ski-69c5d54e73",
    "ski-85bd5fc0aa"
   ]
@@ -85,6 +75,16 @@
   "ids": [
    "zsc-518cc0baf9",
    "zsc-e130a280d2"
+  ]
+ },
+ "palace": {
+  "text": "Jean-Philippe Mateta manque toujours à l'appel pour Crystal Palace, Thomas Frank préparant le déplacement à Bournemouth prévu le 30 décembre. Selon PenseBet, Crystal Palace suit de près l'attaquant turc Baris Alper Yilmaz, mais il ne s'agit que d'une rumeur.",
+  "at": "2026-12-29T19:57:57Z",
+  "key": "acbf4ce841",
+  "n": 2,
+  "ids": [
+   "palace-38ea806e98",
+   "palace-635b4dd1fd"
   ]
  }
 }
