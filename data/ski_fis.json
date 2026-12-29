@@ -229,27 +229,27 @@
  },
  "_podium": {
   "Hommes": {
-   "rid": "131838",
-   "date": "2026-12-28T10:30:00Z",
-   "label": "Descente · Bormio",
+   "rid": "131839",
+   "date": "2026-12-29T10:30:00Z",
+   "label": "Super-G · Bormio",
    "podium": [
     {
      "rank": 1,
-     "name": "Marco Odermatt",
-     "nat": "SUI",
-     "time": "1:53.24"
+     "name": "Raphael Haaser",
+     "nat": "AUT",
+     "time": "1:27.65"
     },
     {
      "rank": 2,
-     "name": "Cameron Alexander",
-     "nat": "CAN",
+     "name": "Stefan Rogentin",
+     "nat": "SUI",
      "time": "+0.33"
     },
     {
      "rank": 3,
-     "name": "Alexis Monney",
+     "name": "Lenz Haechler",
      "nat": "SUI",
-     "time": "+0.50"
+     "time": "+0.35"
     }
    ]
   },
