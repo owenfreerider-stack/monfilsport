@@ -756,14 +756,6 @@
    "result": "V",
    "comp": "Liga Portugal"
   },
-  "next": {
-   "date": "2026-12-29T20:45:00Z",
-   "opp": "Sporting CP",
-   "home": true,
-   "comp": "Liga Portugal",
-   "tv": "Sport TV / BTV",
-   "id": "2514069"
-  },
   "form": [
    "V",
    "V",
@@ -871,13 +863,6 @@
   ],
   "fixtures": [
    {
-    "date": "2026-12-29T20:45:00Z",
-    "opp": "Sporting CP",
-    "home": true,
-    "comp": "Liga Portugal",
-    "tv": "Sport TV / BTV"
-   },
-   {
     "date": "2027-01-10T18:00:00Z",
     "opp": "Arouca",
     "home": false,
@@ -925,8 +910,22 @@
     "home": false,
     "comp": "Liga Portugal",
     "tv": "Sport TV / BTV"
+   },
+   {
+    "date": "2027-02-14T20:00:00Z",
+    "opp": "Maritimo",
+    "home": true,
+    "comp": "Liga Portugal",
+    "tv": "Sport TV / BTV"
    }
-  ]
+  ],
+  "next": {
+   "date": "2027-01-10T18:00:00Z",
+   "opp": "Arouca",
+   "home": false,
+   "comp": "Liga Portugal",
+   "tv": "Sport TV / BTV"
+  }
  },
  "bayern": {
   "last": {

@@ -12046,7 +12046,7 @@
  },
  "3868408d506d": {
   "at": "2026-12-29",
-  "b": 2,
+  "b": 4,
   "drop": 1
  },
  "a1036fa5b129": {
@@ -12733,9 +12733,11 @@
   "m": 2
  },
  "c56344724981": {
-  "at": "2026-12-28",
-  "b": 1,
-  "drop": 1
+  "at": "2026-12-29",
+  "b": 4,
+  "t": "Le HC Davos s'incline 2:1 face à Frölunda au Spengler Cup et se reprend après la défaite 1:11",
+  "s": "Au Spengler Cup, le HC Davos a nettement progressé après sa lourde défaite 1:11 contre les US Collegiate Selects, mais il s'incline 2:1 face à Frölunda Göteborg. Les Davosiens ont limité les dégâts malgré quatre superiorités numériques des Suédois, et Samuel Fagemo a scellé le score. Le HCD affrontera Ilves Tampere mardi à 15h10 pour une place en demi-finale.",
+  "m": 3
  },
  "2c8436e69f84": {
   "at": "2026-12-28",
@@ -14176,9 +14178,9 @@
  },
  "db94a160d669": {
   "at": "2026-12-29",
-  "b": 1,
-  "t": "Marco Silva assure que Benfica est prêt pour trois ou quatre défenses",
-  "s": "L'entraîneur Marco Silva affirme que Benfica est prêt à disputer trois ou quatre défenses différentes. Le titre d'origine ne fournit pas davantage de détails sur le contexte de ces déclarations."
+  "b": 2,
+  "t": "Marco Silva prêt à affronter le Sporting avec trois ou quatre défenseurs",
+  "s": "Marco Silva assure que Benfica est préparé à affronter le Sporting, que les leões évoluent avec trois défenseurs centraux ou avec une ligne de quatre. Le technicien attend un derby de Lisbonne disputé et décidé par les duels individuels, et insiste sur le soutien du public de la Luz. Il a également évoqué son passage sur le banc du Sporting, qu'il décrit comme une période riche en relations positives."
  },
  "5fbe008808d1": {
   "at": "2026-12-29",
@@ -14344,7 +14346,9 @@
  "5d32444ecdcd": {
   "at": "2026-12-29",
   "b": 4,
-  "drop": 1
+  "t": "Le HC Davos s'incline 2:1 face à Frölunda au Spengler Cup et se reprend après la défaite 1:11",
+  "s": "Au Spengler Cup, le HC Davos a nettement progressé après sa lourde défaite 1:11 contre les US Collegiate Selects, mais il s'incline 2:1 face à Frölunda Göteborg. Les Davosiens ont limité les dégâts malgré quatre superiorités numériques des Suédois, et Samuel Fagemo a scellé le score. Le HCD affrontera Ilves Tampere mardi à 15h10 pour une place en demi-finale.",
+  "m": 3
  },
  "5c7d63adfae2": {
   "at": "2026-12-29",
@@ -14566,9 +14570,7 @@
  "a3a9af44b8d8": {
   "at": "2026-12-29",
   "b": 4,
-  "t": "Davos affronte Ajoie samedi, quelques heures après sa finale de Coupe Spengler",
-  "s": "Le HC Davos, tenant du titre, pourrait disputer cinq matches en cinq jours s'il va jusqu'au bout de la Coupe Spengler. Il se déplacera à Porrentruy chez Ajoie samedi 2 janvier à 19h45, moins de 56 heures avant la finale prévue jeudi à 12h10. Battu 1-11 par les US Collegiate Selects, le club grison avait ensuite été battu par Frölunda, et Ajoie, septième de National League, n'a pas de match de championnat avant samedi.",
-  "m": 3
+  "drop": 1
  },
  "dba8bb00ab17": {
   "at": "2026-12-29",
@@ -14592,7 +14594,7 @@
  },
  "4b8d19c9b80f": {
   "at": "2026-12-29",
-  "b": 2,
+  "b": 4,
   "drop": 1
  },
  "e71d1384f6c4": {
@@ -14798,9 +14800,10 @@
  },
  "d63bd594ded8": {
   "at": "2026-12-29",
-  "b": 1,
-  "light": 1,
-  "drop": 1
+  "b": 4,
+  "t": "Le HC Davos s'incline 2:1 face à Frölunda au Spengler Cup et se reprend après la défaite 1:11",
+  "s": "Au Spengler Cup, le HC Davos a nettement progressé après sa lourde défaite 1:11 contre les US Collegiate Selects, mais il s'incline 2:1 face à Frölunda Göteborg. Les Davosiens ont limité les dégâts malgré quatre superiorités numériques des Suédois, et Samuel Fagemo a scellé le score. Le HCD affrontera Ilves Tampere mardi à 15h10 pour une place en demi-finale.",
+  "m": 3
  },
  "fa4c0680f7a2": {
   "at": "2026-12-29",
@@ -14838,8 +14841,7 @@
  },
  "cd410d2d3800": {
   "at": "2026-12-29",
-  "b": 1,
-  "light": 1,
+  "b": 4,
   "drop": 1
  },
  "6069f9e683ee": {
@@ -15107,8 +15109,7 @@
  },
  "fd5548f4d4f8": {
   "at": "2026-12-29",
-  "b": 1,
-  "light": 1,
+  "b": 2,
   "drop": 1
  },
  "af36ad20689c": {
@@ -15295,16 +15296,111 @@
  },
  "f7bb1b0f46a3": {
   "at": "2026-12-29",
-  "b": 2,
-  "t": "Un policier blessé et deux supporters interpellés avant le derby Benfica-Sporting",
-  "s": "La PSP a arrêté deux supporters pour résistance et coaction avant le début du derby Benfica-Sporting, mardi. Deux autres supporters ont été identifiés, l'un pour excès d'alcool et l'autre pour comportement inapproprié. Un membre du corps d'intervention de la PSP a été transporté à l'hôpital après l'explosion d'un pétard.",
-  "m": 2
+  "b": 4,
+  "drop": 1
  },
  "045c87f984d5": {
   "at": "2026-12-29",
+  "b": 4,
+  "drop": 1
+ },
+ "cc5532f1633a": {
+  "at": "2026-12-29",
   "b": 2,
-  "t": "Un policier blessé et deux supporters interpellés avant le derby Benfica-Sporting",
-  "s": "La PSP a arrêté deux supporters pour résistance et coaction avant le début du derby Benfica-Sporting, mardi. Deux autres supporters ont été identifiés, l'un pour excès d'alcool et l'autre pour comportement inapproprié. Un membre du corps d'intervention de la PSP a été transporté à l'hôpital après l'explosion d'un pétard.",
-  "m": 2
+  "drop": 1
+ },
+ "bb34c5f6cff5": {
+  "at": "2026-12-29",
+  "b": 2,
+  "drop": 1
+ },
+ "86163746e4c7": {
+  "at": "2026-12-29",
+  "b": 4,
+  "drop": 1
+ },
+ "594bf718073f": {
+  "at": "2026-12-29",
+  "b": 4,
+  "drop": 1
+ },
+ "6cf1c064b79f": {
+  "at": "2026-12-29",
+  "b": 4,
+  "drop": 1
+ },
+ "b3679c6c3a41": {
+  "at": "2026-12-29",
+  "b": 4,
+  "drop": 1
+ },
+ "a49aac59ac49": {
+  "at": "2026-12-29",
+  "b": 4,
+  "drop": 1
+ },
+ "19dee9a23842": {
+  "at": "2026-12-29",
+  "b": 4,
+  "drop": 1
+ },
+ "ef01ef491b2d": {
+  "at": "2026-12-29",
+  "b": 1,
+  "t": "Vincent Kompany et le Bayern voient une piste leur échapper",
+  "s": "Le Bayern et son entraîneur Vincent Kompany voient une piste leur échapper, selon le média Walfoot.be. Les seuls éléments disponibles se limitent au titre de l'article, sans détails supplémentaires sur le joueur ou le dossier concerné."
+ },
+ "24089c486ae9": {
+  "at": "2026-12-29",
+  "b": 1,
+  "t": "Crystal Palace compte parmi les clubs les plus touchés par les blessures défensives en Europe",
+  "s": "Selon Tribuna.com, les défenseurs de Crystal Palace figurent parmi les joueurs les plus touchés par les blessures en Europe, au même titre que ceux du Real Madrid. L'article ne fournit pas de chiffres détaillés ni de noms de joueurs concernés."
+ },
+ "8d5a864f14db": {
+  "at": "2026-12-29",
+  "b": 4,
+  "t": "Le HC Davos s'incline 2:1 face à Frölunda au Spengler Cup et se reprend après la défaite 1:11",
+  "s": "Au Spengler Cup, le HC Davos a nettement progressé après sa lourde défaite 1:11 contre les US Collegiate Selects, mais il s'incline 2:1 face à Frölunda Göteborg. Les Davosiens ont limité les dégâts malgré quatre superiorités numériques des Suédois, et Samuel Fagemo a scellé le score. Le HCD affrontera Ilves Tampere mardi à 15h10 pour une place en demi-finale.",
+  "m": 3
+ },
+ "992393ec5e65": {
+  "at": "2026-12-29",
+  "b": 2,
+  "t": "Marco Silva prêt à affronter le Sporting avec trois ou quatre défenseurs",
+  "s": "Marco Silva assure que Benfica est préparé à affronter le Sporting, que les leões évoluent avec trois défenseurs centraux ou avec une ligne de quatre. Le technicien attend un derby de Lisbonne disputé et décidé par les duels individuels, et insiste sur le soutien du public de la Luz. Il a également évoqué son passage sur le banc du Sporting, qu'il décrit comme une période riche en relations positives."
+ },
+ "1e64c76831a7": {
+  "at": "2026-12-29",
+  "b": 4,
+  "drop": 1
+ },
+ "e942cc7841fd": {
+  "at": "2026-12-29",
+  "b": 4,
+  "drop": 1
+ },
+ "50635bace64a": {
+  "at": "2026-12-29",
+  "b": 4,
+  "drop": 1
+ },
+ "423e7268d580": {
+  "at": "2026-12-29",
+  "b": 1,
+  "light": 1,
+  "drop": 1
+ },
+ "76bc6d56f932": {
+  "at": "2026-12-29",
+  "b": 1,
+  "light": 1,
+  "drop": 1
+ },
+ "51639376e64b": {
+  "at": "2026-12-29",
+  "b": 4,
+  "t": "Le HC Davos s'incline 2:1 face à Frölunda au Spengler Cup et se reprend après la défaite 1:11",
+  "s": "Au Spengler Cup, le HC Davos a nettement progressé après sa lourde défaite 1:11 contre les US Collegiate Selects, mais il s'incline 2:1 face à Frölunda Göteborg. Les Davosiens ont limité les dégâts malgré quatre superiorités numériques des Suédois, et Samuel Fagemo a scellé le score. Le HCD affrontera Ilves Tampere mardi à 15h10 pour une place en demi-finale.",
+  "m": 3
  }
 }
