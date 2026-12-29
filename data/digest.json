@@ -1,19 +1,19 @@
 {
  "bayern": {
-  "text": "Leonard Prescott, gardien du Bayern, doit subir une nouvelle opération du ménisque après de nouveaux problèmes au genou. Lothar Matthäus voit le Bayern champion de Bundesliga, mais pointe le Real favori en Ligue des champions. Le Bayern est surveillé pour Wael Mohya, joyau de Gladbach, et pour Nicolò Tresoldi.",
-  "at": "2026-12-29T15:57:23Z",
-  "key": "18fd9bdb36",
+  "text": "Leonard Prescott, gardien du Bayern, doit subir une nouvelle opération du ménisque après de nouveaux problèmes au genou. Le Real Madrid pourrait s'intéresser à Michael Olise, selon les rumeurs, tandis que le Bayern surveille Wael Mohya, le joyau de Gladbach.",
+  "at": "2026-12-29T17:52:56Z",
+  "key": "ae28c64102",
   "n": 9,
   "ids": [
-   "bayern-9a3d0c1462",
+   "bayern-44d2418c84",
+   "bayern-8aaa99b45c",
    "bayern-05046511c0",
    "bayern-293c626cf2",
    "bayern-51503cc12f",
    "bayern-0e8b130549",
    "bayern-52ebcd50be",
    "bayern-86cf8a9363",
-   "bayern-f0f63abcc5",
-   "bayern-8975d7e257"
+   "bayern-f0f63abcc5"
   ]
  },
  "spurs": {
@@ -31,16 +31,16 @@
   ]
  },
  "benfica": {
-  "text": "Lukebakio au Benfica reste incertain, sans accord définitif confirmé. Schjelderup pourrait partir libre en fin de contrat, mais sa demande de 4 millions d'euros nets jugée irréaliste. Monza discute avec Benfica pour João Fonseca, sans accord annoncé.",
-  "at": "2026-12-29T15:57:23Z",
-  "key": "392f06b166",
+  "text": "Christian Titz est nommé entraîneur de NEC Nijmegen, adversaire de Benfica le 21 janvier, le club touchant 2,5 millions d'euros. Esteve est visé par Benfica selon dominiodebola, sans conditions ni date d'annonce. Dodi Lukebakio, Benfica et Monza discutent pour João Fonseca, sans accord confirmé.",
+  "at": "2026-12-29T17:52:56Z",
+  "key": "60ae7cc3ed",
   "n": 5,
   "ids": [
+   "benfica-06c452c885",
+   "benfica-2c7c299690",
    "benfica-4392b46f9e",
-   "benfica-4f257a257e",
    "benfica-ab7ee3de34",
-   "benfica-fc0265c7c7",
-   "benfica-e6642beb8a"
+   "benfica-fc0265c7c7"
   ]
  },
  "nl": {
@@ -65,17 +65,26 @@
   ]
  },
  "stuttgart": {
-  "text": "Le VfB Stuttgart prépare son mercato d'hiver, avec des considérations de risque au cœur du dossier. Angelo Stiller rejoint Unique Sports Group et reste lié au VfB jusqu'en 2028. Stuttgart se classe juste derrière Fribourg dans le classement annuel de la Bundesliga 2026.",
-  "at": "2026-12-29T15:57:23Z",
-  "key": "08a9ec653d",
-  "n": 6,
+  "text": "Le VfB Stuttgart affronte le PSV Eindhoven en Ligue des champions. Le club prépare son mercato d'hiver, sans clauses de sortie évoquées. Angelo Stiller change d'agence et reste lié au VfB jusqu'en 2028.",
+  "at": "2026-12-29T17:52:56Z",
+  "key": "cf74e6bbe0",
+  "n": 5,
   "ids": [
+   "stuttgart-c20a8508e5",
    "stuttgart-d4aa74b623",
    "stuttgart-51503cc12f",
    "stuttgart-52ebcd50be",
-   "stuttgart-7f3337b661",
-   "stuttgart-138061a41b",
-   "stuttgart-75bab554b9"
+   "stuttgart-7f3337b661"
+  ]
+ },
+ "zsc": {
+  "text": "Chris Baltisberger et Patrick Geering, deux vétérans du ZSC, joueront avec des maillots différents à la Coupe Spengler et connaîtront tous deux des changements personnels durables après cette saison. Un article plus léger évoque aussi les vétérans du ZSC accusés de tricher.",
+  "at": "2026-12-29T17:52:56Z",
+  "key": "f9eacf3dd3",
+  "n": 2,
+  "ids": [
+   "zsc-518cc0baf9",
+   "zsc-e130a280d2"
   ]
  }
 }
