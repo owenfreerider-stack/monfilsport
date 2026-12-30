@@ -1,64 +1,28 @@
 {
- "bayern": "cdda819ee7",
- "spurs": "d3e70b177b",
- "benfica": "93e621fa61",
+ "bayern": "7077128d51",
+ "spurs": "c752711abe",
+ "benfica": "130d383e2a",
  "lhc": "9e7811b201",
  "nl": "642657ff1a",
- "ski": "2fdd627719",
+ "ski": "512f12e012",
  "zsc": "f9eacf3dd3",
  "stuttgart": "b6d5639c26",
- "palace": "1c1f3b5d66",
- "bayern:at": "2026-12-29T23:44:13.588741+00:00",
- "spurs:at": "2026-12-29T23:44:13.588741+00:00",
- "benfica:at": "2026-12-29T23:44:13.588741+00:00",
- "ski:at": "2026-12-29T23:44:13.588741+00:00",
+ "palace": "bbddef9ffd",
+ "bayern:at": "2026-12-30T06:00:22.662720+00:00",
+ "spurs:at": "2026-12-30T06:00:22.662720+00:00",
+ "benfica:at": "2026-12-30T06:00:22.662720+00:00",
+ "ski:at": "2026-12-30T06:00:22.662720+00:00",
  "stuttgart:at": "2026-12-29T22:43:39.887614+00:00",
- "palace:at": "2026-12-29T23:44:13.588741+00:00",
+ "palace:at": "2026-12-30T06:00:22.662720+00:00",
  "nl:at": "2026-12-29T23:44:13.588741+00:00",
  "zsc:at": "2026-12-29T17:52:52.153170+00:00",
  "yverdon:at": "2026-12-27T17:39:37.737823+00:00",
  "yverdon": "c7efb5d1f6",
  "lhc:at": "2026-12-26T11:40:58.912202+00:00",
  "pairs": {
-  "spurs-dee1cee030": [
-   "spurs-8c0aac0f33",
-   "2026-12-19"
-  ],
   "benfica-2eefccdd66": [
    "benfica-e61b290da0",
    "2026-12-20"
-  ],
-  "spurs-2c69b2c7c3": [
-   "spurs-8c0aac0f33",
-   "2026-12-19"
-  ],
-  "spurs-1e2c92bea1": [
-   "spurs-05b9a5160b",
-   "2026-12-19"
-  ],
-  "spurs-ee03ab486a": [
-   "spurs-6e5ee77b6b",
-   "2026-12-19"
-  ],
-  "benfica-b42d8b5578": [
-   "benfica-fb3287b2d7",
-   "2026-12-19"
-  ],
-  "bayern-6223e2fb57": [
-   "bayern-cd35e27adb",
-   "2026-12-19"
-  ],
-  "nl-a04f3d6f0c": [
-   "nl-968b69f586",
-   "2026-12-19"
-  ],
-  "zsc-d32f11627a": [
-   "zsc-de6dce7eb0",
-   "2026-12-19"
-  ],
-  "bayern-315edea8ae": [
-   "bayern-aee65b2db6",
-   "2026-12-19"
   ],
   "benfica-c6fc1c3b6e": [
    "benfica-4f5839a013",
@@ -68,241 +32,13 @@
    "nl-823581eaf9",
    "2026-12-20"
   ],
-  "bayern-79fc91452a": [
-   "bayern-9c9c84b30a",
-   "2026-12-19"
-  ],
-  "benfica-c47705c974": [
-   "benfica-c2cd4e784a",
-   "2026-12-19"
-  ],
-  "spurs-4194e216b1": [
-   "spurs-218288f2d4",
-   "2026-12-19"
-  ],
   "spurs-329ef495a6": [
    "spurs-dec1ae3112",
    "2026-12-20"
   ],
-  "spurs-05fa48f046": [
-   "spurs-b863695841",
-   "2026-12-19"
-  ],
-  "benfica-e494059aa0": [
-   "benfica-1e384ff1e8",
-   "2026-12-19"
-  ],
-  "nl-c9a849ae46": [
-   "nl-3d7b514d32",
-   "2026-12-19"
-  ],
-  "nl-8ffd33d7fc": [
-   "nl-fa53f95a34",
-   "2026-12-19"
-  ],
-  "nl-01268b2b69": [
-   "nl-7e2f7ea107",
-   "2026-12-19"
-  ],
-  "bayern-5dd31e5e64": [
-   "bayern-5b2faa336b",
-   "2026-12-19"
-  ],
-  "bayern-606bac5281": [
-   "bayern-54dec075f6",
-   "2026-12-19"
-  ],
-  "spurs-52212f1d5f": [
-   "spurs-6e5ee77b6b",
-   "2026-12-19"
-  ],
-  "spurs-10a34e7633": [
-   "spurs-05b9a5160b",
-   "2026-12-19"
-  ],
-  "benfica-78a06d4d3b": [
-   "benfica-c2cd4e784a",
-   "2026-12-19"
-  ],
-  "benfica-14f1cdae63": [
-   "benfica-1e384ff1e8",
-   "2026-12-19"
-  ],
-  "benfica-6c3bb3fd3d": [
-   "benfica-d7524086b7",
-   "2026-12-19"
-  ],
-  "bayern-1b51b09f16": [
-   "bayern-9cbf55d16b",
-   "2026-12-19"
-  ],
-  "spurs-c8bf467c9e": [
-   "spurs-05b9a5160b",
-   "2026-12-19"
-  ],
-  "spurs-b1bd5b50b4": [
-   "spurs-b863695841",
-   "2026-12-19"
-  ],
-  "spurs-62b74b8b36": [
-   "spurs-62c000bb41",
-   "2026-12-19"
-  ],
-  "benfica-6554a85057": [
-   "benfica-45890f3b08",
-   "2026-12-19"
-  ],
-  "nl-f43a2dfbbe": [
-   "nl-8575816214",
-   "2026-12-19"
-  ],
-  "nl-b942760388": [
-   "nl-7e2f7ea107",
-   "2026-12-19"
-  ],
-  "nl-526fbd8f05": [
-   "nl-968b69f586",
-   "2026-12-19"
-  ],
-  "zsc-d83676d598": [
-   "zsc-de6dce7eb0",
-   "2026-12-19"
-  ],
-  "zsc-e429dcaf8e": [
-   "zsc-d32f11627a",
-   "2026-12-19"
-  ],
-  "palace-2de7fe4d71": [
-   "palace-cfb9dbf08a",
-   "2026-12-19"
-  ],
-  "spurs-87dd5f9e63": [
-   "spurs-05b9a5160b",
-   "2026-12-19"
-  ],
-  "spurs-7fe5e3435f": [
-   "spurs-118fd5adc1",
-   "2026-12-19"
-  ],
-  "benfica-35ef8c5919": [
-   "benfica-c2cd4e784a",
-   "2026-12-19"
-  ],
-  "benfica-40e2365a20": [
-   "benfica-d7524086b7",
-   "2026-12-19"
-  ],
-  "benfica-1e87b9fff5": [
-   "benfica-45890f3b08",
-   "2026-12-19"
-  ],
-  "lhc-f34434f065": [
-   "lhc-391dc3297c",
-   "2026-12-19"
-  ],
-  "nl-de6dce7eb0": [
-   "nl-fa53f95a34",
-   "2026-12-19"
-  ],
-  "ski-8a58468a56": [
-   "ski-606070b12c",
-   "2026-12-19"
-  ],
-  "stuttgart-7b26b612da": [
-   "stuttgart-ecf9b28b1b",
-   "2026-12-19"
-  ],
-  "palace-543e692bd4": [
-   "palace-8f98fe72cb",
-   "2026-12-19"
-  ],
-  "bayern-0edf834c7c": [
-   "bayern-aece04e06c",
-   "2026-12-19"
-  ],
-  "bayern-7838bd09eb": [
-   "bayern-aece04e06c",
-   "2026-12-19"
-  ],
-  "spurs-beabc65505": [
-   "spurs-8c0aac0f33",
-   "2026-12-19"
-  ],
-  "spurs-218288f2d4": [
-   "spurs-b863695841",
-   "2026-12-19"
-  ],
-  "spurs-62c000bb41": [
-   "spurs-118fd5adc1",
-   "2026-12-19"
-  ],
-  "benfica-2f1a572908": [
-   "benfica-45890f3b08",
-   "2026-12-19"
-  ],
-  "benfica-8d7cb7418c": [
-   "benfica-bec5df4d7b",
-   "2026-12-19"
-  ],
-  "ski-eea83e9427": [
-   "ski-606070b12c",
-   "2026-12-19"
-  ],
-  "palace-ab03983bad": [
-   "palace-cfb9dbf08a",
-   "2026-12-19"
-  ],
-  "spurs-4da42660e9": [
-   "spurs-8c0aac0f33",
-   "2026-12-19"
-  ],
-  "benfica-c87041abe4": [
-   "benfica-c2cd4e784a",
-   "2026-12-19"
-  ],
-  "nl-7e688a345f": [
-   "nl-64d8c06f7a",
-   "2026-12-19"
-  ],
   "bayern-60c81b0c70": [
    "bayern-f9e04c8fc2",
    "2026-12-20"
-  ],
-  "bayern-5121f0ca97": [
-   "bayern-f9e04c8fc2",
-   "2026-12-19"
-  ],
-  "bayern-dcd01ec02b": [
-   "bayern-cd35e27adb",
-   "2026-12-19"
-  ],
-  "bayern-d2ccf86476": [
-   "bayern-669bfa88f0",
-   "2026-12-19"
-  ],
-  "bayern-aece04e06c": [
-   "bayern-3faf481a5c",
-   "2026-12-19"
-  ],
-  "spurs-0adfbe06ef": [
-   "spurs-05b9a5160b",
-   "2026-12-19"
-  ],
-  "spurs-d01866d3a8": [
-   "spurs-e9029b62e9",
-   "2026-12-19"
-  ],
-  "benfica-9f7002de48": [
-   "benfica-c2cd4e784a",
-   "2026-12-19"
-  ],
-  "benfica-ae5e175724": [
-   "benfica-d7524086b7",
-   "2026-12-19"
-  ],
-  "benfica-72452c05f8": [
-   "benfica-98de48162a",
-   "2026-12-19"
   ],
   "bayern-f9e04c8fc2": [
    "bayern-9cbf55d16b",
@@ -312,157 +48,25 @@
    "bayern-5b76a82605",
    "2026-12-20"
   ],
-  "bayern-1e423d36cd": [
-   "bayern-9bb0033bf9",
-   "2026-12-19"
-  ],
-  "bayern-3faf481a5c": [
-   "bayern-cd35e27adb",
-   "2026-12-19"
-  ],
-  "spurs-e9029b62e9": [
-   "spurs-05b9a5160b",
-   "2026-12-19"
-  ],
   "benfica-98de48162a": [
    "benfica-d8996dc7d2",
    "2026-12-20"
-  ],
-  "benfica-098f54a4d3": [
-   "benfica-4f5839a013",
-   "2026-12-19"
-  ],
-  "nl-135d5e4e66": [
-   "nl-64d8c06f7a",
-   "2026-12-19"
-  ],
-  "nl-d32f11627a": [
-   "nl-3d7b514d32",
-   "2026-12-19"
-  ],
-  "stuttgart-4fd11df4fd": [
-   "stuttgart-97a86d319b",
-   "2026-12-19"
-  ],
-  "bayern-eb9900a803": [
-   "bayern-4846540947",
-   "2026-12-19"
-  ],
-  "bayern-aee65b2db6": [
-   "bayern-669bfa88f0",
-   "2026-12-19"
   ],
   "spurs-6c52f20153": [
    "spurs-c362d8ff17",
    "2026-12-20"
   ],
-  "spurs-b863695841": [
-   "spurs-8c0aac0f33",
-   "2026-12-19"
-  ],
   "nl-e892c9e3ae": [
    "nl-980599e912",
    "2026-12-21"
-  ],
-  "palace-d3e6d75498": [
-   "palace-4166c8910a",
-   "2026-12-19"
-  ],
-  "bayern-eac705d7e3": [
-   "bayern-669bfa88f0",
-   "2026-12-19"
-  ],
-  "bayern-ff07802620": [
-   "bayern-4846540947",
-   "2026-12-19"
-  ],
-  "spurs-92fc662f63": [
-   "spurs-451fa157f0",
-   "2026-12-19"
   ],
   "spurs-455bb55e1d": [
    "spurs-ca916452e7",
    "2026-12-21"
   ],
-  "spurs-2b7c9a509f": [
-   "spurs-6e5ee77b6b",
-   "2026-12-19"
-  ],
-  "benfica-d90a5f2917": [
-   "benfica-7e508ae82c",
-   "2026-12-19"
-  ],
-  "benfica-78adbcd900": [
-   "benfica-2eafe701f4",
-   "2026-12-19"
-  ],
-  "benfica-238fbfb9b5": [
-   "benfica-45890f3b08",
-   "2026-12-19"
-  ],
-  "benfica-829fd81ffd": [
-   "benfica-f5c2906a9a",
-   "2026-12-19"
-  ],
-  "palace-250a8954f4": [
-   "palace-4166c8910a",
-   "2026-12-19"
-  ],
-  "bayern-4846540947": [
-   "bayern-f9e04c8fc2",
-   "2026-12-19"
-  ],
   "spurs-451fa157f0": [
    "spurs-c362d8ff17",
    "2026-12-20"
-  ],
-  "benfica-7e508ae82c": [
-   "benfica-f5c2906a9a",
-   "2026-12-19"
-  ],
-  "benfica-cea5275cbe": [
-   "benfica-4f5839a013",
-   "2026-12-19"
-  ],
-  "stuttgart-47e4e70e9a": [
-   "stuttgart-e47307de5e",
-   "2026-12-19"
-  ],
-  "spurs-8c0aac0f33": [
-   "spurs-05b9a5160b",
-   "2026-12-19"
-  ],
-  "bayern-c75a86f412": [
-   "bayern-f30105948e",
-   "2026-12-19"
-  ],
-  "spurs-a739bf79f5": [
-   "spurs-3c9d610101",
-   "2026-12-19"
-  ],
-  "spurs-b511316dd2": [
-   "spurs-05b9a5160b",
-   "2026-12-19"
-  ],
-  "benfica-2eafe701f4": [
-   "benfica-45890f3b08",
-   "2026-12-19"
-  ],
-  "benfica-c4642aa1cd": [
-   "benfica-c2cd4e784a",
-   "2026-12-19"
-  ],
-  "nl-94e4742ec4": [
-   "nl-968b69f586",
-   "2026-12-19"
-  ],
-  "palace-60e8faaa67": [
-   "palace-4166c8910a",
-   "2026-12-19"
-  ],
-  "palace-367c383bc2": [
-   "palace-89d0ca25e1",
-   "2026-12-19"
   ],
   "bayern-56b55c1460": [
    "bayern-4b5c9deb8c",
@@ -3267,6 +2871,18 @@
   "spurs-552f4ee917": [
    "spurs-11e040495d",
    "2026-12-29"
+  ],
+  "bayern-44d2418c84": [
+   "bayern-0e8b130549",
+   "2026-12-30"
+  ],
+  "spurs-11e040495d": [
+   "spurs-d7e77fadf2",
+   "2026-12-30"
+  ],
+  "spurs-e1bcc83de6": [
+   "spurs-1a39c21d10",
+   "2026-12-30"
   ]
  }
 }
