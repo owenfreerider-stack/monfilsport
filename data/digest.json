@@ -1,15 +1,16 @@
 {
  "bayern": {
-  "text": "Nathaniel Brown s'est imposé au Bayern avec 3 buts et 2 passes décisives en 14 matchs de Bundesliga. Ismael Saibari est blessé et Ndiaye attend son temps de jeu. Michael Olise pourrait recevoir le deuxième salaire du club.",
-  "at": "2026-12-30T19:57:47Z",
-  "key": "1e18083196",
-  "n": 9,
+  "text": "Rumeur : le Bayern serait sur le point de se positionner pour un joueur d'un concurrent de Bundesliga, sans nom ni montant précisés. Nathaniel Brown s'impose avec trois buts et deux passes décisives en 14 matchs de Bundesliga, Ismael Saibari est blessé. Le mercato évoque Marcus Rashford, un prêt de Vinicius à Arsenal et la clause de sortie d'Erling Haaland, sans confirmation.",
+  "at": "2026-12-30T21:47:39Z",
+  "key": "739a94f70f",
+  "n": 10,
   "ids": [
+   "bayern-d3c7cd5fd1",
    "bayern-8675071607",
    "bayern-37487e0353",
+   "bayern-79b94ac705",
    "bayern-f14b461ae1",
    "bayern-ae5ef0f2df",
-   "bayern-33d173714c",
    "bayern-f93804490b",
    "bayern-ec155cd24e",
    "bayern-7824f95cc6",
@@ -27,13 +28,13 @@
   ]
  },
  "benfica": {
-  "text": "Benfica a battu le Sporting 3-1 dans le derby de Lisbonne et reste derrière le leader, le FC Porto. Aursnes et Echeverri souffrent de problèmes physiques, et Tiago Esgaio, blessé à Arouca, pourrait être disponible face à Benfica. Le marché des transferts est en pleine effervescence, sans joueur ni montant précisé.",
-  "at": "2026-12-30T19:57:47Z",
-  "key": "f2035e5a73",
+  "text": "Marco Silva veut une concentration totale avant le classique contre le FC Porto, sans euphorie après la victoire 3-1 contre le Sporting dans le derby. Le marché des transferts est jugé favorable à Benfica, sans joueur ni montant précisé. Tottenham s'intéresse à Gustavo Varela.",
+  "at": "2026-12-30T21:47:39Z",
+  "key": "293373ae9e",
   "n": 6,
   "ids": [
+   "benfica-22da5670d1",
    "benfica-79d1c6bf08",
-   "benfica-6124a463f2",
    "benfica-fc33d91386",
    "benfica-00880532f7",
    "benfica-756d6f1245",
@@ -41,13 +42,12 @@
   ]
  },
  "stuttgart": {
-  "text": "Alfred Schreuder est nouvel entraîneur de l'adversaire de Stuttgart en Ligue des champions. Les dirigeants Alexander Wehrle, Fabian Wohlgemuth et Sven Allgaier se sont exprimés dans BILD à l'approche de 2027. Un chef privé révèle dans BILD ce que mangent les stars du VfB.",
-  "at": "2026-12-30T19:57:47Z",
-  "key": "b988cd3c9e",
-  "n": 5,
+  "text": "Les dirigeants Alexander Wehrle, Fabian Wohlgemuth et Sven Allgaier se sont exprimés dans BILD à l'approche de 2027, sans que le contenu détaillé de l'interview soit disponible. Un chef privé révèle dans BILD comment mangent les stars du VfB Stuttgart. Une traque a été menée contre les trafiquants de drogue de la Klett-Passage à Stuttgart.",
+  "at": "2026-12-30T21:47:39Z",
+  "key": "65e8b19c09",
+  "n": 4,
   "ids": [
    "stuttgart-c10ec1d8c6",
-   "stuttgart-28479d3d32",
    "stuttgart-5a5efa1185",
    "stuttgart-c907c052f4",
    "stuttgart-ba58f0e084"
@@ -63,6 +63,16 @@
    "nl-ee8e7858c4",
    "nl-473f27a115",
    "nl-78c9b4176a"
+  ]
+ },
+ "palace": {
+  "text": "Crystal Palace s'est incliné 2-0 face à Bournemouth, le but de David Brooks à la 72e minute ayant fait la différence. Palace a été dominé avec seulement 8 tirs, dont 1 cadré. Le prochain match est contre Bournemouth le 30 décembre, diffusé sur Canal+.",
+  "at": "2026-12-30T21:47:39Z",
+  "key": "a86634e5d1",
+  "n": 2,
+  "ids": [
+   "palace-eae5aa7a9e",
+   "palace-recap-401879193"
   ]
  }
 }

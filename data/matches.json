@@ -388,29 +388,36 @@
  },
  "palace": {
   "last": {
-   "date": "2026-12-27",
-   "opp": "Arsenal",
+   "date": "2026-12-30",
+   "opp": "AFC Bournemouth",
    "home": true,
-   "score": "1-1",
-   "result": "N",
+   "score": "0-2",
+   "result": "D",
    "comp": "Premier League"
   },
   "next": {
-   "date": "2026-12-30T19:30:00Z",
-   "opp": "AFC Bournemouth",
-   "home": true,
+   "date": "2027-01-02T15:00:00Z",
+   "opp": "Brentford",
+   "home": false,
    "comp": "Premier League",
-   "tv": "Canal+",
-   "id": "2494175"
+   "tv": "Canal+"
   },
   "form": [
-   "N",
    "V",
    "V",
    "N",
-   "N"
+   "N",
+   "D"
   ],
   "results": [
+   {
+    "date": "2026-12-30T19:30:00Z",
+    "opp": "AFC Bournemouth",
+    "home": true,
+    "comp": "Premier League",
+    "score": "0-2",
+    "result": "D"
+   },
    {
     "date": "2026-12-27T19:00:00Z",
     "opp": "Arsenal",
@@ -498,24 +505,9 @@
     "comp": "Premier League",
     "score": "1-3",
     "result": "D"
-   },
-   {
-    "date": "2026-11-05T17:45:00Z",
-    "opp": "TSG Hoffenheim",
-    "home": true,
-    "comp": "Ligue Europa",
-    "score": "1-1",
-    "result": "N"
    }
   ],
   "fixtures": [
-   {
-    "date": "2026-12-30T19:30:00Z",
-    "opp": "AFC Bournemouth",
-    "home": true,
-    "comp": "Premier League",
-    "tv": "Canal+"
-   },
    {
     "date": "2027-01-02T15:00:00Z",
     "opp": "Brentford",
@@ -563,6 +555,13 @@
     "opp": "Tottenham Hotspur",
     "home": true,
     "comp": "Premier League",
+    "tv": "Canal+"
+   },
+   {
+    "date": "2027-01-28T20:00:00Z",
+    "opp": "RB Salzburg",
+    "home": false,
+    "comp": "Ligue Europa",
     "tv": "Canal+"
    }
   ]
