@@ -1,4 +1,4 @@
-const V='garde-806397fe',I='garde-img';
+const V='garde-b2d1f5ba',I='garde-img';
 const A=['./','data.json','manifest.webmanifest','habits-180.png','habits-192.png'];
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(V).then(c=>c.addAll(A)))});
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith('garde-')&&k!=V&&k!=I)await caches.delete(k);await self.clients.claim();
