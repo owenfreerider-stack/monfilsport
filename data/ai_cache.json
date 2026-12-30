@@ -15121,8 +15121,8 @@
  },
  "4328f17abf14": {
   "at": "2026-12-30",
-  "b": 1,
-  "light": 1
+  "b": 2,
+  "drop": 1
  },
  "48962e566359": {
   "at": "2026-12-30",
@@ -15212,9 +15212,9 @@
  },
  "3544f6f73683": {
   "at": "2026-12-30",
-  "b": 1,
-  "t": "VfB Stuttgart : les dirigeants Wehrle, Wohlgemuth et Allgaier s'expriment dans BILD à l'approche de la nouvelle année",
-  "s": "Les dirigeants du VfB Stuttgart, Alexander Wehrle, Fabian Wohlgemuth et Sven Allgaier, se sont exprimés dans le journal BILD à l'occasion du passage à la nouvelle année. Seul le titre de l'article est disponible, son contenu détaillé ne permet pas d'en dire davantage."
+  "b": 2,
+  "t": "VfB Stuttgart : Wehrle, Wohlgemuth et Allgaier s'expriment dans BILD à l'approche de 2027",
+  "s": "Les dirigeants du VfB Stuttgart, Alexander Wehrle, Fabian Wohlgemuth et Sven Allgaier, se sont exprimés dans le journal BILD à l'occasion du passage à la nouvelle année. Le contenu détaillé de l'interview n'est pas disponible, il n'est donc pas possible d'en dire davantage."
  },
  "414cf6baa91f": {
   "at": "2026-12-30",
@@ -15248,9 +15248,9 @@
  },
  "d5e946b7c171": {
   "at": "2026-12-30",
-  "b": 1,
-  "t": "Cody Gakpo resterait concentré sur Liverpool malgré les rumeurs d'un intérêt de Tottenham",
-  "s": "Selon Tribuna.com, Cody Gakpo est concentré sur Liverpool et ses chances de quitter le club sont très faibles, malgré les rumeurs qui l'associent à Tottenham."
+  "b": 2,
+  "t": "Cody Gakpo resterait concentré sur Liverpool malgré les rumeurs autour de Tottenham",
+  "s": "Selon Tribuna.com, Cody Gakpo est concentré sur Liverpool et ses chances de quitter le club sont très faibles. Son nom circule pourtant dans les rumeurs liées à Tottenham, sans que cela ne semble se concrétiser."
  },
  "e45b6d648027": {
   "at": "2026-12-30",
@@ -15347,5 +15347,50 @@
   "b": 2,
   "t": "Rummenigge rêvait d'un stade plus grand que celui du BVB, Dreesen tranche",
   "s": "Le président Jan-Christian Dreesen a confié à la Münchner Abendzeitung que Karl-Heinz Rummenigge voulait absolument une enceinte plus grande que le Signal Iduna Park de Dortmund. Selon Dreesen, le sujet obsédait l'ancien patron du Bayern, mais la Allianz Arena ne pourra pas dépasser la capacité de celle du BVB pour des raisons concrètes."
+ },
+ "d90fc3d9b182": {
+  "at": "2026-12-30",
+  "b": 2,
+  "drop": 1
+ },
+ "616dba71393d": {
+  "at": "2026-12-30",
+  "b": 1,
+  "t": "Tottenham se contente d'un nul face à Brighton et laisse filer une occasion de se rapprocher du haut de tableau",
+  "s": "Tottenham n'a pas dépassé le 1-1 contre Brighton & Hove Albion ce 29 décembre, après une victoire 1-0 à Bournemouth trois jours plus tôt. Le titre d'Eurosport salue un réveil mais souligne que le club a manqué le gros coup de cette série."
+ },
+ "a631bee3fe10": {
+  "at": "2026-12-30",
+  "b": 2,
+  "t": "Cody Gakpo resterait concentré sur Liverpool malgré les rumeurs autour de Tottenham",
+  "s": "Selon Tribuna.com, Cody Gakpo est concentré sur Liverpool et ses chances de quitter le club sont très faibles. Son nom circule pourtant dans les rumeurs liées à Tottenham, sans que cela ne semble se concrétiser."
+ },
+ "a9de3667e33f": {
+  "at": "2026-12-30",
+  "b": 2,
+  "t": "Cody Gakpo resterait concentré sur Liverpool malgré les rumeurs autour de Tottenham",
+  "s": "Selon Tribuna.com, Cody Gakpo est concentré sur Liverpool et ses chances de quitter le club sont très faibles. Son nom circule pourtant dans les rumeurs liées à Tottenham, sans que cela ne semble se concrétiser."
+ },
+ "c92aab8e63fb": {
+  "at": "2026-12-30",
+  "b": 1,
+  "light": 1
+ },
+ "a0244fc29f66": {
+  "at": "2026-12-30",
+  "b": 1,
+  "light": 1
+ },
+ "1ef276c0a390": {
+  "at": "2026-12-30",
+  "b": 1,
+  "light": 1,
+  "drop": 1
+ },
+ "a560893b8a00": {
+  "at": "2026-12-30",
+  "b": 2,
+  "t": "VfB Stuttgart : Wehrle, Wohlgemuth et Allgaier s'expriment dans BILD à l'approche de 2027",
+  "s": "Les dirigeants du VfB Stuttgart, Alexander Wehrle, Fabian Wohlgemuth et Sven Allgaier, se sont exprimés dans le journal BILD à l'occasion du passage à la nouvelle année. Le contenu détaillé de l'interview n'est pas disponible, il n'est donc pas possible d'en dire davantage."
  }
 }
