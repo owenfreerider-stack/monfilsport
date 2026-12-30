@@ -14361,9 +14361,10 @@
  },
  "718e05433895": {
   "at": "2026-12-30",
-  "b": 1,
-  "t": "Tiago Esgaio, blessé à Arouca, serait disponible face à Benfica",
-  "s": "Le capitaine d'Arouca Tiago Esgaio, sorti à cause de problèmes physiques lors du match contre l'Académico de Viseu, a manqué les matchs nuls contre Casa Pia et Gil Vicente. Selon Record, le latéral de 31 ans devrait être disponible pour le prochain match, face à Benfica. L'article date de la période récente et concerne un joueur adverse de Benfica."
+  "b": 2,
+  "t": "Tiago Esgaio sera disponible pour le match contre Benfica",
+  "s": "Blessé, le capitaine d'Arouca Tiago Esgaio a été remplacé lors de la rencontre contre l'Académico de Viseu, puis écarté par Vítor Severino pour les matchs nuls contre Casa Pia et Gil Vicente. Selon Record, le latéral de 31 ans devrait être disponible pour le prochain match, face à Benfica, le 10 janvier 2027. Le club devra toutefois confirmer sa condition physique avant la rencontre.",
+  "m": 2
  },
  "7461a8bbb39e": {
   "at": "2026-12-30",
@@ -15291,8 +15292,8 @@
  },
  "6912a5e5b2bf": {
   "at": "2026-12-30",
-  "b": 1,
-  "light": 1
+  "b": 2,
+  "drop": 1
  },
  "0d0d62073cd4": {
   "at": "2026-12-30",
@@ -15378,8 +15379,9 @@
  },
  "a0244fc29f66": {
   "at": "2026-12-30",
-  "b": 1,
-  "light": 1
+  "b": 2,
+  "t": "Maresca hésite entre Rulli et Donnarumma avant le déplacement de Manchester City",
+  "s": "Enzo Maresca, l'entraîneur de Manchester City, hésite entre Rulli et Donnarumma pour le poste de gardien avant le choc contre Tottenham. Le titre de La Télé ne donne pas davantage de détails sur le choix final."
  },
  "1ef276c0a390": {
   "at": "2026-12-30",
@@ -15489,5 +15491,63 @@
   "b": 2,
   "t": "Zug engage un défenseur américain pour renforcer son arrière-garde",
   "s": "Zug a annoncé l'engagement d'un défenseur américain. Les extraits disponibles ne précisent ni l'identité du joueur, ni la durée du contrat."
+ },
+ "0ad9a89caf46": {
+  "at": "2026-12-30",
+  "b": 1,
+  "t": "Amad Diallo viserait un transfert à 50 millions de livres, Chelsea prêt à vendre un défenseur",
+  "s": "Selon le titre d'un article de Soccervoice, Amad Diallo pourrait faire l'objet d'un transfert estimé à 50 millions de livres. Chelsea serait ouvert à la vente d'un défenseur, tandis que Tottenham chercherait à recruter un milieu offensif. Il s'agit de rumeurs de mercato qui ne sont pas confirmées à ce stade."
+ },
+ "bb20c6237f81": {
+  "at": "2026-12-30",
+  "b": 1,
+  "t": "Une rumeur fait réagir : le Bayern pourrait-il recruter chez un concurrent ?",
+  "s": "Selon DerWesten, une rumeur agite la Bundesliga : le FC Bayern serait sur le point de se positionner pour un joueur évoluant chez un concurrent. Le journal ne précise ni le nom du joueur ni le montant éventuel du transfert. Il s'agit pour l'instant d'une information non confirmée."
+ },
+ "13c70d7c6c32": {
+  "at": "2026-12-30",
+  "b": 1,
+  "t": "Tottenham cible trois attaquants, avec une longueur d'avance sur sa priorité",
+  "s": "Selon un briefing sur le mercato de Tottenham, le club suit trois attaquants, dont l'un bénéficie d'une avance sur la cible numéro un. Le dossier Dejan Kulusevski reste par ailleurs un casse-tête pour le club. Il s'agit d'informations de presse, sans confirmation officielle à ce stade."
+ },
+ "5f8f939bc64a": {
+  "at": "2026-12-30",
+  "b": 2,
+  "drop": 1
+ },
+ "235b8e51dbd0": {
+  "at": "2026-12-30",
+  "b": 1,
+  "drop": 1
+ },
+ "efeec3d0bacf": {
+  "at": "2026-12-30",
+  "b": 1,
+  "light": 1
+ },
+ "d414a2a8cd5d": {
+  "at": "2026-12-30",
+  "b": 1,
+  "light": 1,
+  "drop": 1
+ },
+ "92bdca346345": {
+  "at": "2026-12-30",
+  "b": 1,
+  "light": 1,
+  "drop": 1
+ },
+ "d19849d910c6": {
+  "at": "2026-12-30",
+  "b": 2,
+  "t": "Maresca hésite entre Rulli et Donnarumma avant le déplacement de Manchester City",
+  "s": "Enzo Maresca, l'entraîneur de Manchester City, hésite entre Rulli et Donnarumma pour le poste de gardien avant le choc contre Tottenham. Le titre de La Télé ne donne pas davantage de détails sur le choix final."
+ },
+ "b8334baded09": {
+  "at": "2026-12-30",
+  "b": 2,
+  "t": "Tiago Esgaio sera disponible pour le match contre Benfica",
+  "s": "Blessé, le capitaine d'Arouca Tiago Esgaio a été remplacé lors de la rencontre contre l'Académico de Viseu, puis écarté par Vítor Severino pour les matchs nuls contre Casa Pia et Gil Vicente. Selon Record, le latéral de 31 ans devrait être disponible pour le prochain match, face à Benfica, le 10 janvier 2027. Le club devra toutefois confirmer sa condition physique avant la rencontre.",
+  "m": 2
  }
 }
