@@ -338,7 +338,7 @@ def excluded(nt, t):
 
 OTHER_PATHS = ["/modalidades", "/basquetebol", "/basket", "/hoquei", "/futsal", "/voleibol", "/volei", "/andebol",
                "/handball", "/eishockey", "/volleyball", "/futebol-feminino", "/frauen"]
-OTHER_SPORTS = ["hoquei", "hoquei em patins", "basquetebol", "basket", "baskets", "basketball", "euroleague", "easycredit bbl", "voleibol", "volei", "volleyball",
+OTHER_SPORTS = ["nba", "lebron", "76ers", "bronny", "wnba", "hoquei", "hoquei em patins", "basquetebol", "basket", "baskets", "basketball", "euroleague", "easycredit bbl", "voleibol", "volei", "volleyball",
                 "andebol", "handball", "futsal", "polo aquatico", "water polo", "rink hockey", "eishockey", "futebol feminino",
                 "feminino", "feminina", "women's", "frauen", "basquete", "pallavolo", "pallacanestro", "rugby", "raguebi",
                 "rugbi", "vrac"]
@@ -1858,6 +1858,8 @@ On ne garde que ce qui concerne l'equipe premiere MASCULINE actuelle du club (ou
 du monde, hommes et femmes). A retirer : equipe feminine ou jeunes, ancien joueur, autre sport, fait divers de la ville
 (circulation, police, metro...), pages sans info (« dernieres actualites », « informations sur le jeu », statistiques),
 vieilles infos republiees, para-ski, coupe d'Europe, juniors.
+A GARDER : avant-matchs, comptes rendus, billets et ambiance des matchs, rumeurs et negociations de transfert, declarations
+sur le club, tifos et supporters. En cas de doute, garder.
 
 {items}
 
@@ -2212,11 +2214,7 @@ def summarize(news, cache, max_groups=60, sport_of=None, teams_by_id=None):
         have = [m for m in srcs if cache.get(m.get("id") or m.get("url")) and cache.get(m.get("id") or m.get("url")) != [OLD_MARK]]
         ids = sorted(m.get("id") or m.get("url") for m in have)
         if not have and not d.get("summary") and srcs and all((m.get("id") or m.get("url")) in cache for m in srcs):
-            if d.get("cat") == "match":
-                d["drop"] = 1  # un match sans texte n'apporte rien (le score est deja en haut) : on le retire
-                print(f"  - retire (match illisible): {d['title'][:70]}", file=sys.stderr)
-            else:
-                d["noread"] = 1  # transfert, rumeur, coulisses... : on garde, meme sans texte
+            d["noread"] = 1  # on garde, meme sans texte (un compte rendu de match aussi : l'IA le regroupe avec le resume ESPN)
             continue
         if not have or (d.get("sumsrc") == ids and d.get("sv") == 4):
             continue
@@ -2631,6 +2629,80 @@ def bein_channel(dt, opp, me="bayern"):
         print(f"  ! beIN: {e}", file=sys.stderr)
     BEIN_MEMO[key] = ch
     return ch
+
+def match_recaps(news, teams):
+    """Apres chaque match de foot d'un club suivi : une news « resume du match » avec les buteurs, les cartons rouges
+    et les stats (donnees ESPN, gratuites). L'IA la redige ensuite en bon francais comme les autres news."""
+    names = {t["id"]: t["name"] for t in teams}
+    have = {d["id"] for d in news}
+    now = datetime.now(timezone.utc)
+    added = 0
+    for tid, eid in ESPN_IDS.items():
+        if tid not in names:
+            continue
+        try:
+            j = json.loads(get(f"https://site.api.espn.com/apis/site/v2/sports/soccer/all/teams/{eid}/schedule", timeout=20).decode("utf-8"))
+        except Exception as e:
+            print(f"  ! resume match {tid}: {e}", file=sys.stderr)
+            continue
+        for ev in j.get("events") or []:
+            try:
+                dt = datetime.fromisoformat(ev["date"].replace("Z", "+00:00"))
+            except Exception:
+                continue
+            comp = (ev.get("competitions") or [{}])[0]
+            st = ((comp.get("status") or ev.get("status") or {}).get("type") or {})
+            if not st.get("completed") or not (timedelta(0) < now - dt < timedelta(hours=40)):
+                continue
+            rid = f"{tid}-recap-{ev['id']}"
+            if rid in have:
+                continue
+            try:
+                sm = json.loads(get(f"https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event={ev['id']}", timeout=20).decode("utf-8"))
+            except Exception as e:
+                print(f"  ! resume match {tid}: {e}", file=sys.stderr)
+                continue
+            cs = ((sm.get("header") or {}).get("competitions") or [{}])[0].get("competitors") or comp.get("competitors") or []
+            home = next((c for c in cs if c.get("homeAway") == "home"), None)
+            away = next((c for c in cs if c.get("homeAway") == "away"), None)
+            if not home or not away:
+                continue
+            hn, an = home["team"].get("displayName", ""), away["team"].get("displayName", "")
+            hs, as_ = str(home.get("score", "")), str(away.get("score", ""))
+            league = ((sm.get("header") or {}).get("league") or {}).get("name") or ""
+            goals, reds = [], []
+            for k in sm.get("keyEvents") or []:
+                ty = ((k.get("type") or {}).get("text") or "").lower()
+                who = ", ".join(((p.get("athlete") or {}).get("displayName") or "") for p in (k.get("participants") or [])[:1])
+                tm = (k.get("team") or {}).get("displayName", "")
+                mn = (k.get("clock") or {}).get("displayValue", "")
+                if "goal" in ty and who:
+                    goals.append(f"{who} {mn} ({tm})" + (" (penalty)" if "penalty" in ty else "") + (" (contre son camp)" if "own" in ty else ""))
+                elif "red" in ty and who:
+                    reds.append(f"{who} {mn} ({tm})")
+            stats = []
+            for tb in (sm.get("boxscore") or {}).get("teams") or []:
+                tn = (tb.get("team") or {}).get("displayName", "")
+                sv = {x.get("name"): x.get("displayValue") for x in tb.get("statistics") or []}
+                bits = [f"possession {sv['possessionPct']} %" if sv.get("possessionPct") else "",
+                        f"{sv['totalShots']} tirs" if sv.get("totalShots") else "",
+                        f"{sv['shotsOnTarget']} cadres" if sv.get("shotsOnTarget") else ""]
+                bits = [b for b in bits if b]
+                if bits:
+                    stats.append(f"{tn} : " + ", ".join(bits))
+            desc = (f"Match termine : {hn} {hs}-{as_} {an}" + (f" ({league})" if league else "") + ". "
+                    + (f"Buts : {' ; '.join(goals)}. " if goals else "Aucun but. ")
+                    + (f"Expulsions : {' ; '.join(reds)}. " if reds else "")
+                    + (f"Statistiques : {' | '.join(stats)}." if stats else ""))
+            news.append({"id": rid, "team": tid, "title": f"{hn} {hs}-{as_} {an} : le resume du match",
+                         "source": "ESPN", "site": "espn.com", "url": f"https://www.espn.com/soccer/match/_/gameId/{ev['id']}",
+                         "date": (dt + timedelta(hours=2)).strftime("%Y-%m-%dT%H:%M:%SZ"), "added": int(time.time() * 1000),
+                         "cat": "match", "lang": "fr", "desc": desc, "recap": 1})
+            have.add(rid)
+            added += 1
+    if added:
+        print(f"resumes de match ajoutes: {added}")
+    return news
 
 def espn_matches(out):
     now = datetime.now(timezone.utc)
@@ -3054,6 +3126,10 @@ def main():
         save("matches.json", nl_matches(espn_matches(update_matches(teams, load("matches.json", {}), ids))))
         save("tables.json", update_tables(load("tables.json", {})))
         save("tsdb_ids.json", ids)
+        try:
+            save("news.json", match_recaps(load("news.json", []), teams))
+        except Exception as e:
+            print(f"  ! resumes de match: {e}", file=sys.stderr)
     if os.environ.get("ONLY") != "matches" and (AI_KEY or GEM_KEY):
         # a la fin (apres les matchs) : l'IA ecrit le resume du jour de chaque club, puis reecrit titres et resumes
         load_ai_cache()
