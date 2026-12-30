@@ -1,20 +1,19 @@
 {
  "bayern": {
-  "text": "Lennart Karl (18 ans) est au cœur de rumeurs de départ, mais Marcel Schäfer, directeur sportif de RB Leipzig, a exclu tout transfert vers Leipzig. Marcus Rashford, de Manchester United, serait sous surveillance du Bayern, tandis que le club négocie un nouveau contrat avec Michael Olise.",
-  "at": "2026-12-30T15:55:24Z",
-  "key": "e4a5292de9",
-  "n": 10,
+  "text": "Nathaniel Brown s'est imposé au Bayern avec 3 buts et 2 passes décisives en 14 matchs de Bundesliga. Ismael Saibari est blessé et Ndiaye attend son temps de jeu. Michael Olise pourrait recevoir le deuxième salaire du club.",
+  "at": "2026-12-30T19:57:47Z",
+  "key": "1e18083196",
+  "n": 9,
   "ids": [
+   "bayern-8675071607",
+   "bayern-37487e0353",
+   "bayern-f14b461ae1",
    "bayern-ae5ef0f2df",
    "bayern-33d173714c",
    "bayern-f93804490b",
    "bayern-ec155cd24e",
    "bayern-7824f95cc6",
-   "bayern-adeadcec3e",
-   "bayern-c74fd9cf30",
-   "bayern-f0afd17f81",
-   "bayern-44d2418c84",
-   "bayern-8aaa99b45c"
+   "bayern-adeadcec3e"
   ]
  },
  "spurs": {
@@ -28,46 +27,41 @@
   ]
  },
  "benfica": {
-  "text": "Benfica s'est imposé 3-1 dans le derby contre le Sporting et reste dans le sillage du leader FC Porto. Tiago Esgaio, blessé à Arouca, devrait être disponible face à Benfica. Grêmio a fixé son prix pour Wallace, que Benfica suit de près.",
-  "at": "2026-12-30T17:52:42Z",
-  "key": "00dd2cb95f",
-  "n": 5,
+  "text": "Benfica a battu le Sporting 3-1 dans le derby de Lisbonne et reste derrière le leader, le FC Porto. Aursnes et Echeverri souffrent de problèmes physiques, et Tiago Esgaio, blessé à Arouca, pourrait être disponible face à Benfica. Le marché des transferts est en pleine effervescence, sans joueur ni montant précisé.",
+  "at": "2026-12-30T19:57:47Z",
+  "key": "f2035e5a73",
+  "n": 6,
   "ids": [
+   "benfica-79d1c6bf08",
+   "benfica-6124a463f2",
+   "benfica-fc33d91386",
    "benfica-00880532f7",
-   "benfica-9e9a68d195",
    "benfica-756d6f1245",
-   "benfica-a3b4248e36",
-   "benfica-11e7da05ec"
+   "benfica-a3b4248e36"
   ]
  },
  "stuttgart": {
-  "text": "Alfred Schreuder est nommé entraîneur du prochain adversaire de Stuttgart en Ligue des champions. Les dirigeants Alexander Wehrle, Fabian Wohlgemuth et Sven Allgaier se sont exprimés dans BILD à l'approche de la nouvelle année. Après des problèmes internes, les choses doivent s'améliorer en 2027.",
-  "at": "2026-12-30T17:52:42Z",
-  "key": "1f8cfd3422",
-  "n": 3,
+  "text": "Alfred Schreuder est nouvel entraîneur de l'adversaire de Stuttgart en Ligue des champions. Les dirigeants Alexander Wehrle, Fabian Wohlgemuth et Sven Allgaier se sont exprimés dans BILD à l'approche de 2027. Un chef privé révèle dans BILD ce que mangent les stars du VfB.",
+  "at": "2026-12-30T19:57:47Z",
+  "key": "b988cd3c9e",
+  "n": 5,
   "ids": [
+   "stuttgart-c10ec1d8c6",
    "stuttgart-28479d3d32",
+   "stuttgart-5a5efa1185",
    "stuttgart-c907c052f4",
-   "stuttgart-c860dd998d"
-  ]
- },
- "palace": {
-  "text": "Crystal Palace pourrait devoir faire face à la concurrence pour Jack Moylan, auteur de 19 buts avec Cardiff, selon Dave.Sport, mais il s'agit pour l'instant d'une rumeur. Palace reçoit Bournemouth le 30 décembre 2026, match diffusé sur Canal+.",
-  "at": "2026-12-30T17:52:42Z",
-  "key": "0b5ead78e2",
-  "n": 2,
-  "ids": [
-   "palace-fc4d356561",
-   "palace-eae5aa7a9e"
+   "stuttgart-ba58f0e084"
   ]
  },
  "nl": {
-  "text": "Le EV Zoug engage Nick Leddy, vainqueur de la Coupe Stanley 2013 et fort de plus de 1000 matchs dans la LNH. À Ajoie, Kristian Tanus, arrivé de Tappara, pourrait atteindre 70 points en saison régulière, proche du record du millénaire en élite suisse.",
-  "at": "2026-12-30T15:55:24Z",
-  "key": "ec1fce4eaa",
-  "n": 2,
+  "text": "HC Davos en crise : après trois défaites au Spengler Cup, dont un 1:11 contre les U.S., et une 12e place en National League, 42 % des lecteurs de Blick veulent un changement sportif, sans épargner Josh Holden ni Jan Alston. Zug engage un défenseur américain, dont l'identité et la durée du contrat restent inconnues. Kristian Tanus, arrivé de Tappara, est le meilleur pointeur d'Europe en 2026 avec le HC Ajoie.",
+  "at": "2026-12-30T19:57:47Z",
+  "key": "fc437095ec",
+  "n": 4,
   "ids": [
-   "nl-db03431476",
+   "nl-79b727e7be",
+   "nl-ee8e7858c4",
+   "nl-473f27a115",
    "nl-78c9b4176a"
   ]
  }
