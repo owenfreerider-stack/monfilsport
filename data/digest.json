@@ -1,34 +1,28 @@
 {
  "bayern": {
-  "text": "Harry Kane, absent depuis fin novembre avec une entorse de la syndesmose et espéré de retour en février, a dépassé Lucas Vázquez et devient le joueur le plus suivi de la Bundesliga avec plus de 21 millions d'abonnés. Lennart Karl est privé de permis pendant quatre semaines après un excès de vitesse à Munich. Le Bayern suit aussi la situation de Phil Foden, sans précision de contrat ou de montant.",
-  "at": "2026-12-31T07:12:48Z",
-  "key": "b7634c72f3",
-  "n": 10,
+  "text": "Harry Kane, blessé depuis fin novembre (entorse de la syndesmose), devrait revenir en février ; son contrat a été prolongé jusqu'en 2029. Lennart Karl, 18 ans, a dû rendre son permis pour quatre semaines après un excès de vitesse dans un tunnel de Munich. Sacha Boey, peu utilisé cette saison, a effectué un pèlerinage à La Mecque pendant les vacances d'hiver.",
+  "at": "2026-12-31T09:56:32Z",
+  "key": "f48ee8a579",
+  "n": 5,
   "ids": [
    "bayern-ed57231e55",
    "bayern-7cb9d6f9b7",
-   "bayern-1e2bf4a397",
    "bayern-7f75b3bbb8",
    "bayern-eb37eb7dc7",
-   "bayern-54235d4064",
-   "bayern-37487e0353",
-   "bayern-f14b461ae1",
-   "bayern-ae5ef0f2df",
-   "bayern-f93804490b"
+   "bayern-ae5ef0f2df"
   ]
  },
  "spurs": {
-  "text": "Tonali et Kudus pourraient revenir face à Manchester City, De Zerbi espérant les récupérer après le nul 1-1 contre Brighton. Tottenham étudierait Marcus Thuram et ferait des approches pour Gustavo Varela (Monza).",
-  "at": "2026-12-31T07:12:48Z",
-  "key": "fa8ea67eda",
-  "n": 6,
+  "text": "Tonali et Kudus devraient être disponibles face à Manchester City dimanche, selon De Zerbi. Tottenham a engagé des discussions officielles avec Gustavo Varela, dont Monza réclame plus de 30 millions d'euros. Marcus Thuram est cité comme piste, mais l'Inter ne le lâchera pas facilement.",
+  "at": "2026-12-31T09:56:32Z",
+  "key": "a34e4dd010",
+  "n": 5,
   "ids": [
    "spurs-6cbf21adea",
+   "spurs-17078fc0ae",
    "spurs-f47e7ef451",
    "spurs-8dc0d65c30",
-   "spurs-b3722c07ac",
-   "spurs-38ce5f22c8",
-   "spurs-8f5fc66264"
+   "spurs-38ce5f22c8"
   ]
  },
  "benfica": {
@@ -43,26 +37,37 @@
   ]
  },
  "stuttgart": {
-  "text": "Les dirigeants Alexander Wehrle, Fabian Wohlgemuth et Sven Allgaier se sont exprimés dans BILD à l'approche de 2027, sans détails disponibles sur le contenu. Un chef privé révèle dans BILD comment mangent les stars du VfB Stuttgart. À Stuttgart, une opération a permis de traquer des trafiquants de drogue dans la Klett-Passage.",
-  "at": "2026-12-30T23:45:34Z",
-  "key": "3c37842a06",
-  "n": 3,
+  "text": "Fenerbahçe s'intéresse à Chris Führich, mais le VfB Stuttgart menace de ne pas le laisser partir pendant le mercato d'hiver. Le club envisage aussi de rappeler Jeremy Arévalo (21 ans) de son prêt à l'Estrela Amadora, avant de le faire jouer avec la deuxième équipe.",
+  "at": "2026-12-31T09:56:32Z",
+  "key": "a914c27cb4",
+  "n": 5,
   "ids": [
+   "stuttgart-6d476dbc85",
+   "stuttgart-f122eeba87",
    "stuttgart-c10ec1d8c6",
    "stuttgart-5a5efa1185",
    "stuttgart-c907c052f4"
   ]
  },
  "nl": {
-  "text": "Les SCL Tigers se sont inclinés 5-1 en demi-finale de la Coupe Spengler face aux US Collegiate Selects, qui affronteront la finale. Au HCD, 42 % des lecteurs de Blick ne tiennent ni Josh Holden ni Jan Alston responsables, tandis que 27 % réclament un changement de directeur sportif. Zoug engage Nick Leddy jusqu'à la mi-février.",
-  "at": "2026-12-30T23:45:34Z",
-  "key": "18f6214f9a",
-  "n": 4,
+  "text": "Les SCL Tigers se sont inclinés 5-1 en demi-finale de la Coupe Spengler face aux US Collegiate Selects, qui disputeront la finale. Zoug engage le défenseur américain Nick Leddy jusqu'à la mi-février, ancien vainqueur de la Coupe Stanley 2013. Niklas Blessing, de l'EHC Bienne, poursuit sa rééducation.",
+  "at": "2026-12-31T09:56:32Z",
+  "key": "fa785afdda",
+  "n": 3,
   "ids": [
    "nl-db921ccb16",
-   "nl-79b727e7be",
    "nl-ee8e7858c4",
    "nl-473f27a115"
+  ]
+ },
+ "yverdon": {
+  "text": "Yverdon Sport affronte désormais Aarau puis Grasshopper Zurich, avec des bilans et statistiques comparés disponibles. Les titres ne précisent ni résultat final, ni blessure, ni transfert confirmé.",
+  "at": "2026-12-31T09:56:32Z",
+  "key": "b42505923c",
+  "n": 2,
+  "ids": [
+   "yverdon-eb187fd406",
+   "yverdon-0201f14753"
   ]
  }
 }
