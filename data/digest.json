@@ -1,45 +1,44 @@
 {
  "bayern": {
-  "text": "Le Bayern a officiellement contacté Liverpool pour l'ailier Rio Ngumoha, 18 ans, selon Sky Germany. Le club termine 2026 en tête de deux classements UEFA. Matthäus soutient un transfert de Marcus Rashford, dont Mauricio Pochettino exclut un départ cet hiver.",
-  "at": "2026-12-31T17:51:25Z",
-  "key": "cde4e43222",
+  "text": "Lewandowski, de retour à l'entraînement du Barça, attend un signe du Bayern Munich. Le Bayern a contacté Liverpool pour Rio Ngumoha, et le Club Bruges ferme la porte à Nicolo Tresoldi pour l'hiver.",
+  "at": "2026-12-31T19:50:00Z",
+  "key": "38fc1ea9aa",
   "n": 10,
   "ids": [
+   "bayern-4b992042e2",
    "bayern-40f758458d",
    "bayern-6d6f1b4607",
    "bayern-fff33d236b",
+   "bayern-796cd4f17e",
    "bayern-079edd8e7a",
-   "bayern-8e8158e10e",
    "bayern-fca7b5d9b5",
    "bayern-4e8215f964",
    "bayern-074878972f",
-   "bayern-306c11b191",
-   "bayern-7369a08fc5"
+   "bayern-cf14232422"
   ]
  },
  "spurs": {
-  "text": "Jacob Knightbridge, 22 ans, a prolongé son contrat à Tottenham après ses débuts sur le banc contre Bournemouth (victoire 1-0). Tottenham et Manchester United suivent Vangelis Pavlidis, mais Benfica freine le dossier. De Zerbi attend le retour de Sandro Tonali et Mohammed Kudus face à Manchester City dimanche.",
-  "at": "2026-12-31T17:51:25Z",
-  "key": "505dcbba16",
+  "text": "Jacob Knightbridge, 22 ans, a prolongé son contrat à Tottenham après ses premières apparitions. Les Spurs entament des pourparlers officiels pour l'attaquant de Monza Gustavo Varela, prêt à partir en janvier. De Zerbi espère voir Sandro Tonali et Mohammed Kudus disponibles face à Manchester City.",
+  "at": "2026-12-31T19:50:00Z",
+  "key": "e748b2b4a5",
   "n": 5,
   "ids": [
    "spurs-d613284bda",
    "spurs-50738a75a0",
    "spurs-37e731d16b",
-   "spurs-6cbf21adea",
-   "spurs-970f598b56"
+   "spurs-3cbd42688e",
+   "spurs-6cbf21adea"
   ]
  },
  "benfica": {
-  "text": "Rui Modesto, champion MLS avec Vancouver, envisage un retour en Europe et rêve de jouer pour Benfica, le club de sa famille. Keny Arroyo (Cruzeiro) intéresse Tottenham, la Roma et Benfica, sans offre officielle à ce stade. Le club veut investir pendant le mercato.",
-  "at": "2026-12-31T17:51:25Z",
-  "key": "4c59fd0a8a",
-  "n": 4,
+  "text": "Abel Ferreira assume la défaite, Rui Modesto rêve de rejoindre Benfica, son club de cœur, après son titre MLS avec Vancouver. Tottenham, la Roma et Benfica surveillent Keny Arroyo, mais aucune offre n'a encore été formulée par Cruzeiro.",
+  "at": "2026-12-31T19:50:00Z",
+  "key": "1af65b90d6",
+  "n": 3,
   "ids": [
    "benfica-46877b590e",
    "benfica-f567661f3b",
-   "benfica-ded854394e",
-   "benfica-b159b7acad"
+   "benfica-ded854394e"
   ]
  },
  "palace": {
@@ -51,6 +50,16 @@
    "palace-ca08ee725a",
    "palace-a635d27946",
    "palace-recap-401879193"
+  ]
+ },
+ "stuttgart": {
+  "text": "Le VfB Stuttgart affrontera 1. FC Cologne samedi 30 janvier à 15:30 (heure de Cotonou) en Bundesliga. Le club envisage de rappeler Jeremy Arévalo (21 ans), actuellement prêté à l'Estrela Amadora, après une formation avancée à Stuttgart.",
+  "at": "2026-12-31T19:50:00Z",
+  "key": "b38f5f4105",
+  "n": 2,
+  "ids": [
+   "stuttgart-43efc462c2",
+   "stuttgart-f122eeba87"
   ]
  }
 }
