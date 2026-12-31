@@ -1,49 +1,49 @@
 {
  "bayern": {
-  "text": "Harry Kane, blessé depuis fin novembre (entorse de la syndesmose), devrait revenir en février ; son contrat a été prolongé jusqu'en 2029. Lennart Karl, 18 ans, a dû rendre son permis pour quatre semaines après un excès de vitesse dans un tunnel de Munich. Sacha Boey, peu utilisé cette saison, a effectué un pèlerinage à La Mecque pendant les vacances d'hiver.",
-  "at": "2026-12-31T09:56:32Z",
-  "key": "f48ee8a579",
-  "n": 5,
+  "text": "Rumeurs : le Bayern suit Nick Woltemade (Juventus envisage un prêt de Newcastle, option d'achat 2028) et pourrait se positionner dès l'été. Lothar Matthäus soutient un prêt hivernal de Marcus Rashford, que le Bayern étudierait. Lennart Karl privé de permis pendant quatre semaines pour excès de vitesse à Munich.",
+  "at": "2026-12-31T11:49:18Z",
+  "key": "b22bcf42cf",
+  "n": 7,
   "ids": [
-   "bayern-ed57231e55",
+   "bayern-e76577640c",
+   "bayern-8e8158e10e",
+   "bayern-4e8215f964",
+   "bayern-cf14232422",
    "bayern-7cb9d6f9b7",
-   "bayern-7f75b3bbb8",
    "bayern-eb37eb7dc7",
-   "bayern-ae5ef0f2df"
+   "bayern-54235d4064"
   ]
  },
  "spurs": {
-  "text": "Tonali et Kudus devraient être disponibles face à Manchester City dimanche, selon De Zerbi. Tottenham a engagé des discussions officielles avec Gustavo Varela, dont Monza réclame plus de 30 millions d'euros. Marcus Thuram est cité comme piste, mais l'Inter ne le lâchera pas facilement.",
-  "at": "2026-12-31T09:56:32Z",
-  "key": "a34e4dd010",
-  "n": 5,
+  "text": "Tonali et Kudus devraient être disponibles face à Manchester City selon De Zerbi. Marcus Thuram est cité parmi les pistes pour renforcer l'attaque de Tottenham, mais l'Inter ne le cèderait pas facilement.",
+  "at": "2026-12-31T11:49:18Z",
+  "key": "0d1cc74b23",
+  "n": 3,
   "ids": [
    "spurs-6cbf21adea",
-   "spurs-17078fc0ae",
    "spurs-f47e7ef451",
-   "spurs-8dc0d65c30",
-   "spurs-38ce5f22c8"
+   "spurs-8dc0d65c30"
   ]
  },
  "benfica": {
-  "text": "Benfica peut égaler le record de Jorge Jesus de 2014/15 : clôture du 1er tour face à Arouca le 10 janvier, avec la possibilité d'atteindre 46 points. Rui Modesto, qui a remporté l'or en MLS avec Vancouver, se dit prêt à rejoindre le club de sa famille. Les maillots des Reds sont désormais en vente au centre de Buenos Aires.",
-  "at": "2026-12-31T07:12:48Z",
-  "key": "abf932e626",
+  "text": "Rui Modesto, arrière de 27 ans champion MLS avec Vancouver, rêve de jouer pour Benfica, le club de sa famille. Tottenham, la Roma et Benfica suivent Keny Arroyo de Cruzeiro, sans offre officielle. Les maillots de Benfica se vendent désormais à Buenos Aires, aux côtés de River Plate et Boca Juniors.",
+  "at": "2026-12-31T11:49:18Z",
+  "key": "c600b50cef",
   "n": 3,
   "ids": [
-   "benfica-e8a9d1a38d",
    "benfica-f567661f3b",
+   "benfica-ded854394e",
    "benfica-00880532f7"
   ]
  },
  "stuttgart": {
-  "text": "Fenerbahçe s'intéresse à Chris Führich, mais le VfB Stuttgart menace de ne pas le laisser partir pendant le mercato d'hiver. Le club envisage aussi de rappeler Jeremy Arévalo (21 ans) de son prêt à l'Estrela Amadora, avant de le faire jouer avec la deuxième équipe.",
-  "at": "2026-12-31T09:56:32Z",
-  "key": "a914c27cb4",
+  "text": "Fenerbahçe s'intéresse à Chris Führich, mais le VfB Stuttgart menace de se lancer dans le poker d'hiver. Le club reprend l'entraînement en janvier avec un match test contre l'Austria Lustenau, avant de rejouer contre Augsbourg.",
+  "at": "2026-12-31T11:49:18Z",
+  "key": "92372f5cdf",
   "n": 5,
   "ids": [
+   "stuttgart-2eaf0218f6",
    "stuttgart-6d476dbc85",
-   "stuttgart-f122eeba87",
    "stuttgart-c10ec1d8c6",
    "stuttgart-5a5efa1185",
    "stuttgart-c907c052f4"
@@ -58,16 +58,6 @@
    "nl-db921ccb16",
    "nl-ee8e7858c4",
    "nl-473f27a115"
-  ]
- },
- "yverdon": {
-  "text": "Yverdon Sport affronte désormais Aarau puis Grasshopper Zurich, avec des bilans et statistiques comparés disponibles. Les titres ne précisent ni résultat final, ni blessure, ni transfert confirmé.",
-  "at": "2026-12-31T09:56:32Z",
-  "key": "b42505923c",
-  "n": 2,
-  "ids": [
-   "yverdon-eb187fd406",
-   "yverdon-0201f14753"
   ]
  }
 }
