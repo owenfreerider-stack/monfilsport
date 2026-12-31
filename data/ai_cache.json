@@ -12391,10 +12391,11 @@
   "s": "Tottenham est en discussions avec l'Italien Piero Ausilio, ancien directeur sportif de l'Inter Milan pendant 12 ans, pour un rôle au sein du club, sans accord encore conclu. Selon The Telegraph, son rôle reste inconnu, mais son profil ressemble à celui de Fabio Paratici, parti à la Fiorentina il y a près d'un an. Le directeur sportif actuel, Johan Lange, devrait rester à Tottenham et prolonger son contrat de trois ans."
  },
  "a2301a1bf648": {
-  "at": "2026-12-29",
+  "at": "2026-12-31",
   "b": 2,
-  "t": "Tottenham discute avec Piero Ausilio, Johan Lange devrait rester sporting director",
-  "s": "Tottenham est en discussions avec l'Italien Piero Ausilio, ancien directeur sportif de l'Inter Milan pendant 12 ans, pour un rôle au sein du club, sans accord encore conclu. Selon The Telegraph, son rôle reste inconnu, mais son profil ressemble à celui de Fabio Paratici, parti à la Fiorentina il y a près d'un an. Le directeur sportif actuel, Johan Lange, devrait rester à Tottenham et prolonger son contrat de trois ans."
+  "t": "Tottenham discute avec Piero Ausilio, ancien directeur sportif de l'Inter, pour un poste au club",
+  "s": "Selon le London Evening Standard et The Telegraph, Tottenham est en discussions avancées avec Piero Ausilio, 54 ans, pour un rôle au sein du club, sans accord encore conclu. Ausilio, qui a quitté l'Inter Milan à l'été après 28 ans de collaboration dont douze comme directeur sportif, serait là pour soutenir et non remplacer Johan Lange, directeur sportif actuel dont le maintien est attendu. Le club espère qu'il pourra prendre part aux recrutements de janvier, notamment en attaque.",
+  "m": 2
  },
  "3223def85917": {
   "at": "2026-12-29",
@@ -13764,10 +13765,11 @@
   "drop": 1
  },
  "237c0feaadd3": {
-  "at": "2026-12-30",
-  "b": 1,
-  "light": 1,
-  "drop": 1
+  "at": "2026-12-31",
+  "b": 2,
+  "t": "Tottenham discute avec Piero Ausilio, ancien directeur sportif de l'Inter, pour un poste au club",
+  "s": "Selon le London Evening Standard et The Telegraph, Tottenham est en discussions avancées avec Piero Ausilio, 54 ans, pour un rôle au sein du club, sans accord encore conclu. Ausilio, qui a quitté l'Inter Milan à l'été après 28 ans de collaboration dont douze comme directeur sportif, serait là pour soutenir et non remplacer Johan Lange, directeur sportif actuel dont le maintien est attendu. Le club espère qu'il pourra prendre part aux recrutements de janvier, notamment en attaque.",
+  "m": 2
  },
  "dc98f3a47500": {
   "at": "2026-12-30",
@@ -14235,6 +14237,45 @@
   "s": "Tottenham a dominé la seconde période et a failli surprendre Brighton, mais se contente d'un point (1-1). L'équipe prend donc un point sur ce déplacement face à Brighton & Hove Albion."
  },
  "eb2891edd8fe": {
+  "at": "2026-12-31",
+  "b": 1,
+  "light": 1
+ },
+ "ac6dbe914b44": {
+  "at": "2026-12-31",
+  "b": 1,
+  "drop": 1
+ },
+ "2d8f1f602fd9": {
+  "at": "2026-12-31",
+  "b": 2,
+  "t": "Benfica bat le Sporting 3-1 malgré moins de 50% de possession, un record en Liga Portugal",
+  "s": "Pour la première fois de cette édition de la Liga Portugal Betclic, Benfica a fini un match avec moins de 50% de possession de balle lors de son succès 3-1 dans le derby face au Sporting, selon les données Opta, avec Prestianni et Bah en vedette. Le précédent minimum était de 55% contre le FC Porto. De son côté, le Sporting, battu, prépare sans répit la réception de Santa Clara samedi 2 janvier, Paulo Fonseca maintenant les entraînements pendant les fêtes, tandis que Luis Suárez, averti pour la cinquième fois, sera suspendu et devra être remplacé.",
+  "m": 2
+ },
+ "1ac072bc1c7e": {
+  "at": "2026-12-31",
+  "b": 2,
+  "t": "Benfica bat le Sporting 3-1 malgré moins de 50% de possession, un record en Liga Portugal",
+  "s": "Pour la première fois de cette édition de la Liga Portugal Betclic, Benfica a fini un match avec moins de 50% de possession de balle lors de son succès 3-1 dans le derby face au Sporting, selon les données Opta, avec Prestianni et Bah en vedette. Le précédent minimum était de 55% contre le FC Porto. De son côté, le Sporting, battu, prépare sans répit la réception de Santa Clara samedi 2 janvier, Paulo Fonseca maintenant les entraînements pendant les fêtes, tandis que Luis Suárez, averti pour la cinquième fois, sera suspendu et devra être remplacé.",
+  "m": 2
+ },
+ "8032ea3581b8": {
+  "at": "2026-12-31",
+  "b": 1,
+  "drop": 1
+ },
+ "5d86106b732c": {
+  "at": "2026-12-31",
+  "b": 1,
+  "light": 1
+ },
+ "8b11a2af4d2c": {
+  "at": "2026-12-31",
+  "b": 1,
+  "light": 1
+ },
+ "49a36ccb3a2b": {
   "at": "2026-12-31",
   "b": 1,
   "light": 1
