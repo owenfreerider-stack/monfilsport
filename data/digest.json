@@ -1,28 +1,33 @@
 {
  "bayern": {
-  "text": "Rumeurs : le Bayern suit Nick Woltemade (Juventus envisage un prêt de Newcastle, option d'achat 2028) et pourrait se positionner dès l'été. Lothar Matthäus soutient un prêt hivernal de Marcus Rashford, que le Bayern étudierait. Lennart Karl privé de permis pendant quatre semaines pour excès de vitesse à Munich.",
-  "at": "2026-12-31T11:49:18Z",
-  "key": "b22bcf42cf",
-  "n": 7,
+  "text": "Gros classique à venir : le Bayern a toujours souffert face au Borussia Mönchengladbach (28 défaites en Bundesliga, dont une lourde 0-5). Mercato : Nicolo Tresoldi visé, mais le Club Bruges exclut un départ cet hiver ; Marcus Rashford évoqué, Pochettino écarte un départ.",
+  "at": "2026-12-31T15:53:20Z",
+  "key": "7734d61a17",
+  "n": 10,
   "ids": [
-   "bayern-e76577640c",
+   "bayern-fff33d236b",
+   "bayern-079edd8e7a",
+   "bayern-4c32cdef08",
    "bayern-8e8158e10e",
+   "bayern-fca7b5d9b5",
    "bayern-4e8215f964",
    "bayern-cf14232422",
+   "bayern-306c11b191",
    "bayern-7cb9d6f9b7",
-   "bayern-eb37eb7dc7",
    "bayern-54235d4064"
   ]
  },
  "spurs": {
-  "text": "Tonali et Kudus devraient être disponibles face à Manchester City selon De Zerbi. Marcus Thuram est cité parmi les pistes pour renforcer l'attaque de Tottenham, mais l'Inter ne le cèderait pas facilement.",
-  "at": "2026-12-31T11:49:18Z",
-  "key": "0d1cc74b23",
-  "n": 3,
+  "text": "Marmoush (Égypte) a ouvert le score dès la 4e minute, Tottenham et Brighton font 1-1. Tonali et Kudus devraient être disponibles face à Manchester City selon De Zerbi. Marcus Thuram est cité parmi les pistes pour renforcer l'attaque, mais l'Inter ne le cèdera pas facilement.",
+  "at": "2026-12-31T15:53:20Z",
+  "key": "406ff8e998",
+  "n": 5,
   "ids": [
+   "spurs-37e731d16b",
+   "spurs-fd588ca266",
    "spurs-6cbf21adea",
-   "spurs-f47e7ef451",
-   "spurs-8dc0d65c30"
+   "spurs-970f598b56",
+   "spurs-f47e7ef451"
   ]
  },
  "benfica": {
@@ -37,27 +42,13 @@
   ]
  },
  "stuttgart": {
-  "text": "Fenerbahçe s'intéresse à Chris Führich, mais le VfB Stuttgart menace de se lancer dans le poker d'hiver. Le club reprend l'entraînement en janvier avec un match test contre l'Austria Lustenau, avant de rejouer contre Augsbourg.",
-  "at": "2026-12-31T11:49:18Z",
-  "key": "92372f5cdf",
-  "n": 5,
+  "text": "Deniz Undav revient sur une année mouvementée au VfB, entre buts, débats et tensions avec Nagelsmann. Le VfB reprend l'entraînement en janvier avec Sebastian Hoeneß, puis affronte l'Austria Lustenau au stade Robert Schlienz deux jours plus tard.",
+  "at": "2026-12-31T15:53:20Z",
+  "key": "f74874f663",
+  "n": 2,
   "ids": [
-   "stuttgart-2eaf0218f6",
-   "stuttgart-6d476dbc85",
-   "stuttgart-c10ec1d8c6",
-   "stuttgart-5a5efa1185",
-   "stuttgart-c907c052f4"
-  ]
- },
- "nl": {
-  "text": "Les SCL Tigers se sont inclinés 5-1 en demi-finale de la Coupe Spengler face aux US Collegiate Selects, qui disputeront la finale. Zoug engage le défenseur américain Nick Leddy jusqu'à la mi-février, ancien vainqueur de la Coupe Stanley 2013. Niklas Blessing, de l'EHC Bienne, poursuit sa rééducation.",
-  "at": "2026-12-31T09:56:32Z",
-  "key": "fa785afdda",
-  "n": 3,
-  "ids": [
-   "nl-db921ccb16",
-   "nl-ee8e7858c4",
-   "nl-473f27a115"
+   "stuttgart-e5a2463c1c",
+   "stuttgart-2eaf0218f6"
   ]
  }
 }
