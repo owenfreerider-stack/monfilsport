@@ -1,45 +1,46 @@
 {
  "bayern": {
-  "text": "Lewandowski, de retour à l'entraînement du Barça, attend un signe du Bayern Munich. Le Bayern a contacté Liverpool pour Rio Ngumoha, et le Club Bruges ferme la porte à Nicolo Tresoldi pour l'hiver.",
-  "at": "2026-12-31T19:50:00Z",
-  "key": "38fc1ea9aa",
+  "text": "Le Bayern contacte Liverpool pour Rio Ngumoha, les deux clubs sont désormais en contact direct selon Florian Plettenberg et Fabrizio Romano. Olise pourrait prolonger avec un salaire proche de celui de Harry Kane, et Nicolo Tresoldi est visé mais Bruges exclut un transfert cet hiver.",
+  "at": "2026-12-31T23:42:20Z",
+  "key": "9d8f396a82",
   "n": 10,
   "ids": [
-   "bayern-4b992042e2",
    "bayern-40f758458d",
    "bayern-6d6f1b4607",
    "bayern-fff33d236b",
    "bayern-796cd4f17e",
+   "bayern-a2026a881e",
    "bayern-079edd8e7a",
    "bayern-fca7b5d9b5",
    "bayern-4e8215f964",
    "bayern-074878972f",
-   "bayern-cf14232422"
+   "bayern-306c11b191"
   ]
  },
  "spurs": {
-  "text": "Jacob Knightbridge, 22 ans, a prolongé son contrat à Tottenham après ses débuts en équipe première. Tonali et Kudus devraient être disponibles face à Manchester City, selon De Zerbi. Les Spurs font l'objet d'un nouvel examen concernant une décision arbitrale controversée qui a mis De Zerbi en colère.",
-  "at": "2026-12-31T21:44:05Z",
-  "key": "6503182c58",
-  "n": 6,
+  "text": "De Zerbi espère le retour de Tonali et Kudus pour le choc contre Manchester City dimanche. Knightbridge a prolongé son contrat à Tottenham après ses premières apparitions. Thuram serait dans le viseur des Spurs, selon le Daily Mail.",
+  "at": "2026-12-31T23:42:20Z",
+  "key": "bf17711155",
+  "n": 7,
   "ids": [
    "spurs-a82f282d58",
    "spurs-ee4bc0a4b9",
    "spurs-d613284bda",
    "spurs-50738a75a0",
    "spurs-37e731d16b",
-   "spurs-6cbf21adea"
+   "spurs-6415f91e63",
+   "spurs-9c6e020f98"
   ]
  },
  "benfica": {
-  "text": "Abel Ferreira assume la défaite, Rui Modesto rêve de rejoindre Benfica, son club de cœur, après son titre MLS avec Vancouver. Tottenham, la Roma et Benfica surveillent Keny Arroyo, mais aucune offre n'a encore été formulée par Cruzeiro.",
-  "at": "2026-12-31T19:50:00Z",
-  "key": "1af65b90d6",
+  "text": "Benfica veut un défenseur central et un ailier droit, Lukebakio étant sur le point de quitter le club. Rui Modesto, arrière latéral de 27 ans champion MLS avec Vancouver, dit que jouer pour Benfica, le club de sa famille, serait génial.",
+  "at": "2026-12-31T23:42:20Z",
+  "key": "3760fea32c",
   "n": 3,
   "ids": [
-   "benfica-46877b590e",
-   "benfica-f567661f3b",
-   "benfica-ded854394e"
+   "benfica-d0dd1f84ce",
+   "benfica-baa4287c26",
+   "benfica-f567661f3b"
   ]
  },
  "palace": {
@@ -53,14 +54,25 @@
    "palace-recap-401879193"
   ]
  },
- "nl": {
-  "text": "Les SCL Tigers ont été battus 5-1 en demi-finale de la Coupe Spengler par les US Collegiate Selects. Le HCD a perdu contre Mannheim lors du match aller.",
-  "at": "2026-12-31T21:44:05Z",
-  "key": "ee746909e3",
+ "ski": {
+  "text": "Quinze skieuses suisses, dont Camille Rast, disputeront le géant lundi puis le slalom mardi à Flachau, en Autriche. La délégation de Swiss-Ski est particulièrement fournie pour ces premières courses féminines à Flachau.",
+  "at": "2026-12-31T23:42:20Z",
+  "key": "9817b6bf09",
   "n": 2,
   "ids": [
-   "nl-c26682332e",
-   "nl-7d609b8232"
+   "ski-94125c99e3",
+   "ski-a7bbd4828b"
+  ]
+ },
+ "stuttgart": {
+  "text": "VfB Stuttgart s'impose 4-1 face à l'histoire récente contre le 1. FC Köln ; le prochain duel en Bundesliga est samedi 30 janvier à 15h30 (heure de Cotonou), diffusion au Bénin à confirmer. Les supporters du VfB boivent davantage de bière lors des matchs à domicile, et Stuttgart rend hommage à des visages familiers disparus en 2026.",
+  "at": "2026-12-31T23:42:20Z",
+  "key": "8e0a8ac416",
+  "n": 3,
+  "ids": [
+   "stuttgart-43efc462c2",
+   "stuttgart-c99da035de",
+   "stuttgart-1c775b473d"
   ]
  }
 }

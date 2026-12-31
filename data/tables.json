@@ -2,7 +2,7 @@
  "bundesliga": {
   "name": "Bundesliga",
   "sport": "foot",
-  "updated": "2026-12-31T22:45:12Z",
+  "updated": "2026-12-31T23:42:05Z",
   "rows": [
    {
     "rank": 1,
@@ -243,7 +243,7 @@
  "premier": {
   "name": "Premier League",
   "sport": "foot",
-  "updated": "2026-12-31T22:45:12Z",
+  "updated": "2026-12-31T23:42:05Z",
   "rows": [
    {
     "rank": 1,
@@ -510,7 +510,7 @@
  "liga_pt": {
   "name": "Liga Portugal",
   "sport": "foot",
-  "updated": "2026-12-31T22:45:12Z",
+  "updated": "2026-12-31T23:42:05Z",
   "rows": [
    {
     "rank": 1,
@@ -751,7 +751,7 @@
  "nl": {
   "name": "National League",
   "sport": "hockey",
-  "updated": "2026-12-31T22:45:12Z",
+  "updated": "2026-12-31T23:42:05Z",
   "rows": [
    {
     "rank": 1,
@@ -996,7 +996,7 @@
  "challenge": {
   "name": "Challenge League",
   "sport": "foot",
-  "updated": "2026-12-31T22:45:12Z",
+  "updated": "2026-12-31T23:42:05Z",
   "rows": [
    {
     "team": "Lausanne Ouchy",
@@ -1135,91 +1135,91 @@
    "ALL": [
     {
      "rank": 1,
-     "name": "Lucas Pinheiro Braathen",
+     "name": "",
      "nat": "BRA",
      "pts": 796
     },
     {
      "rank": 2,
-     "name": "Marco Odermatt",
+     "name": "",
      "nat": "SUI",
      "pts": 684
     },
     {
      "rank": 3,
-     "name": "Loic Meillard",
+     "name": "",
      "nat": "SUI",
      "pts": 480
     },
     {
      "rank": 4,
-     "name": "Raphael Haaser",
+     "name": "",
      "nat": "AUT",
      "pts": 467
     },
     {
      "rank": 5,
-     "name": "Marco Schwarz",
+     "name": "",
      "nat": "AUT",
      "pts": 313
     },
     {
      "rank": 6,
-     "name": "Atle Lie Mcgrath",
+     "name": "",
      "nat": "NOR",
      "pts": 269
     },
     {
      "rank": 7,
-     "name": "Stefan Brennsteiner",
+     "name": "",
      "nat": "AUT",
      "pts": 250
     },
     {
      "rank": 8,
-     "name": "Clement Noel",
+     "name": "",
      "nat": "FRA",
      "pts": 234
     },
     {
      "rank": 9,
-     "name": "Paco Rassat",
+     "name": "",
      "nat": "FRA",
      "pts": 207
     },
     {
      "rank": 10,
-     "name": "Henrik Kristoffersen",
+     "name": "",
      "nat": "NOR",
      "pts": 196
     },
     {
      "rank": 11,
-     "name": "Alex Vinatzer",
+     "name": "",
      "nat": "ITA",
      "pts": 191
     },
     {
      "rank": 12,
-     "name": "Vincent Kriechmayr",
+     "name": "",
      "nat": "AUT",
      "pts": 187
     },
     {
      "rank": 13,
-     "name": "Stefan Rogentin",
+     "name": "",
      "nat": "SUI",
      "pts": 186
     },
     {
      "rank": 14,
-     "name": "Joshua Sturm",
+     "name": "",
      "nat": "AUT",
      "pts": 181
     },
     {
      "rank": 15,
-     "name": "Alexis Monney",
+     "name": "",
      "nat": "SUI",
      "pts": 176
     }
@@ -1227,91 +1227,91 @@
    "SL": [
     {
      "rank": 1,
-     "name": "Lucas Pinheiro Braathen",
+     "name": "",
      "nat": "BRA",
      "pts": 316
     },
     {
      "rank": 2,
-     "name": "Clement Noel",
+     "name": "",
      "nat": "FRA",
      "pts": 234
     },
     {
      "rank": 3,
-     "name": "Paco Rassat",
+     "name": "",
      "nat": "FRA",
      "pts": 207
     },
     {
      "rank": 4,
-     "name": "Loic Meillard",
+     "name": "",
      "nat": "SUI",
      "pts": 171
     },
     {
      "rank": 4,
-     "name": "Atle Lie Mcgrath",
+     "name": "",
      "nat": "NOR",
      "pts": 171
     },
     {
      "rank": 6,
-     "name": "Tanguy Nef",
+     "name": "",
      "nat": "SUI",
      "pts": 168
     },
     {
      "rank": 7,
-     "name": "Fabian Ax Swartz",
+     "name": "",
      "nat": "SWE",
      "pts": 164
     },
     {
      "rank": 8,
-     "name": "Eduard Hallberg",
+     "name": "",
      "nat": "FIN",
      "pts": 152
     },
     {
      "rank": 9,
-     "name": "Henrik Kristoffersen",
+     "name": "",
      "nat": "NOR",
      "pts": 126
     },
     {
      "rank": 10,
-     "name": "Armand Marchant",
+     "name": "",
      "nat": "BEL",
      "pts": 119
     },
     {
      "rank": 11,
-     "name": "Timon Haugan",
+     "name": "",
      "nat": "NOR",
      "pts": 113
     },
     {
      "rank": 12,
-     "name": "Victor Muffat-Jeandet",
+     "name": "",
      "nat": "FRA",
      "pts": 104
     },
     {
      "rank": 13,
-     "name": "Michael Matt",
+     "name": "",
      "nat": "AUT",
      "pts": 96
     },
     {
      "rank": 14,
-     "name": "Daniel Yule",
+     "name": "",
      "nat": "SUI",
      "pts": 90
     },
     {
      "rank": 15,
-     "name": "Alex Vinatzer",
+     "name": "",
      "nat": "ITA",
      "pts": 83
     }
@@ -1319,91 +1319,91 @@
    "GS": [
     {
      "rank": 1,
-     "name": "Lucas Pinheiro Braathen",
+     "name": "",
      "nat": "BRA",
      "pts": 480
     },
     {
      "rank": 2,
-     "name": "Loic Meillard",
+     "name": "",
      "nat": "SUI",
      "pts": 309
     },
     {
      "rank": 3,
-     "name": "Marco Odermatt",
+     "name": "",
      "nat": "SUI",
      "pts": 264
     },
     {
      "rank": 4,
-     "name": "Stefan Brennsteiner",
+     "name": "",
      "nat": "AUT",
      "pts": 250
     },
     {
      "rank": 5,
-     "name": "Raphael Haaser",
+     "name": "",
      "nat": "AUT",
      "pts": 177
     },
     {
      "rank": 6,
-     "name": "River Radamus",
+     "name": "",
      "nat": "USA",
      "pts": 170
     },
     {
      "rank": 7,
-     "name": "Anton Grammel",
+     "name": "",
      "nat": "GER",
      "pts": 152
     },
     {
      "rank": 8,
-     "name": "Marco Schwarz",
+     "name": "",
      "nat": "AUT",
      "pts": 141
     },
     {
      "rank": 9,
-     "name": "Leo Anguenot",
+     "name": "",
      "nat": "FRA",
      "pts": 135
     },
     {
      "rank": 10,
-     "name": "Fabian Gratz",
+     "name": "",
      "nat": "GER",
      "pts": 113
     },
     {
      "rank": 11,
-     "name": "Alex Vinatzer",
+     "name": "",
      "nat": "ITA",
      "pts": 108
     },
     {
      "rank": 12,
-     "name": "Joshua Sturm",
+     "name": "",
      "nat": "AUT",
      "pts": 104
     },
     {
      "rank": 13,
-     "name": "Thibaut Favrot",
+     "name": "",
      "nat": "FRA",
      "pts": 100
     },
     {
      "rank": 14,
-     "name": "Atle Lie Mcgrath",
+     "name": "",
      "nat": "NOR",
      "pts": 98
     },
     {
      "rank": 15,
-     "name": "Sam Maes",
+     "name": "",
      "nat": "BEL",
      "pts": 79
     }
@@ -1411,91 +1411,91 @@
    "DH": [
     {
      "rank": 1,
-     "name": "Marco Odermatt",
+     "name": "",
      "nat": "SUI",
      "pts": 280
     },
     {
      "rank": 2,
-     "name": "Cameron Alexander",
+     "name": "",
      "nat": "CAN",
      "pts": 136
     },
     {
      "rank": 3,
-     "name": "Vincent Kriechmayr",
+     "name": "",
      "nat": "AUT",
      "pts": 127
     },
     {
      "rank": 4,
-     "name": "Dominik Paris",
+     "name": "",
      "nat": "ITA",
      "pts": 124
     },
     {
      "rank": 5,
-     "name": "Alexis Monney",
+     "name": "",
      "nat": "SUI",
      "pts": 114
     },
     {
      "rank": 6,
-     "name": "Mattia Casse",
+     "name": "",
      "nat": "ITA",
      "pts": 102
     },
     {
      "rank": 7,
-     "name": "Marco Schwarz",
+     "name": "",
      "nat": "AUT",
      "pts": 100
     },
     {
      "rank": 8,
-     "name": "Franjo Von Allmen",
+     "name": "",
      "nat": "SUI",
      "pts": 91
     },
     {
      "rank": 9,
-     "name": "Raphael Haaser",
+     "name": "",
      "nat": "AUT",
      "pts": 90
     },
     {
      "rank": 10,
-     "name": "Stefan Rogentin",
+     "name": "",
      "nat": "SUI",
      "pts": 77
     },
     {
      "rank": 11,
-     "name": "Miha Hrobat",
+     "name": "",
      "nat": "SLO",
      "pts": 76
     },
     {
      "rank": 12,
-     "name": "Nils Allegre",
+     "name": "",
      "nat": "FRA",
      "pts": 71
     },
     {
      "rank": 13,
-     "name": "Ryan Cochran-Siegle",
+     "name": "",
      "nat": "USA",
      "pts": 69
     },
     {
      "rank": 14,
-     "name": "Giovanni Franzoni",
+     "name": "",
      "nat": "ITA",
      "pts": 65
     },
     {
      "rank": 15,
-     "name": "Blaise Giezendanner",
+     "name": "",
      "nat": "FRA",
      "pts": 62
     }
@@ -1503,91 +1503,91 @@
    "SG": [
     {
      "rank": 1,
-     "name": "Raphael Haaser",
+     "name": "",
      "nat": "AUT",
      "pts": 200
     },
     {
      "rank": 2,
-     "name": "Marco Odermatt",
+     "name": "",
      "nat": "SUI",
      "pts": 140
     },
     {
      "rank": 3,
-     "name": "Stefan Rogentin",
+     "name": "",
      "nat": "SUI",
      "pts": 109
     },
     {
      "rank": 4,
-     "name": "Marco Schwarz",
+     "name": "",
      "nat": "AUT",
      "pts": 72
     },
     {
      "rank": 5,
-     "name": "Franjo Von Allmen",
+     "name": "",
      "nat": "SUI",
      "pts": 65
     },
     {
      "rank": 5,
-     "name": "Fredrik Moeller",
+     "name": "",
      "nat": "NOR",
      "pts": 65
     },
     {
      "rank": 7,
-     "name": "Alexis Monney",
+     "name": "",
      "nat": "SUI",
      "pts": 62
     },
     {
      "rank": 8,
-     "name": "Vincent Kriechmayr",
+     "name": "",
      "nat": "AUT",
      "pts": 60
     },
     {
      "rank": 8,
-     "name": "Lenz Haechler",
+     "name": "",
      "nat": "SUI",
      "pts": 60
     },
     {
      "rank": 10,
-     "name": "Ryan Cochran-Siegle",
+     "name": "",
      "nat": "USA",
      "pts": 49
     },
     {
      "rank": 10,
-     "name": "Jeffrey Read",
+     "name": "",
      "nat": "CAN",
      "pts": 49
     },
     {
      "rank": 12,
-     "name": "Giovanni Franzoni",
+     "name": "",
      "nat": "ITA",
      "pts": 48
     },
     {
      "rank": 13,
-     "name": "Mattia Casse",
+     "name": "",
      "nat": "ITA",
      "pts": 46
     },
     {
      "rank": 14,
-     "name": "Stefan Eichberger",
+     "name": "",
      "nat": "AUT",
      "pts": 36
     },
     {
      "rank": 15,
-     "name": "Kyle Negomir",
+     "name": "",
      "nat": "USA",
      "pts": 34
     }
@@ -1596,98 +1596,98 @@
   "info": "Après 15 courses sur 42 (dernière le 29.12.)",
   "name": "Coupe du monde · Hommes",
   "sport": "ski",
-  "updated": "2026-12-31T22:45:12Z"
+  "updated": "2026-12-31T23:42:05Z"
  },
  "ski_W": {
   "disc": {
    "ALL": [
     {
      "rank": 1,
-     "name": "Lara Colturi",
+     "name": "",
      "nat": "ALB",
      "pts": 526
     },
     {
      "rank": 2,
-     "name": "Camille Rast",
+     "name": "",
      "nat": "SUI",
      "pts": 403
     },
     {
      "rank": 3,
-     "name": "Zrinka Ljutic",
+     "name": "",
      "nat": "CRO",
      "pts": 374
     },
     {
      "rank": 4,
-     "name": "Emma Aicher",
+     "name": "",
      "nat": "GER",
      "pts": 340
     },
     {
      "rank": 5,
-     "name": "Mikaela Shiffrin",
+     "name": "",
      "nat": "USA",
      "pts": 331
     },
     {
      "rank": 6,
-     "name": "Paula Moltzan",
+     "name": "",
      "nat": "USA",
      "pts": 316
     },
     {
      "rank": 7,
-     "name": "Alice Robinson",
+     "name": "",
      "nat": "NZL",
      "pts": 299
     },
     {
      "rank": 8,
-     "name": "Sofia Goggia",
+     "name": "",
      "nat": "ITA",
      "pts": 294
     },
     {
      "rank": 9,
-     "name": "Cornelia Huetter",
+     "name": "",
      "nat": "AUT",
      "pts": 280
     },
     {
      "rank": 10,
-     "name": "Anna Swenn Larsson",
+     "name": "",
      "nat": "SWE",
      "pts": 232
     },
     {
      "rank": 11,
-     "name": "Sara Hector",
+     "name": "",
      "nat": "SWE",
      "pts": 231
     },
     {
      "rank": 12,
-     "name": "Katharina Truppe",
+     "name": "",
      "nat": "AUT",
      "pts": 206
     },
     {
      "rank": 13,
-     "name": "Marta Bassino",
+     "name": "",
      "nat": "ITA",
      "pts": 203
     },
     {
      "rank": 14,
-     "name": "A J Hurt",
+     "name": "",
      "nat": "USA",
      "pts": 195
     },
     {
      "rank": 15,
-     "name": "Lara Della Mea",
+     "name": "",
      "nat": "ITA",
      "pts": 188
     }
@@ -1695,91 +1695,91 @@
    "SL": [
     {
      "rank": 1,
-     "name": "Lara Colturi",
+     "name": "",
      "nat": "ALB",
      "pts": 400
     },
     {
      "rank": 2,
-     "name": "Camille Rast",
+     "name": "",
      "nat": "SUI",
      "pts": 273
     },
     {
      "rank": 3,
-     "name": "Anna Swenn Larsson",
+     "name": "",
      "nat": "SWE",
      "pts": 232
     },
     {
      "rank": 4,
-     "name": "Emma Aicher",
+     "name": "",
      "nat": "GER",
      "pts": 218
     },
     {
      "rank": 5,
-     "name": "Katharina Truppe",
+     "name": "",
      "nat": "AUT",
      "pts": 206
     },
     {
      "rank": 6,
-     "name": "Zrinka Ljutic",
+     "name": "",
      "nat": "CRO",
      "pts": 200
     },
     {
      "rank": 7,
-     "name": "Mikaela Shiffrin",
+     "name": "",
      "nat": "USA",
      "pts": 160
     },
     {
      "rank": 8,
-     "name": "Paula Moltzan",
+     "name": "",
      "nat": "USA",
      "pts": 153
     },
     {
      "rank": 9,
-     "name": "Sara Hector",
+     "name": "",
      "nat": "SWE",
      "pts": 145
     },
     {
      "rank": 10,
-     "name": "Marion Chevrier",
+     "name": "",
      "nat": "FRA",
      "pts": 144
     },
     {
      "rank": 11,
-     "name": "Lara Della Mea",
+     "name": "",
      "nat": "ITA",
      "pts": 129
     },
     {
      "rank": 12,
-     "name": "A J Hurt",
+     "name": "",
      "nat": "USA",
      "pts": 109
     },
     {
      "rank": 13,
-     "name": "Marie Lamure",
+     "name": "",
      "nat": "FRA",
      "pts": 95
     },
     {
      "rank": 14,
-     "name": "Hanna Aronsson Elfman",
+     "name": "",
      "nat": "SWE",
      "pts": 94
     },
     {
      "rank": 15,
-     "name": "Dzenifera Germane",
+     "name": "",
      "nat": "LAT",
      "pts": 86
     }
@@ -1787,91 +1787,91 @@
    "GS": [
     {
      "rank": 1,
-     "name": "Alice Robinson",
+     "name": "",
      "nat": "NZL",
      "pts": 212
     },
     {
      "rank": 2,
-     "name": "Zrinka Ljutic",
+     "name": "",
      "nat": "CRO",
      "pts": 174
     },
     {
      "rank": 3,
-     "name": "Paula Moltzan",
+     "name": "",
      "nat": "USA",
      "pts": 163
     },
     {
      "rank": 4,
-     "name": "Camille Rast",
+     "name": "",
      "nat": "SUI",
      "pts": 130
     },
     {
      "rank": 5,
-     "name": "Lara Colturi",
+     "name": "",
      "nat": "ALB",
      "pts": 126
     },
     {
      "rank": 6,
-     "name": "Mikaela Shiffrin",
+     "name": "",
      "nat": "USA",
      "pts": 116
     },
     {
      "rank": 7,
-     "name": "Sara Hector",
+     "name": "",
      "nat": "SWE",
      "pts": 86
     },
     {
      "rank": 8,
-     "name": "Franziska Gritsch",
+     "name": "",
      "nat": "AUT",
      "pts": 82
     },
     {
      "rank": 9,
-     "name": "Emma Aicher",
+     "name": "",
      "nat": "GER",
      "pts": 72
     },
     {
      "rank": 10,
-     "name": "Vanessa Kasper",
+     "name": "",
      "nat": "SUI",
      "pts": 68
     },
     {
      "rank": 11,
-     "name": "Mina Fuerst Holtmann",
+     "name": "",
      "nat": "NOR",
      "pts": 67
     },
     {
      "rank": 12,
-     "name": "Thea Louise Stjernesund",
+     "name": "",
      "nat": "NOR",
      "pts": 66
     },
     {
      "rank": 13,
-     "name": "Lara Della Mea",
+     "name": "",
      "nat": "ITA",
      "pts": 59
     },
     {
      "rank": 13,
-     "name": "Asja Zenere",
+     "name": "",
      "nat": "ITA",
      "pts": 59
     },
     {
      "rank": 15,
-     "name": "Maryna Gasienica-Daniel",
+     "name": "",
      "nat": "POL",
      "pts": 57
     }
@@ -1879,91 +1879,91 @@
    "DH": [
     {
      "rank": 1,
-     "name": "Cornelia Huetter",
+     "name": "",
      "nat": "AUT",
      "pts": 200
     },
     {
      "rank": 2,
-     "name": "Ester Ledecka",
+     "name": "",
      "nat": "CZE",
      "pts": 140
     },
     {
      "rank": 3,
-     "name": "Sofia Goggia",
+     "name": "",
      "nat": "ITA",
      "pts": 110
     },
     {
      "rank": 4,
-     "name": "Laura Pirovano",
+     "name": "",
      "nat": "ITA",
      "pts": 85
     },
     {
      "rank": 5,
-     "name": "Allison Mollin",
+     "name": "",
      "nat": "USA",
      "pts": 80
     },
     {
      "rank": 6,
-     "name": "Ariane Raedler",
+     "name": "",
      "nat": "AUT",
      "pts": 76
     },
     {
      "rank": 7,
-     "name": "Isabella Wright",
+     "name": "",
      "nat": "USA",
      "pts": 64
     },
     {
      "rank": 8,
-     "name": "Jacqueline Wiles",
+     "name": "",
      "nat": "USA",
      "pts": 62
     },
     {
      "rank": 9,
-     "name": "Corinne Suter",
+     "name": "",
      "nat": "SUI",
      "pts": 60
     },
     {
      "rank": 10,
-     "name": "Ricarda Haaser",
+     "name": "",
      "nat": "AUT",
      "pts": 59
     },
     {
      "rank": 11,
-     "name": "Kira Weidle-Winkelmann",
+     "name": "",
      "nat": "GER",
      "pts": 55
     },
     {
      "rank": 12,
-     "name": "Marta Bassino",
+     "name": "",
      "nat": "ITA",
      "pts": 54
     },
     {
      "rank": 13,
-     "name": "Emma Aicher",
+     "name": "",
      "nat": "GER",
      "pts": 50
     },
     {
      "rank": 14,
-     "name": "Nicol Delago",
+     "name": "",
      "nat": "ITA",
      "pts": 35
     },
     {
      "rank": 15,
-     "name": "Nina Ortlieb",
+     "name": "",
      "nat": "AUT",
      "pts": 34
     }
@@ -1971,91 +1971,91 @@
    "SG": [
     {
      "rank": 1,
-     "name": "Sofia Goggia",
+     "name": "",
      "nat": "ITA",
      "pts": 160
     },
     {
      "rank": 2,
-     "name": "Marta Bassino",
+     "name": "",
      "nat": "ITA",
      "pts": 116
     },
     {
      "rank": 3,
-     "name": "Lauren Macuga",
+     "name": "",
      "nat": "USA",
      "pts": 106
     },
     {
      "rank": 4,
-     "name": "Cornelia Huetter",
+     "name": "",
      "nat": "AUT",
      "pts": 80
     },
     {
      "rank": 4,
-     "name": "Corinne Suter",
+     "name": "",
      "nat": "SUI",
      "pts": 80
     },
     {
      "rank": 6,
-     "name": "Alice Robinson",
+     "name": "",
      "nat": "NZL",
      "pts": 74
     },
     {
      "rank": 7,
-     "name": "Laura Pirovano",
+     "name": "",
      "nat": "ITA",
      "pts": 72
     },
     {
      "rank": 8,
-     "name": "Ariane Raedler",
+     "name": "",
      "nat": "AUT",
      "pts": 60
     },
     {
      "rank": 8,
-     "name": "Jacqueline Wiles",
+     "name": "",
      "nat": "USA",
      "pts": 60
     },
     {
      "rank": 10,
-     "name": "A J Hurt",
+     "name": "",
      "nat": "USA",
      "pts": 58
     },
     {
      "rank": 11,
-     "name": "Mikaela Shiffrin",
+     "name": "",
      "nat": "USA",
      "pts": 55
     },
     {
      "rank": 12,
-     "name": "Ricarda Haaser",
+     "name": "",
      "nat": "AUT",
      "pts": 54
     },
     {
      "rank": 12,
-     "name": "Kajsa Vickhoff Lie",
+     "name": "",
      "nat": "NOR",
      "pts": 54
     },
     {
      "rank": 14,
-     "name": "Stefanie Grob",
+     "name": "",
      "nat": "SUI",
      "pts": 50
     },
     {
      "rank": 15,
-     "name": "Roberta Melesi",
+     "name": "",
      "nat": "ITA",
      "pts": 48
     }
@@ -2064,12 +2064,12 @@
   "info": "Après 12 courses sur 37 (dernière le 29.12.)",
   "name": "Coupe du monde · Femmes",
   "sport": "ski",
-  "updated": "2026-12-31T22:45:12Z"
+  "updated": "2026-12-31T23:42:05Z"
  },
  "ucl": {
   "name": "Ligue des champions",
   "sport": "foot",
-  "updated": "2026-12-31T22:45:12Z",
+  "updated": "2026-12-31T23:42:05Z",
   "rows": [
    {
     "rank": 1,
@@ -2544,7 +2544,7 @@
  "uel": {
   "name": "Ligue Europa",
   "sport": "foot",
-  "updated": "2026-12-31T22:45:12Z",
+  "updated": "2026-12-31T23:42:05Z",
   "rows": [
    {
     "rank": 1,
