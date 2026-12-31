@@ -1,54 +1,56 @@
 {
  "bayern": {
-  "text": "Gros classique à venir : le Bayern a toujours souffert face au Borussia Mönchengladbach (28 défaites en Bundesliga, dont une lourde 0-5). Mercato : Nicolo Tresoldi visé, mais le Club Bruges exclut un départ cet hiver ; Marcus Rashford évoqué, Pochettino écarte un départ.",
-  "at": "2026-12-31T15:53:20Z",
-  "key": "7734d61a17",
+  "text": "Le Bayern a officiellement contacté Liverpool pour l'ailier Rio Ngumoha, 18 ans, selon Sky Germany. Le club termine 2026 en tête de deux classements UEFA. Matthäus soutient un transfert de Marcus Rashford, dont Mauricio Pochettino exclut un départ cet hiver.",
+  "at": "2026-12-31T17:51:25Z",
+  "key": "cde4e43222",
   "n": 10,
   "ids": [
+   "bayern-40f758458d",
+   "bayern-6d6f1b4607",
    "bayern-fff33d236b",
    "bayern-079edd8e7a",
-   "bayern-4c32cdef08",
    "bayern-8e8158e10e",
    "bayern-fca7b5d9b5",
    "bayern-4e8215f964",
-   "bayern-cf14232422",
+   "bayern-074878972f",
    "bayern-306c11b191",
-   "bayern-7cb9d6f9b7",
-   "bayern-54235d4064"
+   "bayern-7369a08fc5"
   ]
  },
  "spurs": {
-  "text": "Marmoush (Égypte) a ouvert le score dès la 4e minute, Tottenham et Brighton font 1-1. Tonali et Kudus devraient être disponibles face à Manchester City selon De Zerbi. Marcus Thuram est cité parmi les pistes pour renforcer l'attaque, mais l'Inter ne le cèdera pas facilement.",
-  "at": "2026-12-31T15:53:20Z",
-  "key": "406ff8e998",
+  "text": "Jacob Knightbridge, 22 ans, a prolongé son contrat à Tottenham après ses débuts sur le banc contre Bournemouth (victoire 1-0). Tottenham et Manchester United suivent Vangelis Pavlidis, mais Benfica freine le dossier. De Zerbi attend le retour de Sandro Tonali et Mohammed Kudus face à Manchester City dimanche.",
+  "at": "2026-12-31T17:51:25Z",
+  "key": "505dcbba16",
   "n": 5,
   "ids": [
+   "spurs-d613284bda",
+   "spurs-50738a75a0",
    "spurs-37e731d16b",
-   "spurs-fd588ca266",
    "spurs-6cbf21adea",
-   "spurs-970f598b56",
-   "spurs-f47e7ef451"
+   "spurs-970f598b56"
   ]
  },
  "benfica": {
-  "text": "Rui Modesto, arrière de 27 ans champion MLS avec Vancouver, rêve de jouer pour Benfica, le club de sa famille. Tottenham, la Roma et Benfica suivent Keny Arroyo de Cruzeiro, sans offre officielle. Les maillots de Benfica se vendent désormais à Buenos Aires, aux côtés de River Plate et Boca Juniors.",
-  "at": "2026-12-31T11:49:18Z",
-  "key": "c600b50cef",
-  "n": 3,
+  "text": "Rui Modesto, champion MLS avec Vancouver, envisage un retour en Europe et rêve de jouer pour Benfica, le club de sa famille. Keny Arroyo (Cruzeiro) intéresse Tottenham, la Roma et Benfica, sans offre officielle à ce stade. Le club veut investir pendant le mercato.",
+  "at": "2026-12-31T17:51:25Z",
+  "key": "4c59fd0a8a",
+  "n": 4,
   "ids": [
+   "benfica-46877b590e",
    "benfica-f567661f3b",
    "benfica-ded854394e",
-   "benfica-00880532f7"
+   "benfica-b159b7acad"
   ]
  },
- "stuttgart": {
-  "text": "Deniz Undav revient sur une année mouvementée au VfB, entre buts, débats et tensions avec Nagelsmann. Le VfB reprend l'entraînement en janvier avec Sebastian Hoeneß, puis affronte l'Austria Lustenau au stade Robert Schlienz deux jours plus tard.",
-  "at": "2026-12-31T15:53:20Z",
-  "key": "f74874f663",
-  "n": 2,
+ "palace": {
+  "text": "Crystal Palace s'incline 2-0 contre Bournemouth à Selhurst Park, David Brooks ouvrant son compteur en Premier League depuis 12 mois, et le club enchaîne sept matchs sans victoire. Manchester United s'intéresse à Jean-Philippe Mateta, mais Palace refuse de le vendre. Joachim Andersen pourrait revenir, selon Ben Jacobs.",
+  "at": "2026-12-31T17:51:25Z",
+  "key": "1ff94eb643",
+  "n": 3,
   "ids": [
-   "stuttgart-e5a2463c1c",
-   "stuttgart-2eaf0218f6"
+   "palace-ca08ee725a",
+   "palace-a635d27946",
+   "palace-recap-401879193"
   ]
  }
 }
