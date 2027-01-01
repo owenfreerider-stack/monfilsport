@@ -10,30 +10,18 @@
    "bayern-85401874cf"
   ]
  },
- "spurs": {
-  "text": "Tottenham veut tenter le coup Gustavo Varela. Les recruteurs des Spurs ont observé Georges Mikautadze de Villarreal, dont la clause est de 78 M, mais Newcastle et Manchester United le suivent aussi. Le match face à Everton est aussi au programme.",
-  "at": "2027-01-01T17:43:49Z",
-  "key": "883ad85c80",
+ "benfica": {
+  "text": "Franjo Ivanovic met fin à son prêt à Lens et retourne au Benfica, où il est immédiatement sous les ordres de Marco Silva. Benfica chercherait deux renforts en janvier, Pavlidis reste au club. Benfica répond à Paulo Fonseca : « Des insinuations sans aucun fondement » au sujet de BTV.",
+  "at": "2027-01-01T21:43:40Z",
+  "key": "998d222d8f",
   "n": 6,
   "ids": [
-   "spurs-745699e0a8",
-   "spurs-3dc53d7a1a",
-   "spurs-aee12a2602",
-   "spurs-3c033f637c",
-   "spurs-3bd0142f7a",
-   "spurs-37d1d86181"
-  ]
- },
- "benfica": {
-  "text": "Franjo Ivanovic met fin à son prêt à Lens et retourne au Benfica, où il est immédiatement sous les ordres de Marco Silva. Benfica chercherait deux renforts en janvier, Pavlidis restant au club. Carlos Barbosa da Cruz estime que Benfica a gagné 3-2 à Braga sans vraiment dominer.",
-  "at": "2027-01-01T19:50:55Z",
-  "key": "75e0bcb4e0",
-  "n": 4,
-  "ids": [
+   "benfica-fe66092bac",
    "benfica-4b0247e691",
+   "benfica-3c49fed012",
    "benfica-c4ca358a73",
    "benfica-5109032a99",
-   "benfica-de567dd84d"
+   "benfica-793a70fbcf"
   ]
  },
  "palace": {
@@ -46,6 +34,16 @@
    "palace-cc81e104bb",
    "palace-40758137d1",
    "palace-e5a4e52148"
+  ]
+ },
+ "ski": {
+  "text": "Odermatt reviendra finalement à Kranjska Gora après un revirement, mais zappe trois rendez-vous pour préparer Adelboden, où il veut préserver son hégémonie. Loïc Meillard jongle entre paternité et Mondiaux à domicile.",
+  "at": "2027-01-01T21:43:40Z",
+  "key": "af282a1996",
+  "n": 2,
+  "ids": [
+   "ski-baccfd8b20",
+   "ski-5f7411fc5a"
   ]
  }
 }

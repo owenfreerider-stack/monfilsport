@@ -912,16 +912,16 @@
     "tv": "Sport TV / BTV"
    },
    {
+    "date": "2027-02-03T16:00:00Z",
+    "opp": "TBD Away",
+    "home": true,
+    "comp": "Coupe du Portugal",
+    "tv": "Sport TV"
+   },
+   {
     "date": "2027-02-07T20:00:00Z",
     "opp": "Estoril",
     "home": false,
-    "comp": "Liga Portugal",
-    "tv": "Sport TV / BTV"
-   },
-   {
-    "date": "2027-02-14T20:00:00Z",
-    "opp": "Maritimo",
-    "home": true,
     "comp": "Liga Portugal",
     "tv": "Sport TV / BTV"
    }
