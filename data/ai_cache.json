@@ -13475,8 +13475,7 @@
  },
  "7d9bd3aeedeb": {
   "at": "2027-01-01",
-  "b": 1,
-  "light": 1,
+  "b": 2,
   "drop": 1
  },
  "236585682694": {
@@ -13596,9 +13595,8 @@
  },
  "9eba034f0630": {
   "at": "2027-01-01",
-  "b": 1,
-  "t": "Tottenham dévoile la liste complète de ses arrivées et départs pour le mercato de janvier 2027",
-  "s": "Le titre annonce une liste complète des transferts confirmés de Tottenham pour le mercato hivernal de janvier 2027, avec les arrivées, les départs et le solde net des dépenses. Seul le titre est disponible, le détail des montants et des joueurs concernés n'est pas connu à partir de cet extrait."
+  "b": 2,
+  "drop": 1
  },
  "95e77693fb7b": {
   "at": "2027-01-01",
@@ -13639,9 +13637,8 @@
  },
  "1072b90dcf7a": {
   "at": "2027-01-01",
-  "b": 1,
-  "t": "Transferts : le Bayern, le BVB et Manchester au centre d'un mercato d'hiver animé",
-  "s": "Un article de News.de annonce un mercato d'hiver disputé, où le Bayern, le Borussia Dortmund et Manchester sont cités parmi les clubs concernés. Le seul titre disponible ne précise ni joueur ni montant, et aucune information confirmée ne permet de détailler les dossiers."
+  "b": 2,
+  "drop": 1
  },
  "a1d355a89295": {
   "at": "2027-01-01",
@@ -13682,5 +13679,64 @@
   "b": 2,
   "t": "Gianluca Prestianni rejoint Benfica, selon la confirmation du club",
   "s": "Benfica a officialisé l'arrivée de Gianluca Prestianni. Le titre d'origine annonce une transaction confirmée, mais les extraits fournis ne donnent ni montant ni durée de contrat."
+ },
+ "be256b99f829": {
+  "at": "2027-01-01",
+  "b": 2,
+  "drop": 1
+ },
+ "517d2c8b634a": {
+  "at": "2027-01-01",
+  "b": 2,
+  "drop": 1
+ },
+ "3c579c4c6b12": {
+  "at": "2027-01-01",
+  "b": 2,
+  "drop": 1
+ },
+ "9267cb878d79": {
+  "at": "2027-01-01",
+  "b": 1,
+  "drop": 1
+ },
+ "a5d19e90ab4d": {
+  "at": "2027-01-01",
+  "b": 2,
+  "drop": 1
+ },
+ "ee83ea21bee1": {
+  "at": "2027-01-01",
+  "b": 2,
+  "drop": 1
+ },
+ "3364e05b014a": {
+  "at": "2027-01-01",
+  "b": 1,
+  "t": "Le Club Bruges refuserait de laisser partir Nicolo Tresoldi, convoité par le Bayern",
+  "s": "Le Club Bruges fermerait la porte à un départ de Nicolo Tresoldi, attiré par le Bayern. L'information provient uniquement d'un titre et reste une rumeur, sans précision sur un montant ou une durée de contrat."
+ },
+ "b16caf528840": {
+  "at": "2027-01-01",
+  "b": 1,
+  "t": "Un entraîneur s'exprime sur un possible transfert d'un joueur courtisé par le Bayern",
+  "s": "Le titre de SPORT1 évoque un joueur qui serait courtisé par le FC Bayern, et la une de l'article s'appuie sur les déclarations de son entraîneur. Seul le titre étant disponible, aucun montant, durée de contrat ni confirmation officielle ne peut être rapportée. Il s'agit donc d'une information non vérifiée à ce stade."
+ },
+ "09832fdf75f4": {
+  "at": "2027-01-01",
+  "b": 1,
+  "light": 1,
+  "drop": 1
+ },
+ "2df4b1bf0dfd": {
+  "at": "2027-01-01",
+  "b": 1,
+  "light": 1,
+  "drop": 1
+ },
+ "239ddca763a5": {
+  "at": "2027-01-01",
+  "b": 1,
+  "light": 1
  }
 }

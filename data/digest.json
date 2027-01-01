@@ -1,52 +1,47 @@
 {
  "bayern": {
-  "text": "Le Bayern suit Nick Woltemade, prêté à la Juventus, avec une option d'achat possible pour 2028. Le club a contacté Liverpool au sujet de Rio Ngumoha. Leverkusen, leader, met en garde contre le retour du Bayern.",
-  "at": "2027-01-01T07:17:35Z",
-  "key": "01350d35ee",
-  "n": 8,
+  "text": "Le Bayern contacte Liverpool pour Rio Ngumoha, selon Plettenberg et Romano, les clubs sont désormais en contact direct. Le Bayern termine 2026 en tête de deux classements UEFA, et Carles Martínez (Leverkusen) le met en garde pour la course au titre.",
+  "at": "2027-01-01T09:56:18Z",
+  "key": "57ad7de0ea",
+  "n": 4,
   "ids": [
    "bayern-8d3d4ced1b",
-   "bayern-36bbb6ba6c",
    "bayern-40f758458d",
    "bayern-6d6f1b4607",
-   "bayern-fff33d236b",
-   "bayern-796cd4f17e",
-   "bayern-079edd8e7a",
-   "bayern-fca7b5d9b5"
+   "bayern-796cd4f17e"
   ]
  },
  "spurs": {
-  "text": "Tonali et Kudus pourraient revenir pour le choc face à Manchester City dimanche, selon De Zerbi. Jacob Knightbridge a prolongé son contrat à Tottenham. Marcus Thuram serait dans le viseur des Spurs, d'après le Daily Mail.",
-  "at": "2027-01-01T07:17:35Z",
-  "key": "f07a35eaf9",
-  "n": 6,
+  "text": "Jacob Knightbridge, 22 ans, a prolongé son contrat à Tottenham après ses premières apparitions; il est le cinquième gardien de choix du club. Manchester United et Tottenham subissent un coup dur sur le marché des transferts. Prochain match : Nottingham Forest – Tottenham Hotspur, le 13 mars 2027 à 15h00 GMT.",
+  "at": "2027-01-01T09:56:18Z",
+  "key": "6eaf7a07c6",
+  "n": 5,
   "ids": [
    "spurs-37d1d86181",
-   "spurs-a82f282d58",
+   "spurs-ee4bc0a4b9",
    "spurs-d613284bda",
    "spurs-50738a75a0",
-   "spurs-37e731d16b",
-   "spurs-6415f91e63"
+   "spurs-37e731d16b"
   ]
  },
  "benfica": {
-  "text": "Benfica officialise l'arrivée de Gianluca Prestianni, sans détails sur le montant ni la durée du contrat. Le club prévoit deux renforts cet hiver, un défenseur central et un ailier droit, et Lukebakio pourrait partir. Le pilote d'un hors-bord impliqué dans l'accident ayant tué le gardien de Santos Diógenes do Santos a été transféré à la prison Benfica de Rio.",
-  "at": "2027-01-01T07:17:35Z",
-  "key": "b5ba95b5c4",
-  "n": 3,
+  "text": "Gianluca Prestianni rejoint officiellement Benfica après son titre en MLS avec les Whitecaps de Vancouver. João Queiroz salue la large victoire sur l'Atl. Madrid, dont les stars ont été complètement dominées. Le FC Porto ferme la porte du marché, Benfica vise un doublé et le Sporting hésite.",
+  "at": "2027-01-01T09:56:18Z",
+  "key": "7a9ec6bbbc",
+  "n": 4,
   "ids": [
-   "benfica-d95a21cdbf",
+   "benfica-5109032a99",
+   "benfica-92dc28a027",
    "benfica-b8f14f6754",
    "benfica-baa4287c26"
   ]
  },
  "palace": {
-  "text": "Crystal Palace s'est incliné 0-2 face à Bournemouth à Selhurst Park, buts de David Brooks et Justin Kluivert. Ismaïla Sarr a repris l'entraînement et pourrait revenir dans une ou deux semaines, possiblement face à Chelsea. Jean-Philippe Mateta attire Manchester United, mais le club refuse de le laisser partir.",
-  "at": "2027-01-01T07:17:35Z",
-  "key": "93f28b0223",
-  "n": 5,
+  "text": "Crystal Palace s'incline 0-2 face à Bournemouth à Selhurst Park, buts de Brooks et Kluivert. Ismaïla Sarr a repris l'entraînement, retour espéré dans une ou deux semaines, possiblement face à Chelsea. Mateta attire Manchester United, Palace refuse de le laisser partir.",
+  "at": "2027-01-01T09:56:18Z",
+  "key": "a8316e1e08",
+  "n": 4,
   "ids": [
-   "palace-9221b09136",
    "palace-40758137d1",
    "palace-e5a4e52148",
    "palace-ca08ee725a",
@@ -62,16 +57,6 @@
    "stuttgart-783e746c4b",
    "stuttgart-43efc462c2",
    "stuttgart-80960851bc"
-  ]
- },
- "nl": {
-  "text": "La Nati M20 a battu la Lettonie 7-3 à Edmonton et termine la phase de groupes du Mondial en force, après un début laborieux face à des Suisses menés rapidement. Côté ski nordique, Anja Weber est leader de l'équipe de Suisse.",
-  "at": "2027-01-01T07:17:35Z",
-  "key": "861da34cc2",
-  "n": 2,
-  "ids": [
-   "nl-5e82fde2ca",
-   "nl-d73ca26e46"
   ]
  }
 }
