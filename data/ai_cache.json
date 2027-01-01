@@ -12614,7 +12614,9 @@
  "1ac072bc1c7e": {
   "at": "2027-01-01",
   "b": 4,
-  "drop": 1
+  "t": "Benfica chercherait deux renforts en janvier, Pavlidis reste au club",
+  "s": "Le mercato d'hiver ouvre lundi et Benfica, comme le FC Porto et le Sporting, devrait modifier son effectif, les trois clubs ayant des plans distincts. Selon le Sun cité par la chaîne NOW, Pavlidis suscite l'intérêt de clubs européens, mais le journaliste Pedro Sousa estime qu'un départ en janvier est peu probable, le club ayant valorisé son contrat et son salaire. Avec trente buts par saison, l'attaquant grec est décrit comme l'un des meilleurs avant-centres du club depuis le début du siècle, même s'il lui manque des titres collectifs.",
+  "m": 3
  },
  "8032ea3581b8": {
   "at": "2026-12-31",
@@ -13728,8 +13730,10 @@
  },
  "239ddca763a5": {
   "at": "2027-01-01",
-  "b": 1,
-  "light": 1
+  "b": 4,
+  "t": "Benfica chercherait deux renforts en janvier, Pavlidis reste au club",
+  "s": "Le mercato d'hiver ouvre lundi et Benfica, comme le FC Porto et le Sporting, devrait modifier son effectif, les trois clubs ayant des plans distincts. Selon le Sun cité par la chaîne NOW, Pavlidis suscite l'intérêt de clubs européens, mais le journaliste Pedro Sousa estime qu'un départ en janvier est peu probable, le club ayant valorisé son contrat et son salaire. Avec trente buts par saison, l'attaquant grec est décrit comme l'un des meilleurs avant-centres du club depuis le début du siècle, même s'il lui manque des titres collectifs.",
+  "m": 3
  },
  "288de4abde3f": {
   "at": "2027-01-01",
@@ -13837,15 +13841,17 @@
  },
  "4edad5ddac71": {
   "at": "2027-01-01",
-  "b": 2,
-  "t": "Thomas Frank reconnaît que Crystal Palace aura besoin de renforts en janvier, tout en restant confiant sur ses attaquants",
-  "s": "L'entraîneur Thomas Frank admet que Crystal Palace devra être renforcé lors du mercato d'hiver. Il affirme toutefois être satisfait des options dont il dispose en attaque."
+  "b": 4,
+  "t": "Thomas Frank reconnaît que Crystal Palace doit se renforcer en janvier, sans faire du poste d'attaquant une priorité",
+  "s": "L'entraîneur Thomas Frank admet que Crystal Palace « a besoin d'aide » lors du mercato d'hiver, mais affirme être satisfait de ses options offensives. Après la défaite 2-0 face à Bournemouth, qui laisse l'équipe 19e de Premier League avec 13 points, il estime que la création de occasions et la conservation du ballon posent davantage problème que la finition de ses attaquants. Selon les médias, Palace a tiré huit fois mais une seule fois cadré, et ses défenseurs restent le principal point faible de la saison. Le club a déjà identifié ses besoins lors de discussions internes.",
+  "m": 2
  },
  "5bc207265158": {
   "at": "2027-01-01",
-  "b": 2,
-  "t": "Thomas Frank reconnaît que Crystal Palace aura besoin de renforts en janvier, tout en restant confiant sur ses attaquants",
-  "s": "L'entraîneur Thomas Frank admet que Crystal Palace devra être renforcé lors du mercato d'hiver. Il affirme toutefois être satisfait des options dont il dispose en attaque."
+  "b": 4,
+  "t": "Thomas Frank reconnaît que Crystal Palace doit se renforcer en janvier, sans faire du poste d'attaquant une priorité",
+  "s": "L'entraîneur Thomas Frank admet que Crystal Palace « a besoin d'aide » lors du mercato d'hiver, mais affirme être satisfait de ses options offensives. Après la défaite 2-0 face à Bournemouth, qui laisse l'équipe 19e de Premier League avec 13 points, il estime que la création de occasions et la conservation du ballon posent davantage problème que la finition de ses attaquants. Selon les médias, Palace a tiré huit fois mais une seule fois cadré, et ses défenseurs restent le principal point faible de la saison. Le club a déjà identifié ses besoins lors de discussions internes.",
+  "m": 2
  },
  "bd89940470ab": {
   "at": "2027-01-01",
@@ -14127,8 +14133,7 @@
  },
  "4e5c48070325": {
   "at": "2027-01-01",
-  "b": 1,
-  "light": 1,
+  "b": 2,
   "drop": 1
  },
  "20bfd3611e21": {
@@ -14554,5 +14559,70 @@
   "at": "2027-01-01",
   "b": 1,
   "light": 1
+ },
+ "647fefca9879": {
+  "at": "2027-01-01",
+  "b": 2,
+  "drop": 1
+ },
+ "81e14bda1286": {
+  "at": "2027-01-01",
+  "b": 2,
+  "drop": 1
+ },
+ "06ed4b36a6af": {
+  "at": "2027-01-01",
+  "b": 1,
+  "t": "Malgré la crise de résultats, Hoeneß veut prolonger Kompany au Bayern",
+  "s": "Uli Hoeneß apporte son soutien à Vincent Kompany malgré une phase difficile : le Bayern, champion en titre, aborde la nouvelle année à la quatrième place de Bundesliga et a subi des défaites en Ligue des champions contre Lille et Slavia Prague. Le président d'honneur évoque une nouvelle prolongation du contrat de l'entraîneur, qui avait été prolongé en octobre 2025 jusqu'en 2028. Hoeneß le considère comme le meilleur entraîneur du monde."
+ },
+ "d4a5903c1a2c": {
+  "at": "2027-01-01",
+  "b": 1,
+  "t": "VfB Stuttgart rappelle Arévalo de son prêt avant terme",
+  "s": "Le VfB Stuttgart met fin par anticipation au prêt d'Arévalo et le rappelle dans ses rangs. Le titre source de SZ.de ne donne pas davantage de détails sur les conditions ou la suite du parcours du joueur."
+ },
+ "83814c72dd81": {
+  "at": "2027-01-01",
+  "b": 4,
+  "t": "Thomas Frank reconnaît que Crystal Palace doit se renforcer en janvier, sans faire du poste d'attaquant une priorité",
+  "s": "L'entraîneur Thomas Frank admet que Crystal Palace « a besoin d'aide » lors du mercato d'hiver, mais affirme être satisfait de ses options offensives. Après la défaite 2-0 face à Bournemouth, qui laisse l'équipe 19e de Premier League avec 13 points, il estime que la création de occasions et la conservation du ballon posent davantage problème que la finition de ses attaquants. Selon les médias, Palace a tiré huit fois mais une seule fois cadré, et ses défenseurs restent le principal point faible de la saison. Le club a déjà identifié ses besoins lors de discussions internes.",
+  "m": 2
+ },
+ "748968577c47": {
+  "at": "2027-01-01",
+  "b": 4,
+  "t": "Thomas Frank reconnaît que Crystal Palace doit se renforcer en janvier, sans faire du poste d'attaquant une priorité",
+  "s": "L'entraîneur Thomas Frank admet que Crystal Palace « a besoin d'aide » lors du mercato d'hiver, mais affirme être satisfait de ses options offensives. Après la défaite 2-0 face à Bournemouth, qui laisse l'équipe 19e de Premier League avec 13 points, il estime que la création de occasions et la conservation du ballon posent davantage problème que la finition de ses attaquants. Selon les médias, Palace a tiré huit fois mais une seule fois cadré, et ses défenseurs restent le principal point faible de la saison. Le club a déjà identifié ses besoins lors de discussions internes.",
+  "m": 2
+ },
+ "453eb2e4f4d9": {
+  "at": "2027-01-01",
+  "b": 4,
+  "t": "Benfica chercherait deux renforts en janvier, Pavlidis reste au club",
+  "s": "Le mercato d'hiver ouvre lundi et Benfica, comme le FC Porto et le Sporting, devrait modifier son effectif, les trois clubs ayant des plans distincts. Selon le Sun cité par la chaîne NOW, Pavlidis suscite l'intérêt de clubs européens, mais le journaliste Pedro Sousa estime qu'un départ en janvier est peu probable, le club ayant valorisé son contrat et son salaire. Avec trente buts par saison, l'attaquant grec est décrit comme l'un des meilleurs avant-centres du club depuis le début du siècle, même s'il lui manque des titres collectifs.",
+  "m": 3
+ },
+ "fa484313f708": {
+  "at": "2027-01-01",
+  "b": 1,
+  "light": 1
+ },
+ "01c7350fe169": {
+  "at": "2027-01-01",
+  "b": 1,
+  "light": 1
+ },
+ "5e7c327d1d38": {
+  "at": "2027-01-01",
+  "b": 2,
+  "drop": 1
+ },
+ "b64bbb7c3e0c": {
+  "at": "2027-01-01",
+  "b": 4,
+  "t": "Benfica chercherait deux renforts en janvier, Pavlidis reste au club",
+  "s": "Le mercato d'hiver ouvre lundi et Benfica, comme le FC Porto et le Sporting, devrait modifier son effectif, les trois clubs ayant des plans distincts. Selon le Sun cité par la chaîne NOW, Pavlidis suscite l'intérêt de clubs européens, mais le journaliste Pedro Sousa estime qu'un départ en janvier est peu probable, le club ayant valorisé son contrat et son salaire. Avec trente buts par saison, l'attaquant grec est décrit comme l'un des meilleurs avant-centres du club depuis le début du siècle, même s'il lui manque des titres collectifs.",
+  "m": 3
  }
 }
