@@ -76,6 +76,8 @@ def notify():
     fresh = [n for n in news if isinstance(n, dict) and n.get("title") and (n.get("added") or 0) > since
              and pub_ms(n) > max(floor, since - 3 * 3600 * 1000) and not womenish(n)]
     def important(n):
+        if len(n.get("summary") or "") < 60:
+            return False  # seulement des news deja resumees par l'IA
         nsrc = max(int(n.get("mix") or 1), 1 + len(n.get("more") or []))  # nombre de journaux qui en parlent
         cat, rum = n.get("cat"), bool(n.get("rumeur"))
         if nsrc >= 3:
@@ -106,8 +108,12 @@ def notify():
     body = {"topic": topic, "title": f"News Sport · {names[str(slot)]}", "message": "\n".join(lines),
             "tags": ["newspaper"], "priority": 3}
     try:
-        if send_push(body["title"], body["message"], url="./#notif=" + ",".join(n["id"] for n in pick),
-                     badge=len(pick)) == 0:  # pas (encore) de notif dans l'appli : ntfy
+        # une notification par news : chacune s'affiche en entier (l'iPhone coupe les longues notifications)
+        okp = 0
+        for k, n in enumerate(pick):
+            okp += send_push(f"{SHORT.get(n.get('team'), 'News Sport')} · {names[str(slot)]}", n["title"],
+                             url="./#notif=" + n["id"], badge=len(pick), tag="ns-" + n["id"])
+        if okp == 0:  # pas (encore) de notif dans l'appli : ntfy
             req = urllib.request.Request("https://ntfy.sh/", data=json.dumps(body).encode("utf-8"),
                                          headers={"Content-Type": "application/json", "User-Agent": UA})
             urllib.request.urlopen(req, timeout=20).read()
@@ -243,7 +249,7 @@ def publish_pubkey():
         print(f"! cle publique: {e}", file=sys.stderr)
 
 
-def send_push(title, body, subs=None, url="./", badge=0):
+def send_push(title, body, subs=None, url="./", badge=0, tag="ns"):
     key = os.environ.get("VAPID_PRIVATE", "").strip()
     db = load("push.json", {"subs": []})
     subs = db["subs"] if subs is None else subs
@@ -255,7 +261,7 @@ def send_push(title, body, subs=None, url="./", badge=0):
         print(f"! pywebpush: {e}", file=sys.stderr)
         return 0
     ok, dead = 0, set()
-    data = json.dumps({"title": title, "body": body, "url": url, "badge": badge}, ensure_ascii=False)
+    data = json.dumps({"title": title, "body": body, "url": url, "badge": badge, "tag": tag}, ensure_ascii=False)
     for sub in subs:
         try:
             webpush(sub, data, vapid_private_key=key, ttl=6 * 3600,
