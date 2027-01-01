@@ -2630,6 +2630,138 @@ def bein_channel(dt, opp, me="bayern"):
     BEIN_MEMO[key] = ch
     return ch
 
+HOCKEY_RECAP = {"lhc": "lausanne", "zsc": "zsc"}
+
+def hockey_recaps(news, teams):
+    """Apres chaque match du LHC et du ZSC : une news « resume du match » (buts par periode, buteurs et passeurs,
+    tirs, gardiens, penalites), donnees officielles de la National League. L'IA la redige ensuite en francais."""
+    names = {t["id"]: t["name"] for t in teams}
+    have = {d["id"] for d in news}
+    now = datetime.now(timezone.utc)
+    try:
+        games = json.loads(get("https://www.nationalleague.ch/api/games?lang=fr-CH", timeout=25).decode("utf-8"))
+    except Exception as e:
+        print(f"  ! resume hockey: {e}", file=sys.stderr)
+        return news
+    if isinstance(games, dict):
+        games = games.get("games") or []
+    added = 0
+    for tid, key in HOCKEY_RECAP.items():
+        if tid not in names:
+            continue
+        for g in games:
+            if str(g.get("status", "")).lower() != "finished":
+                continue
+            if key not in norm(g.get("homeTeamName", "") + " " + g.get("awayTeamName", "")):
+                continue
+            try:
+                dt = datetime.fromisoformat(g["date"]).astimezone(timezone.utc)
+            except Exception:
+                continue
+            if not (timedelta(0) < now - dt < timedelta(hours=40)):
+                continue
+            rid = f"{tid}-recap-{g.get('gameId')}"
+            if rid in have:
+                continue
+            try:
+                j = json.loads(get(f"https://www.nationalleague.ch/api/games/{g['gameId']}?lang=fr-CH", timeout=25).decode("utf-8"))
+            except Exception as e:
+                print(f"  ! resume hockey {tid}: {e}", file=sys.stderr)
+                continue
+            hn, an = g.get("homeTeamName", ""), g.get("awayTeamName", "")
+            r = j.get("result") or {}
+            hs, as_ = g.get("homeTeamResult"), g.get("awayTeamResult")
+            per = " ; ".join(f"{r.get('homeTeam' + x + 'Result', 0)}-{r.get('awayTeam' + x + 'Result', 0)}" for x in ("First", "Second", "Third"))
+            extra = " (apres prolongation)" if g.get("isOvertime") else ""
+            extra = " (aux tirs au but)" if g.get("isShootout") else extra
+            goals = []
+            for blk in j.get("actions") or []:
+                for a in blk.get("actions") or []:
+                    if a.get("action") != "goal":
+                        continue
+                    try:
+                        sec = int(a.get("time") or 0)
+                    except Exception:
+                        sec = 0
+                    who = f"{a.get('playerFirstName', '')} {a.get('playerLastName', '')}".strip()
+                    ast = [f"{a.get(k + 'FirstName', '')} {a.get(k + 'LastName', '')}".strip() for k in ("assist1", "assist2")]
+                    ast = [x for x in ast if x]
+                    team = hn if a.get("homeTeam") else an
+                    sit = str(a.get("situation") or "")
+                    tag = " en supériorité" if "PP" in sit else (" en infériorité" if "SH" in sit else "") + (" cage vide" if "EN" in sit else "")
+                    goals.append(f"{sec // 60}:{sec % 60:02d} {who} ({team}, {a.get('homeTeamResult')}-{a.get('awayTeamResult')}{tag}"
+                                 + (f", passes {', '.join(ast)}" if ast else "") + ")")
+            th, ta = j.get("teamStatsHome") or {}, j.get("teamStatsAway") or {}
+            gk = []
+            for side, tn in (("playerStatsHome", hn), ("playerStatsAway", an)):
+                for pl in j.get(side) or []:
+                    if pl.get("position") == "goalkeeper" and (pl.get("mip") or 0) > 0:
+                        gk.append(f"{pl.get('name')} ({tn}) {pl.get('svs')} arrets sur {pl.get('sa')} tirs")
+            desc = (f"Match termine : {hn} {hs}-{as_} {an}{extra} (National League). Periodes : {per}. "
+                    + (f"Buts : {' ; '.join(goals)}. " if goals else "")
+                    + (f"Tirs cadres : {hn} {th.get('sog')}, {an} {ta.get('sog')}. " if th.get("sog") is not None else "")
+                    + (f"Gardiens : {' ; '.join(gk)}. " if gk else "")
+                    + (f"Minutes de penalite : {hn} {th.get('pim')}, {an} {ta.get('pim')}." if th.get("pim") is not None else ""))
+            news.append({"id": rid, "team": tid, "title": f"{hn} {hs}-{as_} {an} : le resume du match",
+                         "source": "National League", "site": "nationalleague.ch",
+                         "url": f"https://www.nationalleague.ch/fr/game/{g.get('gameId')}",
+                         "date": (dt + timedelta(hours=3)).strftime("%Y-%m-%dT%H:%M:%SZ"), "added": int(time.time() * 1000),
+                         "cat": "match", "lang": "fr", "desc": desc, "recap": 1})
+            have.add(rid)
+            added += 1
+    if added:
+        print(f"resumes de hockey ajoutes: {added}")
+    return news
+
+def write_calendar(teams):
+    """data/matchs.ics : tous les matchs (et courses de ski) des clubs suivis, a s'abonner dans le calendrier."""
+    M = load("matches.json", {})
+    names = {t["id"]: t["name"] for t in teams}
+    esc_ = lambda x: str(x).replace("\\", "\\\\").replace(",", "\\,").replace(";", "\\;").replace("\n", " ")
+    now = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+    ev = []
+    def add(uid, start, hours, title, descr):
+        a = start.strftime("%Y%m%dT%H%M%SZ")
+        b = (start + timedelta(hours=hours)).strftime("%Y%m%dT%H%M%SZ")
+        ev.append(f"BEGIN:VEVENT\r\nUID:{uid}@newssport\r\nDTSTAMP:{now}\r\nDTSTART:{a}\r\nDTEND:{b}\r\n"
+                  f"SUMMARY:{esc_(title)}\r\nDESCRIPTION:{esc_(descr)}\r\nEND:VEVENT")
+    seen = set()  # un meme match suivi par deux clubs (LHC - ZSC) n'apparait qu'une fois
+    for tid, m in M.items():
+        if tid not in names:
+            continue
+        if tid == "ski":
+            for r in (m.get("races") or [])[:20]:
+                try:
+                    st = datetime.fromisoformat(str(r["date"]).replace("Z", "+00:00"))
+                except Exception:
+                    continue
+                add(f"ski-{r.get('rid') or r['date']}", st, 2, f"⛷️ {r.get('label', 'Ski alpin')} ({r.get('who', '')})",
+                    "Coupe du monde de ski alpin" + (f" · TV : {r['tv']}" if r.get("tv") else ""))
+            continue
+        for g in ([m.get("next")] if m.get("next") else []) + (m.get("fixtures") or []):
+            if not g or not g.get("opp") or "T" not in str(g.get("date", "")):
+                continue
+            try:
+                st = datetime.fromisoformat(str(g["date"]).replace("Z", "+00:00"))
+            except Exception:
+                continue
+            k = (st.strftime("%Y%m%d%H"), frozenset((norm(names[tid])[:6], norm(g["opp"])[:6])))
+            if k in seen:
+                continue
+            seen.add(k)
+            me = names[tid]
+            title = f"{me} – {g['opp']}" if g.get("home") else f"{g['opp']} – {me}"
+            sport = next((t.get("sport") for t in teams if t["id"] == tid), "")
+            icon = "🏒" if sport == "hockey" else "⚽"
+            add(f"{tid}-{st.strftime('%Y%m%d%H%M')}-{norm(g['opp']).replace(' ', '')}", st, 2.5 if sport == "hockey" else 2,
+                f"{icon} {title}", (g.get("comp") or "") + (f" · TV : {g['tv']}" if g.get("tv") else ""))
+    cal = ("BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//News Sport//FR\r\nCALSCALE:GREGORIAN\r\nMETHOD:PUBLISH\r\n"
+           "X-WR-CALNAME:News Sport – mes matchs\r\nX-WR-TIMEZONE:Europe/Zurich\r\nREFRESH-INTERVAL;VALUE=DURATION:PT6H\r\n"
+           "X-PUBLISHED-TTL:PT6H\r\n" + "\r\n".join(ev) + ("\r\n" if ev else "") + "END:VCALENDAR\r\n")
+    with open(os.path.join(DATA, "matchs.ics"), "w", encoding="utf-8", newline="") as fh:
+        fh.write(cal)
+    print(f"calendrier: {len(ev)} matchs")
+
 def match_recaps(news, teams):
     """Apres chaque match de foot d'un club suivi : une news « resume du match » avec les buteurs, les cartons rouges
     et les stats (donnees ESPN, gratuites). L'IA la redige ensuite en bon francais comme les autres news."""
@@ -3130,6 +3262,14 @@ def main():
             save("news.json", match_recaps(load("news.json", []), teams))
         except Exception as e:
             print(f"  ! resumes de match: {e}", file=sys.stderr)
+        try:
+            save("news.json", hockey_recaps(load("news.json", []), teams))
+        except Exception as e:
+            print(f"  ! resumes de hockey: {e}", file=sys.stderr)
+        try:
+            write_calendar(teams)
+        except Exception as e:
+            print(f"  ! calendrier: {e}", file=sys.stderr)
     if os.environ.get("ONLY") != "matches" and (AI_KEY or GEM_KEY):
         # a la fin (apres les matchs) : l'IA ecrit le resume du jour de chaque club, puis reecrit titres et resumes
         load_ai_cache()
