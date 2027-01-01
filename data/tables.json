@@ -2,7 +2,7 @@
  "bundesliga": {
   "name": "Bundesliga",
   "sport": "foot",
-  "updated": "2027-01-01T21:43:21Z",
+  "updated": "2027-01-01T22:44:42Z",
   "rows": [
    {
     "rank": 1,
@@ -243,7 +243,7 @@
  "premier": {
   "name": "Premier League",
   "sport": "foot",
-  "updated": "2027-01-01T21:43:21Z",
+  "updated": "2027-01-01T22:44:42Z",
   "rows": [
    {
     "rank": 1,
@@ -286,6 +286,19 @@
    },
    {
     "rank": 4,
+    "team": "Leeds United",
+    "short": "LEE",
+    "gp": 19,
+    "w": 9,
+    "d": 6,
+    "l": 4,
+    "gd": 15,
+    "pts": 33,
+    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+    "club": ""
+   },
+   {
+    "rank": 5,
     "team": "Liverpool",
     "short": "LIV",
     "gp": 18,
@@ -295,19 +308,6 @@
     "gd": 10,
     "pts": 33,
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/364.png",
-    "club": ""
-   },
-   {
-    "rank": 5,
-    "team": "Leeds United",
-    "short": "LEE",
-    "gp": 18,
-    "w": 8,
-    "d": 6,
-    "l": 4,
-    "gd": 13,
-    "pts": 30,
-    "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
     "club": ""
    },
    {
@@ -418,11 +418,11 @@
     "rank": 14,
     "team": "Everton",
     "short": "EVE",
-    "gp": 18,
+    "gp": 19,
     "w": 4,
     "d": 7,
-    "l": 7,
-    "gd": -7,
+    "l": 8,
+    "gd": -9,
     "pts": 19,
     "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
     "club": ""
@@ -510,7 +510,7 @@
  "liga_pt": {
   "name": "Liga Portugal",
   "sport": "foot",
-  "updated": "2027-01-01T21:43:21Z",
+  "updated": "2027-01-01T22:44:42Z",
   "rows": [
    {
     "rank": 1,
@@ -751,7 +751,7 @@
  "nl": {
   "name": "National League",
   "sport": "hockey",
-  "updated": "2027-01-01T21:43:21Z",
+  "updated": "2027-01-01T22:44:42Z",
   "rows": [
    {
     "rank": 1,
@@ -996,7 +996,7 @@
  "challenge": {
   "name": "Challenge League",
   "sport": "foot",
-  "updated": "2027-01-01T21:43:21Z",
+  "updated": "2027-01-01T22:44:42Z",
   "rows": [
    {
     "team": "Lausanne Ouchy",
@@ -1596,7 +1596,7 @@
   "info": "Après 15 courses sur 42 (dernière le 29.12.)",
   "name": "Coupe du monde · Hommes",
   "sport": "ski",
-  "updated": "2027-01-01T21:43:21Z"
+  "updated": "2027-01-01T22:44:42Z"
  },
  "ski_W": {
   "disc": {
@@ -2064,12 +2064,12 @@
   "info": "Après 12 courses sur 37 (dernière le 29.12.)",
   "name": "Coupe du monde · Femmes",
   "sport": "ski",
-  "updated": "2027-01-01T21:43:21Z"
+  "updated": "2027-01-01T22:44:42Z"
  },
  "ucl": {
   "name": "Ligue des champions",
   "sport": "foot",
-  "updated": "2027-01-01T21:43:21Z",
+  "updated": "2027-01-01T22:44:42Z",
   "rows": [
    {
     "rank": 1,
@@ -2544,7 +2544,7 @@
  "uel": {
   "name": "Ligue Europa",
   "sport": "foot",
-  "updated": "2027-01-01T21:43:21Z",
+  "updated": "2027-01-01T22:44:42Z",
   "rows": [
    {
     "rank": 1,
