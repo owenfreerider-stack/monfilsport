@@ -2745,13 +2745,17 @@ def write_calendar(teams):
                 st = datetime.fromisoformat(str(g["date"]).replace("Z", "+00:00"))
             except Exception:
                 continue
-            k = (st.strftime("%Y%m%d%H"), frozenset((norm(names[tid])[:6], norm(g["opp"])[:6])))
+            other = next((o for o in names if o != tid and o not in ("nl", "ski") and any(
+                w in norm(g["opp"]) for w in norm(names[o]).replace("fc ", "").split() if len(w) >= 5)), None)
+            k = (st.strftime("%Y%m%d%H"), frozenset((tid, other)) if other else (tid, norm(g["opp"])))
             if k in seen:
                 continue
             seen.add(k)
             me = names[tid]
             title = f"{me} – {g['opp']}" if g.get("home") else f"{g['opp']} – {me}"
             sport = next((t.get("sport") for t in teams if t["id"] == tid), "")
+            if sport == "hockey":
+                continue  # le hockey est deja dans le calendrier de l'utilisateur
             icon = "🏒" if sport == "hockey" else "⚽"
             add(f"{tid}-{st.strftime('%Y%m%d%H%M')}-{norm(g['opp']).replace(' ', '')}", st, 2.5 if sport == "hockey" else 2,
                 f"{icon} {title}", (g.get("comp") or "") + (f" · TV : {g['tv']}" if g.get("tv") else ""))
@@ -2787,8 +2791,8 @@ def match_recaps(news, teams):
             if not st.get("completed") or not (timedelta(0) < now - dt < timedelta(hours=40)):
                 continue
             rid = f"{tid}-recap-{ev['id']}"
-            if rid in have:
-                continue
+            if rid in have or any(h.endswith(f"-recap-{ev['id']}") for h in have):
+                continue  # deja fait (aussi pour Bayern - Stuttgart : un seul resume)
             try:
                 sm = json.loads(get(f"https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event={ev['id']}", timeout=20).decode("utf-8"))
             except Exception as e:
