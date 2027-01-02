@@ -13502,9 +13502,9 @@
   "m": 2
  },
  "0be22b35cb95": {
-  "at": "2027-01-01",
-  "b": 1,
-  "light": 1
+  "at": "2027-01-02",
+  "b": 2,
+  "drop": 1
  },
  "3c861a423537": {
   "at": "2027-01-01",
@@ -13890,5 +13890,45 @@
   "b": 2,
   "t": "Max Herwerth attire l'intérêt d'un nouveau club, le VfB Stuttgart prépare sa réponse",
   "s": "Un nouveau club s'intéresse à Max Herwerth, selon la Stuttgarter Zeitung. Le journal précise la manière dont le VfB Stuttgart compte gérer ce dossier."
+ },
+ "354ca2c9e7ac": {
+  "at": "2027-01-02",
+  "b": 1,
+  "t": "Bayern renonce à Marcus Rashford, faute d'accord sur une clause d'achat obligatoire avec United",
+  "s": "Le FC Bayern a suspendu les discussions pour un transfert de Marcus Rashford durant le mercato d'hiver. Manchester United exige une vente sèche ou un prêt assorti d'une obligation d'achat, ce que le club bavarois refuse d'intégrer dès la signature. Selon Fabrizio Romano, une simple option d'achat ne suffirait pas à United, et les Munichois ne souhaitent pas s'engager sur un transfert définitif à ce stade."
+ },
+ "c4ad6809cb7b": {
+  "at": "2027-01-02",
+  "b": 1,
+  "t": "Marmoush primé, Tottenham évoque aussi des pistes de transfert",
+  "s": "L'attaquant Omar Marmoush a reçu une distinction, selon le titre de Dave.Sport. Le même article évoque également des rumeurs de transfert concernant le club, sans plus de détails dans l'extrait disponible."
+ },
+ "083a32dc55d4": {
+  "at": "2027-01-02",
+  "b": 1,
+  "t": "Vangelis Pavlidis ne souhaite pas quitter Benfica, un contretemps pour Tottenham en janvier",
+  "s": "Selon Dave.Sport, Tottenham doit faire face à un contretemps sur le marché des transferts de janvier : l'attaquant de Benfica Vangelis Pavlidis n'a aucune envie de quitter le club portugais. L'information repose uniquement sur le titre de l'article, sans précision supplémentaire sur un éventuel intérêt ou une offre."
+ },
+ "74eeebc12f26": {
+  "at": "2027-01-02",
+  "b": 1,
+  "light": 1,
+  "drop": 1
+ },
+ "8ea432a55df6": {
+  "at": "2027-01-02",
+  "b": 1,
+  "light": 1
+ },
+ "adb832c98e7e": {
+  "at": "2027-01-02",
+  "b": 1,
+  "light": 1,
+  "drop": 1
+ },
+ "253371e10b9d": {
+  "at": "2027-01-02",
+  "b": 2,
+  "drop": 1
  }
 }
