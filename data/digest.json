@@ -1,43 +1,46 @@
 {
  "bayern": {
-  "text": "Match à venir : le Bayern affronte Wurtzbourg le 31 janvier 2027. Harry Kane, blessé, remercie fans et coéquipiers et se dit prêt pour 2027. Uli Hoeneß estime qu'un retour anticipé de Kane est possible et soutient Rummenigge. Le Bayern aurait contacté Liverpool pour Rio Ngumoha.",
-  "at": "2027-01-02T09:44:40Z",
-  "key": "c95b063e33",
+  "text": "Le Bayern suspend les discussions pour Marcus Rashford, Manchester United refusant un transfert sec ou un prêt avec obligation d'achat. Michael Olise pourrait toucher 29 M€ par an mais ne presse pas pour prolonger, et le club a contacté Liverpool pour Rio Ngumoha.",
+  "at": "2027-01-02T11:44:55Z",
+  "key": "b36db456ef",
   "n": 10,
   "ids": [
+   "bayern-b77da6a598",
+   "bayern-806eeb11fb",
    "bayern-d06caab695",
-   "bayern-7a5eb5f1ad",
+   "bayern-dff1c79fb2",
    "bayern-f6ef3ca3bf",
    "bayern-dae2df8075",
    "bayern-449114a9db",
-   "bayern-94504f882b",
-   "bayern-1f07028626",
-   "bayern-adeadcec3e",
+   "bayern-7b59e0583b",
    "bayern-ef8fe2f82a",
    "bayern-843363faf6"
   ]
  },
  "benfica": {
-  "text": "Franjo Ivanovic met fin à son prêt au Lens et retourne au Benfica, où il est immédiatement placé sous les ordres de Marco Silva. Ivanovic confond les comptes du Benfica, et Durán pourrait être en danger. Le quatrième maillot 27-28 fera revivre le maillot extérieur rose de 2007-08.",
-  "at": "2027-01-02T09:44:40Z",
-  "key": "55b798291f",
-  "n": 5,
+  "text": "Franjo Ivanovic met fin à son prêt à Lens et revient au Benfica, premier renfort hivernal de Marco Silva, prêté jusqu'à la fin de la saison contre 2,5 millions d'euros sans option d'achat. Le quatrième maillot 27-28 de Benfica, reprenant le rose extérieur de 2007-08, aurait fuité.",
+  "at": "2027-01-02T11:44:55Z",
+  "key": "93074fc25e",
+  "n": 8,
   "ids": [
    "benfica-4e86164704",
+   "benfica-983eafe2b3",
    "benfica-ff7de77728",
+   "benfica-1e87b9fff5",
+   "benfica-2aa36434e8",
+   "benfica-793a70fbcf",
    "benfica-4b0247e691",
-   "benfica-dd1e3868c7",
-   "benfica-c4ca358a73"
+   "benfica-dd1e3868c7"
   ]
  },
  "spurs": {
-  "text": "Nottingham Forest affronte Tottenham Hotspur le 13 mars 2027 à 15h00 GMT, avec scores et statistiques en direct sur The Athletic. Des statistiques de Liverpool contre Tottenham sont également disponibles.",
-  "at": "2027-01-02T05:49:02Z",
-  "key": "f19bce926d",
+  "text": "Tottenham est privé de neuf joueurs pour affronter Manchester City. Vangelis Pavlidis ne souhaite pas quitter Benfica, ce qui compromet un transfert en janvier. Omar Marmoush a été élu joueur du match par les supporters après son but lors du nul 1-1 contre Brighton.",
+  "at": "2027-01-02T11:44:55Z",
+  "key": "e662274c75",
   "n": 2,
   "ids": [
-   "spurs-ee4bc0a4b9",
-   "spurs-d80c12bd2e"
+   "spurs-15dcd0291d",
+   "spurs-069cdc9b69"
   ]
  },
  "stuttgart": {
@@ -50,6 +53,16 @@
    "stuttgart-51ba6f8fbd",
    "stuttgart-830431e005",
    "stuttgart-1a9ed359f0"
+  ]
+ },
+ "nl": {
+  "text": "Langnau accueille Ambri dimanche à 15h45, et la légende du club Todd Elik signera des autographes entre 14h et le coup d'envoi. Plusieurs équipes de National League sont touchées par les blessures à l'approche de janvier, et Genève récupère un joueur absent depuis longtemps. La qualification entre dans sa phase décisive, avec dix stars de la Ligue nationale entre rédemption et expulsion.",
+  "at": "2027-01-02T11:44:55Z",
+  "key": "e1a3e0d885",
+  "n": 2,
+  "ids": [
+   "nl-6004e3600d",
+   "nl-c2b5a5f41e"
   ]
  }
 }
