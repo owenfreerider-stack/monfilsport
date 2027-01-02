@@ -1,11 +1,13 @@
 {
  "bayern": {
-  "text": "Uli Hoeneß confirme les propos de Rummenigge selon lesquels Jamal Musiala pourrait ne jamais retrouver son niveau, sa blessure dépassant une simple déchirure. Le Bayern a officiellement contacté Liverpool pour Rio Ngumoha, selon des sources contradictoires.",
-  "at": "2027-01-01T23:42:23Z",
-  "key": "b633ffedae",
-  "n": 6,
+  "text": "Michael Olise pourrait toucher environ 29 M€ par an au Bayern, contre 14 M€ actuellement, mais ne se presse pas pour prolonger jusqu'en 2032. Uli Hoeneß soutient Karl-Heinz Rummenigge et assure que le club soutiendra Jamal Musiala. Le Bayern aurait officiellement contacté Liverpool pour Rio Ngumoha.",
+  "at": "2027-01-02T05:49:02Z",
+  "key": "44f9bf1f55",
+  "n": 8,
   "ids": [
+   "bayern-f6ef3ca3bf",
    "bayern-e236006c5b",
+   "bayern-94504f882b",
    "bayern-1f07028626",
    "bayern-adeadcec3e",
    "bayern-ef8fe2f82a",
@@ -14,12 +16,13 @@
   ]
  },
  "benfica": {
-  "text": "Franjo Ivanovic met fin à son prêt à Lens et retourne au Benfica, où il est immédiatement sous les ordres de Marco Silva. Benfica chercherait deux renforts en janvier, Pavlidis reste au club. Porto et Benfica devraient peu bouger en janvier, selon Diogo Boa Alma.",
-  "at": "2027-01-01T23:42:23Z",
-  "key": "f17139e4d8",
-  "n": 5,
+  "text": "Franjo Ivanovic met fin à son prêt à Lens et retourne au Benfica, où il est désormais sous les ordres de Marco Silva. Benfica a pris contact avec Estrela da Amadora au sujet de Leandro Antonetti, sans accord officiel. Benfica chercherait deux renforts en janvier, Pavlidis restant au club.",
+  "at": "2027-01-02T05:49:02Z",
+  "key": "109004d278",
+  "n": 6,
   "ids": [
-   "benfica-fe66092bac",
+   "benfica-680846b64b",
+   "benfica-ff7de77728",
    "benfica-1e87b9fff5",
    "benfica-4b0247e691",
    "benfica-c4ca358a73",
@@ -27,15 +30,13 @@
   ]
  },
  "palace": {
-  "text": "Crystal Palace s'est incliné 0-2 face à Bournemouth à Selhurst Park, buts de Brooks et Kluivert, et termine 2026 en zone de relégation. Thomas Frank prévoit des renforts en janvier et Ismaïla Sarr pourrait revenir dans une ou deux semaines, possiblement face à Chelsea.",
-  "at": "2027-01-01T17:43:49Z",
-  "key": "26e6ac988a",
-  "n": 4,
+  "text": "Thomas Frank reconnaît que Crystal Palace a besoin de renfort en janvier, sans faire de l'attaquant une priorité. Malick Fofana, transféré à Sunderland cet été, aurait préféré Crystal Palace selon Le Progrès.",
+  "at": "2027-01-02T05:49:02Z",
+  "key": "f3db0d84a1",
+  "n": 2,
   "ids": [
    "palace-fab19635a5",
-   "palace-cc81e104bb",
-   "palace-40758137d1",
-   "palace-e5a4e52148"
+   "palace-cc81e104bb"
   ]
  },
  "ski": {
@@ -46,6 +47,28 @@
   "ids": [
    "ski-baccfd8b20",
    "ski-5f7411fc5a"
+  ]
+ },
+ "spurs": {
+  "text": "Nottingham Forest affronte Tottenham Hotspur le 13 mars 2027 à 15h00 GMT, avec scores et statistiques en direct sur The Athletic. Des statistiques de Liverpool contre Tottenham sont également disponibles.",
+  "at": "2027-01-02T05:49:02Z",
+  "key": "f19bce926d",
+  "n": 2,
+  "ids": [
+   "spurs-ee4bc0a4b9",
+   "spurs-d80c12bd2e"
+  ]
+ },
+ "stuttgart": {
+  "text": "Jeremy Arévalo quitte Estrela Amadora et retourne au VfB Stuttgart, le prêt ayant été interrompu prématurément. Un nouveau club s'intéresse à Max Herwerth, selon la Stuttgarter Zeitung, et le VfB réfléchit à la suite du dossier.",
+  "at": "2027-01-02T05:49:02Z",
+  "key": "2f85fbb167",
+  "n": 4,
+  "ids": [
+   "stuttgart-51ba6f8fbd",
+   "stuttgart-d66dd806a4",
+   "stuttgart-dd36c0fff0",
+   "stuttgart-1a9ed359f0"
   ]
  }
 }
