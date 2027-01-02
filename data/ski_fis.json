@@ -238,27 +238,27 @@
  },
  "_podium": {
   "Hommes": {
-   "rid": "131839",
-   "date": "2026-12-29T10:30:00Z",
-   "label": "Super-G · Bormio",
+   "rid": "131716",
+   "date": "2027-01-02T09:00:00Z",
+   "label": "Géant · Kranjska Gora",
    "podium": [
     {
      "rank": 1,
-     "name": "Raphael Haaser",
-     "nat": "AUT",
-     "time": "1:27.65"
+     "name": "Diego Orecchioni",
+     "nat": "FRA",
+     "time": "1:57.69"
     },
     {
      "rank": 2,
-     "name": "Stefan Rogentin",
-     "nat": "SUI",
-     "time": "+0.33"
+     "name": "Leo Anguenot",
+     "nat": "FRA",
+     "time": "+0.08"
     },
     {
      "rank": 3,
-     "name": "Lenz Haechler",
-     "nat": "SUI",
-     "time": "+0.35"
+     "name": "Lucas Pinheiro Braathen",
+     "nat": "BRA",
+     "time": "+0.12"
     }
    ]
   },

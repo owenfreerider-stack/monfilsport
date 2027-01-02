@@ -2,7 +2,7 @@
  "bundesliga": {
   "name": "Bundesliga",
   "sport": "foot",
-  "updated": "2027-01-02T11:44:39Z",
+  "updated": "2027-01-02T12:53:27Z",
   "rows": [
    {
     "rank": 1,
@@ -243,7 +243,7 @@
  "premier": {
   "name": "Premier League",
   "sport": "foot",
-  "updated": "2027-01-02T11:44:39Z",
+  "updated": "2027-01-02T12:53:27Z",
   "rows": [
    {
     "rank": 1,
@@ -510,7 +510,7 @@
  "liga_pt": {
   "name": "Liga Portugal",
   "sport": "foot",
-  "updated": "2027-01-02T11:44:39Z",
+  "updated": "2027-01-02T12:53:27Z",
   "rows": [
    {
     "rank": 1,
@@ -751,7 +751,7 @@
  "nl": {
   "name": "National League",
   "sport": "hockey",
-  "updated": "2027-01-02T11:44:39Z",
+  "updated": "2027-01-02T12:53:27Z",
   "rows": [
    {
     "rank": 1,
@@ -996,7 +996,7 @@
  "challenge": {
   "name": "Challenge League",
   "sport": "foot",
-  "updated": "2027-01-02T11:44:39Z",
+  "updated": "2027-01-02T12:53:27Z",
   "rows": [
    {
     "team": "Lausanne Ouchy",
@@ -1137,19 +1137,19 @@
      "rank": 1,
      "name": "",
      "nat": "BRA",
-     "pts": 796
+     "pts": 856
     },
     {
      "rank": 2,
      "name": "",
      "nat": "SUI",
-     "pts": 684
+     "pts": 720
     },
     {
      "rank": 3,
      "name": "",
      "nat": "SUI",
-     "pts": 480
+     "pts": 520
     },
     {
      "rank": 4,
@@ -1161,19 +1161,19 @@
      "rank": 5,
      "name": "",
      "nat": "AUT",
-     "pts": 313
+     "pts": 358
     },
     {
      "rank": 6,
      "name": "",
      "nat": "NOR",
-     "pts": 269
+     "pts": 298
     },
     {
      "rank": 7,
      "name": "",
      "nat": "AUT",
-     "pts": 250
+     "pts": 263
     },
     {
      "rank": 8,
@@ -1185,43 +1185,43 @@
      "rank": 9,
      "name": "",
      "nat": "FRA",
-     "pts": 207
+     "pts": 215
     },
     {
      "rank": 10,
      "name": "",
-     "nat": "NOR",
-     "pts": 196
+     "nat": "AUT",
+     "pts": 213
     },
     {
      "rank": 11,
+     "name": "",
+     "nat": "FRA",
+     "pts": 207
+    },
+    {
+     "rank": 12,
+     "name": "",
+     "nat": "GER",
+     "pts": 202
+    },
+    {
+     "rank": 12,
+     "name": "",
+     "nat": "NOR",
+     "pts": 202
+    },
+    {
+     "rank": 14,
      "name": "",
      "nat": "ITA",
      "pts": 191
     },
     {
-     "rank": 12,
+     "rank": 15,
      "name": "",
      "nat": "AUT",
      "pts": 187
-    },
-    {
-     "rank": 13,
-     "name": "",
-     "nat": "SUI",
-     "pts": 186
-    },
-    {
-     "rank": 14,
-     "name": "",
-     "nat": "AUT",
-     "pts": 181
-    },
-    {
-     "rank": 15,
-     "name": "",
-     "nat": "SUI",
-     "pts": 176
     }
    ],
    "SL": [
@@ -1321,91 +1321,91 @@
      "rank": 1,
      "name": "",
      "nat": "BRA",
-     "pts": 480
+     "pts": 540
     },
     {
      "rank": 2,
      "name": "",
      "nat": "SUI",
-     "pts": 309
+     "pts": 349
     },
     {
      "rank": 3,
      "name": "",
      "nat": "SUI",
-     "pts": 264
+     "pts": 300
     },
     {
      "rank": 4,
      "name": "",
      "nat": "AUT",
-     "pts": 250
+     "pts": 263
     },
     {
      "rank": 5,
      "name": "",
-     "nat": "AUT",
-     "pts": 177
+     "nat": "FRA",
+     "pts": 215
     },
     {
      "rank": 6,
      "name": "",
-     "nat": "USA",
-     "pts": 170
+     "nat": "GER",
+     "pts": 202
     },
     {
      "rank": 7,
      "name": "",
-     "nat": "GER",
-     "pts": 152
+     "nat": "AUT",
+     "pts": 186
     },
     {
      "rank": 8,
      "name": "",
      "nat": "AUT",
-     "pts": 141
+     "pts": 177
     },
     {
      "rank": 9,
      "name": "",
-     "nat": "FRA",
-     "pts": 135
+     "nat": "USA",
+     "pts": 170
     },
     {
      "rank": 10,
      "name": "",
-     "nat": "GER",
-     "pts": 113
+     "nat": "AUT",
+     "pts": 136
     },
     {
      "rank": 11,
+     "name": "",
+     "nat": "FRA",
+     "pts": 131
+    },
+    {
+     "rank": 12,
+     "name": "",
+     "nat": "NOR",
+     "pts": 127
+    },
+    {
+     "rank": 13,
+     "name": "",
+     "nat": "GER",
+     "pts": 124
+    },
+    {
+     "rank": 14,
      "name": "",
      "nat": "ITA",
      "pts": 108
     },
     {
-     "rank": 12,
-     "name": "",
-     "nat": "AUT",
-     "pts": 104
-    },
-    {
-     "rank": 13,
+     "rank": 15,
      "name": "",
      "nat": "FRA",
      "pts": 100
-    },
-    {
-     "rank": 14,
-     "name": "",
-     "nat": "NOR",
-     "pts": 98
-    },
-    {
-     "rank": 15,
-     "name": "",
-     "nat": "BEL",
-     "pts": 79
     }
    ],
    "DH": [
@@ -1593,10 +1593,10 @@
     }
    ]
   },
-  "info": "Après 15 courses sur 42 (dernière le 29.12.)",
+  "info": "Après 16 courses sur 42 (dernière le 02.01.)",
   "name": "Coupe du monde · Hommes",
   "sport": "ski",
-  "updated": "2027-01-02T11:44:39Z"
+  "updated": "2027-01-02T12:53:27Z"
  },
  "ski_W": {
   "disc": {
@@ -2064,12 +2064,12 @@
   "info": "Après 12 courses sur 37 (dernière le 29.12.)",
   "name": "Coupe du monde · Femmes",
   "sport": "ski",
-  "updated": "2027-01-02T11:44:39Z"
+  "updated": "2027-01-02T12:53:27Z"
  },
  "ucl": {
   "name": "Ligue des champions",
   "sport": "foot",
-  "updated": "2027-01-02T11:44:39Z",
+  "updated": "2027-01-02T12:53:27Z",
   "rows": [
    {
     "rank": 1,
@@ -2544,7 +2544,7 @@
  "uel": {
   "name": "Ligue Europa",
   "sport": "foot",
-  "updated": "2027-01-02T11:44:39Z",
+  "updated": "2027-01-02T12:53:27Z",
   "rows": [
    {
     "rank": 1,
