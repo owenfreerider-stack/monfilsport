@@ -1,10 +1,11 @@
 {
  "bayern": {
-  "text": "Harry Kane, blessé, remercie fans et coéquipiers pour 2026 et se dit prêt pour 2027. Le Bayern serait prêt à offrir à Michael Olise près de 29 M€ par an jusqu'en 2032, mais son entourage ne se presse pas. Le club a officiellement contacté Liverpool pour Rio Ngumoha.",
-  "at": "2027-01-02T07:04:47Z",
-  "key": "7d4edc8113",
+  "text": "Match à venir : le Bayern affronte Wurtzbourg le 31 janvier 2027. Harry Kane, blessé, remercie fans et coéquipiers et se dit prêt pour 2027. Uli Hoeneß estime qu'un retour anticipé de Kane est possible et soutient Rummenigge. Le Bayern aurait contacté Liverpool pour Rio Ngumoha.",
+  "at": "2027-01-02T09:44:40Z",
+  "key": "c95b063e33",
   "n": 10,
   "ids": [
+   "bayern-d06caab695",
    "bayern-7a5eb5f1ad",
    "bayern-f6ef3ca3bf",
    "bayern-dae2df8075",
@@ -13,42 +14,20 @@
    "bayern-1f07028626",
    "bayern-adeadcec3e",
    "bayern-ef8fe2f82a",
-   "bayern-843363faf6",
-   "bayern-d7ec31d1ea"
+   "bayern-843363faf6"
   ]
  },
  "benfica": {
-  "text": "Franjo Ivanovic met fin à son prêt à Lens et retourne au Benfica, où il est désormais sous les ordres de Marco Silva. Benfica a pris contact avec Estrela da Amadora au sujet de Leandro Antonetti, sans accord officiel. Benfica chercherait deux renforts en janvier, Pavlidis restant au club.",
-  "at": "2027-01-02T05:49:02Z",
-  "key": "109004d278",
-  "n": 6,
+  "text": "Franjo Ivanovic met fin à son prêt au Lens et retourne au Benfica, où il est immédiatement placé sous les ordres de Marco Silva. Ivanovic confond les comptes du Benfica, et Durán pourrait être en danger. Le quatrième maillot 27-28 fera revivre le maillot extérieur rose de 2007-08.",
+  "at": "2027-01-02T09:44:40Z",
+  "key": "55b798291f",
+  "n": 5,
   "ids": [
-   "benfica-680846b64b",
+   "benfica-4e86164704",
    "benfica-ff7de77728",
-   "benfica-1e87b9fff5",
    "benfica-4b0247e691",
-   "benfica-c4ca358a73",
-   "benfica-5109032a99"
-  ]
- },
- "palace": {
-  "text": "Thomas Frank reconnaît que Crystal Palace a besoin de renfort en janvier, sans faire de l'attaquant une priorité. Malick Fofana, transféré à Sunderland cet été, aurait préféré Crystal Palace selon Le Progrès.",
-  "at": "2027-01-02T05:49:02Z",
-  "key": "f3db0d84a1",
-  "n": 2,
-  "ids": [
-   "palace-fab19635a5",
-   "palace-cc81e104bb"
-  ]
- },
- "ski": {
-  "text": "Odermatt reviendra finalement à Kranjska Gora après un revirement, mais zappe trois rendez-vous pour préparer Adelboden, où il veut préserver son hégémonie. Loïc Meillard jongle entre paternité et Mondiaux à domicile.",
-  "at": "2027-01-01T21:43:40Z",
-  "key": "af282a1996",
-  "n": 2,
-  "ids": [
-   "ski-baccfd8b20",
-   "ski-5f7411fc5a"
+   "benfica-dd1e3868c7",
+   "benfica-c4ca358a73"
   ]
  },
  "spurs": {
@@ -62,14 +41,14 @@
   ]
  },
  "stuttgart": {
-  "text": "Jeremy Arévalo quitte Estrela Amadora et retourne au VfB Stuttgart, le prêt ayant été interrompu prématurément. Un nouveau club s'intéresse à Max Herwerth, selon la Stuttgarter Zeitung, et le VfB réfléchit à la suite du dossier.",
-  "at": "2027-01-02T05:49:02Z",
-  "key": "2f85fbb167",
+  "text": "Jeremy Arévalo quitte Estrela Amadora et retourne au VfB Stuttgart, le prêt ayant pris fin prématurément. Un nouveau club s'intéresse à Max Herwerth, selon la Stuttgarter Zeitung, et le VfB prépare sa réponse. Le club a aussi envoyé une lettre légale à un supporter.",
+  "at": "2027-01-02T09:44:40Z",
+  "key": "c0955bcc6b",
   "n": 4,
   "ids": [
+   "stuttgart-8cc759e301",
    "stuttgart-51ba6f8fbd",
-   "stuttgart-d66dd806a4",
-   "stuttgart-dd36c0fff0",
+   "stuttgart-830431e005",
    "stuttgart-1a9ed359f0"
   ]
  }
